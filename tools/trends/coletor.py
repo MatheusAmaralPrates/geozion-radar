@@ -11,6 +11,8 @@ Variáveis: CF_API_TOKEN, CF_ACCOUNT_ID, CF_KV_ID (as mesmas do radar). Teste lo
 """
 import json, os, random, statistics, sys, time, urllib.error, urllib.request
 import requests
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from alertas import norm, registrar, keywords_painel
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CFG = json.load(open(os.path.join(RAIZ, 'config', 'trends.json'), encoding='utf-8'))
@@ -106,7 +108,11 @@ def metricas(serie, parcial):
             'vsMedia': round((m4 - statistics.mean(s)) / statistics.mean(s) * 100, 1) if statistics.mean(s) else None}
 
 
-def coleta_idioma(lg, cfg, antes):
+def coleta_idioma(lg, cfg, antes, extra=()):
+    # keywords acrescentadas no painel: grupos de até 4, depois dos grupos fixos
+    fixos = {norm(k) for g in cfg['grupos'] for k in g['termos']}
+    novas = [k for k in dict.fromkeys(extra) if norm(k) not in fixos]
+    cfg = {**cfg, 'grupos': cfg['grupos'] + [{'id': f'painel{i // 4 + 1}', 'nome': f'Keywords do painel {i // 4 + 1}', 'termos': novas[i:i + 4]} for i in range(0, len(novas), 4)]}
     t = Trends(cfg['hl'], cfg['tz'], cfg['geo'])
     anc, saida, velhos = cfg['ancora'], [], {g['id']: g for g in (antes or {}).get('grupos', [])}
     for g in cfg['grupos']:
@@ -145,9 +151,10 @@ def main():
     if not SECO:
         try: antes = json.loads(kv('GET', 'trends:snap') or 'null')
         except Exception as e: print('KV leitura:', e)
+    extra = keywords_painel() if not SECO else {'pt': [], 'en': []}
     snap = {'atualizado': int(time.time()), 'semana': time.strftime('%Y-%m-%d'), 'fonte': 'Google Trends', 'periodo': 'últimos 12 meses, semanal'}
     for lg in ('pt', 'en'):
-        snap[lg] = coleta_idioma(lg, CFG[lg], (antes or {}).get(lg))
+        snap[lg] = coleta_idioma(lg, CFG[lg], (antes or {}).get(lg), extra[lg])
     ok = sum(1 for lg in ('pt', 'en') for g in snap[lg]['grupos'] if not g['antigo'])
     tot = len(CFG['pt']['grupos']) + len(CFG['en']['grupos'])
     print(f'{ok}/{tot} grupos atualizados')
@@ -162,6 +169,16 @@ def main():
     hist.append({'semana': snap['semana'], **{lg: {x['kw']: x.get('ultimo') for g in snap[lg]['grupos'] if not g['antigo'] for x in g['termos']} for lg in ('pt', 'en')}})
     kv('PUT', 'trends:hist', json.dumps(hist[-260:], ensure_ascii=False, separators=(',', ':')))
     print('gravado em trends:snap e trends:hist')
+    # alertas: buscas em disparada que ainda não monitoramos e termos monitorados que subiram 50% ou mais em 4 semanas
+    novos = []
+    for lg in ('pt', 'en'):
+        mon = {norm(x['kw']) for g in snap[lg]['grupos'] for x in g['termos']}
+        for d in snap[lg]['destaques']['disparada']:
+            if norm(d['busca']) not in mon: novos.append({'lg': lg, 'tipo': 'disparada', 'busca': d['busca'], 'valor': str(d['valor']), 'termo': d['termo'], 'grupo': d['grupo']})
+        for d in snap[lg]['destaques']['sobe']:
+            if (d.get('var4') or 0) >= 50: novos.append({'lg': lg, 'tipo': 'subindo', 'busca': d['kw'], 'valor': f"+{d['var4']:.0f}% em 4 semanas", 'grupo': d['grupo'], 'chave': snap['semana']})
+    try: registrar(novos)
+    except Exception as e: print('alertas falharam:', e)
     if ok < tot: sys.exit(0)
 
 
