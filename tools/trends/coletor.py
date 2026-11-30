@@ -18,6 +18,8 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 CFG = json.load(open(os.path.join(RAIZ, 'config', 'trends.json'), encoding='utf-8'))
 SECO = '--seco' in sys.argv
 BASE = 'https://trends.google.com/trends/api/'
+INICIO = time.time()
+PRAZO = INICIO + 60 * float(os.environ.get('PRAZO_MIN', '100'))  # depois disso, para de consultar e grava o que tem
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
 
 
@@ -50,6 +52,7 @@ class Trends:
     def get(self, path, params):
         espera = 30
         for tentativa in range(5):
+            if time.time() > PRAZO: raise RuntimeError('prazo da coleta esgotado')
             time.sleep(random.uniform(6, 12))
             try:
                 r = self.s.get(BASE + path, params={'hl': self.hl, 'tz': self.tz, **params}, timeout=40)
@@ -118,6 +121,10 @@ def coleta_idioma(lg, cfg, antes, extra=()):
     for g in cfg['grupos']:
         termos = g['termos'] + [anc]
         print(f'[{lg}] {g["nome"]}: {", ".join(termos)}')
+        if time.time() > PRAZO:
+            print('  sem tempo: mantenho a semana anterior')
+            if g['id'] in velhos: saida.append({**velhos[g['id']], 'antigo': True})
+            continue
         try:
             datas, parcial, series, regioes, rel = t.grupo(termos, cfg['geo'])
             ma = statistics.mean(series[anc][:-1] or series[anc]) or 1
@@ -129,7 +136,7 @@ def coleta_idioma(lg, cfg, antes, extra=()):
         except Exception as e:
             print(f'  grupo {g["id"]} falhou: {e}')
             if g['id'] in velhos: saida.append({**velhos[g['id']], 'antigo': True})
-            t = Trends(cfg['hl'], cfg['tz'], cfg['geo']); time.sleep(60)
+            if time.time() < PRAZO: t = Trends(cfg['hl'], cfg['tz'], cfg['geo']); time.sleep(60)
     # destaques: o que mais subiu nas últimas 4 semanas (ignora termos com pouco volume) e buscas em disparada
     todos = [(g, x) for g in saida for x in g['termos'] if not x['ancora'] and x.get('var4') is not None and (x.get('media52') or 0) >= 5]
     sobe = sorted(todos, key=lambda p: -p[1]['var4'])[:8]
