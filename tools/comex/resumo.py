@@ -1,12 +1,11 @@
 """Resumo das exportações brasileiras no ano (Comex Stat / MDIC, dados abertos): estados e produtos que mais exportam.
 
-Lê as bases anuais EXP_AAAA.csv (por NCM) do ano corrente e do anterior, soma o valor FOB (US$) de janeiro até o
+Consulta a API do Comex Stat (ano corrente e anterior), soma o valor FOB (US$) de janeiro até o
 último mês publicado e grava um JSON pequeno: ranking por UF, por produto (grupos de SH4) e o total do Brasil,
 com a variação sobre o mesmo período do ano anterior.
 Uso: python resumo.py SAIDA.json [ANO]
 """
 import csv, io, json, sys, urllib.request, datetime
-BASE = 'https://balanca.economia.gov.br/balanca/bd'
 UA = {'User-Agent': 'Mozilla/5.0 (GeoZion Monitor)'}
 # grupos de produtos (posições SH4) com nome próprio; o resto entra pelo nome oficial da posição
 GRUPOS = {
@@ -23,61 +22,75 @@ GRUPOS = {
  'madeira': ('Madeira', 'Wood', ['4407', '4412']), 'couros': ('Couros', 'Hides and leather', ['4104', '4107']),
 }
 SH4_GRUPO = {sh: g for g, (_, _, L) in GRUPOS.items() for sh in L}
+NOME_UF = {'Acre':'AC','Alagoas':'AL','Amazonas':'AM','Amapá':'AP','Bahia':'BA','Ceará':'CE','Distrito Federal':'DF','Espírito Santo':'ES','Goiás':'GO','Maranhão':'MA','Minas Gerais':'MG','Mato Grosso do Sul':'MS','Mato Grosso':'MT','Pará':'PA','Paraíba':'PB','Pernambuco':'PE','Piauí':'PI','Paraná':'PR','Rio de Janeiro':'RJ','Rio Grande do Norte':'RN','Rondônia':'RO','Roraima':'RR','Rio Grande do Sul':'RS','Santa Catarina':'SC','Sergipe':'SE','São Paulo':'SP','Tocantins':'TO'}
 UFS = set('AC AL AM AP BA CE DF ES GO MA MG MS MT PA PB PE PI PR RJ RN RO RR RS SC SE SP TO'.split())
 
 
-def abrir(url):
-    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=600)
+API = 'https://api-comexstat.mdic.gov.br'
 
 
-def soma(ano, ate):
-    uf, sh, tot, meses = {}, {}, 0.0, set()
-    with abrir(f'{BASE}/comexstat-bd/ncm/EXP_{ano}.csv') as r:
-        rd = csv.reader(io.TextIOWrapper(r, encoding='latin-1'), delimiter=';')
-        cab = [c.strip('"').upper() for c in next(rd)]
-        iM, iN, iU, iV = cab.index('CO_MES'), cab.index('CO_NCM'), cab.index('SG_UF_NCM'), cab.index('VL_FOB')
-        for row in rd:
-            m = int(row[iM]); meses.add(m)
-            if ate and m > ate: continue
-            v = float(row[iV] or 0); tot += v
-            u = row[iU].strip('"')
-            if u in UFS: uf[u] = uf.get(u, 0) + v
-            s4 = row[iN].strip('"').zfill(8)[:4]
-            sh[s4] = sh.get(s4, 0) + v
-    return uf, sh, tot, max(meses) if meses else 0
+def api(caminho, corpo=None, lang='pt'):
+    dados = json.dumps(corpo).encode() if corpo is not None else None
+    url = f'{API}{caminho}' + (f'?language={lang}' if lang != 'pt' else '')
+    req = urllib.request.Request(url, data=dados, headers={**UA, 'Content-Type': 'application/json', 'Accept': 'application/json'}, method='POST' if dados else 'GET')
+    for i in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=300) as r: return json.loads(r.read().decode('utf-8'))
+        except Exception as e:
+            print('  tentativa', i + 1, 'falhou:', e, flush=True)
+    raise SystemExit('Comex Stat sem resposta: ' + caminho)
 
 
-def nomes_sh4():
-    out = {}
-    with abrir(f'{BASE}/tabelas/NCM_SH.csv') as r:
-        rd = csv.reader(io.TextIOWrapper(r, encoding='latin-1'), delimiter=';')
-        cab = [c.strip('"').upper() for c in next(rd)]
-        i4, ip, ie = cab.index('CO_SH4'), cab.index('NO_SH4_POR'), cab.index('NO_SH4_ING')
-        for row in rd: out[row[i4].strip('"').zfill(4)] = (row[ip].strip('"'), row[ie].strip('"'))
-    return out
+def consulta(det, de, ate, lang='pt'):
+    j = api('/general', {'flow': 'export', 'monthDetail': False, 'period': {'from': de, 'to': ate}, 'filters': [], 'details': [det], 'metrics': ['metricFOB']}, lang)
+    L = (j.get('data') or {}).get('list') or []
+    if L: print('  exemplo', det, L[0], flush=True)
+    return L
+
+
+def campo(row, *nomes):
+    for n in nomes:
+        if n in row and row[n] not in (None, ''): return row[n]
+    return None
 
 
 def main():
     saida = sys.argv[1]
-    ano = int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2] else datetime.date.today().year
-    uf, sh, tot, ate = soma(ano, None)
-    if not ate: raise SystemExit('sem dados de ' + str(ano))
-    uf0, sh0, tot0, _ = soma(ano - 1, ate)
-    nm = nomes_sh4()
+    up = api('/general/dates/updated')['data']
+    ano = int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2] else int(up['year'])
+    ate = int(up['monthNumber']) if ano == int(up['year']) else 12
+    per = lambda a: (f'{a}-01', f'{a}-{ate:02d}')
+    uf, uf0, sh, sh0, nm_en = {}, {}, {}, {}, {}
+    nm_pt = {}
+    for D, a in ((uf, ano), (uf0, ano - 1)):
+        for r in consulta('state', *per(a)):
+            sig = campo(r, 'stateCode', 'state_code', 'uf', 'siglaUf')
+            nome = campo(r, 'state', 'stateName')
+            k = sig if sig in UFS else NOME_UF.get(nome)
+            if k: D[k] = D.get(k, 0) + float(campo(r, 'metricFOB') or 0)
+    for D, a, lang in ((sh, ano, 'pt'), (sh0, ano - 1, 'pt'), (None, ano, 'en')):
+        for r in consulta('sh4', *per(a), lang):
+            c = str(campo(r, 'headingCode', 'sh4Code', 'coSh4', 'sh4') or '').zfill(4)[:4]
+            n = campo(r, 'heading', 'sh4Description', 'noSh4', 'sh4Name')
+            if D is None: nm_en[c] = n; continue
+            nm_pt.setdefault(c, n); D[c] = D.get(c, 0) + float(campo(r, 'metricFOB') or 0)
+    tot, tot0 = sum(sh.values()), sum(sh0.values())
     prod, prod0 = {}, {}
-    for d, D in ((sh, prod), (sh0, prod0)):
+    for d, Dd in ((sh, prod), (sh0, prod0)):
         for s4, v in d.items():
-            k = SH4_GRUPO.get(s4, 'sh' + s4); D[k] = D.get(k, 0) + v
+            k = SH4_GRUPO.get(s4, 'sh' + s4); Dd[k] = Dd.get(k, 0) + v
     def rot(k):
         if k in GRUPOS: return GRUPOS[k][:2]
-        pt, en = nm.get(k[2:], (k[2:], k[2:])); return (pt[:60], en[:60])
+        c = k[2:]; return ((nm_pt.get(c) or c)[:70], (nm_en.get(c) or nm_pt.get(c) or c)[:70])
     P = sorted(prod.items(), key=lambda x: -x[1])[:20]
-    out = {'ano': ano, 'ate': ate, 'fonte': 'Comex Stat / MDIC', 'total': round(tot), 'total_ant': round(tot0),
+    out = {'ano': ano, 'ate': ate, 'fonte': 'Comex Stat / MDIC', 'atualizado_mdic': up.get('updated'), 'total': round(tot), 'total_ant': round(tot0),
            'uf': [[u, round(v), round(uf0.get(u, 0))] for u, v in sorted(uf.items(), key=lambda x: -x[1])],
            'prod': [[k, *rot(k), round(v), round(prod0.get(k, 0)), GRUPOS[k][2] if k in GRUPOS else [k[2:]]] for k, v in P],
            'gerado': datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ')}
+    if len(out['uf']) < 20 or tot <= 0: raise SystemExit('resposta incompleta do Comex Stat')
     json.dump(out, open(saida, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    print(f'{ano} jan–{ate:02d}: US$ {tot/1e9:.1f} bi ({len(uf)} UFs) · top: ' + ', '.join(f'{p[1]} {p[3]/1e9:.1f}' for p in out['prod'][:6]))
+    print(f'{ano} jan–{ate:02d}: US$ {tot/1e9:.1f} bi ({len(uf)} UFs) · top: ' + ', '.join(f'{p[1]} {p[3]/1e9:.1f}' for p in out['prod'][:8]))
+    print('UFs: ' + ', '.join(f'{u} {v/1e9:.1f}' for u, v, _ in out['uf'][:8]))
 
 
 if __name__ == '__main__':
