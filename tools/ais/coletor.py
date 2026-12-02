@@ -2,20 +2,20 @@
 
 Roda no GitHub Actions a cada ~15 minutos (.github/workflows/ais.yml). Em cada rodada:
   1. escuta o aisstream.io por DURACAO segundos nas áreas de config/areas_ais.json;
-  2. junta com os navios vistos nos últimos 90 minutos (rodada anterior);
+  2. junta com os navios vistos nas últimas 3 horas (rodada anterior);
   3. mede, por área: fundeados (fila), atracados, em trânsito; compara com a mediana de 7 dias;
   4. gera alertas (fila acima do normal, tráfego abaixo do normal em gargalos, área sem sinal);
   5. grava ais:snap e ais:hist no KV (a página lê por /api/ais).
 
 Variáveis (GitHub › Settings › Secrets): AISSTREAM_KEY, CF_API_TOKEN (permissão Workers KV Storage: Edit),
-CF_ACCOUNT_ID, CF_KV_ID (id do namespace GZ_KV). Opcional: DURACAO (padrão 180).
+CF_ACCOUNT_ID, CF_KV_ID (id do namespace GZ_KV). Opcional: DURACAO (padrão 540).
 Uso local de teste: python tools/ais/coletor.py --seco   (escuta e imprime, sem gravar)
 """
 import asyncio, json, os, statistics, sys, time, urllib.request
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 AREAS = json.load(open(os.path.join(RAIZ, 'config', 'areas_ais.json'), encoding='utf-8'))['areas']
-DUR = int(os.environ.get('DURACAO') or 180)
-GUARDA_MIN = 90                    # navio some do radar se não transmitir por 90 min
+DUR = int(os.environ.get('DURACAO') or 540)   # 9 dos 15 min de cada rodada: mais tempo ouvindo, mais navios captados
+GUARDA_MIN = 180                   # navio some do radar se não transmitir por 3 h (fundeados transmitem pouco)
 HIST_PONTOS = 7 * 24 * 4           # 7 dias a cada 15 min
 
 def kv(metodo, chave, corpo=None):
