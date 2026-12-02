@@ -41,8 +41,9 @@ def api(caminho, corpo=None, lang='pt'):
     raise SystemExit('Comex Stat sem resposta: ' + caminho)
 
 
-def consulta(det, de, ate, lang='pt'):
-    j = api('/general', {'flow': 'export', 'monthDetail': False, 'period': {'from': de, 'to': ate}, 'filters': [], 'details': [det], 'metrics': ['metricFOB']}, lang)
+def consulta(det, de, ate, lang='pt', filtros=None, metricas=('metricFOB',)):
+    dets = det if isinstance(det, list) else [det]
+    j = api('/general', {'flow': 'export', 'monthDetail': False, 'period': {'from': de, 'to': ate}, 'filters': filtros or [], 'details': dets, 'metrics': list(metricas)}, lang)
     L = (j.get('data') or {}).get('list') or []
     if L: print('  exemplo', det, L[0], flush=True)
     return L
@@ -87,6 +88,13 @@ def main():
            'uf': [[u, round(v), round(uf0.get(u, 0))] for u, v in sorted(uf.items(), key=lambda x: -x[1])],
            'prod': [[k, *rot(k), round(v), round(prod0.get(k, 0)), GRUPOS[k][2] if k in GRUPOS else [k[2:]]] for k, v in P],
            'gerado': datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ')}
+    # complexo soja por estado: grão (1201), farelo (2304) e óleo (1507), em US$ e toneladas
+    cs = {}
+    for r in consulta(['state', 'heading'], *per(ano), filtros=[{'filter': 'heading', 'values': ['1201', '2304', '1507']}], metricas=('metricFOB', 'metricKG')):
+        sig = NOME_UF.get(campo(r, 'state', 'stateName')); c = str(campo(r, 'headingCode') or '')
+        if not sig or c not in ('1201', '2304', '1507'): continue
+        d = cs.setdefault(sig, {}); d[c] = [round(float(campo(r, 'metricFOB') or 0)), round(float(campo(r, 'metricKG') or 0) / 1000)]
+    out['soja_uf'] = cs
     if len(out['uf']) < 20 or tot <= 0: raise SystemExit('resposta incompleta do Comex Stat')
     json.dump(out, open(saida, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f'{ano} jan–{ate:02d}: US$ {tot/1e9:.1f} bi ({len(uf)} UFs) · top: ' + ', '.join(f'{p[1]} {p[3]/1e9:.1f}' for p in out['prod'][:8]))
