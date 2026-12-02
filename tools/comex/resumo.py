@@ -69,7 +69,7 @@ def main():
             k = sig if sig in UFS else NOME_UF.get(nome)
             if k: D[k] = D.get(k, 0) + float(campo(r, 'metricFOB') or 0)
     for D, a, lang in ((sh, ano, 'pt'), (sh0, ano - 1, 'pt'), (None, ano, 'en')):
-        for r in consulta('sh4', *per(a), lang):
+        for r in consulta('heading', *per(a), lang):
             c = str(campo(r, 'headingCode', 'sh4Code', 'coSh4', 'sh4') or '').zfill(4)[:4]
             n = campo(r, 'heading', 'sh4Description', 'noSh4', 'sh4Name')
             if D is None: nm_en[c] = n; continue
