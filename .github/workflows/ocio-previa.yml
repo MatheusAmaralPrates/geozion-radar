@@ -17,14 +17,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q rasterio shapely pyproj numpy geopandas pyogrio pystac-client planetary-computer pillow cryptography
+      - run: pip install -q rasterio shapely pyproj numpy scipy scikit-learn odc-stac dask geopandas pyogrio pystac-client planetary-computer pillow cryptography
       - uses: actions/download-artifact@v4
         with:
           path: fenos
           run-id: ${{ inputs.rodada }}
           github-token: ${{ github.token }}
       - run: cp fenos/aoi/aoi.json aoi.json
-      - run: python -u tools/ocio/classificar.py --dir fenos --aoi aoi.json --saida ocio
+      - run: python -u tools/ocio/rotulos.py --ref $(ls fenos/feno_2019/feno_2019.tif) --saida rotulos --anos 2018-2024
+      - run: python -u tools/ocio/classificar.py --dir fenos --rotulos rotulos --aoi aoi.json --saida ocio
       - run: python -u tools/ocio/car.py --aoi aoi.json --uf mg --saida car.geojson
       - run: python -u tools/ocio/imoveis.py --car car.geojson --dir ocio --aoi aoi.json
       - run: python -u tools/ocio/gpkg.py ocio
