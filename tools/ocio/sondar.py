@@ -6,13 +6,13 @@ def head(u, extra=None):
         return r.status, r.headers.get('content-length'), r.headers.get('content-type')
     except Exception as e: return 'ERR', str(e)[:120], None
 B = 'https://storage.googleapis.com/mapbiomas-public/initiatives/brasil'
-for u in [f'{B}/collection_10/lulc/coverage/brasil_coverage_2024.tif', f'{B}/collection_10/lclu/coverage/brasil_coverage_2024.tif',
+for u in [f'{B}/collection_10/lulc/coverage/brazil_coverage_2024.tif', f'{B}/collection_10/lulc/transitions/brazil_transitions_2018_2024.tif', f'{B}/collection_10/lulc/secondary_vegetation/brazil_secondary_vegetation_age_2024.tif', f'{B}/collection_10/lulc/coverage/brasil_coverage_2024.tif', f'{B}/collection_10/lclu/coverage/brasil_coverage_2024.tif',
           f'{B}/collection_9/lclu/coverage/brasil_coverage_2023.tif', f'{B}/collection_10_1/lulc/coverage/brasil_coverage_2024.tif',
           f'{B}/collection_10/lulc/transitions/brasil_transitions_2018_2024.tif']:
     print('MB', head(u), u)
 try:
     import rasterio
-    for u in [f'{B}/collection_10/lulc/coverage/brasil_coverage_2024.tif', f'{B}/collection_9/lclu/coverage/brasil_coverage_2023.tif']:
+    for u in [f'{B}/collection_10/lulc/coverage/brazil_coverage_2024.tif', f'{B}/collection_10/lulc/coverage/brazil_coverage_2016.tif']:
         try:
             with rasterio.open('/vsicurl/' + u) as s:
                 print('COG', u.split('/')[-1], s.crs, s.res, s.shape, s.block_shapes[:1], s.overviews(1)[:4], s.profile.get('compress'))
@@ -24,7 +24,7 @@ try:
         except Exception as e: print('COG ERR', u.split('/')[-1], str(e)[:200])
 except ImportError: print('sem rasterio')
 # Sentinel-2
-for api in ['https://earth-search.aws.element84.com/v1/search', 'https://planetarycomputer.microsoft.com/api/stac/v1/search']:
+for api in ['https://planetarycomputer.microsoft.com/api/stac/v1/search']:
     try:
         body = json.dumps({'collections': ['sentinel-2-l2a'], 'bbox': [-45.6, -17.6, -44.9, -17.0], 'datetime': '2026-10-01/2026-11-30', 'limit': 3}).encode()
         r = json.load(urllib.request.urlopen(urllib.request.Request(api, data=body, headers={'content-type': 'application/json'}), timeout=60))
@@ -40,3 +40,12 @@ for u in ['https://geoserver.car.gov.br/geoserver/sicar/wfs?service=WFS&version=
         print('CAR', r.status, u, t[:300].replace('\n', ' '))
         import re; print('  camadas', re.findall(r'<(?:wfs:)?Name>([^<]+)<', t)[:20])
     except Exception as e: print('CAR ERR', u, str(e)[:160])
+
+import subprocess
+for u in ['https://geoserver.car.gov.br/geoserver/sicar/wfs?service=WFS&version=2.0.0&request=GetCapabilities']:
+    r = subprocess.run(['curl', '-sS', '-m', '40', '-o', '/tmp/cap.xml', '-w', '%{http_code} %{ssl_verify_result}', u], capture_output=True, text=True)
+    print('CAR curl', r.stdout, r.stderr[:200])
+    try:
+        t = open('/tmp/cap.xml', encoding='utf8', errors='ignore').read(); import re
+        print('  camadas', [x for x in re.findall(r'<(?:wfs:)?Name>([^<]+)<', t) if 'mg' in x.lower() or 'imove' in x.lower()][:30], len(t))
+    except Exception as e: print(e)
