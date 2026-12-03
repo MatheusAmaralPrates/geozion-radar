@@ -32,7 +32,8 @@ for f in car:
     g = stransform(to_utm, shape(f['geometry'])).buffer(0)
     if g.is_empty: continue
     w = from_bounds(*g.bounds, U_.transform).round_offsets().round_lengths()
-    w = w.intersection(Window(0, 0, U_.width, U_.height)) if True else w
+    try: w = w.intersection(Window(0, 0, U_.width, U_.height))
+    except Exception: continue
     if w.width < 1 or w.height < 1: continue
     tr = U_.window_transform(w)
     m = features.geometry_mask([g], out_shape=(int(w.height), int(w.width)), transform=tr, invert=True, all_touched=False)

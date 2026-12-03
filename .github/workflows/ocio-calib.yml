@@ -1,0 +1,29 @@
+name: Ociosidade - amostra de calibração
+on:
+  workflow_dispatch:
+    inputs:
+      rodada:
+        required: true
+permissions:
+  contents: write
+  actions: read
+jobs:
+  amostra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q rasterio numpy pystac-client planetary-computer
+      - uses: actions/download-artifact@v4
+        with:
+          path: fenos
+          run-id: ${{ inputs.rodada }}
+          github-token: ${{ github.token }}
+      - run: python -u tools/ocio/amostra.py fenos amostra.csv 6000 && gzip -9 amostra.csv
+      - run: |
+          git fetch -q origin dados-brutos && git checkout -q dados-brutos
+          mkdir -p ocio && mv amostra.csv.gz ocio/amostra.csv.gz
+          git add ocio/amostra.csv.gz && git -c user.name=geozion-bot -c user.email=bot@geozion.invalid commit -qm "ocio: amostra de calibração" && git push -q origin dados-brutos
