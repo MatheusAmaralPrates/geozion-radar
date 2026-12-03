@@ -30,7 +30,7 @@ from sklearn.ensemble import HistGradientBoostingClassifier
 warnings.filterwarnings('ignore')
 p = argparse.ArgumentParser()
 p.add_argument('--dir', required=True); p.add_argument('--rotulos', required=True); p.add_argument('--aoi', required=True); p.add_argument('--saida', required=True)
-p.add_argument('--min-ha', type=float, default=3.0); p.add_argument('--amostra', type=int, default=250000)
+p.add_argument('--min-ha', type=float, default=2.0); p.add_argument('--amostra', type=int, default=250000)
 a = p.parse_args()
 os.makedirs(a.saida, exist_ok=True)
 FORTE, FRACO = 0.60, 0.25            # probabilidade de lavoura "clara" e "nenhum sinal"
@@ -156,7 +156,10 @@ sit[m_corte & (sit == 0)] = 3; desde[sit == 3] = corte[sit == 3]
 # floresta plantada sem manejo: dossel arbóreo claro no início, depois 3 anos seguidos sem dossel fechado e
 # NDVI de seca bem abaixo do início (plantio abandonado, tomado por rebrota ou cerrado), sem virar lavoura
 seca3 = np.nanmean(S_[-3:], axis=0)
-degr = base_arb & (corte == 0) & np.all(A[-3:] < 0.45, axis=0) & ((seca_base - seca3) >= 0.12) & np.all(np.nan_to_num(L[-3:], nan=0) < 0.5, axis=0)
+degr = base_arb & (corte == 0) & np.all(A[-3:] < 0.5, axis=0) & ((seca_base - seca3) >= 0.08) & np.all(np.nan_to_num(L[-3:], nan=0) < 0.5, axis=0)
+# indicador comparável ao estudo Embrapa/UnB (2018–2022): dossel claro em 2019/20 e ausente em 2022/23
+i22, i23 = anos.index(2022) if 2022 in anos else None, anos.index(2023) if 2023 in anos else None
+perda_1923 = (arbF[:2].any(0) & np.all(A[[i22, i23]] < 0.5, axis=0)) if i22 is not None and i23 is not None else np.zeros((H, W), bool)
 # sensibilidade (calibração contra o estudo Embrapa/UnB): hectares por variante de regra, por município
 try:
     _m = features.rasterize([(stransform(to_utm, shape(f['geometry'])), i + 1) for i, f in enumerate(mfeat)], out_shape=(H, W), transform=perfil['transform'], dtype='uint16')
@@ -185,10 +188,15 @@ if fa:
 
 MINPX = max(2, int(round(a.min_ha / pix_ha)))
 
-def limpo(r):   # fora dos municípios zera; manchas menores que o mínimo somem
+from scipy.ndimage import binary_closing
+def limpo(r):   # fora dos municípios zera; junta pixels do mesmo talhão; manchas menores que o mínimo somem
     r = r.copy(); r[mun_r == 0] = 0
+    for k in [k for k in np.unique(r) if k > 0]:
+        m = binary_closing(r == k, structure=np.ones((3, 3), bool)) & (r == 0); r[m] = k
     return features.sieve(r, size=MINPX, connectivity=8)
-sit, alerta = limpo(sit), limpo(alerta); desde[sit == 0] = 0
+sit, alerta = limpo(sit), limpo(alerta)
+from scipy.ndimage import maximum_filter
+_d = maximum_filter(desde, size=5); desde[(sit > 0) & (desde == 0)] = _d[(sit > 0) & (desde == 0)]; desde[sit == 0] = 0
 
 def poligonos(r, rotulos, extra=None, pref='p'):
     out = []
@@ -220,6 +228,7 @@ for i, (cod, nome) in NOMES.items():
     est['municipios'][cod] = {'nome': nome, 'area_ha': round(float(m.sum() * pix_ha)), 'base_produtiva_ha': base, 'serie': serie,
         'situacao_ha': {SIT[k]: round(float(((sit == k) & m).sum() * pix_ha)) for k in SIT},
         'alertas_ha': {ALE[k]: round(float(((alerta == k) & m).sum() * pix_ha)) for k in ALE},
+        'perda_dossel_2019_2023_ha': round(float((perda_1923 & m).sum() * pix_ha)),
         'abandono_por_ano': {str(y): round(float(((sit >= 2) & (desde == y) & m).sum() * pix_ha)) for y in anos}}
 json.dump(est, open(os.path.join(a.saida, 'estatistica.json'), 'w'), ensure_ascii=False, indent=1)
 for cod, e in est['municipios'].items(): print(e['nome'], e['base_produtiva_ha'], e['situacao_ha'], e['alertas_ha'], flush=True)
