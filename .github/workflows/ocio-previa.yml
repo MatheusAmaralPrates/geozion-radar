@@ -26,7 +26,7 @@ jobs:
       - run: cp fenos/aoi/aoi.json aoi.json
       - run: python -u tools/ocio/classificar.py --dir fenos --aoi aoi.json --saida ocio
       - run: python -u tools/ocio/car.py --aoi aoi.json --uf mg --saida car.geojson
-      - run: python -u tools/ocio/imoveis.py --car car.geojson --dir ocio
+      - run: python -u tools/ocio/imoveis.py --car car.geojson --dir ocio --aoi aoi.json
       - run: python -u tools/ocio/gpkg.py ocio
       - run: python -u tools/ocio/recortes.py --dir ocio --max 40
       - run: |
