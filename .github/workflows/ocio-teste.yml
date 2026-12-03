@@ -2,8 +2,10 @@ name: Ociosidade - teste da fenologia
 on:
   workflow_dispatch:
     inputs:
-      ano: { default: '2022' }
-      municipios: { default: 'Buritizeiro' }
+      ano:
+        default: '2022'
+      municipios:
+        default: 'Buritizeiro'
 jobs:
   feno:
     runs-on: ubuntu-latest
@@ -16,4 +18,7 @@ jobs:
       - run: python -u tools/ocio/aoi.py "${{ inputs.municipios }}" 31 aoi.json
       - run: python -u tools/ocio/fenologia.py --ano ${{ inputs.ano }} --aoi aoi.json --saida feno_${{ inputs.ano }}.tif
       - uses: actions/upload-artifact@v4
-        with: { name: feno_${{ inputs.ano }}, path: 'feno_*.tif', retention-days: 30 }
+        with:
+          name: feno_${{ inputs.ano }}
+          path: feno_*.tif
+          retention-days: 30
