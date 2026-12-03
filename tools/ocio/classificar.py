@@ -48,8 +48,14 @@ def ler(f):
 def uso(nd):
     """nd: 12 x H x W, meses de julho a junho."""
     v = np.isfinite(nd).sum(0)
-    q90, q10 = np.nanpercentile(nd, 90, axis=0), np.nanpercentile(nd, 10, axis=0)
-    seca = np.nanmedian(nd[1:4], axis=0)          # agosto a outubro
+    # quantis rápidos: np.sort deixa os NaN no fim; pega a posição pelo número de meses válidos
+    srt = np.sort(nd, axis=0)
+    def q(f):
+        i = np.clip(np.floor(f * (v - 1)).astype(np.int64), 0, 11)[None]
+        r = np.take_along_axis(srt, i, 0)[0]; r[v == 0] = np.nan; return r
+    q90, q10 = q(0.9), q(0.1)
+    del srt
+    seca = np.nanmean(nd[1:4], axis=0)            # agosto a outubro
     chuva = np.nanmax(nd[5:10], axis=0)           # dezembro a abril
     plantio = np.nanmin(nd[2:6], axis=0)          # setembro a dezembro: solo preparado/semeado
     c = np.full(nd.shape[1:], 4, np.uint8)
