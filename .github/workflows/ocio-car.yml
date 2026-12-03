@@ -1,0 +1,24 @@
+name: Ociosidade - imóveis do CAR (teste)
+on:
+  workflow_dispatch:
+    inputs:
+      municipios:
+        default: 'Buritizeiro,Pirapora,Lassance,Várzea da Palma,Santa Fé de Minas,Brasilândia de Minas,João Pinheiro'
+jobs:
+  car:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -u tools/ocio/aoi.py "${{ inputs.municipios }}" 31 aoi.json
+      - run: python -u tools/ocio/car.py --aoi aoi.json --uf mg --saida car.geojson
+      - uses: actions/upload-artifact@v4
+        with:
+          name: car
+          path: |
+            car.geojson
+            aoi.json
+          retention-days: 2
