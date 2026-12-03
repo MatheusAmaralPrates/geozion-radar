@@ -77,6 +77,7 @@ for i, (yy, mm) in enumerate(meses):
             print('  leitura falhou, nova tentativa:', str(e)[:160], flush=True); time.sleep(30)
     else:
         continue
+    scl = np.nan_to_num(scl.astype('float32'), nan=0).astype(np.int16)
     ok = VALIDO[np.clip(scl, 0, 12)] & (red > 0) & (nir > 0)
     # L2A a partir de 2022-01-25 tem deslocamento radiométrico de +1000 (processing baseline 04.00)
     for k, d in enumerate(ds.time.values):
