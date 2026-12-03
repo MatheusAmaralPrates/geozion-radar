@@ -1,0 +1,103 @@
+name: Ociosidade - monitor de terras agrícolas (piloto Norte de Minas)
+# Todo dia 9, 05h37 em Brasília: refaz a janela móvel dos últimos 12 meses e, em julho, fecha o ano agrícola.
+# Anos já fechados ficam em cache. Resultado vai direto para o KV da Cloudflare (só assinantes do nível Ativos veem).
+on:
+  schedule:
+    - cron: '37 8 9 * *'
+  workflow_dispatch:
+    inputs:
+      refazer:
+        description: 'refazer todos os anos (ignora o cache)'
+        default: 'nao'
+env:
+  PILOTO: norte-mg
+  MUNICIPIOS: 'Buritizeiro,Pirapora,Lassance,Várzea da Palma,Santa Fé de Minas,Brasilândia de Minas,João Pinheiro'
+  VERSAO: v1
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs:
+      anos: ${{ steps.p.outputs.anos }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -u tools/ocio/aoi.py "$MUNICIPIOS" 31 aoi.json
+      - id: p
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import datetime as dt, json
+          h = dt.date.today()
+          ult = h.year if h.month >= 8 else h.year - 1      # último ano agrícola (jul-jun) já fechado
+          print('anos=' + json.dumps([str(y) for y in range(2019, ult + 1)] + ['atual']))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aoi
+          path: aoi.json
+          retention-days: 3
+  fenologia:
+    needs: plano
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        ano: ${{ fromJson(needs.plano.outputs.anos) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: aoi
+      - id: cache
+        if: matrix.ano != 'atual' && inputs.refazer != 'sim'
+        uses: actions/cache@v4
+        with:
+          path: feno_${{ matrix.ano }}.tif
+          key: ocio-${{ env.PILOTO }}-${{ env.VERSAO }}-${{ hashFiles('aoi.json', 'tools/ocio/fenologia.py') }}-${{ matrix.ano }}
+      - uses: actions/setup-python@v5
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          python-version: '3.12'
+      - if: steps.cache.outputs.cache-hit != 'true'
+        run: pip install -q pystac-client planetary-computer odc-stac rasterio pyproj numpy dask
+      - if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          if [ "${{ matrix.ano }}" = atual ]; then
+            M=$(python -c "import datetime as d;t=d.date.today().replace(day=1)-d.timedelta(days=1);print(t.strftime('%Y-%m'))")
+            python -u tools/ocio/fenologia.py --movel $M --aoi aoi.json --saida feno_atual.tif
+          else
+            python -u tools/ocio/fenologia.py --ano ${{ matrix.ano }} --aoi aoi.json --saida feno_${{ matrix.ano }}.tif
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: feno_${{ matrix.ano }}
+          path: feno_${{ matrix.ano }}.tif
+          retention-days: 3
+  classificar:
+    needs: fenologia
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q rasterio shapely pyproj numpy geopandas pyogrio pystac-client planetary-computer pillow
+      - uses: actions/download-artifact@v4
+        with:
+          path: fenos
+      - run: cp fenos/aoi/aoi.json aoi.json
+      - run: python -u tools/ocio/classificar.py --dir fenos --aoi aoi.json --saida ocio
+      - run: python -u tools/ocio/car.py --aoi aoi.json --uf mg --saida car.geojson
+      - run: python -u tools/ocio/imoveis.py --car car.geojson --dir ocio
+      - run: python -u tools/ocio/gpkg.py ocio
+      - run: python -u tools/ocio/recortes.py --dir ocio --max 40
+      - name: Publicar no KV (dados do nível Ativos não ficam no repositório público)
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_KV_ID: ${{ secrets.CF_KV_ID }}
+        run: python -u tools/ocio/publicar.py --dir ocio --aoi aoi.json --piloto $PILOTO

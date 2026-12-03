@@ -116,7 +116,7 @@ mun_r = features.rasterize([(stransform(to_utm, shape(f['geometry'])), i + 1) fo
                            out_shape=(H, W), transform=perfil['transform'], dtype='uint16')
 NOMES = {i + 1: (f['properties']['cod'], f['properties']['nome']) for i, f in enumerate(mfeat)}
 
-def poligonos(r, rotulos, extra=None):
+def poligonos(r, rotulos, extra=None, pref='p'):
     r = r.copy(); r[mun_r == 0] = 0
     r = features.sieve(r, size=max(2, int(round(a.min_ha / pix_ha))), connectivity=8)
     out = []
@@ -126,7 +126,7 @@ def poligonos(r, rotulos, extra=None):
         c = geo.representative_point()
         r_, c_ = rasterio.transform.rowcol(perfil['transform'], c.x, c.y)
         cod, nome = NOMES.get(int(mun_r[r_, c_]), ('', ''))
-        props = {'tipo': rotulos[int(v)], 'ha': round(ha, 1), 'mun': nome, 'cod': cod}
+        props = {'id': f'{pref}{len(out) + 1}', 'tipo': rotulos[int(v)], 'ha': round(ha, 1), 'mun': nome, 'cod': cod}
         if extra: props.update(extra(r_, c_))
         gg = stransform(to_geo, geo.simplify(20)).buffer(0)
         out.append({'type': 'Feature', 'properties': props, 'geometry': mapping(gg)})
@@ -134,8 +134,8 @@ def poligonos(r, rotulos, extra=None):
 
 SIT = {1: 'ociosa', 2: 'abandonada', 3: 'floresta_cortada', 4: 'floresta_degradada'}
 ALE = {1: 'parou', 2: 'corte_raso', 3: 'retomada'}
-pol_sit = poligonos(sit, SIT, lambda r, c: {'desde': int(desde[r, c]) or None})
-pol_ale = poligonos(alerta, ALE)
+pol_sit = poligonos(sit, SIT, lambda r, c: {'desde': int(desde[r, c]) or None}, 's')
+pol_ale = poligonos(alerta, ALE, None, 'a')
 arred = lambda fc: json.loads(json.dumps(fc), parse_float=lambda x: round(float(x), 5))
 json.dump(arred({'type': 'FeatureCollection', 'features': pol_sit}), open(os.path.join(a.saida, 'situacao.geojson'), 'w'), separators=(',', ':'))
 json.dump(arred({'type': 'FeatureCollection', 'features': pol_ale}), open(os.path.join(a.saida, 'alertas.geojson'), 'w'), separators=(',', ':'))
@@ -155,6 +155,9 @@ for i, (cod, nome) in NOMES.items():
 json.dump(est, open(os.path.join(a.saida, 'estatistica.json'), 'w'), ensure_ascii=False, indent=1)
 for cod, e in est['municipios'].items(): print(e['nome'], e['base_produtiva_ha'], e['situacao_ha'], e['alertas_ha'])
 
+pu = dict(perfil); pu.update(count=len(anos), dtype='uint8', nodata=0, compress='deflate')
+with rasterio.open(os.path.join(a.saida, 'usos.tif'), 'w', **pu) as d:
+    d.write(U); d.update_tags(anos=json.dumps(anos))
 perfil.update(count=3, dtype='int16', nodata=0, compress='deflate')
 with rasterio.open(os.path.join(a.saida, 'situacao.tif'), 'w', **perfil) as d:
     d.write(sit.astype('int16'), 1); d.write(desde, 2); d.write(alerta.astype('int16'), 3)

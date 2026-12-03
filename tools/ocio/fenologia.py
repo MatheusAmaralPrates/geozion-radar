@@ -42,7 +42,6 @@ xs, ys = zip(*[tr.transform(x, y) for x, y in [(W, S), (W, N), (E, S), (E, N)]])
 x0, x1 = np.floor(min(xs) / a.res) * a.res, np.ceil(max(xs) / a.res) * a.res
 y0, y1 = np.floor(min(ys) / a.res) * a.res, np.ceil(max(ys) / a.res) * a.res
 from odc.geo.geobox import GeoBox
-geobox_kw = dict(geobox=GeoBox.from_bbox((x0, y0, x1, y1), crs='EPSG:31983', resolution=a.res))
 largura, altura = int((x1 - x0) / a.res), int((y1 - y0) / a.res)
 print(f'grade {largura}x{altura} px de {a.res} m; meses {meses[0]}..{meses[-1]}', flush=True)
 
@@ -67,27 +66,37 @@ for i, (yy, mm) in enumerate(meses):
     its = [x for v in por_tile.values() for x in sorted(v, key=lambda z: z.properties['eo:cloud_cover'])[:a.cenas]]
     if not its:
         print(f'  {yy}-{mm:02d}: sem cenas', flush=True); continue
-    for tentativa in range(3):
-        try:
-            ds = odc.stac.load(its, bands=['B04', 'B08', 'SCL'], groupby='solar_day', chunks={'x': 2048, 'y': 2048},
-                               resampling={'SCL': 'nearest', '*': 'average'}, fail_on_error=False, **geobox_kw)
-            red = ds.B04.values.astype('float32'); nir = ds.B08.values.astype('float32'); scl = ds.SCL.values
-            break
-        except Exception as e:
-            print('  leitura falhou, nova tentativa:', str(e)[:160], flush=True); time.sleep(30)
-    else:
-        continue
-    scl = np.nan_to_num(scl.astype('float32'), nan=0).astype(np.int16)
-    ok = VALIDO[np.clip(scl, 0, 12)] & (red > 0) & (nir > 0)
-    # L2A a partir de 2022-01-25 tem deslocamento radiométrico de +1000 (processing baseline 04.00)
-    for k, d in enumerate(ds.time.values):
-        if np.datetime64(d) >= np.datetime64('2022-01-25'):
-            red[k] -= 1000; nir[k] -= 1000
-    ndvi = np.where(ok, (nir - red) / np.maximum(nir + red, 1), np.nan)
-    with warnings.catch_warnings():
-        warnings.simplefilter('ignore'); med = np.nanmedian(ndvi, axis=0)
-    out[i] = np.where(np.isfinite(med), np.clip(np.round(med * 100), -100, 100), -128).astype(np.int8)
-    print(f'  {yy}-{mm:02d}: {len(its)} cenas, {len(ds.time)} dias, {np.isfinite(med).mean()*100:.0f}% coberto · {time.time()-t0:.0f}s', flush=True)
+    BL = 1500   # blocos de 1500 x 1500 px (60 km a 40 m) para caber na memória do runner
+    cob, dias = [], 0
+    for r0 in range(0, altura, BL):
+        for c0 in range(0, largura, BL):
+            h, w = min(BL, altura - r0), min(BL, largura - c0)
+            bx0, by1 = x0 + c0 * a.res, y1 - r0 * a.res
+            gb = GeoBox.from_bbox((bx0, by1 - h * a.res, bx0 + w * a.res, by1), crs='EPSG:31983', resolution=a.res)
+            for tentativa in range(3):
+                try:
+                    ds = odc.stac.load(its, bands=['B04', 'B08', 'SCL'], groupby='solar_day', geobox=gb,
+                                       resampling={'SCL': 'nearest', '*': 'average'}, fail_on_error=False)
+                    red = ds.B04.values.astype('float32'); nir = ds.B08.values.astype('float32'); scl = ds.SCL.values
+                    break
+                except Exception as e:
+                    print('  leitura falhou, nova tentativa:', str(e)[:160], flush=True); time.sleep(30)
+            else:
+                continue
+            scl = np.nan_to_num(scl.astype('float32'), nan=0).astype(np.int16)
+            ok = VALIDO[np.clip(scl, 0, 12)] & (red > 0) & (nir > 0)
+            # L2A a partir de 2022-01-25 tem deslocamento radiométrico de +1000 (processing baseline 04.00)
+            for k, d in enumerate(ds.time.values):
+                if np.datetime64(d) >= np.datetime64('2022-01-25'):
+                    red[k] -= 1000; nir[k] -= 1000
+            ndvi = np.where(ok, (nir - red) / np.maximum(nir + red, 1), np.nan)
+            del red, nir, scl, ok
+            with warnings.catch_warnings():
+                warnings.simplefilter('ignore'); med = np.nanmedian(ndvi, axis=0)
+            med = med[:h, :w]
+            out[i, r0:r0 + h, c0:c0 + w] = np.where(np.isfinite(med), np.clip(np.round(med * 100), -100, 100), -128).astype(np.int8)
+            cob.append(np.isfinite(med).mean()); dias = max(dias, len(ds.time))
+    print(f'  {yy}-{mm:02d}: {len(its)} cenas, {dias} dias, {np.mean(cob)*100 if cob else 0:.0f}% coberto · {time.time()-t0:.0f}s', flush=True)
 
 perfil = dict(driver='GTiff', width=largura, height=altura, count=12, dtype='int8', nodata=-128, crs='EPSG:31983',
               transform=from_origin(x0, y1, a.res, a.res), compress='deflate', predictor=2, tiled=True, blockxsize=512, blockysize=512)
