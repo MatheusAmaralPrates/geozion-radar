@@ -153,7 +153,19 @@ voltou = np.zeros((H, W), bool)
 for i in range(len(anos)): voltou |= (corte > 0) & (anos[i] > corte) & (A[i] >= 0.5)
 m_corte = base_arb & (corte > 0) & ~voltou & (T - corte >= 2) & (np.nan_to_num(L[-1], nan=1) < 0.5)
 sit[m_corte & (sit == 0)] = 3; desde[sit == 3] = corte[sit == 3]
-degr = base_arb & (corte == 0) & np.all((seca_base - S_[-3:]) >= 0.15, axis=0) & np.all(A[-3:] < 0.5, axis=0)
+# floresta plantada sem manejo: dossel arbóreo claro no início, depois 3 anos seguidos sem dossel fechado e
+# NDVI de seca bem abaixo do início (plantio abandonado, tomado por rebrota ou cerrado), sem virar lavoura
+seca3 = np.nanmean(S_[-3:], axis=0)
+degr = base_arb & (corte == 0) & np.all(A[-3:] < 0.45, axis=0) & ((seca_base - seca3) >= 0.12) & np.all(np.nan_to_num(L[-3:], nan=0) < 0.5, axis=0)
+# sensibilidade (calibração contra o estudo Embrapa/UnB): hectares por variante de regra, por município
+try:
+    _m = features.rasterize([(stransform(to_utm, shape(f['geometry'])), i + 1) for i, f in enumerate(mfeat)], out_shape=(H, W), transform=perfil['transform'], dtype='uint16')
+    for lim_a in (0.5, 0.45, 0.4):
+        for queda in (0.08, 0.12, 0.18):
+            v = base_arb & np.all(A[-3:] < lim_a, axis=0) & ((seca_base - seca3) >= queda)
+            v2 = (arbF[:2].any(0)) & np.all(A[3:5] < lim_a, axis=0)          # ativo em 2019-20, sem dossel em 2022-23
+            print('sens', lim_a, queda, {NOMES[i][1][:10]: (int((v & (_m == i)).sum() * pix_ha), int((v2 & (_m == i)).sum() * pix_ha)) for i in NOMES}, flush=True)
+except Exception as e: print('sens falhou', e)
 sit[degr & (sit == 0)] = 4; desde[sit == 4] = anos[-3]
 
 # --- alertas: últimos 12 meses x mesmos 12 meses do ano anterior
