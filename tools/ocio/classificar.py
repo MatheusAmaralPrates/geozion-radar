@@ -72,6 +72,15 @@ CTX = np.stack(ctx).astype('float32'); del ctx, CT
 def atr_ano(y):
     nd, _, _ = ler(achar(f'feno_{y}.tif')); at, _ = atributos(nd); return at
 
+# --- municípios na mesma grade
+aoi = json.load(open(a.aoi)); mfeat = aoi['municipios']['features']
+to_utm = Transformer.from_crs(4326, 31983, always_xy=True).transform
+to_geo = Transformer.from_crs(31983, 4326, always_xy=True).transform
+mun_r = features.rasterize([(stransform(to_utm, shape(f['geometry'])), i + 1) for i, f in enumerate(mfeat)],
+                           out_shape=(H, W), transform=perfil['transform'], dtype='uint16')
+NOMES = {i + 1: (f['properties']['cod'], f['properties']['nome']) for i, f in enumerate(mfeat)}
+DENTRO = features.rasterize([(stransform(to_utm, shape(f['geometry'])).buffer(200), 1) for f in mfeat], out_shape=(H, W), transform=perfil['transform'], dtype='uint8').astype(bool)
+
 def matriz(at, idx=None):
     X = np.concatenate([at, CTX])
     X = X.reshape(X.shape[0], -1).T
@@ -90,17 +99,22 @@ for y in anos:
     idx = np.concatenate(por); at = atr_ano(y); Xs.append(matriz(at, idx)); ys.append(r1[idx]); del at
     print('treino', y, {c: int((r1[idx] == c).sum()) for c in (2, 5, 11)}, flush=True)
 X, Y = np.nan_to_num(np.concatenate(Xs), nan=-1), np.concatenate(ys); del Xs, ys
-clf = HistGradientBoostingClassifier(max_iter=400, learning_rate=0.08, max_leaf_nodes=63, random_state=0).fit(X, Y)
+clf = HistGradientBoostingClassifier(max_iter=150, learning_rate=0.12, max_leaf_nodes=31, random_state=0).fit(X, Y)
 CL = list(clf.classes_); iL, iA = CL.index(5), CL.index(2)
 print('classificador treinado', X.shape, 'acerto no treino', round(clf.score(X, Y), 3), flush=True); del X, Y
 
+import time
 def prob(at, v):
+    t0 = time.time()
     out_l = np.zeros(H * W, 'float32'); out_a = np.zeros(H * W, 'float32')
-    Xf = matriz(at); passo = 2_000_000
-    for i in range(0, H * W, passo):
-        pr = clf.predict_proba(np.nan_to_num(Xf[i:i + passo], nan=-1))
-        out_l[i:i + passo], out_a[i:i + passo] = pr[:, iL], pr[:, iA]
+    sel = np.flatnonzero(DENTRO.ravel() & (v.ravel() >= 6))      # só pixels dentro dos municípios e com dado
+    Xf = matriz(at); passo = 1_000_000
+    for i in range(0, len(sel), passo):
+        j = sel[i:i + passo]
+        pr = clf.predict_proba(np.nan_to_num(Xf[j], nan=-1))
+        out_l[j], out_a[j] = pr[:, iL], pr[:, iA]
     del Xf
+    print(f'  previsão {len(sel)/1e6:.1f} mi px em {time.time()-t0:.0f}s', flush=True)
     pl, pa = uniform_filter(out_l.reshape(H, W), 3), uniform_filter(out_a.reshape(H, W), 3)   # suaviza pixel isolado
     pl[v < 6] = np.nan; pa[v < 6] = np.nan
     return pl, pa
@@ -157,13 +171,6 @@ if fa:
     alerta[(ap >= FORTE) & (aa < 0.3) & ((sp - sa) >= 0.25)] = 2
     alerta[(sit > 0) & (la >= FORTE)] = 3
 
-# --- municípios na mesma grade
-aoi = json.load(open(a.aoi)); mfeat = aoi['municipios']['features']
-to_utm = Transformer.from_crs(4326, 31983, always_xy=True).transform
-to_geo = Transformer.from_crs(31983, 4326, always_xy=True).transform
-mun_r = features.rasterize([(stransform(to_utm, shape(f['geometry'])), i + 1) for i, f in enumerate(mfeat)],
-                           out_shape=(H, W), transform=perfil['transform'], dtype='uint16')
-NOMES = {i + 1: (f['properties']['cod'], f['properties']['nome']) for i, f in enumerate(mfeat)}
 MINPX = max(2, int(round(a.min_ha / pix_ha)))
 
 def limpo(r):   # fora dos municípios zera; manchas menores que o mínimo somem
