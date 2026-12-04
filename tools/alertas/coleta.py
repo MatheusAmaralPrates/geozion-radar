@@ -116,7 +116,7 @@ def ufs_no(k):
 def mapa():
     out = []
     itens = None
-    for u in ('https://www.gov.br/agricultura/pt-br/assuntos/noticias/RSS', 'https://www.gov.br/agricultura/pt-br/assuntos/noticias/@@rss', 'https://www.gov.br/agricultura/pt-br/RSS'):
+    for u in ('https://www.gov.br/agricultura/pt-br/ultimas-noticias/RSS', 'https://www.gov.br/agricultura/pt-br/ultimas-noticias/@@rss', 'https://www.gov.br/agricultura/pt-br/assuntos/noticias/RSS'):
         try: itens = list(rss_itens(baixa(u, 40))); break
         except Exception as e: print('MAPA', u.rsplit('/', 2)[-2:], getattr(e, 'code', type(e).__name__), flush=True)
     if itens is None: conta('erro_mapa'); return out
