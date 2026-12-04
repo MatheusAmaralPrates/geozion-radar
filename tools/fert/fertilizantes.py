@@ -89,8 +89,14 @@ def main():
 
     def ranking(det, chave, rotulo):
         res = {}
-        for nome, (de, ate) in (('atual', (j0, j1)), ('anterior', (p0, p1))):
-            for r in consulta(det, f(de), f(ate)):
+        # o Comex Stat não aceita período que atravessa o ano: consulta ano a ano, mês a mês, e filtra a janela
+        linhas = []
+        for a_ in range(p0.year, j1.year + 1):
+            linhas += consulta(det, f'{a_}-01', f(j1) if a_ == j1.year else f'{a_}-12', mensal=True)
+        for r in linhas:
+            m = datetime.date(int(campo(r, 'year', 'coAno')), int(campo(r, 'monthNumber', 'coMes')), 1)
+            nome = 'atual' if j0 <= m <= j1 else 'anterior' if p0 <= m <= p1 else None
+            if nome:
                 k = rotulo(r)
                 if not k: continue
                 x = res.setdefault(k, {'atual': [0, 0], 'anterior': [0, 0]})[nome]
@@ -98,12 +104,12 @@ def main():
         L = [{'nome': k, 't': round(v['atual'][0]), 'usd': round(v['atual'][1]), 't_ant': round(v['anterior'][0])} for k, v in res.items()]
         return sorted(L, key=lambda x: -x['t'])
     out['paises'] = ranking('country', 'pais', lambda r: campo(r, 'country', 'noPaispt', 'noPais'))[:25]
-    out['paises_en'] = {r['nome']: campo(r, 'country', 'noPaisen', 'noPais') for r in []}
-    try:   # nomes em inglês dos países
+    try:   # nomes em inglês dos países: mesma consulta em inglês, casada pelo código do país
         en = {}
-        pt = consulta('country', f(j0), f(j1)); ing = consulta('country', f(j0), f(j1), lang='en')
-        for a_, b_ in zip(sorted(pt, key=lambda r: -num(campo(r, 'metricKG'))), sorted(ing, key=lambda r: -num(campo(r, 'metricKG')))):
-            en[campo(a_, 'country', 'noPaispt')] = campo(b_, 'country', 'noPaisen')
+        pt = {campo(r, 'coPais', 'coCountry'): campo(r, 'country') for r in consulta('country', f'{j1.year}-01', f(j1))}
+        for r in consulta('country', f'{j1.year}-01', f(j1), lang='en'):
+            c = campo(r, 'coPais', 'coCountry')
+            if c in pt: en[pt[c]] = campo(r, 'country')
         out['paises_en'] = en
     except SystemExit: pass
     out['estados'] = [x for x in ranking('state', 'uf', lambda r: NOME_UF.get(campo(r, 'state', 'noUf')) or campo(r, 'state'))][:27]
