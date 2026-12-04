@@ -56,14 +56,14 @@ NOTICIAS = {
                ['aviar', 'aviaria', 'influenza', 'aftosa', 'suina', 'newcastle', 'vaca louca', 'encefalopatia', 'eeb', 'sanitari', 'foco', 'bird flu', 'avian', 'foot and mouth', 'swine fever', 'mad cow', 'bse', 'outbreak'],
                ['confirma', 'foco', 'caso', 'granja comercial', 'emergencia', 'confirmed', 'outbreak', 'commercial farm', 'emergency'],
                {'aviar': 'frango', 'avian': 'frango', 'bird': 'frango', 'newcastle': 'frango', 'aftosa': 'boi', 'foot and mouth': 'boi', 'vaca': 'boi', 'bse': 'boi', 'mad cow': 'boi', 'encefalopatia': 'boi', 'suina': 'suino', 'swine': 'suino'}),
-  'mercados': (['suspende importação carne Brasil', 'embargo carne brasileira', 'habilitação frigoríficos exportação China', 'abertura de mercado agropecuária MAPA', 'suspensão exportação frigorífico Brasil', 'China suspende soja Brasil'],
+  'mercados': (['tarifa Estados Unidos produtos agrícolas Brasil', 'suspende importação carne Brasil', 'embargo carne brasileira', 'habilitação frigoríficos exportação China', 'abertura de mercado agropecuária MAPA', 'suspensão exportação frigorífico Brasil', 'China suspende soja Brasil'],
                ['suspends imports Brazilian meat', 'ban Brazilian beef', 'China approves Brazilian meat plants', 'Brazil agriculture market access opened', 'suspends Brazilian chicken imports'],
-               ['suspend', 'embargo', 'habilit', 'abertura de mercado', 'abre mercado', 'proib', 'veta', 'barra', 'retoma', 'ban', 'approv', 'lift', 'market access', 'reopen', 'halt', 'block'],
+               ['suspend', 'embargo', 'habilit', 'abertura de mercado', 'abre mercado', 'proib', 'veta', 'barra', 'retoma', 'ban', 'approv', 'lift', 'market access', 'reopen', 'halt', 'block', 'tarifa', 'tariff', 'sobretaxa'],
                ['suspende', 'suspensao', 'embargo', 'proibe', 'veta', 'barra', 'suspend', 'ban', 'halt', 'block'],
                {'carne bovina': 'boi', 'beef': 'boi', 'frango': 'frango', 'chicken': 'frango', 'poultry': 'frango', 'suin': 'suino', 'pork': 'suino', 'soja': 'soja', 'soy': 'soja', 'milho': 'milho', 'corn': 'milho', 'cafe': 'cafe', 'coffee': 'cafe'}),
   'cotas': (['cota China carne bovina', 'salvaguarda China carne', 'cota importação trigo TEC Mercosul', 'cota açúcar Estados Unidos Brasil', 'cota carne União Europeia Mercosul', 'cota Hilton carne'],
             ['China beef quota Brazil', 'China beef safeguard tariff', 'US beef tariff-rate quota Brazil', 'EU Mercosur beef quota', 'Brazil sugar quota United States'],
-            ['cota', 'salvaguarda', 'sobretaxa', 'tarifa', 'quota', 'safeguard', 'tariff'],
+            ['cota', 'salvaguarda', 'quota', 'safeguard', 'trq'],
             ['esgot', 'atinge', 'sobretaxa', 'exhaust', 'reached', 'fills', 'surcharge'],
             {'carne': 'boi', 'beef': 'boi', 'trigo': 'trigo', 'wheat': 'trigo', 'acucar': 'acucar', 'sugar': 'acucar', 'frango': 'frango', 'chicken': 'frango'}),
 }
@@ -98,8 +98,8 @@ def noticias():
                     if lang == 'en' and 'brazil' not in k: continue
                     d = quando(it['data'])
                     if (AGORA - d).days > 4: continue
-                    sev = 2 if any(f in k for f in forte) else 1
-                    out.append({'id': hid(tema, lang, k[:90]), 't': ISO(AGORA), 'd': ISO(d), 'tema': tema, 'sev': sev, 'lang': lang, 'tit': tit, 'txt': '',
+                    sev = 1 if re.search(r'nao afeta|does not affect|descart|negativ|ruled out', k) else 2 if any(f in k for f in forte) else 1
+                    out.append({'id': hid('gn', lang, k[:90]), 't': ISO(AGORA), 'd': ISO(d), 'tema': tema, 'sev': sev, 'lang': lang, 'tit': tit, 'txt': '',
                                 'fonte': it['fonte'] or 'Google Notícias', 'url': it['url'], 'prod': sorted({v for kk, v in prods.items() if kk in k}), 'uf': ufs_no(k), '_w': palavras(tit)})
     return out
 
@@ -115,8 +115,11 @@ def ufs_no(k):
 # ---------------------------------------------------------------- MAPA (notícias oficiais do Ministério da Agricultura)
 def mapa():
     out = []
-    try: itens = list(rss_itens(baixa('https://www.gov.br/agricultura/pt-br/assuntos/noticias/RSS', 40)))
-    except Exception: conta('erro_mapa'); return out
+    itens = None
+    for u in ('https://www.gov.br/agricultura/pt-br/assuntos/noticias/RSS', 'https://www.gov.br/agricultura/pt-br/assuntos/noticias/@@rss', 'https://www.gov.br/agricultura/pt-br/RSS'):
+        try: itens = list(rss_itens(baixa(u, 40))); break
+        except Exception as e: print('MAPA', u.rsplit('/', 2)[-2:], getattr(e, 'code', type(e).__name__), flush=True)
+    if itens is None: conta('erro_mapa'); return out
     conta('mapa_lidas', len(itens))
     for it in itens[:40]:
         k = chave_txt(it['tit'] + ' ' + it['desc'][:300])
@@ -137,29 +140,32 @@ def inmet(snap):
     out = []
     try: itens = list(rss_itens(baixa('https://apiprevmet3.inmet.gov.br/avisos/rss', 40)))
     except Exception: conta('erro_inmet'); return out
-    conta('inmet_avisos', len(itens)); por_uf = {}
+    conta('inmet_avisos', len(itens)); por_uf = {}; grupos = {}
+    EN = {'Tempestade': 'Storm', 'Chuvas Intensas': 'Heavy rain', 'Acumulado de Chuva': 'Rainfall accumulation', 'Ventos Costeiros': 'Coastal winds', 'Baixa Umidade': 'Low humidity',
+          'Onda de Calor': 'Heat wave', 'Declínio de Temperatura': 'Temperature drop', 'Geada': 'Frost', 'Vendaval': 'Gale', 'Ressaca': 'Storm surge'}
     for it in itens:
-        txt = it['tit'] + ' ' + it['desc']; k = chave_txt(txt)
+        k = chave_txt(it['tit'] + ' ' + it['desc'])
         grau = 3 if 'grande perigo' in k else 2 if 'perigo' in k else 1
         if grau < 2: continue
         ev = re.sub(r'(?i)^aviso de\s*', '', it['tit'].split('.')[0]).strip()
-        ufs = sorted(set(re.findall(r'\b(' + '|'.join(UFS) + r')\b', it['desc'])) | set(ufs_no(k)))
-        for u in ufs: por_uf[u] = max(por_uf.get(u, 0), grau)
-        ini = re.search(r'In[ií]cio[^0-9]*(\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2})', it['desc'])
-        en = {'Tempestade': 'Storm', 'Chuvas Intensas': 'Heavy rain', 'Acumulado de Chuva': 'Rainfall accumulation', 'Ventos Costeiros': 'Coastal winds', 'Baixa Umidade': 'Low humidity',
-              'Onda de Calor': 'Heat wave', 'Declínio de Temperatura': 'Temperature drop', 'Geada': 'Frost', 'Vendaval': 'Gale'}.get(ev, ev)
+        ufs = set(re.findall(r'\b(' + '|'.join(UFS) + r')\b', it['desc'])) | set(ufs_no(k))
         if not ufs: continue
-        out.append({'id': hid('inmet', it['url'] or it['tit'], ','.join(ufs)), 't': ISO(AGORA), 'd': ISO(AGORA), 'tema': 'clima', 'sev': grau, 'lang': 'both',
-                    'tit': [f"{'Grande perigo' if grau == 3 else 'Perigo'}: {ev} em {', '.join(ufs)}", f"{'Extreme danger' if grau == 3 else 'Danger'}: {en} in {', '.join(ufs)}"],
-                    'txt': [f"Aviso do INMET{(' a partir de ' + ini.group(1).replace('T', ' ')) if ini else ''}. Confira as áreas afetadas na fonte.", f"INMET warning{(' from ' + ini.group(1).replace('T', ' ')) if ini else ''}. See affected areas at the source."],
-                    'fonte': 'INMET', 'url': it['url'] or 'https://alertas2.inmet.gov.br/', 'prod': [], 'uf': ufs, 'oficial': 1})
+        for u in ufs: por_uf[u] = max(por_uf.get(u, 0), grau)
+        g = grupos.setdefault((ev, grau), set()); g |= ufs
+    hoje = AGORA.astimezone(dt.timezone(dt.timedelta(hours=-3))).date()
+    for (ev, grau), ufs in grupos.items():
+        ufs = sorted(ufs); en = EN.get(ev, ev)
+        out.append({'id': hid('inmet', hoje, ev, grau), 't': ISO(AGORA), 'd': ISO(AGORA), 'tema': 'clima', 'sev': grau, 'lang': 'both',
+                    'tit': [f"{'Grande perigo' if grau == 3 else 'Perigo'} de {ev.lower()}: {', '.join(ufs)}", f"{'Extreme danger' if grau == 3 else 'Danger'}, {en.lower()}: {', '.join(ufs)}"],
+                    'txt': [f'Avisos ativos do INMET em {len(ufs)} estado{"s" if len(ufs) > 1 else ""}. Veja municípios e horários na fonte.', f'Active INMET warnings in {len(ufs)} state{"s" if len(ufs) > 1 else ""}. See counties and times at the source.'],
+                    'fonte': 'INMET', 'url': 'https://alertas2.inmet.gov.br/', 'prod': [], 'uf': ufs, 'oficial': 1})
     snap['inmet_uf'] = por_uf
     return out
 
 # ---------------------------------------------------------------- INPE (focos de queimada, satélite de referência)
 def focos(snap, estado):
     out = []
-    for atras in (0, 1, 2):
+    for atras in (1, 2, 3):
         dia = (AGORA - dt.timedelta(days=atras)).date()
         url = f'https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_{dia:%Y%m%d}.csv'
         try: txt = baixa(url, 90).decode('utf-8', 'replace'); break
@@ -195,7 +201,10 @@ COTAS = [{'k': 'china_boi', 'nome': ['Carne bovina · China (salvaguarda)', 'Bee
           'limite': {2026: 1106000, 2027: 1128000, 2028: 1151000},
           'regra': ['Acima da cota, tarifa de 12% + sobretaxa de 55% (MOFCOM, anúncio 87/2025). A China conta pela chegada; o embarque no Brasil antecipa o consumo em 1 a 2 meses.',
                     'Above the quota: 12% tariff + 55% surcharge (MOFCOM notice 87/2025). China counts arrivals; Brazilian shipments lead quota use by 1 to 2 months.'],
-          'url': 'https://www.mofcom.gov.cn/'}]
+          'url': 'https://www.mofcom.gov.cn/',
+          # situação oficial anunciada pela China (prevalece sobre a estimativa pelo embarque)
+          'oficial': {2026: {'pct': 100, 'data': '2026-09-29', 'txt': ['China declarou a cota de 2026 esgotada em 29/09/2026; desde então o excedente paga 67% (12% + 55%).',
+                                                                          'China declared the 2026 quota used up on Sep 29, 2026; since then, extra volume pays 67% (12% + 55%).']}}}]
 
 def comex(corpo):
     return json.loads(baixa('https://api-comexstat.mdic.gov.br/general', 300, json.dumps(corpo).encode(), {'Content-Type': 'application/json'}))['data']['list']
@@ -208,27 +217,32 @@ def cotas(snap, estado):
     for c in COTAS:
         lim = c['limite'].get(ano)
         if not lim: continue
-        try:
-            L = comex({'flow': 'export', 'monthDetail': True, 'period': {'from': f'{ano}-01', 'to': f'{ano}-{mes:02d}'},
+        def embarques(de, ate):
+            L = comex({'flow': 'export', 'monthDetail': True, 'period': {'from': de, 'to': ate},
                        'filters': [{'filter': 'country', 'values': [c['pais']]}, {'filter': 'heading', 'values': c['sh4']}], 'details': ['country'], 'metrics': ['metricKG']})
+            mm = {}
+            for r in L: m = f"{r.get('year') or r.get('coAno')}-{int(r.get('monthNumber') or r.get('coMes')):02d}"; mm[m] = mm.get(m, 0) + float(r['metricKG']) / 1000
+            return mm
+        try: mm = embarques(f'{ano}-01', f'{ano}-{mes:02d}'); mm.update(embarques(f'{ano - 1}-12', f'{ano - 1}-12'))
         except Exception: conta('erro_comex'); continue
-        mm = {}
-        for r in L: m = int(r.get('monthNumber') or r.get('coMes')); mm[m] = mm.get(m, 0) + float(r['metricKG']) / 1000
-        t = sum(mm.values()); pct = t / lim * 100
-        ritmo = t / mes if mes else 0
-        esgota = None
-        if pct < 100 and ritmo > 0:
-            falta = (lim - t) / ritmo; esgota = (dt.date(ano, mes, 1) + dt.timedelta(days=31 * falta + 15)).strftime('%Y-%m')
-        res.append({'k': c['k'], 'nome': c['nome'], 'ano': ano, 'ate_mes': mes, 't': round(t), 'limite': lim, 'pct': round(pct, 1), 'mensal': {f'{ano}-{m:02d}': round(v) for m, v in sorted(mm.items())},
-                    'esgota_prev': esgota, 'regra': c['regra'], 'proximos': {str(a): v for a, v in c['limite'].items() if a > ano}})
+        t = sum(v for k, v in mm.items() if k.startswith(str(ano)))
+        chegada = sum(mm.values())          # a China conta na chegada: embarque de dez/(ano-1) a mês M ≈ chegadas até M+1
+        pct = chegada / lim * 100; of = c.get('oficial', {}).get(ano)
+        ritmo = t / mes if mes else 0; esgota = None
+        if not of and pct < 100 and ritmo > 0:
+            esgota = (dt.date(ano, mes, 1) + dt.timedelta(days=31 * ((lim - chegada) / ritmo) + 15)).strftime('%Y-%m')
+        print('cota', c['k'], ano, 'embarque', round(t), 'chegada estimada', round(chegada), f'{pct:.0f}%', 'oficial' if of else '', flush=True)
+        res.append({'k': c['k'], 'nome': c['nome'], 'ano': ano, 'ate_mes': mes, 't': round(t), 'chegada': round(chegada), 'limite': lim, 'pct': of['pct'] if of else round(pct, 1), 'pct_est': round(pct, 1),
+                    'oficial': of, 'mensal': {k: round(v) for k, v in sorted(mm.items())}, 'esgota_prev': esgota, 'regra': c['regra'], 'proximos': {str(a): v for a, v in c['limite'].items() if a > ano}})
+        if of: continue
         visto = estado.setdefault('cotas', {}).setdefault(f"{c['k']}:{ano}", [])
         for lim_p in (50, 75, 90, 100):
             if pct >= lim_p and lim_p not in visto:
                 visto.append(lim_p)
                 out.append({'id': hid('cota', c['k'], ano, lim_p), 't': ISO(AGORA), 'd': ISO(AGORA), 'tema': 'cotas', 'sev': 3 if lim_p >= 90 else 2, 'lang': 'both',
-                            'tit': [f"{c['nome'][0]}: embarques chegam a {lim_p}% da cota de {ano}", f"{c['nome'][1]}: shipments reach {lim_p}% of the {ano} quota"],
-                            'txt': [f"{t/1e3:,.0f} mil t embarcadas até {mes:02d}/{ano} ({pct:.0f}% de {lim/1e3:,.0f} mil t). {c['regra'][0]}".replace(',', '.'),
-                                    f"{t*1.10231/1e3:,.0f}k short tons shipped through {dt.date(ano, mes, 1):%b %Y} ({pct:.0f}% of {lim*1.10231/1e3:,.0f}k short tons). {c['regra'][1]}"],
+                            'tit': [f"{c['nome'][0]}: uso estimado chega a {lim_p}% da cota de {ano}", f"{c['nome'][1]}: estimated use reaches {lim_p}% of the {ano} quota"],
+                            'txt': [f"Estimativa de chegada à China: {chegada/1e3:,.0f} mil t ({pct:.0f}% de {lim/1e3:,.0f} mil t), pelos embarques de dez/{ano-1} a {mes:02d}/{ano}. {c['regra'][0]}".replace(',', '.'),
+                                    f"Estimated arrivals in China: {chegada*1.10231/1e3:,.0f}k short tons ({pct:.0f}% of {lim*1.10231/1e3:,.0f}k short tons), from shipments Dec {ano-1} to {dt.date(ano, mes, 1):%b %Y}. {c['regra'][1]}"],
                             'fonte': 'Comex Stat (MDIC)', 'url': 'https://comexstat.mdic.gov.br/', 'prod': ['boi'], 'uf': [], 'oficial': 1})
     snap['cotas'] = res
     return out
@@ -258,7 +272,7 @@ def precos(snap, estado):
             v = (s[0] / s[1] - 1) * 100
             if abs(v) >= 8:
                 out.append({'id': hid('wb', wb['m'], k), 't': ISO(AGORA), 'd': ISO(AGORA), 'tema': 'precos', 'sev': 2 if abs(v) >= 12 else 1, 'lang': 'both',
-                            'tit': [f"{npt}: preço internacional {'sobe' if v > 0 else 'cai'} {abs(v):.1f}% em {wb['m'][5:]}/{wb['m'][:4]}", f"{nen}: world price {'up' if v > 0 else 'down'} {abs(v):.1f}% in {dt.date(int(wb['m'][:4]), int(wb['m'][5:]), 1):%b %Y}"],
+                            'tit': [f"{npt}: preço internacional {'sobe' if v > 0 else 'cai'} {str(round(abs(v), 1)).replace('.', ',')}% em {wb['m'][5:]}/{wb['m'][:4]}", f"{nen}: world price {'up' if v > 0 else 'down'} {abs(v):.1f}% in {dt.date(int(wb['m'][:4]), int(wb['m'][5:]), 1):%b %Y}"],
                             'txt': ['Média mensal do Banco Mundial (Pink Sheet) contra o mês anterior.', 'World Bank monthly average (Pink Sheet) vs the previous month.'],
                             'fonte': 'Banco Mundial', 'url': 'https://www.worldbank.org/en/research/commodity-markets', 'prod': [], 'uf': [], 'oficial': 1})
     try:
