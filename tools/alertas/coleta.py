@@ -7,7 +7,8 @@ Junta fontes abertas, gera alertas novos, mistura com os que já estão no KV da
 Depois avisa o site (/api/alertas/disparo), que manda os e-mails.
 O repositório é público: o log mostra só contagens.
 
-Uso: python tools/alertas/coleta.py [--resumo] [--seco]
+Uso: python tools/alertas/coleta.py [--resumo] [--so-admin] [--seco]
+  --so-admin  e-mails só para os administradores (teste do envio)
   --resumo  pede ao site o resumo diário por e-mail
   --seco    não grava nada (teste); imprime contagens e grava alertas_teste.json
 """
@@ -115,11 +116,10 @@ def ufs_no(k):
 # ---------------------------------------------------------------- MAPA (notícias oficiais do Ministério da Agricultura)
 def mapa():
     out = []
-    itens = None
-    for u in ('https://www.gov.br/agricultura/pt-br/ultimas-noticias/RSS', 'https://www.gov.br/agricultura/pt-br/ultimas-noticias/@@rss', 'https://www.gov.br/agricultura/pt-br/assuntos/noticias/RSS'):
-        try: itens = list(rss_itens(baixa(u, 40))); break
-        except Exception as e: print('MAPA', u.rsplit('/', 2)[-2:], getattr(e, 'code', type(e).__name__), flush=True)
-    if itens is None: conta('erro_mapa'); return out
+    # o portal gov.br do MAPA não publica RSS; usa o índice do Google Notícias restrito ao site do ministério
+    try: itens = list(rss_itens(baixa('https://news.google.com/rss/search?q=' + urllib.parse.quote('site:gov.br/agricultura when:7d') + '&' + GN['pt'], 40)))
+    except Exception: conta('erro_mapa'); return out
+    for it in itens: it['tit'] = re.sub(r'\s+-\s+[^-]{2,80}$', '', it['tit']).strip()
     conta('mapa_lidas', len(itens))
     for it in itens[:40]:
         k = chave_txt(it['tit'] + ' ' + it['desc'][:300])
@@ -296,6 +296,7 @@ def precos(snap, estado):
 def main():
     estado = kv_get('alertas:estado') or {}
     lista = kv_get('alertas:lista') or []
+    primeira = not lista          # primeira rodada: guarda tudo sem mandar e-mail (não inunda a caixa de ninguém)
     snap = {'gerado': ISO(AGORA)}
     novos = []
     for nome, f in (('noticias', lambda: noticias()), ('mapa', lambda: mapa()), ('inmet', lambda: inmet(snap)), ('focos', lambda: focos(snap, estado)),
@@ -318,7 +319,7 @@ def main():
     else:
         kv_put('alertas:lista', lista); kv_put('alertas:snap', snap); kv_put('alertas:estado', estado)
         n = hashlib.sha256(os.urandom(16)).hexdigest()[:32]
-        kv_put('alertas:disparo:' + n, {'novos': [a['id'] for a in entram], 'resumo': '--resumo' in sys.argv}, ttl=600)
+        kv_put('alertas:disparo:' + n, {'novos': [] if primeira else [a['id'] for a in entram], 'resumo': '--resumo' in sys.argv and not primeira, 'so_admin': '--so-admin' in sys.argv}, ttl=600)
         try:
             r = json.loads(baixa(f'{SITE}/api/alertas/disparo?n={n}', 120, b'{}', {'Content-Type': 'application/json'}))
             conta('emails', r.get('enviados', 0))
