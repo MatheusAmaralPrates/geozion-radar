@@ -1,0 +1,315 @@
+"""GeoZion · alertas premium do Monitor (cotas, sanidade, mercados, clima, fogo e preços).
+
+Junta fontes abertas, gera alertas novos, mistura com os que já estão no KV da Cloudflare e grava:
+  alertas:lista  últimos 300 alertas (mais novo primeiro)
+  alertas:snap   retrato atual para os gatilhos do plano Ativos (PTAX, Banco Mundial, focos por UF e município, avisos do INMET por UF, cotas)
+  alertas:estado memória entre rodadas (limiares de cota já avisados, média de focos, meses de preço já vistos)
+Depois avisa o site (/api/alertas/disparo), que manda os e-mails.
+O repositório é público: o log mostra só contagens.
+
+Uso: python tools/alertas/coleta.py [--resumo] [--seco]
+  --resumo  pede ao site o resumo diário por e-mail
+  --seco    não grava nada (teste); imprime contagens e grava alertas_teste.json
+"""
+import csv, datetime as dt, hashlib, html, io, json, os, re, sys, unicodedata, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
+
+UA = {'User-Agent': 'Mozilla/5.0 (GeoZion Monitor; alertas)'}
+SITE = os.environ.get('SITE_URL', 'https://geozion.com.br')
+AGORA = dt.datetime.now(dt.timezone.utc)
+ISO = lambda d: d.strftime('%Y-%m-%dT%H:%MZ')
+SECO = '--seco' in sys.argv
+CONT = {}
+
+def conta(k, n=1): CONT[k] = CONT.get(k, 0) + n
+
+def baixa(url, timeout=60, dados=None, h=None):
+    req = urllib.request.Request(url, data=dados, headers={**UA, **(h or {})})
+    with urllib.request.urlopen(req, timeout=timeout) as r: return r.read()
+
+def sem_acento(s): return ''.join(c for c in unicodedata.normalize('NFD', s) if unicodedata.category(c) != 'Mn')
+def chave_txt(s): return re.sub(r'[^a-z0-9 ]', ' ', sem_acento(s.lower()))
+def palavras(s): return {w for w in chave_txt(s).split() if len(w) > 3}
+def hid(*p): return hashlib.sha1('|'.join(map(str, p)).encode()).hexdigest()[:14]
+
+# ---------------------------------------------------------------- KV
+def kv_url(chave):
+    return f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CF_ACCOUNT_ID']}/storage/kv/namespaces/{os.environ['CF_KV_ID']}/values/{urllib.parse.quote(chave, safe='')}"
+def kv_get(chave):
+    if SECO or 'CF_API_TOKEN' not in os.environ: return None
+    try: return json.loads(baixa(kv_url(chave), h={'Authorization': 'Bearer ' + os.environ['CF_API_TOKEN']}))
+    except urllib.error.HTTPError as e:
+        if e.code == 404: return None
+        raise
+def kv_put(chave, obj, ttl=None):
+    if SECO: return
+    url = kv_url(chave) + (f'?expiration_ttl={ttl}' if ttl else '')
+    req = urllib.request.Request(url, method='PUT', data=json.dumps(obj, ensure_ascii=False, separators=(',', ':')).encode(),
+                                 headers={'Authorization': 'Bearer ' + os.environ['CF_API_TOKEN'], 'Content-Type': 'application/octet-stream'})
+    with urllib.request.urlopen(req, timeout=60) as r: r.read()
+
+# ---------------------------------------------------------------- notícias (Google Notícias RSS, título + link para a fonte)
+# tema: (consultas PT, consultas EN, termos que o título precisa ter, termos que sobem a severidade, produtos)
+NOTICIAS = {
+  'sanidade': (['"gripe aviária" Brasil', '"influenza aviária" granja', '"febre aftosa" Brasil', '"peste suína" Brasil', '"doença de Newcastle"', '"vaca louca" OR "encefalopatia espongiforme" Brasil', 'MAPA foco doença animal'],
+               ['Brazil "bird flu"', 'Brazil "avian influenza"', 'Brazil "foot-and-mouth"', 'Brazil "swine fever"', 'Brazil "Newcastle disease"', 'Brazil "mad cow" OR "BSE"'],
+               ['aviar', 'aviaria', 'influenza', 'aftosa', 'suina', 'newcastle', 'vaca louca', 'encefalopatia', 'eeb', 'sanitari', 'foco', 'bird flu', 'avian', 'foot and mouth', 'swine fever', 'mad cow', 'bse', 'outbreak'],
+               ['confirma', 'foco', 'caso', 'granja comercial', 'emergencia', 'confirmed', 'outbreak', 'commercial farm', 'emergency'],
+               {'aviar': 'frango', 'avian': 'frango', 'bird': 'frango', 'newcastle': 'frango', 'aftosa': 'boi', 'foot and mouth': 'boi', 'vaca': 'boi', 'bse': 'boi', 'mad cow': 'boi', 'encefalopatia': 'boi', 'suina': 'suino', 'swine': 'suino'}),
+  'mercados': (['suspende importação carne Brasil', 'embargo carne brasileira', 'habilitação frigoríficos exportação China', 'abertura de mercado agropecuária MAPA', 'suspensão exportação frigorífico Brasil', 'China suspende soja Brasil'],
+               ['suspends imports Brazilian meat', 'ban Brazilian beef', 'China approves Brazilian meat plants', 'Brazil agriculture market access opened', 'suspends Brazilian chicken imports'],
+               ['suspend', 'embargo', 'habilit', 'abertura de mercado', 'abre mercado', 'proib', 'veta', 'barra', 'retoma', 'ban', 'approv', 'lift', 'market access', 'reopen', 'halt', 'block'],
+               ['suspende', 'suspensao', 'embargo', 'proibe', 'veta', 'barra', 'suspend', 'ban', 'halt', 'block'],
+               {'carne bovina': 'boi', 'beef': 'boi', 'frango': 'frango', 'chicken': 'frango', 'poultry': 'frango', 'suin': 'suino', 'pork': 'suino', 'soja': 'soja', 'soy': 'soja', 'milho': 'milho', 'corn': 'milho', 'cafe': 'cafe', 'coffee': 'cafe'}),
+  'cotas': (['cota China carne bovina', 'salvaguarda China carne', 'cota importação trigo TEC Mercosul', 'cota açúcar Estados Unidos Brasil', 'cota carne União Europeia Mercosul', 'cota Hilton carne'],
+            ['China beef quota Brazil', 'China beef safeguard tariff', 'US beef tariff-rate quota Brazil', 'EU Mercosur beef quota', 'Brazil sugar quota United States'],
+            ['cota', 'salvaguarda', 'sobretaxa', 'tarifa', 'quota', 'safeguard', 'tariff'],
+            ['esgot', 'atinge', 'sobretaxa', 'exhaust', 'reached', 'fills', 'surcharge'],
+            {'carne': 'boi', 'beef': 'boi', 'trigo': 'trigo', 'wheat': 'trigo', 'acucar': 'acucar', 'sugar': 'acucar', 'frango': 'frango', 'chicken': 'frango'}),
+}
+GN = {'pt': 'hl=pt-BR&gl=BR&ceid=BR:pt-419', 'en': 'hl=en-US&gl=US&ceid=US:en'}
+
+def rss_itens(xml):
+    r = ET.fromstring(xml)
+    for it in r.iter('item'):
+        g = lambda t: (it.findtext(t) or '').strip()
+        yield {'tit': html.unescape(g('title')), 'url': g('link'), 'data': g('pubDate'), 'desc': html.unescape(re.sub('<[^>]+>', ' ', g('description'))), 'fonte': (it.find('source').text if it.find('source') is not None else '')}
+
+def quando(s):
+    for f in ('%a, %d %b %Y %H:%M:%S %Z', '%a, %d %b %Y %H:%M:%S %z'):
+        try: d = dt.datetime.strptime(s, f); return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
+        except Exception: pass
+    return AGORA
+
+def noticias():
+    out = []
+    for tema, (qpt, qen, preciso, forte, prods) in NOTICIAS.items():
+        for lang, Q in (('pt', qpt), ('en', qen)):
+            for q in Q:
+                url = f'https://news.google.com/rss/search?q={urllib.parse.quote(q + " when:3d")}&{GN[lang]}'
+                try: itens = list(rss_itens(baixa(url, 30)))
+                except Exception as e: conta('erro_noticias'); continue
+                conta('noticias_lidas', len(itens))
+                for it in itens[:15]:
+                    tit = re.sub(r'\s+-\s+[^-]{2,60}$', '', it['tit']).strip()
+                    k = chave_txt(tit)
+                    if not any(p in k for p in preciso): continue
+                    if lang == 'pt' and not re.search(r'brasil|brasileir|\bmapa\b|frigorific|granja|' + '|'.join(n for n in NOME_UF if n != 'para'), k): continue
+                    if lang == 'en' and 'brazil' not in k: continue
+                    d = quando(it['data'])
+                    if (AGORA - d).days > 4: continue
+                    sev = 2 if any(f in k for f in forte) else 1
+                    out.append({'id': hid(tema, lang, k[:90]), 't': ISO(AGORA), 'd': ISO(d), 'tema': tema, 'sev': sev, 'lang': lang, 'tit': tit, 'txt': '',
+                                'fonte': it['fonte'] or 'Google Notícias', 'url': it['url'], 'prod': sorted({v for kk, v in prods.items() if kk in k}), 'uf': ufs_no(k), '_w': palavras(tit)})
+    return out
+
+UFS = ['AC','AL','AM','AP','BA','CE','DF','ES','GO','MA','MG','MS','MT','PA','PB','PE','PI','PR','RJ','RN','RO','RR','RS','SC','SE','SP','TO']
+NOME_UF = {'acre':'AC','alagoas':'AL','amazonas':'AM','amapa':'AP','bahia':'BA','ceara':'CE','distrito federal':'DF','espirito santo':'ES','goias':'GO','maranhao':'MA','minas gerais':'MG','mato grosso do sul':'MS','mato grosso':'MT','para':'PA','paraiba':'PB','pernambuco':'PE','piaui':'PI','parana':'PR','rio de janeiro':'RJ','rio grande do norte':'RN','rondonia':'RO','roraima':'RR','rio grande do sul':'RS','santa catarina':'SC','sergipe':'SE','sao paulo':'SP','tocantins':'TO'}
+def ufs_no(k):
+    s = set()
+    for n, u in sorted(NOME_UF.items(), key=lambda x: -len(x[0])):
+        pad = r'\b(?:do|no|ao) para\b' if n == 'para' else r'\b' + n + r'\b'   # "para" também é preposição
+        if re.search(pad, k): s.add(u); k = re.sub(pad, ' ', k)
+    return sorted(s)
+
+# ---------------------------------------------------------------- MAPA (notícias oficiais do Ministério da Agricultura)
+def mapa():
+    out = []
+    try: itens = list(rss_itens(baixa('https://www.gov.br/agricultura/pt-br/assuntos/noticias/RSS', 40)))
+    except Exception: conta('erro_mapa'); return out
+    conta('mapa_lidas', len(itens))
+    for it in itens[:40]:
+        k = chave_txt(it['tit'] + ' ' + it['desc'][:300])
+        tema = 'sanidade' if re.search(r'influenza|aviaria|aftosa|peste suina|newcastle|sanitari|foco|emergencia zoo|encefalopatia', k) else \
+               'mercados' if re.search(r'abertura de mercado|novos mercados|habilit|suspens|embargo|exportacao de|mercado para', k) else \
+               'cotas' if re.search(r'\bcota|salvaguarda', k) else None
+        if not tema: continue
+        d = quando(it['data'])
+        if (AGORA - d).days > 7: continue
+        sev = 2 if re.search(r'confirma|foco|suspen|embargo|emergencia', k) else 1
+        prod = sorted({v for kk, v in NOTICIAS[tema][4].items() if kk in k})
+        out.append({'id': hid('mapa', it['url']), 't': ISO(AGORA), 'd': ISO(d), 'tema': tema, 'sev': sev, 'lang': 'pt', 'tit': it['tit'], 'txt': it['desc'][:280].strip(),
+                    'fonte': 'MAPA', 'url': it['url'], 'prod': prod, 'uf': ufs_no(k), 'oficial': 1, '_w': palavras(it['tit'])})
+    return out
+
+# ---------------------------------------------------------------- INMET (avisos meteorológicos, RSS oficial)
+def inmet(snap):
+    out = []
+    try: itens = list(rss_itens(baixa('https://apiprevmet3.inmet.gov.br/avisos/rss', 40)))
+    except Exception: conta('erro_inmet'); return out
+    conta('inmet_avisos', len(itens)); por_uf = {}
+    for it in itens:
+        txt = it['tit'] + ' ' + it['desc']; k = chave_txt(txt)
+        grau = 3 if 'grande perigo' in k else 2 if 'perigo' in k else 1
+        if grau < 2: continue
+        ev = re.sub(r'(?i)^aviso de\s*', '', it['tit'].split('.')[0]).strip()
+        ufs = sorted(set(re.findall(r'\b(' + '|'.join(UFS) + r')\b', it['desc'])) | set(ufs_no(k)))
+        for u in ufs: por_uf[u] = max(por_uf.get(u, 0), grau)
+        ini = re.search(r'In[ií]cio[^0-9]*(\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2})', it['desc'])
+        en = {'Tempestade': 'Storm', 'Chuvas Intensas': 'Heavy rain', 'Acumulado de Chuva': 'Rainfall accumulation', 'Ventos Costeiros': 'Coastal winds', 'Baixa Umidade': 'Low humidity',
+              'Onda de Calor': 'Heat wave', 'Declínio de Temperatura': 'Temperature drop', 'Geada': 'Frost', 'Vendaval': 'Gale'}.get(ev, ev)
+        if not ufs: continue
+        out.append({'id': hid('inmet', it['url'] or it['tit'], ','.join(ufs)), 't': ISO(AGORA), 'd': ISO(AGORA), 'tema': 'clima', 'sev': grau, 'lang': 'both',
+                    'tit': [f"{'Grande perigo' if grau == 3 else 'Perigo'}: {ev} em {', '.join(ufs)}", f"{'Extreme danger' if grau == 3 else 'Danger'}: {en} in {', '.join(ufs)}"],
+                    'txt': [f"Aviso do INMET{(' a partir de ' + ini.group(1).replace('T', ' ')) if ini else ''}. Confira as áreas afetadas na fonte.", f"INMET warning{(' from ' + ini.group(1).replace('T', ' ')) if ini else ''}. See affected areas at the source."],
+                    'fonte': 'INMET', 'url': it['url'] or 'https://alertas2.inmet.gov.br/', 'prod': [], 'uf': ufs, 'oficial': 1})
+    snap['inmet_uf'] = por_uf
+    return out
+
+# ---------------------------------------------------------------- INPE (focos de queimada, satélite de referência)
+def focos(snap, estado):
+    out = []
+    for atras in (0, 1, 2):
+        dia = (AGORA - dt.timedelta(days=atras)).date()
+        url = f'https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_{dia:%Y%m%d}.csv'
+        try: txt = baixa(url, 90).decode('utf-8', 'replace'); break
+        except Exception: txt = None
+    if not txt: conta('erro_inpe'); return out
+    R = list(csv.DictReader(io.StringIO(txt)))
+    sat = next((s for s in ('AQUA_M-T', 'AQUA_M-M') if any(r.get('satelite') == s for r in R)), None)
+    R = [r for r in R if not sat or r.get('satelite') == sat]
+    conta('inpe_focos', len(R))
+    uf, mun = {}, {}
+    for r in R:
+        u = NOME_UF.get(chave_txt(r.get('estado', '')).strip()) or (r.get('estado') or '')[:2].upper()
+        uf[u] = uf.get(u, 0) + 1
+        m = r.get('municipio_id') or r.get('id_municipio') or ''
+        if m: mun[m] = mun.get(m, 0) + 1
+    snap['focos'] = {'dia': str(dia), 'sat': sat, 'uf': uf, 'mun': mun}
+    hist = estado.setdefault('focos_hist', {})
+    if str(dia) in hist: return out
+    for u, n in uf.items():
+        h = [v.get(u, 0) for k, v in sorted(hist.items())[-7:]]
+        media = sum(h) / len(h) if h else 0
+        if len(h) >= 3 and n >= 80 and n >= 2.5 * max(media, 10):
+            out.append({'id': hid('focos', dia, u), 't': ISO(AGORA), 'd': f'{dia}T12:00Z', 'tema': 'fogo', 'sev': 3 if n >= 5 * max(media, 10) else 2, 'lang': 'both',
+                        'tit': [f'Focos de queimada disparam em {u}: {n} em um dia', f'Fire hotspots spike in {u}: {n} in one day'],
+                        'txt': [f'{n} focos em {dia:%d/%m} pelo satélite de referência ({sat}), contra média de {media:.0f} nos 7 dias anteriores.', f'{n} hotspots on {dia:%b %d} from the reference satellite ({sat}), vs a {media:.0f} average over the previous 7 days.'],
+                        'fonte': 'INPE · Programa Queimadas', 'url': 'https://terrabrasilis.dpi.inpe.br/queimadas/situacao-atual/', 'prod': [], 'uf': [u], 'oficial': 1})
+    hist[str(dia)] = uf
+    for k in sorted(hist)[:-10]: hist.pop(k)
+    return out
+
+# ---------------------------------------------------------------- cotas (Comex Stat: embarques do Brasil como estimativa do consumo)
+COTAS = [{'k': 'china_boi', 'nome': ['Carne bovina · China (salvaguarda)', 'Beef · China (safeguard)'], 'pais': '160', 'sh4': ['0201', '0202'],
+          'limite': {2026: 1106000, 2027: 1128000, 2028: 1151000},
+          'regra': ['Acima da cota, tarifa de 12% + sobretaxa de 55% (MOFCOM, anúncio 87/2025). A China conta pela chegada; o embarque no Brasil antecipa o consumo em 1 a 2 meses.',
+                    'Above the quota: 12% tariff + 55% surcharge (MOFCOM notice 87/2025). China counts arrivals; Brazilian shipments lead quota use by 1 to 2 months.'],
+          'url': 'https://www.mofcom.gov.cn/'}]
+
+def comex(corpo):
+    return json.loads(baixa('https://api-comexstat.mdic.gov.br/general', 300, json.dumps(corpo).encode(), {'Content-Type': 'application/json'}))['data']['list']
+
+def cotas(snap, estado):
+    out, res = [], []
+    try:
+        up = json.loads(baixa('https://api-comexstat.mdic.gov.br/general/dates/updated', 60))['data']; ano, mes = int(up['year']), int(up['monthNumber'])
+    except Exception: conta('erro_comex'); return out
+    for c in COTAS:
+        lim = c['limite'].get(ano)
+        if not lim: continue
+        try:
+            L = comex({'flow': 'export', 'monthDetail': True, 'period': {'from': f'{ano}-01', 'to': f'{ano}-{mes:02d}'},
+                       'filters': [{'filter': 'country', 'values': [c['pais']]}, {'filter': 'heading', 'values': c['sh4']}], 'details': ['country'], 'metrics': ['metricKG']})
+        except Exception: conta('erro_comex'); continue
+        mm = {}
+        for r in L: m = int(r.get('monthNumber') or r.get('coMes')); mm[m] = mm.get(m, 0) + float(r['metricKG']) / 1000
+        t = sum(mm.values()); pct = t / lim * 100
+        ritmo = t / mes if mes else 0
+        esgota = None
+        if pct < 100 and ritmo > 0:
+            falta = (lim - t) / ritmo; esgota = (dt.date(ano, mes, 1) + dt.timedelta(days=31 * falta + 15)).strftime('%Y-%m')
+        res.append({'k': c['k'], 'nome': c['nome'], 'ano': ano, 'ate_mes': mes, 't': round(t), 'limite': lim, 'pct': round(pct, 1), 'mensal': {f'{ano}-{m:02d}': round(v) for m, v in sorted(mm.items())},
+                    'esgota_prev': esgota, 'regra': c['regra'], 'proximos': {str(a): v for a, v in c['limite'].items() if a > ano}})
+        visto = estado.setdefault('cotas', {}).setdefault(f"{c['k']}:{ano}", [])
+        for lim_p in (50, 75, 90, 100):
+            if pct >= lim_p and lim_p not in visto:
+                visto.append(lim_p)
+                out.append({'id': hid('cota', c['k'], ano, lim_p), 't': ISO(AGORA), 'd': ISO(AGORA), 'tema': 'cotas', 'sev': 3 if lim_p >= 90 else 2, 'lang': 'both',
+                            'tit': [f"{c['nome'][0]}: embarques chegam a {lim_p}% da cota de {ano}", f"{c['nome'][1]}: shipments reach {lim_p}% of the {ano} quota"],
+                            'txt': [f"{t/1e3:,.0f} mil t embarcadas até {mes:02d}/{ano} ({pct:.0f}% de {lim/1e3:,.0f} mil t). {c['regra'][0]}".replace(',', '.'),
+                                    f"{t*1.10231/1e3:,.0f}k short tons shipped through {dt.date(ano, mes, 1):%b %Y} ({pct:.0f}% of {lim*1.10231/1e3:,.0f}k short tons). {c['regra'][1]}"],
+                            'fonte': 'Comex Stat (MDIC)', 'url': 'https://comexstat.mdic.gov.br/', 'prod': ['boi'], 'uf': [], 'oficial': 1})
+    snap['cotas'] = res
+    return out
+
+# ---------------------------------------------------------------- preços (PTAX diária, Banco Mundial mensal, fertilizantes mensal)
+WB = {'soybeans': ['Soja', 'Soybeans'], 'maize': ['Milho', 'Corn'], 'wheat_hrw': ['Trigo HRW', 'HRW wheat'], 'coffee_arabica': ['Café arábica', 'Arabica coffee'], 'coffee_robusta': ['Café robusta', 'Robusta coffee'],
+      'sugar': ['Açúcar', 'Sugar'], 'beef': ['Carne bovina', 'Beef'], 'chicken': ['Frango', 'Chicken'], 'cotton': ['Algodão', 'Cotton'], 'soy_meal': ['Farelo de soja', 'Soybean meal'],
+      'soy_oil': ['Óleo de soja', 'Soybean oil'], 'cocoa': ['Cacau', 'Cocoa'], 'orange': ['Laranja', 'Orange'], 'rice_th': ['Arroz', 'Rice'], 'brent': ['Petróleo Brent', 'Brent crude']}
+def precos(snap, estado):
+    out = []
+    try: P = json.loads(baixa(SITE + '/sidra/precos.json', 30))
+    except Exception: conta('erro_precos'); return out
+    px = P.get('ptax') or {}; snap['ptax'] = px; snap['wb'] = P.get('wb')
+    if px.get('v') and px.get('pv') and estado.get('ptax_d') != px.get('d'):
+        estado['ptax_d'] = px['d']; v = (px['v'] / px['pv'] - 1) * 100
+        if abs(v) >= 1.5:
+            out.append({'id': hid('ptax', px['d']), 't': ISO(AGORA), 'd': px['d'] + 'T18:00Z', 'tema': 'precos', 'sev': 2, 'lang': 'both',
+                        'tit': [f"Dólar PTAX {'sobe' if v > 0 else 'cai'} {abs(v):.1f}% no dia: R$ {px['v']:.4f}".replace('.', ','), f"PTAX dollar {'up' if v > 0 else 'down'} {abs(v):.1f}% on the day: R${px['v']:.4f}"],
+                        'txt': ['Variação diária acima de 1,5% mexe na receita de exportação e no custo de insumos importados.', 'A daily move above 1.5% shifts export revenue and imported input costs.'],
+                        'fonte': 'Banco Central (PTAX)', 'url': 'https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes', 'prod': [], 'uf': [], 'oficial': 1})
+    wb = P.get('wb') or {}
+    if wb.get('m') and estado.get('wb_m') != wb['m']:
+        estado['wb_m'] = wb['m']
+        for k, (npt, nen) in WB.items():
+            s = (wb.get('s') or {}).get(k)
+            if not s or not s[0] or not s[1]: continue
+            v = (s[0] / s[1] - 1) * 100
+            if abs(v) >= 8:
+                out.append({'id': hid('wb', wb['m'], k), 't': ISO(AGORA), 'd': ISO(AGORA), 'tema': 'precos', 'sev': 2 if abs(v) >= 12 else 1, 'lang': 'both',
+                            'tit': [f"{npt}: preço internacional {'sobe' if v > 0 else 'cai'} {abs(v):.1f}% em {wb['m'][5:]}/{wb['m'][:4]}", f"{nen}: world price {'up' if v > 0 else 'down'} {abs(v):.1f}% in {dt.date(int(wb['m'][:4]), int(wb['m'][5:]), 1):%b %Y}"],
+                            'txt': ['Média mensal do Banco Mundial (Pink Sheet) contra o mês anterior.', 'World Bank monthly average (Pink Sheet) vs the previous month.'],
+                            'fonte': 'Banco Mundial', 'url': 'https://www.worldbank.org/en/research/commodity-markets', 'prod': [], 'uf': [], 'oficial': 1})
+    try:
+        F = json.loads(baixa(SITE + '/sidra/fertilizantes.json', 30)); m = F['atualizado']
+        if estado.get('fert_m') != m:
+            estado['fert_m'] = m; ant = sorted(F['serie'])[-2]
+            for k in ('ureia', 'kcl', 'map'):
+                a, b = F['produtos'][k]['mensal'].get(m), F['produtos'][k]['mensal'].get(ant)
+                if not a or not b or a[0] < 1000 or b[0] < 1000: continue
+                v = (a[1] / a[0]) / (b[1] / b[0]) * 100 - 100
+                if abs(v) >= 10:
+                    nm = F['produtos'][k]['nome']
+                    out.append({'id': hid('fert', m, k), 't': ISO(AGORA), 'd': ISO(AGORA), 'tema': 'precos', 'sev': 1, 'lang': 'both',
+                                'tit': [f"{nm[0].split(' (')[0]}: preço de importação {'sobe' if v > 0 else 'cai'} {abs(v):.0f}% no mês", f"{nm[1].split(' (')[0]}: import price {'up' if v > 0 else 'down'} {abs(v):.0f}% on the month"],
+                                'txt': ['Preço médio FOB das importações brasileiras (Comex Stat).', 'Average FOB price of Brazilian imports (Comex Stat).'],
+                                'fonte': 'Comex Stat (MDIC)', 'url': SITE + '/pt/#fertilizantes', 'prod': ['fertilizantes'], 'uf': [], 'oficial': 1})
+    except Exception: conta('erro_fert')
+    return out
+
+# ---------------------------------------------------------------- junta, tira repetidos e grava
+def main():
+    estado = kv_get('alertas:estado') or {}
+    lista = kv_get('alertas:lista') or []
+    snap = {'gerado': ISO(AGORA)}
+    novos = []
+    for nome, f in (('noticias', lambda: noticias()), ('mapa', lambda: mapa()), ('inmet', lambda: inmet(snap)), ('focos', lambda: focos(snap, estado)),
+                    ('cotas', lambda: cotas(snap, estado)), ('precos', lambda: precos(snap, estado))):
+        try: r = f(); conta('gerados_' + nome, len(r)); novos += r
+        except Exception as e: conta('falha_' + nome); print('falha em', nome, type(e).__name__, flush=True)
+    ids = {a['id'] for a in lista}
+    recentes = [(a['tema'], a.get('lang'), palavras(a['tit'] if isinstance(a['tit'], str) else a['tit'][0])) for a in lista if a.get('url') and (AGORA - dt.datetime.strptime(a['t'], '%Y-%m-%dT%H:%MZ').replace(tzinfo=dt.timezone.utc)).days < 4]
+    entram = []
+    for a in sorted(novos, key=lambda x: (-x.get('oficial', 0), -x['sev'])):
+        if a['id'] in ids: continue
+        w = a.pop('_w', None)
+        if w and any(t == a['tema'] and l == a['lang'] and len(w & x) / max(1, len(w | x)) > .45 for t, l, x in recentes): conta('repetidos'); continue
+        ids.add(a['id']); entram.append(a)
+        if w: recentes.append((a['tema'], a['lang'], w))
+    lista = sorted(entram + lista, key=lambda a: a['t'] + a['d'], reverse=True)[:300]
+    conta('novos', len(entram))
+    if SECO:
+        json.dump({'novos': entram, 'snap': snap}, open('alertas_teste.json', 'w'), ensure_ascii=False, indent=1, default=list)
+    else:
+        kv_put('alertas:lista', lista); kv_put('alertas:snap', snap); kv_put('alertas:estado', estado)
+        n = hashlib.sha256(os.urandom(16)).hexdigest()[:32]
+        kv_put('alertas:disparo:' + n, {'novos': [a['id'] for a in entram], 'resumo': '--resumo' in sys.argv}, ttl=600)
+        try:
+            r = json.loads(baixa(f'{SITE}/api/alertas/disparo?n={n}', 120, b'{}', {'Content-Type': 'application/json'}))
+            conta('emails', r.get('enviados', 0))
+        except Exception as e: print('disparo falhou:', type(e).__name__, flush=True); conta('erro_disparo')
+    print(json.dumps(CONT, ensure_ascii=False), flush=True)
+
+if __name__ == '__main__':
+    main()

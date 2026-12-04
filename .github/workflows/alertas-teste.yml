@@ -1,0 +1,22 @@
+name: Alertas - teste (seco, resultado cifrado)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q cryptography
+      - run: python -u tools/alertas/coleta.py --seco
+      - run: |
+          mkdir -p sel && mv alertas_teste.json sel/
+          python -u tools/ocio/selar.py sel alertas.bin
+          git fetch -q origin dados-brutos && git checkout -q dados-brutos
+          mkdir -p alertas && mv alertas.bin alertas/teste.bin
+          git add alertas/teste.bin && git -c user.name=geozion-bot -c user.email=bot@geozion.invalid commit -qm "alertas: teste cifrado" && git push -q origin dados-brutos
