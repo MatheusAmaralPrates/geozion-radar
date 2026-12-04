@@ -1,0 +1,17 @@
+name: Fertilizantes - teste (Comex Stat)
+on: { workflow_dispatch: {} }
+permissions:
+  contents: write
+jobs:
+  fert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -u tools/fert/fertilizantes.py fertilizantes.json
+      - run: |
+          git fetch -q origin dados-brutos && git checkout -q dados-brutos
+          mkdir -p fert && mv fertilizantes.json fert/ && git add fert && git -c user.name=geozion-bot -c user.email=bot@geozion.invalid commit -qm "fertilizantes teste" && git push -q origin dados-brutos
