@@ -18,7 +18,7 @@ p = argparse.ArgumentParser(); p.add_argument('--car', required=True); p.add_arg
 to_utm = Transformer.from_crs(4326, 31983, always_xy=True).transform
 U_ = rasterio.open(os.path.join(a.dir, 'usos.tif')); S_ = rasterio.open(os.path.join(a.dir, 'situacao.tif'))
 anos = json.loads(U_.tags()['anos']); pix = U_.transform.a ** 2 / 1e4
-SIT = {1: 'ociosa', 2: 'abandonada', 3: 'floresta_cortada', 4: 'floresta_degradada'}; ALE = {1: 'parou', 2: 'corte_raso', 3: 'retomada'}
+SIT = {1: 'ociosa', 2: 'abandonada', 3: 'silv_pasto', 4: 'silv_regen', 5: 'pasto_regen'}; ALE = {1: 'parou', 2: 'corte_raso', 3: 'retomada'}
 car = json.load(open(a.car))['features']
 if a.aoi:   # só imóveis dos municípios do piloto (a busca no WFS é pelo retângulo e traz vizinhos)
     cods = {f['properties']['cod'] for f in json.load(open(a.aoi))['municipios']['features']}
@@ -39,7 +39,8 @@ for f in car:
     m = features.geometry_mask([g], out_shape=(int(w.height), int(w.width)), transform=tr, invert=True, all_touched=False)
     if m.sum() == 0: continue
     u = U_.read(window=w); s = S_.read(window=w)
-    serie = {str(y): [round(float(((u[i] == 1) & m).sum() * pix), 1), round(float(((u[i] == 2) & m).sum() * pix), 1)] for i, y in enumerate(anos)}
+    hh = lambda q: round(float((q & m).sum() * pix), 1)   # TerraClass: lavoura, silvicultura, pastagem, vegetação secundária
+    serie = {str(y): [hh(np.isin(u[i], [12, 13, 14, 15])), hh(u[i] == 9), hh(u[i] == 11), hh(u[i] == 2)] for i, y in enumerate(anos)}
     sit = {SIT[k]: round(float(((s[0] == k) & m).sum() * pix), 1) for k in SIT}
     ale = {ALE[k]: round(float(((s[2] == k) & m).sum() * pix), 1) for k in ALE}
     ds = s[1][(s[0] >= 2) & m]
@@ -47,7 +48,7 @@ for f in car:
                 'status': pr.get('ind_status') or pr.get('status_imovel'), 'serie': serie, 'situacao': {k: v for k, v in sit.items() if v},
                 'alertas': {k: v for k, v in ale.items() if v}, 'abandono_desde': int(np.min(ds)) if ds.size else None}
     geo.append({'type': 'Feature', 'properties': {'cod': cod}, 'geometry': mapping(shape(f['geometry']).simplify(0.0003))})
-json.dump({'anos': anos, 'campos_serie': ['lavoura_ha', 'arborea_ha'], 'imoveis': out}, open(os.path.join(a.dir, 'imoveis.json'), 'w'), separators=(',', ':'), ensure_ascii=False)
+json.dump({'anos': anos, 'campos_serie': ['lavoura_ha', 'silvicultura_ha', 'pastagem_ha', 'veg_secundaria_ha'], 'imoveis': out}, open(os.path.join(a.dir, 'imoveis.json'), 'w'), separators=(',', ':'), ensure_ascii=False)
 arred = lambda fc: json.loads(json.dumps(fc), parse_float=lambda x: round(float(x), 5))
 json.dump(arred({'type': 'FeatureCollection', 'features': geo}), open(os.path.join(a.dir, 'imoveis.geojson'), 'w'), separators=(',', ':'))
 com = sum(1 for v in out.values() if v['situacao'])

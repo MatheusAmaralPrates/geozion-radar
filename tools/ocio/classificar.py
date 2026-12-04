@@ -30,7 +30,7 @@ from sklearn.ensemble import HistGradientBoostingClassifier
 warnings.filterwarnings('ignore')
 p = argparse.ArgumentParser()
 p.add_argument('--dir', required=True); p.add_argument('--rotulos', required=True); p.add_argument('--aoi', required=True); p.add_argument('--saida', required=True)
-p.add_argument('--min-ha', type=float, default=2.0); p.add_argument('--amostra', type=int, default=250000)
+p.add_argument('--min-ha', type=float, default=2.0); p.add_argument('--terraclass', required=True); p.add_argument('--amostra', type=int, default=250000)
 a = p.parse_args()
 os.makedirs(a.saida, exist_ok=True)
 FORTE, FRACO = 0.60, 0.25            # probabilidade de lavoura "clara" e "nenhum sinal"
@@ -129,62 +129,69 @@ for y in anos:
     u[PA[y] >= 0.5] = 2; u[(PL[y] >= 0.5) & (PA[y] < 0.5)] = 1; u[np.isnan(PL[y])] = 0
     usos[y] = u
     print('ano', y, 'lavoura', int((u == 1).sum() * pix_ha), 'ha · arbórea', int((u == 2).sum() * pix_ha), 'ha', flush=True)
-L = np.stack([PL[y] for y in anos]).astype('float32'); A = np.stack([PA[y] for y in anos]).astype('float32'); S_ = np.stack([SECA[y] for y in anos]).astype('float32'); U = np.stack([usos[y] for y in anos])
+L = np.stack([PL[y] for y in anos]).astype('float32'); A = np.stack([PA[y] for y in anos]).astype('float32'); S_ = np.stack([SECA[y] for y in anos]).astype('float32')
 del PA
-anosA = np.array(anos)[:, None, None]
-forte = L >= FORTE; fraco = np.nan_to_num(L, nan=1) <= FRACO
-n_forte = forte.sum(0)
-ult = np.where(forte.any(0), np.max(np.where(forte, anosA, 0), 0), 0)
-sit = np.zeros((H, W), np.uint8); desde = np.zeros((H, W), np.int16)
-sem3 = fraco[-3:].all(0); sem1 = fraco[-1]
-cand = (n_forte >= 2) & (np.nan_to_num(A[-1], nan=1) < 0.5)
-sit[cand & sem3 & (ult <= T - 3)] = 2
-sit[cand & sem1 & ~sem3 & (ult >= T - 2) & (ult <= T - 1) & (sit == 0)] = 1
-desde[sit > 0] = (ult + 1)[sit > 0]
-# floresta plantada
-arbF = A >= FORTE
-base_arb = arbF[:3].sum(0) >= 2
-seca_base = np.nanmedian(np.where(arbF[:3], S_[:3], np.nan), axis=0)
-corte = np.zeros((H, W), np.int16)
-for i in range(1, len(anos)):
-    q = (A[i] < 0.3) & ((seca_base - S_[i]) >= 0.25) & (corte == 0) & base_arb
-    corte[q] = anos[i]
-voltou = np.zeros((H, W), bool)
-for i in range(len(anos)): voltou |= (corte > 0) & (anos[i] > corte) & (A[i] >= 0.5)
-m_corte = base_arb & (corte > 0) & ~voltou & (T - corte >= 2) & (np.nan_to_num(L[-1], nan=1) < 0.5)
-sit[m_corte & (sit == 0)] = 3; desde[sit == 3] = corte[sit == 3]
-# floresta plantada sem manejo: dossel arbóreo claro no início, depois 3 anos seguidos sem dossel fechado e
-# NDVI de seca bem abaixo do início (plantio abandonado, tomado por rebrota ou cerrado), sem virar lavoura
-seca3 = np.nanmean(S_[-3:], axis=0)
-degr = base_arb & (corte == 0) & np.all(A[-3:] < 0.5, axis=0) & ((seca_base - seca3) >= 0.08) & np.all(np.nan_to_num(L[-3:], nan=0) < 0.5, axis=0)
-# indicador comparável ao estudo Embrapa/UnB (2018–2022): dossel claro em 2019/20 e ausente em 2022/23
-i22, i23 = anos.index(2022) if 2022 in anos else None, anos.index(2023) if 2023 in anos else None
-perda_1923 = (arbF[:2].any(0) & np.all(A[[i22, i23]] < 0.5, axis=0)) if i22 is not None and i23 is not None else np.zeros((H, W), bool)
-# sensibilidade (calibração contra o estudo Embrapa/UnB): hectares por variante de regra, por município
-try:
-    _m = features.rasterize([(stransform(to_utm, shape(f['geometry'])), i + 1) for i, f in enumerate(mfeat)], out_shape=(H, W), transform=perfil['transform'], dtype='uint16')
-    for lim_a in (0.5, 0.45, 0.4):
-        for queda in (0.08, 0.12, 0.18):
-            v = base_arb & np.all(A[-3:] < lim_a, axis=0) & ((seca_base - seca3) >= queda)
-            v2 = (arbF[:2].any(0)) & np.all(A[3:5] < lim_a, axis=0)          # ativo em 2019-20, sem dossel em 2022-23
-            print('sens', lim_a, queda, {NOMES[i][1][:10]: (int((v & (_m == i)).sum() * pix_ha), int((v2 & (_m == i)).sum() * pix_ha)) for i in NOMES}, flush=True)
-except Exception as e: print('sens falhou', e)
-sit[degr & (sit == 0)] = 4; desde[sit == 4] = anos[-3]
 
-# --- alertas: últimos 12 meses x mesmos 12 meses do ano anterior
-alerta = np.zeros((H, W), np.uint8); meses_mov = []
+# --- TerraClass Cerrado (INPE/Embrapa, 10 m) na grade de 40 m: classe dominante de cada pixel em 2018, 2020, 2022 e 2024
+from rasterio.warp import reproject, Resampling
+TCA = []
+with rasterio.open(a.terraclass) as tcs:
+    tc_anos = json.loads(tcs.tags().get('anos', '[2018,2020,2022,2024]'))
+    for b in range(1, tcs.count + 1):
+        dst = np.zeros((H, W), np.uint8)
+        reproject(rasterio.band(tcs, b), dst, dst_transform=perfil['transform'], dst_crs=perfil['crs'], resampling=Resampling.mode)
+        TCA.append(dst)
+TC = dict(zip(tc_anos, TCA)); tc18, tc20, tc22, tc24 = (TC.get(y, np.zeros((H, W), np.uint8)) for y in (2018, 2020, 2022, 2024))
+NAT, LAV = [1, 2], [12, 13, 14, 15]
+print('TerraClass na grade', {y: {k: int((v == k).sum() * pix_ha) for k in (2, 9, 11, 14, 15)} for y, v in TC.items()}, flush=True)
+
+# --- Sentinel-2 dos últimos 12 meses (e dos mesmos 12 meses do ano anterior)
+meses_mov = []
 fa, fp = achar('feno_atual.tif'), achar('feno_anterior.tif')
 if fa:
     nd, _, meses_mov = ler(fa); at, v = atributos(nd); sa = np.nanmean(nd[1:4], axis=0); del nd
     la, aa = prob(at, v); del at
-    if fp:
-        nd, _, _ = ler(fp); at, v = atributos(nd); sp = np.nanmean(nd[1:4], axis=0); del nd
-        lp, ap = prob(at, v); del at
-    else:
-        lp, ap, sp = L[-1], A[-1], S_[-1]
-    alerta[(lp >= FORTE) & (np.nan_to_num(la, nan=1) <= FRACO) & (aa < 0.5)] = 1
-    alerta[(ap >= FORTE) & (aa < 0.3) & ((sp - sa) >= 0.25)] = 2
-    alerta[(sit > 0) & (la >= FORTE)] = 3
+else:
+    la, aa, sa = L[-1], A[-1], S_[-1]
+if fp:
+    nd, _, _ = ler(fp); at, v = atributos(nd); sp = np.nanmean(nd[1:4], axis=0); del nd
+    lp, ap = prob(at, v); del at
+else:
+    lp, ap, sp = L[-1], A[-1], S_[-1]
+sem_cultivo = np.nan_to_num(la, nan=1) < 0.5         # nenhum ciclo claro de lavoura nos últimos 12 meses
+sem_dossel = np.nan_to_num(aa, nan=1) < 0.5          # sem dossel arbóreo fechado (não replantado)
+
+# --- situação: o TerraClass diz o que a área era e no que virou; o Sentinel-2 confirma que segue sem uso hoje
+sit = np.zeros((H, W), np.uint8); desde = np.zeros((H, W), np.int16)
+silv_antes = (tc18 == 9) | (tc20 == 9)
+saiu_silv = silv_antes & (tc22 != 9) & (tc24 != 9)
+def quando(*pares):   # primeiro ano do TerraClass em que a área já não estava em uso
+    d = np.zeros((H, W), np.int16)
+    for y, m in pares: d[(d == 0) & m] = y
+    return d
+# 1 lavoura ociosa: lavoura no TerraClass 2024 e nenhum ciclo de cultivo no Sentinel-2 nos últimos 12 meses
+m1 = np.isin(tc24, LAV) & (np.nan_to_num(la, nan=1) <= FRACO) & sem_dossel
+# 2 lavoura abandonada: lavoura em 2018/2020, vegetação natural em 2022 e 2024, e sem cultivo hoje
+m2 = (np.isin(tc18, LAV) | np.isin(tc20, LAV)) & np.isin(tc22, NAT) & np.isin(tc24, NAT) & sem_cultivo
+# 3 floresta plantada que virou pasto ou campo e não foi replantada (abandono ou conversão para pecuária)
+m3 = saiu_silv & (tc24 == 11) & sem_dossel & sem_cultivo
+# 4 floresta plantada em regeneração natural (abandono com rebrota do cerrado)
+m4 = saiu_silv & np.isin(tc24, NAT) & sem_cultivo
+# 5 pastagem em regeneração natural (pasto abandonado)
+m5 = (tc18 == 11) & np.isin(tc22, NAT) & np.isin(tc24, NAT) & sem_cultivo
+for k, m in ((5, m5), (4, m4), (3, m3), (2, m2), (1, m1)): sit[m] = k
+d_silv = quando((2022, (tc22 != 9) & silv_antes), (2024, tc24 != 9))
+d_nat = quando((2020, np.isin(tc20, NAT)), (2022, np.isin(tc22, NAT)), (2024, np.isin(tc24, NAT)))
+desde[np.isin(sit, [3, 4])] = d_silv[np.isin(sit, [3, 4])]; desde[np.isin(sit, [2, 5])] = d_nat[np.isin(sit, [2, 5])]; desde[sit == 1] = 2025
+# indicador comparável ao estudo Embrapa/UnB (2018–2022): silvicultura em 2018 que em 2022 era pasto ou vegetação natural
+silv_saiu_1822 = (tc18 == 9) & (np.isin(tc22, NAT) | (tc22 == 11))
+
+# --- alertas do Sentinel-2 (estação contra estação), só onde o TerraClass 2024 diz que havia uso
+alerta = np.zeros((H, W), np.uint8)
+alerta[np.isin(tc24, LAV) & (lp >= FORTE) & (np.nan_to_num(la, nan=1) <= FRACO) & (aa < 0.5)] = 1
+alerta[(tc24 == 9) & (ap >= 0.5) & (aa < 0.3) & ((sp - sa) >= 0.2)] = 2
+alerta[(sit >= 2) & (la >= FORTE)] = 3
+U = np.stack([TC[y] for y in tc_anos])
 
 MINPX = max(2, int(round(a.min_ha / pix_ha)))
 
@@ -211,7 +218,7 @@ def poligonos(r, rotulos, extra=None, pref='p'):
         out.append({'type': 'Feature', 'properties': props, 'geometry': mapping(stransform(to_geo, geo.simplify(20)).buffer(0))})
     return out
 
-SIT = {1: 'ociosa', 2: 'abandonada', 3: 'floresta_cortada', 4: 'floresta_degradada'}
+SIT = {1: 'ociosa', 2: 'abandonada', 3: 'silv_pasto', 4: 'silv_regen', 5: 'pasto_regen'}
 ALE = {1: 'parou', 2: 'corte_raso', 3: 'retomada'}
 pol_sit = poligonos(sit, SIT, lambda r, c: {'desde': int(desde[r, c]) or None}, 's')
 pol_ale = poligonos(alerta, ALE, None, 'a')
@@ -219,23 +226,24 @@ arred = lambda fc: json.loads(json.dumps(fc), parse_float=lambda x: round(float(
 json.dump(arred({'type': 'FeatureCollection', 'features': pol_sit}), open(os.path.join(a.saida, 'situacao.geojson'), 'w'), separators=(',', ':'))
 json.dump(arred({'type': 'FeatureCollection', 'features': pol_ale}), open(os.path.join(a.saida, 'alertas.geojson'), 'w'), separators=(',', ':'))
 
-est = {'anos': anos, 'ultimo_ano': T, 'janela_movel': [meses_mov[0], meses_mov[-1]] if meses_mov else None,
-       'res_m': perfil['transform'].a, 'min_ha': a.min_ha, 'metodo': 'v2-gbm-io', 'municipios': {}}
+est = {'anos': anos, 'anos_terraclass': tc_anos, 'ultimo_ano': T, 'janela_movel': [meses_mov[0], meses_mov[-1]] if meses_mov else None,
+       'res_m': perfil['transform'].a, 'min_ha': a.min_ha, 'metodo': 'v3-terraclass-s2', 'municipios': {}}
 for i, (cod, nome) in NOMES.items():
     m = mun_r == i
-    serie = {str(y): {'lavoura': round(float(((usos[y] == 1) & m).sum() * pix_ha)), 'arborea': round(float(((usos[y] == 2) & m).sum() * pix_ha))} for y in anos}
-    base = round(float((((L[:2] >= FORTE).any(0) | base_arb) & m).sum() * pix_ha))
+    hh = lambda q: round(float((q & m).sum() * pix_ha))
+    serie = {str(y): {'lavoura': hh(np.isin(TC[y], LAV)), 'silvicultura': hh(TC[y] == 9), 'pastagem': hh(TC[y] == 11), 'veg_secundaria': hh(TC[y] == 2)} for y in tc_anos}
+    base = hh(np.isin(tc18, LAV + [9, 11]))
     est['municipios'][cod] = {'nome': nome, 'area_ha': round(float(m.sum() * pix_ha)), 'base_produtiva_ha': base, 'serie': serie,
         'situacao_ha': {SIT[k]: round(float(((sit == k) & m).sum() * pix_ha)) for k in SIT},
         'alertas_ha': {ALE[k]: round(float(((alerta == k) & m).sum() * pix_ha)) for k in ALE},
-        'perda_dossel_2019_2023_ha': round(float((perda_1923 & m).sum() * pix_ha)),
-        'abandono_por_ano': {str(y): round(float(((sit >= 2) & (desde == y) & m).sum() * pix_ha)) for y in anos}}
+        'silv_saiu_2018_2022_ha': hh(silv_saiu_1822), 'silv_saiu_2018_2022_regen_ha': hh((tc18 == 9) & np.isin(tc22, NAT)),
+        'abandono_por_ano': {str(y): hh((sit >= 2) & (desde == y)) for y in (2020, 2022, 2024)}}
 json.dump(est, open(os.path.join(a.saida, 'estatistica.json'), 'w'), ensure_ascii=False, indent=1)
 for cod, e in est['municipios'].items(): print(e['nome'], e['base_produtiva_ha'], e['situacao_ha'], e['alertas_ha'], flush=True)
 
-pu = dict(perfil); pu.update(count=len(anos), dtype='uint8', nodata=0, compress='deflate')
+pu = dict(perfil); pu.update(count=len(tc_anos), dtype='uint8', nodata=0, compress='deflate')
 with rasterio.open(os.path.join(a.saida, 'usos.tif'), 'w', **pu) as d:
-    d.write(U); d.update_tags(anos=json.dumps(anos))
+    d.write(U); d.update_tags(anos=json.dumps(tc_anos))
 ps = dict(perfil); ps.update(count=3, dtype='int16', nodata=0, compress='deflate')
 with rasterio.open(os.path.join(a.saida, 'situacao.tif'), 'w', **ps) as d:
     d.write(sit.astype('int16'), 1); d.write(desde, 2); d.write(alerta.astype('int16'), 3)

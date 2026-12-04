@@ -92,7 +92,8 @@ jobs:
           path: fenos
       - run: cp fenos/aoi/aoi.json aoi.json
       - run: python -u tools/ocio/rotulos.py --ref $(ls fenos/feno_2019/feno_2019.tif) --saida rotulos --anos 2018-2024
-      - run: python -u tools/ocio/classificar.py --dir fenos --rotulos rotulos --aoi aoi.json --saida ocio
+      - run: git fetch -q --depth 1 origin ocio-insumos && git show origin/ocio-insumos:terraclass_norte_mg.tif > terraclass.tif
+      - run: python -u tools/ocio/classificar.py --dir fenos --rotulos rotulos --aoi aoi.json --saida ocio --terraclass terraclass.tif
       - run: python -u tools/ocio/car.py --aoi aoi.json --uf mg --saida car.geojson
       - run: python -u tools/ocio/imoveis.py --car car.geojson --dir ocio --aoi aoi.json
       - run: python -u tools/ocio/gpkg.py ocio
