@@ -1,0 +1,21 @@
+name: Vídeo do topo - quadros de satélite (Sentinel-2)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  quadros:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pystac-client planetary-computer
+      - run: python -u tools/video/satelite.py out
+      - name: Gravar no ramo dados-brutos
+        run: |
+          cd out && git init -q -b dados-brutos && git add -A
+          git -c user.name=geozion-bot -c user.email=bot@geozion.invalid commit -qm "quadros de satélite $(date -u +%F)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" dados-brutos
