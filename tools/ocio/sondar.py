@@ -9,7 +9,7 @@ it = json.load(r)['features'][0]['id']; print('item', it)
 D = 'https://planetarycomputer.microsoft.com/api/data/v1/item'
 q = f'collection=sentinel-2-l2a&item={it}&assets=visual&asset_bidx=visual%7C1%2C2%2C3&nodata=0&coord_crs=epsg:4326'
 bb = ','.join(map(str, b))
-for u in [f'{D}/bbox/{bb}/512x512.png?{q}', f'{D}/bbox/{bb}.png?{q}&max_size=512', f'{D}/crop/{bb}.png?{q}&max_size=512', f'{D}/crop/{bb}/512x512.png?{q}', f'{D}/preview.png?{q}&max_size=256']:
+for u in [f'{D}/bbox/{bb}/480x480.png?{q}&dst_crs=epsg:4326', f'{D}/bbox/{bb}/512x512.png?{q}', f'{D}/bbox/{bb}.png?{q}&max_size=512', f'{D}/crop/{bb}.png?{q}&max_size=512', f'{D}/crop/{bb}/512x512.png?{q}', f'{D}/preview.png?{q}&max_size=256']:
     try:
         r = urllib.request.urlopen(urllib.request.Request(u, headers={'Origin': 'https://geozion.com.br'}), timeout=90); d = r.read()
         print('OK', r.status, r.headers.get('content-type'), len(d), r.headers.get('access-control-allow-origin'), u.split('/item/')[1][:40])
