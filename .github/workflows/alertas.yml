@@ -1,9 +1,11 @@
 name: Alertas premium do Monitor (cotas, sanidade, mercados, clima, fogo, preços)
-# A cada 2 horas. Às 08h23 de Brasília pede também o resumo diário por e-mail.
+# Ciclo contínuo, como o radar marítimo: cada execução coleta a cada 2 horas por ~5h40 e, no fim, dispara a próxima.
+# O agendamento do GitHub atrasa ou pula horários; o cron abaixo é só reserva para religar o ciclo se ele parar.
+# Às 11h UTC (8h de Brasília) a coleta pede também o resumo diário por e-mail.
 # Os alertas vão direto para o KV da Cloudflare; o log mostra só contagens (repositório público).
 on:
   schedule:
-    - cron: '23 1-23/2 * * *'
+    - cron: '23 */3 * * *'
   workflow_dispatch:
     inputs:
       resumo:
@@ -12,23 +14,46 @@ on:
       so_admin:
         description: 'mandar e-mails só para os administradores (teste)'
         default: 'nao'
+permissions:
+  actions: write
+  contents: read
+concurrency: { group: alertas, cancel-in-progress: false }
 jobs:
   alertas:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    concurrency: alertas
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Coletar e publicar
+      - name: Coletar a cada 2 horas e publicar
         env:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           CF_KV_ID: ${{ secrets.CF_KV_ID }}
         run: |
-          R=""
-          if [ "$(date -u +%H)" = "11" ] || [ "${{ inputs.resumo }}" = "sim" ]; then R="--resumo"; fi
-          if [ "${{ inputs.so_admin }}" = "sim" ]; then R="$R --so-admin"; fi
-          python -u tools/alertas/coleta.py $R
+          EXTRA=""
+          if [ "${{ inputs.so_admin }}" = "sim" ]; then EXTRA="--so-admin"; fi
+          FIM=$(( $(date +%s) + 5*3600 + 30*60 ))
+          PRIMEIRA=1
+          while :; do
+            R=""
+            H=$(date -u +%H)
+            # resumo: na rodada entre 11h e 12h59 UTC (uma vez por dia); ou se pedido à mão na primeira rodada
+            if [ "$H" = "11" ] || [ "$H" = "12" ]; then R="--resumo"; fi   # o coletor só manda uma vez por dia (marca no KV)
+            if [ "$PRIMEIRA" = 1 ] && [ "${{ inputs.resumo }}" = "sim" ]; then R="--resumo --forca"; fi
+            PRIMEIRA=0
+            python -u tools/alertas/coleta.py $R $EXTRA || echo "rodada falhou, segue o ciclo"
+            # próxima rodada no próximo horário par + 23 min, ou às 11h23 UTC para o resumo
+            AGORA=$(date +%s); PROX=$(( (AGORA / 7200 + 1) * 7200 + 23*60 ))
+            ONZE=$(date -u -d "$(date -u +%F) 11:23" +%s); [ $ONZE -le $AGORA ] && ONZE=$(( ONZE + 86400 ))
+            [ $ONZE -lt $PROX ] && PROX=$ONZE
+            [ $PROX -gt $FIM ] && break
+            sleep $(( PROX - AGORA ))
+          done
+      - name: Disparar o próximo ciclo
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run alertas.yml --repo ${{ github.repository }} --ref main

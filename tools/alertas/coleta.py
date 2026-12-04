@@ -297,6 +297,10 @@ def main():
     estado = kv_get('alertas:estado') or {}
     lista = kv_get('alertas:lista') or []
     primeira = not lista          # primeira rodada: guarda tudo sem mandar e-mail (não inunda a caixa de ninguém)
+    resumo = '--resumo' in sys.argv
+    hoje = (AGORA - dt.timedelta(hours=3)).date().isoformat()
+    if resumo and estado.get('resumo_dia') == hoje and '--forca' not in sys.argv: resumo = False; conta('resumo_ja_enviado_hoje')
+    if resumo and not primeira and not SECO and '--so-admin' not in sys.argv: estado['resumo_dia'] = hoje   # teste só para administradores não conta
     snap = {'gerado': ISO(AGORA)}
     novos = []
     for nome, f in (('noticias', lambda: noticias()), ('mapa', lambda: mapa()), ('inmet', lambda: inmet(snap)), ('focos', lambda: focos(snap, estado)),
@@ -319,7 +323,7 @@ def main():
     else:
         kv_put('alertas:lista', lista); kv_put('alertas:snap', snap); kv_put('alertas:estado', estado)
         n = hashlib.sha256(os.urandom(16)).hexdigest()[:32]
-        kv_put('alertas:disparo:' + n, {'novos': [] if primeira else [a['id'] for a in entram], 'resumo': '--resumo' in sys.argv and not primeira, 'so_admin': '--so-admin' in sys.argv}, ttl=600)
+        kv_put('alertas:disparo:' + n, {'novos': [] if primeira else [a['id'] for a in entram], 'resumo': resumo and not primeira, 'so_admin': '--so-admin' in sys.argv}, ttl=600)
         try:
             r = json.loads(baixa(f'{SITE}/api/alertas/disparo?n={n}', 120, b'{}', {'Content-Type': 'application/json'}))
             conta('emails', r.get('enviados', 0))
