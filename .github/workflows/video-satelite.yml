@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q pystac-client planetary-computer
+      - run: pip install -q pystac-client planetary-computer shapely pillow numpy
       - run: python -u tools/video/satelite.py out
       - name: Gravar no ramo dados-brutos
         run: |
