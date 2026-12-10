@@ -1,6 +1,6 @@
 name: Minhas fazendas - teste com fazenda de exemplo
 # Teste manual: roda o processamento numa fazenda de exemplo (pomar público em Monte Azul Paulista)
-# e grava o JSON no ramo piloto-cbers. Não lê nem grava nada de assinantes.
+# e grava o JSON no ramo talhao-demo. Não lê nem grava nada de assinantes.
 on:
   workflow_dispatch:
 permissions:
@@ -12,15 +12,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: '3.12', cache: pip }
+        with: { python-version: '3.12' }
       - run: pip install -q numpy scipy rasterio pillow shapely pyproj pystac-client planetary-computer odc-stac dask
       - name: Processar a fazenda de exemplo
         env: { GDAL_HTTP_MAX_RETRY: '4', GDAL_HTTP_RETRY_DELAY: '3', GDAL_DISABLE_READDIR_ON_OPEN: EMPTY_DIR }
         run: mkdir -p out && python -u tools/talhao/processar.py --demo tools/talhao/exemplo.geojson --cultura citros --saida out/talhao_demo.json
-      - name: Gravar no ramo piloto-cbers
+      - name: Gravar no ramo talhao-demo
         if: always()
         run: |
-          git fetch -q origin piloto-cbers && git checkout -q -B piloto-cbers origin/piloto-cbers
-          cp out/talhao_demo.json . 2>/dev/null || true
-          git add -A talhao_demo.json 2>/dev/null; git -c user.name=geozion-bot -c user.email=bot@geozion.invalid commit -qm "talhão demo $(date -u +%F)" || true
-          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" piloto-cbers
+          cd out
+          git init -q -b talhao-demo && git add -A
+          git -c user.name=geozion-bot -c user.email=bot@geozion.invalid commit -qm "talhão demo $(date -u +%F)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" talhao-demo

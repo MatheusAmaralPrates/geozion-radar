@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: '3.12', cache: pip }
+        with: { python-version: '3.12' }
       - run: pip install -q numpy scipy rasterio pillow shapely pyproj pystac-client planetary-computer odc-stac dask
       - name: Processar a fila
         env:
