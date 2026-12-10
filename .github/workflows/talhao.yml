@@ -1,0 +1,28 @@
+name: Minhas fazendas (Pro) - Sentinel-2 e CBERS-4A
+# Processa as fazendas cadastradas pelos assinantes no Monitor (fila no KV da Cloudflare) e grava o
+# resultado no KV. Repositório público: o log mostra só ids e contagens; nada de coordenadas ou e-mails.
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: { group: talhao, cancel-in-progress: false }
+jobs:
+  talhao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12', cache: pip }
+      - run: pip install -q numpy scipy rasterio pillow shapely pyproj pystac-client planetary-computer odc-stac dask
+      - name: Processar a fila
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_KV_ID: ${{ secrets.CF_KV_ID }}
+          GDAL_HTTP_MAX_RETRY: '4'
+          GDAL_HTTP_RETRY_DELAY: '3'
+          GDAL_DISABLE_READDIR_ON_OPEN: EMPTY_DIR
+        run: python -u tools/talhao/processar.py --max 6
