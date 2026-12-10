@@ -1,0 +1,15 @@
+name: Contagem (faixa 2) - sonda de modelos no Replicate
+# Teste manual: lista modelos de detecção de árvores no Replicate e roda os candidatos numa imagem pública.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sondar modelos
+        env: { REPLICATE_API_TOKEN: '${{ secrets.REPLICATE_API_TOKEN }}' }
+        run: python3 -u tools/contagem/sonda.py
