@@ -1,0 +1,28 @@
+name: Piloto - copas de citros no CBERS-4A (2 m)
+# Teste manual: lê recortes do CBERS-4A WPM fusionado (INPE, dado aberto) em áreas de laranja de SP
+# e grava as imagens e o resumo no ramo 'piloto-cbers'. Não publica nada no site.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  piloto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q numpy scipy rasterio pillow
+      - name: Buscar cenas e ler recortes
+        run: |
+          mkdir -p out
+          curl -fsSL --retry 3 -o out/stac.json "https://data.inpe.br/bdc/stac/v1/search?collections=CB4A-WPM-PCA-FUSED-1&bbox=-49.4,-21.8,-48.4,-20.8&datetime=2026-04-01T00:00:00Z/2026-11-30T00:00:00Z&limit=100"
+          GDAL_HTTP_MAX_RETRY=4 GDAL_HTTP_RETRY_DELAY=3 GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR python tools/piloto_cbers/piloto.py out/stac.json
+      - name: Gravar no ramo piloto-cbers
+        if: always()
+        run: |
+          cd out && rm -f stac.json
+          git init -q -b piloto-cbers && git add -A
+          git -c user.name=geozion-bot -c user.email=bot@geozion.invalid commit -qm "piloto CBERS-4A $(date -u +%F)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" piloto-cbers
