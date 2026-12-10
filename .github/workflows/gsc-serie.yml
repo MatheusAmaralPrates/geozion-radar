@@ -1,0 +1,16 @@
+name: Search Console (série diária e perdas por página)
+on:
+  workflow_dispatch:
+    inputs:
+      corte: { description: 'Data de corte AAAA-MM-DD', default: '2026-12-03' }
+jobs:
+  serie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q google-auth==2.35.0 requests==2.32.3
+      - env: { GSC_SA_JSON: '${{ secrets.GSC_SA_JSON }}' }
+        run: python -u tools/gsc/serie.py "${{ inputs.corte }}"
