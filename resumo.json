@@ -1,0 +1,52 @@
+{
+ "pirangi": {
+  "cena": "CBERS4A_WPM_PCA_RGB321_20260824_206_139",
+  "pixel_m": 2.0,
+  "tam_px": [
+   1684,
+   1583
+  ],
+  "picos_por_ha": 23.6,
+  "periodo_dominante_m": 1007.1
+ },
+ "monte_azul": {
+  "cena": "CBERS4A_WPM_PCA_RGB321_20260824_206_139",
+  "pixel_m": 2.0,
+  "tam_px": [
+   1684,
+   1585
+  ],
+  "picos_por_ha": 29.7,
+  "periodo_dominante_m": 1122.7
+ },
+ "vista_alegre": {
+  "cena": "CBERS4A_WPM_PCA_RGB321_20260422_206_140",
+  "pixel_m": 2.0,
+  "tam_px": [
+   1685,
+   1583
+  ],
+  "picos_por_ha": 55.0,
+  "periodo_dominante_m": 1123.3
+ },
+ "itapolis": {
+  "cena": "CBERS4A_WPM_PCA_RGB321_20260824_206_140",
+  "pixel_m": 2.0,
+  "tam_px": [
+   1683,
+   1577
+  ],
+  "picos_por_ha": 24.0,
+  "periodo_dominante_m": 788.5
+ },
+ "novo_horiz": {
+  "cena": "CBERS4A_WPM_PCA_RGB321_20260824_206_140",
+  "pixel_m": 2.0,
+  "tam_px": [
+   1679,
+   1574
+  ],
+  "picos_por_ha": 25.7,
+  "periodo_dominante_m": 912.2
+ }
+}
