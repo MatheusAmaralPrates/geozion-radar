@@ -196,7 +196,8 @@ def falhas_bloco(v, m, per):
     for y in picos:
         x = np.nonzero(rm[y])[0]
         if x.size < 6: continue
-        l = ndi.uniform_filter1d(rv[y, x], 3) < lim
+        faixa = np.max(rv[max(0, y - 1):y + 2][:, x], axis=0)   # a linha da fileira pode cair entre dois pixels
+        l = ndi.uniform_filter1d(faixa, 3) < lim
         rot, n = ndi.label(l)
         tam = ndi.sum(l, rot, range(1, n + 1)) if n else []
         gap += sum(t for t in tam if t >= 3); tot += x.size
@@ -240,7 +241,9 @@ def cbers(geom, esp_planta):
            'fileiras_pct': round(100 * sum(b['area'] for b in com) / area_tot, 1)}
     if com:
         ov, _ = para_4326(cor, T, crs); res['falhas_png'] = data_url(ov)
-        comp = sum(b['area'] / b['p'] for b in com)
+        # blocos de borda (menos de 60% dentro) ficam de fora da FFT: extrapola para a área toda da fazenda
+        area_faz = dentro.sum() * px * px; p_med = float(np.median([b['p'] for b in com]))
+        comp = area_faz * (sum(b['area'] for b in com) / area_tot) / p_med
         fs = [b for b in com if b['falha'] is not None]
         fal = sum(b['falha'] * b['area'] / b['p'] for b in fs) / max(sum(b['area'] / b['p'] for b in fs), 1) if fs else None
         res.update({'esp_linhas_m': round(float(np.median([b['p'] for b in com])), 1),
