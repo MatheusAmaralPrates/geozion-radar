@@ -1,0 +1,23 @@
+name: Censo Agro 2017 · amora, framboesa e mirtilo (consulta única)
+on:
+  push:
+    branches: [main]
+    paths: ['tools/censo/**', '.github/workflows/censo-frutas.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  censo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -u tools/censo/frutas.py
+      - name: Gravar na branch dados-brutos
+        run: |
+          mv censo2017 /tmp/censo2017
+          git fetch -q origin dados-brutos && git checkout -q dados-brutos
+          mkdir -p censo2017 && cp /tmp/censo2017/* censo2017/
+          git add censo2017 && git -c user.name=geozion-bot -c user.email=bot@geozion.invalid commit -qm "censo 2017: frutas vermelhas" && git push -q origin dados-brutos || echo "nada novo"
