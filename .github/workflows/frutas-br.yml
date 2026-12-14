@@ -22,5 +22,5 @@ jobs:
           [ -d frutas_br ] || exit 0
           mv frutas_br /tmp/frutas_br
           git fetch -q origin dados-brutos && git checkout -q dados-brutos
-          mkdir -p frutas_br && cp /tmp/frutas_br/* frutas_br/
+          mkdir -p frutas_br && (cp /tmp/frutas_br/* frutas_br/ 2>/dev/null || exit 0)
           git add frutas_br && git -c user.name=geozion-bot -c user.email=bot@geozion.invalid commit -qm "frutas do Brasil: levantamento" && git push -q origin dados-brutos || echo "nada novo"

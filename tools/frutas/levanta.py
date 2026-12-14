@@ -58,7 +58,7 @@ for t, per, niv, fonte in TABS:
             reg = {'fonte': fonte, 'tabela': t, 'tabela_nome': m.get('nome'), 'classif': c['id'], 'cat': cat['id'], 'cat_nome': cat['nome'], 'frutas': ks,
                    'variaveis': [[v['id'], v['nome'], v.get('unidade')] for v in m.get('variaveis', [])]}
             print(f"{fonte} {t}: {cat['nome']} → {','.join(ks)}", flush=True)
-            vs = '|'.join(str(v[0]) for v in m.get('variaveis', [])[:8])
+            vs = '|'.join(str(v['id']) for v in m.get('variaveis', [])[:8])
             reg['arquivo'] = f"ibge_{t}_{cat['id']}.json"
             json.dump(baixa_valores(t, vs, c['id'], cat['id'], per, [n for n in niv if n in adm], cat['nome']), open(f"{OUT}/{reg['arquivo']}", 'w', encoding='utf-8'), ensure_ascii=False)
             catalogo['ibge'].append(reg)
@@ -78,7 +78,7 @@ for a in pia[:12]:
             reg = {'fonte': 'PIA-Produto', 'tabela': a['id'], 'tabela_nome': m.get('nome'), 'classif': c['id'], 'cat': cat['id'], 'cat_nome': cat['nome'], 'frutas': acha(nm),
                    'variaveis': [[v['id'], v['nome'], v.get('unidade')] for v in m.get('variaveis', [])]}
             print(f"PIA {a['id']}: {cat['nome']}", flush=True)
-            vs = '|'.join(str(v[0]) for v in m.get('variaveis', [])[:6]); reg['arquivo'] = f"pia_{a['id']}_{cat['id']}.json"
+            vs = '|'.join(str(v['id']) for v in m.get('variaveis', [])[:6]); reg['arquivo'] = f"pia_{a['id']}_{cat['id']}.json"
             json.dump(baixa_valores(a['id'], vs, c['id'], cat['id'], 'all', ['N1'], cat['nome']), open(f"{OUT}/{reg['arquivo']}", 'w', encoding='utf-8'), ensure_ascii=False)
             catalogo['pia'].append(reg)
 json.dump(catalogo, open(f'{OUT}/catalogo.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
