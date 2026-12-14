@@ -1,0 +1,26 @@
+name: Frutas do Brasil · levantamento IBGE (PAM, PEVS, Censo 2017, PIA-Produto) e Comex Stat
+on:
+  push:
+    branches: [main]
+    paths: ['tools/frutas/**', '.github/workflows/frutas-br.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: frutas-br, cancel-in-progress: false }
+jobs:
+  frutas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -u tools/frutas/levanta.py
+      - name: Gravar na branch dados-brutos
+        if: always()
+        run: |
+          [ -d frutas_br ] || exit 0
+          mv frutas_br /tmp/frutas_br
+          git fetch -q origin dados-brutos && git checkout -q dados-brutos
+          mkdir -p frutas_br && cp /tmp/frutas_br/* frutas_br/
+          git add frutas_br && git -c user.name=geozion-bot -c user.email=bot@geozion.invalid commit -qm "frutas do Brasil: levantamento" && git push -q origin dados-brutos || echo "nada novo"
