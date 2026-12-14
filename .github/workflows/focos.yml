@@ -1,0 +1,40 @@
+name: Focos de queimada a cada 10 minutos (INPE → alertas por área)
+# Ciclo contínuo: cada execução roda o coletor de 10 em 10 minutos por ~5h40 e, no fim, dispara a próxima.
+# O cron abaixo é só reserva para religar o ciclo se ele parar (o agendamento do GitHub atrasa ou pula horários).
+# Os focos vão para o KV da Cloudflare e as áreas dos assinantes nunca passam por aqui; o log mostra só contagens.
+on:
+  schedule:
+    - cron: '7 */4 * * *'
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+concurrency: { group: focos, cancel-in-progress: false }
+jobs:
+  focos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Coletar de 10 em 10 minutos
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_KV_ID: ${{ secrets.CF_KV_ID }}
+        run: |
+          FIM=$(( $(date +%s) + 5*3600 + 40*60 ))
+          while :; do
+            timeout 540 python -u tools/focos/coleta10.py || echo "rodada falhou, segue o ciclo"
+            # próxima rodada 4 min depois do próximo múltiplo de 10 (o INPE publica com alguns minutos de atraso)
+            AGORA=$(date +%s); PROX=$(( (AGORA / 600 + 1) * 600 + 240 ))
+            [ $PROX -gt $FIM ] && break
+            sleep $(( PROX - AGORA ))
+          done
+      - name: Disparar o próximo ciclo
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run focos.yml --repo ${{ github.repository }} --ref main
