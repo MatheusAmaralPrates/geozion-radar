@@ -1,8 +1,11 @@
 name: Search Console (série diária e perdas por página)
 on:
+  push:   # envio deste arquivo roda o diagnóstico com o corte padrão abaixo
+    branches: [main]
+    paths: ['.github/workflows/gsc-serie.yml']
   workflow_dispatch:
     inputs:
-      corte: { description: 'Data de corte AAAA-MM-DD', default: '2026-12-03' }
+      corte: { description: 'Data de corte AAAA-MM-DD', default: '2026-12-07' }
 jobs:
   serie:
     runs-on: ubuntu-latest
@@ -13,4 +16,4 @@ jobs:
         with: { python-version: '3.12' }
       - run: pip install -q google-auth==2.35.0 requests==2.32.3
       - env: { GSC_SA_JSON: '${{ secrets.GSC_SA_JSON }}' }
-        run: python -u tools/gsc/serie.py "${{ inputs.corte }}"
+        run: python -u tools/gsc/serie.py "${{ inputs.corte || '2026-12-07' }}"
