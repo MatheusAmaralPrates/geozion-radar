@@ -1,0 +1,588 @@
+{
+ "gerado": "2026-12-15T13:25:57Z",
+ "ibge": [
+  {
+   "fonte": "PAM",
+   "tabela": 1613,
+   "tabela_nome": "Área destinada à colheita, área colhida, quantidade produzida, rendimento médio e valor da produção das lavouras permanentes",
+   "classif": 82,
+   "cat": 45981,
+   "cat_nome": "Açaí",
+   "frutas": [
+    "acai"
+   ],
+   "variaveis": [
+    [
+     2313,
+     "Área destinada à colheita",
+     "Hectares"
+    ],
+    [
+     1002313,
+     "Área destinada à colheita - percentual do total geral",
+     "%"
+    ],
+    [
+     216,
+     "Área colhida",
+     "Hectares"
+    ],
+    [
+     1000216,
+     "Área colhida - percentual do total geral",
+     "%"
+    ],
+    [
+     214,
+     "Quantidade produzida",
+     "Toneladas"
+    ],
+    [
+     112,
+     "Rendimento médio da produção",
+     "Quilogramas por Hectare"
+    ],
+    [
+     215,
+     "Valor da produção",
+     "Mil Cruzeiros [1974 a 1985, 1990 a 1992], Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000215,
+     "Valor da produção - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_1613_45981.json"
+  },
+  {
+   "fonte": "PAM",
+   "tabela": 1613,
+   "tabela_nome": "Área destinada à colheita, área colhida, quantidade produzida, rendimento médio e valor da produção das lavouras permanentes",
+   "classif": 82,
+   "cat": 2722,
+   "cat_nome": "Cacau (em amêndoa)",
+   "frutas": [
+    "cacau"
+   ],
+   "variaveis": [
+    [
+     2313,
+     "Área destinada à colheita",
+     "Hectares"
+    ],
+    [
+     1002313,
+     "Área destinada à colheita - percentual do total geral",
+     "%"
+    ],
+    [
+     216,
+     "Área colhida",
+     "Hectares"
+    ],
+    [
+     1000216,
+     "Área colhida - percentual do total geral",
+     "%"
+    ],
+    [
+     214,
+     "Quantidade produzida",
+     "Toneladas"
+    ],
+    [
+     112,
+     "Rendimento médio da produção",
+     "Quilogramas por Hectare"
+    ],
+    [
+     215,
+     "Valor da produção",
+     "Mil Cruzeiros [1974 a 1985, 1990 a 1992], Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000215,
+     "Valor da produção - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_1613_2722.json"
+  },
+  {
+   "fonte": "PAM",
+   "tabela": 1613,
+   "tabela_nome": "Área destinada à colheita, área colhida, quantidade produzida, rendimento médio e valor da produção das lavouras permanentes",
+   "classif": 82,
+   "cat": 40473,
+   "cat_nome": "Caju",
+   "frutas": [
+    "caju"
+   ],
+   "variaveis": [
+    [
+     2313,
+     "Área destinada à colheita",
+     "Hectares"
+    ],
+    [
+     1002313,
+     "Área destinada à colheita - percentual do total geral",
+     "%"
+    ],
+    [
+     216,
+     "Área colhida",
+     "Hectares"
+    ],
+    [
+     1000216,
+     "Área colhida - percentual do total geral",
+     "%"
+    ],
+    [
+     214,
+     "Quantidade produzida",
+     "Toneladas"
+    ],
+    [
+     112,
+     "Rendimento médio da produção",
+     "Quilogramas por Hectare"
+    ],
+    [
+     215,
+     "Valor da produção",
+     "Mil Cruzeiros [1974 a 1985, 1990 a 1992], Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000215,
+     "Valor da produção - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_1613_40473.json"
+  },
+  {
+   "fonte": "PAM",
+   "tabela": 1613,
+   "tabela_nome": "Área destinada à colheita, área colhida, quantidade produzida, rendimento médio e valor da produção das lavouras permanentes",
+   "classif": 82,
+   "cat": 2725,
+   "cat_nome": "Castanha de caju",
+   "frutas": [
+    "caju"
+   ],
+   "variaveis": [
+    [
+     2313,
+     "Área destinada à colheita",
+     "Hectares"
+    ],
+    [
+     1002313,
+     "Área destinada à colheita - percentual do total geral",
+     "%"
+    ],
+    [
+     216,
+     "Área colhida",
+     "Hectares"
+    ],
+    [
+     1000216,
+     "Área colhida - percentual do total geral",
+     "%"
+    ],
+    [
+     214,
+     "Quantidade produzida",
+     "Toneladas"
+    ],
+    [
+     112,
+     "Rendimento médio da produção",
+     "Quilogramas por Hectare"
+    ],
+    [
+     215,
+     "Valor da produção",
+     "Mil Cruzeiros [1974 a 1985, 1990 a 1992], Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000215,
+     "Valor da produção - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_1613_2725.json"
+  },
+  {
+   "fonte": "PAM",
+   "tabela": 1613,
+   "tabela_nome": "Área destinada à colheita, área colhida, quantidade produzida, rendimento médio e valor da produção das lavouras permanentes",
+   "classif": 82,
+   "cat": 83386,
+   "cat_nome": "Cupuaçu",
+   "frutas": [
+    "cupuacu"
+   ],
+   "variaveis": [
+    [
+     2313,
+     "Área destinada à colheita",
+     "Hectares"
+    ],
+    [
+     1002313,
+     "Área destinada à colheita - percentual do total geral",
+     "%"
+    ],
+    [
+     216,
+     "Área colhida",
+     "Hectares"
+    ],
+    [
+     1000216,
+     "Área colhida - percentual do total geral",
+     "%"
+    ],
+    [
+     214,
+     "Quantidade produzida",
+     "Toneladas"
+    ],
+    [
+     112,
+     "Rendimento médio da produção",
+     "Quilogramas por Hectare"
+    ],
+    [
+     215,
+     "Valor da produção",
+     "Mil Cruzeiros [1974 a 1985, 1990 a 1992], Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000215,
+     "Valor da produção - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_1613_83386.json"
+  },
+  {
+   "fonte": "PAM",
+   "tabela": 1613,
+   "tabela_nome": "Área destinada à colheita, área colhida, quantidade produzida, rendimento médio e valor da produção das lavouras permanentes",
+   "classif": 82,
+   "cat": 2731,
+   "cat_nome": "Goiaba",
+   "frutas": [
+    "goiaba"
+   ],
+   "variaveis": [
+    [
+     2313,
+     "Área destinada à colheita",
+     "Hectares"
+    ],
+    [
+     1002313,
+     "Área destinada à colheita - percentual do total geral",
+     "%"
+    ],
+    [
+     216,
+     "Área colhida",
+     "Hectares"
+    ],
+    [
+     1000216,
+     "Área colhida - percentual do total geral",
+     "%"
+    ],
+    [
+     214,
+     "Quantidade produzida",
+     "Toneladas"
+    ],
+    [
+     112,
+     "Rendimento médio da produção",
+     "Quilogramas por Hectare"
+    ],
+    [
+     215,
+     "Valor da produção",
+     "Mil Cruzeiros [1974 a 1985, 1990 a 1992], Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000215,
+     "Valor da produção - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_1613_2731.json"
+  },
+  {
+   "fonte": "PAM",
+   "tabela": 1613,
+   "tabela_nome": "Área destinada à colheita, área colhida, quantidade produzida, rendimento médio e valor da produção das lavouras permanentes",
+   "classif": 82,
+   "cat": 2732,
+   "cat_nome": "Guaraná (semente)",
+   "frutas": [
+    "guarana"
+   ],
+   "variaveis": [
+    [
+     2313,
+     "Área destinada à colheita",
+     "Hectares"
+    ],
+    [
+     1002313,
+     "Área destinada à colheita - percentual do total geral",
+     "%"
+    ],
+    [
+     216,
+     "Área colhida",
+     "Hectares"
+    ],
+    [
+     1000216,
+     "Área colhida - percentual do total geral",
+     "%"
+    ],
+    [
+     214,
+     "Quantidade produzida",
+     "Toneladas"
+    ],
+    [
+     112,
+     "Rendimento médio da produção",
+     "Quilogramas por Hectare"
+    ],
+    [
+     215,
+     "Valor da produção",
+     "Mil Cruzeiros [1974 a 1985, 1990 a 1992], Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000215,
+     "Valor da produção - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_1613_2732.json"
+  },
+  {
+   "fonte": "PEVS",
+   "tabela": 289,
+   "tabela_nome": "Quantidade produzida e valor da produção na extração vegetal, por tipo de produto extrativo",
+   "classif": 193,
+   "cat": 3403,
+   "cat_nome": "1.1 - Açaí (fruto)",
+   "frutas": [
+    "acai"
+   ],
+   "variaveis": [
+    [
+     144,
+     "Quantidade produzida na extração vegetal",
+     "Vide categorias da classificação 'Tipo de produto extrativo'"
+    ],
+    [
+     145,
+     "Valor da produção na extração vegetal",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000145,
+     "Valor da produção na extração vegetal - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_289_3403.json"
+  },
+  {
+   "fonte": "PEVS",
+   "tabela": 289,
+   "tabela_nome": "Quantidade produzida e valor da produção na extração vegetal, por tipo de produto extrativo",
+   "classif": 193,
+   "cat": 83412,
+   "cat_nome": "1.4 - Cajá (fruto)",
+   "frutas": [
+    "caja"
+   ],
+   "variaveis": [
+    [
+     144,
+     "Quantidade produzida na extração vegetal",
+     "Vide categorias da classificação 'Tipo de produto extrativo'"
+    ],
+    [
+     145,
+     "Valor da produção na extração vegetal",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000145,
+     "Valor da produção na extração vegetal - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_289_83412.json"
+  },
+  {
+   "fonte": "PEVS",
+   "tabela": 289,
+   "tabela_nome": "Quantidade produzida e valor da produção na extração vegetal, por tipo de produto extrativo",
+   "classif": 193,
+   "cat": 3404,
+   "cat_nome": "1.5 - Castanha-de-caju",
+   "frutas": [
+    "caju"
+   ],
+   "variaveis": [
+    [
+     144,
+     "Quantidade produzida na extração vegetal",
+     "Vide categorias da classificação 'Tipo de produto extrativo'"
+    ],
+    [
+     145,
+     "Valor da produção na extração vegetal",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000145,
+     "Valor da produção na extração vegetal - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_289_3404.json"
+  },
+  {
+   "fonte": "PEVS",
+   "tabela": 289,
+   "tabela_nome": "Quantidade produzida e valor da produção na extração vegetal, por tipo de produto extrativo",
+   "classif": 193,
+   "cat": 3405,
+   "cat_nome": "1.6 - Castanha-do-pará",
+   "frutas": [
+    "castanha"
+   ],
+   "variaveis": [
+    [
+     144,
+     "Quantidade produzida na extração vegetal",
+     "Vide categorias da classificação 'Tipo de produto extrativo'"
+    ],
+    [
+     145,
+     "Valor da produção na extração vegetal",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000145,
+     "Valor da produção na extração vegetal - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_289_3405.json"
+  },
+  {
+   "fonte": "PEVS",
+   "tabela": 289,
+   "tabela_nome": "Quantidade produzida e valor da produção na extração vegetal, por tipo de produto extrativo",
+   "classif": 193,
+   "cat": 83413,
+   "cat_nome": "1.7 - Cupuaçu (fruto)",
+   "frutas": [
+    "cupuacu"
+   ],
+   "variaveis": [
+    [
+     144,
+     "Quantidade produzida na extração vegetal",
+     "Vide categorias da classificação 'Tipo de produto extrativo'"
+    ],
+    [
+     145,
+     "Valor da produção na extração vegetal",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000145,
+     "Valor da produção na extração vegetal - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_289_83413.json"
+  },
+  {
+   "fonte": "PEVS",
+   "tabela": 289,
+   "tabela_nome": "Quantidade produzida e valor da produção na extração vegetal, por tipo de produto extrativo",
+   "classif": 193,
+   "cat": 3407,
+   "cat_nome": "1.11 - Mangaba (fruto)",
+   "frutas": [
+    "mangaba"
+   ],
+   "variaveis": [
+    [
+     144,
+     "Quantidade produzida na extração vegetal",
+     "Vide categorias da classificação 'Tipo de produto extrativo'"
+    ],
+    [
+     145,
+     "Valor da produção na extração vegetal",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000145,
+     "Valor da produção na extração vegetal - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_289_3407.json"
+  },
+  {
+   "fonte": "PEVS",
+   "tabela": 289,
+   "tabela_nome": "Quantidade produzida e valor da produção na extração vegetal, por tipo de produto extrativo",
+   "classif": 193,
+   "cat": 3410,
+   "cat_nome": "1.17 - Umbu (fruto)",
+   "frutas": [
+    "umbu"
+   ],
+   "variaveis": [
+    [
+     144,
+     "Quantidade produzida na extração vegetal",
+     "Vide categorias da classificação 'Tipo de produto extrativo'"
+    ],
+    [
+     145,
+     "Valor da produção na extração vegetal",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000145,
+     "Valor da produção na extração vegetal - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_289_3410.json"
+  }
+ ],
+ "pia": [],
+ "ncm": []
+}
