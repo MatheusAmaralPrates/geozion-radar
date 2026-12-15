@@ -127,15 +127,23 @@ def main():
     conta.update(arquivos_lidos=len(lidos), focos_novos=len(novos), focos_48h=len(dados['recentes']), colunas=sorted(cabs)[:3])
     if SECO:
         json.dump(dados, open('focos_teste.json', 'w')); print(json.dumps(conta, ensure_ascii=False), flush=True); return
-    kv_put('focos:dados', dados)
     recentes = [r for r in novos if r[2] >= int(AGORA.timestamp() // 60) - ALERTA_H * 60]
     conta['para_alerta'] = 0 if primeira else len(recentes)
-    if recentes and not primeira:
+    emails = 0
+    if not primeira:   # toda rodada chama o disparo: alertas imediatos e, uma vez por manhã, os resumos diários
         n = secrets.token_hex(16); kv_put('focos:disparo:' + n, {'novos': recentes}, ttl=900)
         try:
-            r = json.loads(baixa(f'{SITE}/api/focos/disparo?n={n}', 120, b'{}', {'Content-Type': 'application/json'}))
-            conta['emails'] = r.get('enviados', 0); conta['assinantes_com_aviso'] = r.get('avisados', 0)
+            r = json.loads(baixa(f'{SITE}/api/focos/disparo?n={n}', 180, b'{}', {'Content-Type': 'application/json'}))
+            emails = r.get('enviados', 0); conta['emails'] = emails; conta['assinantes_com_aviso'] = r.get('avisados', 0)
+            if r.get('resumos'): conta['resumos'] = r['resumos']
         except Exception as e: conta['erro_disparo'] = type(e).__name__
+    # números do sistema por dia (horário de Brasília), lidos pelo resumo diário do admin
+    dia = (AGORA - dt.timedelta(hours=3)).strftime('%Y-%m-%d'); st = dados.setdefault('stats', {})
+    x = st.setdefault(dia, {'rodadas': 0, 'arquivos': 0, 'falhas_arquivo': 0, 'focos': 0, 'emails': 0, 'falhas_disparo': 0})
+    x['rodadas'] += 1; x['arquivos'] += len(lidos); x['falhas_arquivo'] += conta.get('arq_falha', 0); x['focos'] += len(novos); x['emails'] += emails
+    x['falhas_disparo'] += 1 if 'erro_disparo' in conta else 0
+    dados['stats'] = {k: st[k] for k in sorted(st)[-4:]}
+    kv_put('focos:dados', dados)
     conta['segundos'] = round(time.time() - t0, 1)
     print(json.dumps(conta, ensure_ascii=False), flush=True)
 
