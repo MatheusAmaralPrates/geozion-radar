@@ -1,6 +1,243 @@
 {
- "gerado": "2026-12-15T13:25:57Z",
+ "gerado": "2026-12-15T20:53:56Z",
  "ibge": [],
  "pia": [],
- "ncm": []
+ "ncm": [
+  {
+   "ncm": "20091900",
+   "nome": "Outros sucos de laranjas, não fermentados, sem adição de álcool, com ou sem adição de açúcar ou de outros edulcorantes",
+   "frutas": [],
+   "generico": true
+  },
+  {
+   "ncm": "18040000",
+   "nome": "Manteiga, gordura e óleo, de cacau",
+   "frutas": [
+    "cacau"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "21069010",
+   "nome": "Outras preparações para elaboração de bebidas",
+   "frutas": [],
+   "generico": true
+  },
+  {
+   "ncm": "18050000",
+   "nome": "Cacau em pó, sem adição de açúcar ou outros edulcorantes",
+   "frutas": [
+    "cacau"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "18069000",
+   "nome": "Outros chocolates e preparações alimentícias contendo cacau",
+   "frutas": [
+    "cacau"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "18031000",
+   "nome": "Pasta de cacau, não desengordurada",
+   "frutas": [
+    "cacau"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "08013200",
+   "nome": "Castanha de caju, fresca ou seca, sem casca",
+   "frutas": [
+    "caju"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "20094900",
+   "nome": "Outros sucos de abacaxi",
+   "frutas": [],
+   "generico": true
+  },
+  {
+   "ncm": "20093900",
+   "nome": "Outros sucos de outros cítricos",
+   "frutas": [],
+   "generico": true
+  },
+  {
+   "ncm": "13021999",
+   "nome": "Outros sucos e extratos vegetais",
+   "frutas": [],
+   "generico": true
+  },
+  {
+   "ncm": "08119000",
+   "nome": "Outras frutas não cozidas ou cozidas em água ou vapor, congeladas, mesmo adicionadas de açúcar ou de outros edulcorantes",
+   "frutas": [],
+   "generico": true
+  },
+  {
+   "ncm": "08012200",
+   "nome": "Castanha-do-pará, fresca ou seca, sem casca",
+   "frutas": [
+    "castanha"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "20097900",
+   "nome": "Outros sucos de maçã",
+   "frutas": [],
+   "generico": true
+  },
+  {
+   "ncm": "08012100",
+   "nome": "Castanha-do-pará, fresca ou seca, com casca",
+   "frutas": [
+    "castanha"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "18062000",
+   "nome": "Outras preparações com cacau, em blocos ou em barras, com peso superior a 2 kg, ou no estado líquido, em pasta, em pó, grânulos ou formas semelhantes, em recipientes ou embalagens imediatas de conteúdo superior a 2 kg",
+   "frutas": [
+    "cacau"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "18063220",
+   "nome": "Outras preparações alimentícias com cacau, não recheadas, em tabletes, etc.",
+   "frutas": [
+    "cacau"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "20096900",
+   "nome": "Outros sucos de uvas",
+   "frutas": [],
+   "generico": true
+  },
+  {
+   "ncm": "08013100",
+   "nome": "Castanha de caju, fresca ou seca, com casca",
+   "frutas": [
+    "caju"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "18032000",
+   "nome": "Pasta de cacau, total ou parcialmente desengordurada",
+   "frutas": [
+    "cacau"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "18010000",
+   "nome": "Cacau inteiro ou partido, em bruto ou torrado",
+   "frutas": [
+    "cacau"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "08045010",
+   "nome": "Goiabas frescas ou secas",
+   "frutas": [
+    "goiaba"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "20087010",
+   "nome": "Pêssegos, incluindo as nectarinas, preparados ou conservados em água edulcorada, incluindo os xaropes",
+   "frutas": [],
+   "generico": true
+  },
+  {
+   "ncm": "18063120",
+   "nome": "Outras preparações alimentícias com cacau, recheadas, em tabletes, barras e paus",
+   "frutas": [
+    "cacau"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "18061000",
+   "nome": "Cacau em pó, com adição de açúcar ou outros edulcorantes",
+   "frutas": [
+    "cacau"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "20079921",
+   "nome": "Purês de açaí (Euterpe oleracea)",
+   "frutas": [
+    "acai"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "18020000",
+   "nome": "Cascas, películas e outros desperdícios de cacau",
+   "frutas": [
+    "cacau"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "20082010",
+   "nome": "Abacaxis (ananases), preparados ou conservados em água edulcorada, incluindo os xaropes",
+   "frutas": [],
+   "generico": true
+  },
+  {
+   "ncm": "20079924",
+   "nome": "Purês de goiaba (Psidium guajava)",
+   "frutas": [
+    "goiaba"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "20086010",
+   "nome": "Cerejas preparadas/conservadas em água edulcorada, inclusive xarope",
+   "frutas": [],
+   "generico": true
+  },
+  {
+   "ncm": "20079926",
+   "nome": "Purês de cupuaçu (Theobroma grandiflorum)",
+   "frutas": [
+    "cupuacu"
+   ],
+   "generico": false
+  },
+  {
+   "ncm": "13021190",
+   "nome": "Outros sucos e extratos vegetais, de ópio",
+   "frutas": [],
+   "generico": true
+  },
+  {
+   "ncm": "20084010",
+   "nome": "Pêras, preparadas ou conservadas em água edulcorada, incluindo os xaropes",
+   "frutas": [],
+   "generico": true
+  },
+  {
+   "ncm": "20092900",
+   "nome": "Outros sucos de pomelo",
+   "frutas": [],
+   "generico": true
+  }
+ ]
 }
