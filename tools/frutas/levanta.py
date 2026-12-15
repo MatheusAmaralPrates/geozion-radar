@@ -10,6 +10,8 @@ Grava em frutas_br/ (vai para a branch dados-brutos). Tudo é dado público; o l
 import csv, gzip, io, json, os, re, sys, time, unicodedata, urllib.request, urllib.parse
 UA = {'User-Agent': 'GeoZion-radar/1.0 (+https://geozion.com.br)'}
 OUT = 'frutas_br'; os.makedirs(OUT, exist_ok=True)
+PARTE = (sys.argv[sys.argv.index('--parte') + 1] if '--parte' in sys.argv else 'tudo')   # ibge | censo | comex | tudo
+faz = lambda p: PARTE in (p, 'tudo')
 low = lambda s: unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
 FRUTAS = {   # chave do Monitor → expressão (texto sem acento, minúsculo)
     'acai': r'\bacai', 'cacau': r'\bcacau', 'cupuacu': r'cupuacu|cupulate', 'goiaba': r'goiaba', 'mangaba': r'mangaba',
@@ -35,9 +37,21 @@ def metadados(t):
     m = get(f'{API}/{t}/metadados', 120)
     if not m: print(f'   tabela {t}: sem metadados', flush=True)
     return m
-def baixa_valores(t, var, classif, cat, periodos, niveis, nome):
+def baixa_valores(t, var, classif, cat, periodos, niveis, nome, arquivo=None):
     out = {}
+    if arquivo and os.path.exists(f'{OUT}/{arquivo}'):
+        try: out = json.load(open(f'{OUT}/{arquivo}', encoding='utf-8'))
+        except Exception: out = {}
     for nv in niveis:
+        if out.get(nv): continue   # já baixado numa rodada anterior
+        if nv == 'N6' and '-' in periodos:   # município com vários anos não responde: um ano por vez
+            a, b = map(int, periodos.split('-')); partes = {}
+            for ano in range(a, b + 1):
+                d = get(f'{API}/{t}/periodos/{ano}/variaveis/{var}?localidades=N6[all]&classificacao={classif}[{cat}]', 400)
+                if d is not None: partes[str(ano)] = d
+            print(f'   {nome} · tabela {t} · N6: {len(partes)} de {b - a + 1} anos', flush=True)
+            if partes: out['N6_por_ano'] = partes; out['N6'] = True
+            continue
         url = f'{API}/{t}/periodos/{periodos}/variaveis/{var}?localidades={nv}[all]&classificacao={classif}[{cat}]'
         d = get(url, 400)
         if d is None: print(f'   {nome} {nv}: sem resposta', flush=True); continue
@@ -46,7 +60,8 @@ def baixa_valores(t, var, classif, cat, periodos, niveis, nome):
     return out
 
 # ---------------------------------------------------------------- 1. IBGE: PAM, PEVS e Censo 2017
-TABS = [(1613, '2015-2025', ['N1', 'N3', 'N6'], 'PAM'), (289, '2015-2025', ['N1', 'N3', 'N6'], 'PEVS')] + [(t, '2017', ['N1', 'N3', 'N6'], 'Censo 2017') for t in range(6947, 6976)]
+TABS = ([(1613, '2015-2025', ['N1', 'N3', 'N6'], 'PAM'), (289, '2015-2025', ['N1', 'N3', 'N6'], 'PEVS')] if faz('ibge') else []) + \
+       ([(t, '2017', ['N1', 'N3', 'N6'], 'Censo 2017') for t in range(6947, 6976)] if faz('censo') else [])
 for t, per, niv, fonte in TABS:
     m = metadados(t)
     if not m: continue
@@ -60,11 +75,12 @@ for t, per, niv, fonte in TABS:
             print(f"{fonte} {t}: {cat['nome']} → {','.join(ks)}", flush=True)
             vs = '|'.join(str(v['id']) for v in m.get('variaveis', [])[:8])
             reg['arquivo'] = f"ibge_{t}_{cat['id']}.json"
-            json.dump(baixa_valores(t, vs, c['id'], cat['id'], per, [n for n in niv if n in adm], cat['nome']), open(f"{OUT}/{reg['arquivo']}", 'w', encoding='utf-8'), ensure_ascii=False)
+            v = baixa_valores(t, vs, c['id'], cat['id'], per, [n for n in niv if n in adm], cat['nome'], reg['arquivo'])
+            json.dump(v, open(f"{OUT}/{reg['arquivo']}", 'w', encoding='utf-8'), ensure_ascii=False)
             catalogo['ibge'].append(reg)
 
 # ---------------------------------------------------------------- 2. IBGE: PIA-Produto (produção industrial por produto)
-todas = get(API, 300) or []
+todas = (get(API, 300) or []) if faz('censo') else []
 pia = [a for g in todas for a in g.get('agregados', []) if re.search(r'pia.produto|produtos? industria|prodlist', low(g.get('nome', '') + ' ' + a.get('nome', '')))]
 print('PIA-Produto: tabelas candidatas', len(pia), flush=True)
 for a in pia[:12]:
@@ -79,9 +95,10 @@ for a in pia[:12]:
                    'variaveis': [[v['id'], v['nome'], v.get('unidade')] for v in m.get('variaveis', [])]}
             print(f"PIA {a['id']}: {cat['nome']}", flush=True)
             vs = '|'.join(str(v['id']) for v in m.get('variaveis', [])[:6]); reg['arquivo'] = f"pia_{a['id']}_{cat['id']}.json"
-            json.dump(baixa_valores(a['id'], vs, c['id'], cat['id'], 'all', ['N1'], cat['nome']), open(f"{OUT}/{reg['arquivo']}", 'w', encoding='utf-8'), ensure_ascii=False)
+            json.dump(baixa_valores(a['id'], vs, c['id'], cat['id'], 'all', ['N1'], cat['nome'], reg['arquivo']), open(f"{OUT}/{reg['arquivo']}", 'w', encoding='utf-8'), ensure_ascii=False)
             catalogo['pia'].append(reg)
-json.dump(catalogo, open(f'{OUT}/catalogo.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+json.dump(catalogo, open(f'{OUT}/catalogo_{PARTE}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+if not faz('comex'): print('resumo:', json.dumps({'parte': PARTE, 'ibge': len(catalogo['ibge']), 'pia': len(catalogo['pia'])}), flush=True); sys.exit(0)
 
 # ---------------------------------------------------------------- 3. Comex Stat: NCM das frutas e produtos, exportações 2019+
 BD = 'https://balanca.economia.gov.br/balanca/bd'
@@ -113,5 +130,5 @@ for ano in range(2019, 2027):
     print(f'Comex {ano}: {n} linhas das frutas', flush=True)
 json.dump({'pais': pais, 'ncm': ncms, 'linhas': [[*k, round(v[0]), round(v[1])] for k, v in sorted(agg.items())],
            'colunas': ['ano', 'mes', 'ncm', 'pais', 'uf', 'kg', 'fob_usd']}, open(f'{OUT}/comex_exp.json', 'w', encoding='utf-8'), ensure_ascii=False)
-json.dump(catalogo, open(f'{OUT}/catalogo.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+json.dump(catalogo, open(f'{OUT}/catalogo_{PARTE}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('resumo:', json.dumps({'ibge': len(catalogo['ibge']), 'pia': len(catalogo['pia']), 'ncm': len(ncms), 'comex_linhas': len(agg)}), flush=True)

@@ -1,4 +1,6 @@
 name: Frutas do Brasil · levantamento IBGE (PAM, PEVS, Censo 2017, PIA-Produto) e Comex Stat
+# Três partes em paralelo (ibge = PAM + PEVS, censo = Censo 2017 + PIA-Produto, comex = exportações).
+# Cada parte retoma o que já está em frutas_br/ na branch dados-brutos, então pode ser rodada de novo sem refazer tudo.
 on:
   push:
     branches: [main]
@@ -6,21 +8,38 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: { group: frutas-br, cancel-in-progress: false }
 jobs:
   frutas:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [ibge, censo, comex]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: python -u tools/frutas/levanta.py
+      - name: Retomar o que já foi baixado
+        run: |
+          mkdir -p frutas_br
+          git fetch -q origin dados-brutos && git archive origin/dados-brutos frutas_br 2>/dev/null | tar -x || true
+          ls frutas_br | wc -l
+      - name: Levantar (${{ matrix.parte }})
+        timeout-minutes: 310
+        run: python -u tools/frutas/levanta.py --parte ${{ matrix.parte }}
       - name: Gravar na branch dados-brutos
         if: always()
         run: |
-          [ -d frutas_br ] || exit 0
+          [ -n "$(ls frutas_br 2>/dev/null)" ] || exit 0
           mv frutas_br /tmp/frutas_br
-          git fetch -q origin dados-brutos && git checkout -q dados-brutos
-          mkdir -p frutas_br && (cp /tmp/frutas_br/* frutas_br/ 2>/dev/null || exit 0)
-          git add frutas_br && git -c user.name=geozion-bot -c user.email=bot@geozion.invalid commit -qm "frutas do Brasil: levantamento" && git push -q origin dados-brutos || echo "nada novo"
+          git config user.name geozion-bot; git config user.email bot@geozion.invalid
+          for i in 1 2 3 4 5; do
+            git fetch -q origin dados-brutos && git checkout -q -B dados-brutos origin/dados-brutos
+            mkdir -p frutas_br && cp /tmp/frutas_br/* frutas_br/
+            git add frutas_br
+            if git diff --cached --quiet; then echo "nada novo"; exit 0; fi
+            git commit -qm "frutas do Brasil: ${{ matrix.parte }}" && git push -q origin dados-brutos && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1
