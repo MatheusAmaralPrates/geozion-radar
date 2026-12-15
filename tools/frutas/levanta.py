@@ -100,35 +100,49 @@ for a in pia[:12]:
 json.dump(catalogo, open(f'{OUT}/catalogo_{PARTE}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 if not faz('comex'): print('resumo:', json.dumps({'parte': PARTE, 'ibge': len(catalogo['ibge']), 'pia': len(catalogo['pia'])}), flush=True); sys.exit(0)
 
-# ---------------------------------------------------------------- 3. Comex Stat: NCM das frutas e produtos, exportações 2019+
-BD = 'https://balanca.economia.gov.br/balanca/bd'
-txt = get(f'{BD}/tabelas/NCM.csv', 300, raw=True)
+# ---------------------------------------------------------------- 3. Comex Stat (API do MDIC, a mesma dos alertas de cotas)
+CAPS = ['0801', '0804', '0810', '0811', '0812', '0813', '1302', '1801', '1802', '1803', '1804', '1805', '1806', '2007', '2008', '2009', '2101', '2106', '2202']
+# NCM genéricos que carregam produtos das frutas sem nome próprio (polpa de açaí em "outras frutas congeladas" etc.)
+GENERICOS = r'outras frutas.*congeladas|outros sucos|outras preparacoes.*bebidas|bebidas energeticas|refrigerantes|outras bebidas nao alcoolicas|xarope'
+def comex(corpo):
+    r = urllib.request.Request('https://api-comexstat.mdic.gov.br/general', data=json.dumps(corpo).encode(), headers={**UA, 'Content-Type': 'application/json'})
+    for k in range(4):
+        try:
+            with urllib.request.urlopen(r, timeout=300) as x: return json.loads(x.read())['data']['list']
+        except Exception as e: print(f'   comex tentativa {k + 1} ({type(e).__name__})', flush=True); time.sleep(10 * (k + 1))
+    return None
+def campo(row, *nomes):
+    for n in nomes:
+        if n in row: return row[n]
+    return None
 ncms = {}
-if txt:
-    for r in csv.DictReader(io.StringIO(txt.decode('latin-1')), delimiter=';'):
-        nome = r.get('NO_NCM_POR', ''); ks = acha(nome)
-        if ks: ncms[r['CO_NCM']] = {'ncm': r['CO_NCM'], 'nome': nome, 'frutas': ks}
-    for v in ncms.values(): print(f"NCM {v['ncm']}: {v['nome'][:110]} → {','.join(v['frutas'])}", flush=True)
+L = comex({'flow': 'export', 'monthDetail': False, 'period': {'from': '2023-01', 'to': '2025-12'}, 'filters': [{'filter': 'heading', 'values': CAPS}],
+           'details': ['ncm'], 'metrics': ['metricFOB', 'metricKG']}) or []
+if L: print('Comex: campos', sorted(L[0].keys()), flush=True)
+for r in L:
+    cod = str(campo(r, 'coNcm', 'ncmCode', 'ncm_code') or ''); nome = str(campo(r, 'ncm', 'noNcmpt', 'ncmDescription', 'description') or '')
+    if not re.fullmatch(r'\d{8}', cod): cod, nome = (nome, cod) if re.fullmatch(r'\d{8}', nome) else (cod, nome)
+    ks = acha(nome); gen = bool(re.search(GENERICOS, low(nome)))
+    if ks or gen: ncms[cod] = {'ncm': cod, 'nome': nome, 'frutas': ks, 'generico': gen and not ks}
+for v in ncms.values(): print(f"NCM {v['ncm']}: {v['nome'][:110]} → {','.join(v['frutas']) or 'genérico'}", flush=True)
 catalogo['ncm'] = list(ncms.values())
-pais = {}
-p = get(f'{BD}/tabelas/PAIS.csv', 120, raw=True)
-if p:
-    for r in csv.DictReader(io.StringIO(p.decode('latin-1')), delimiter=';'): pais[r['CO_PAIS']] = [r.get('NO_PAIS'), r.get('NO_PAIS_ING'), r.get('CO_PAIS_ISOA3')]
-agg = {}
-for ano in range(2019, 2027):
-    url = f'{BD}/comexstat-bd/ncm/EXP_{ano}.csv'
-    try:
-        r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=600)
-    except Exception as e:
-        print(f'Comex {ano}: indisponível ({type(e).__name__})', flush=True); continue
-    n = 0
-    for linha in io.TextIOWrapper(r, encoding='latin-1'):
-        c = linha.rstrip('\n').replace('"', '').split(';')
-        if len(c) < 11 or c[2] not in ncms: continue
-        # CO_ANO;CO_MES;CO_NCM;CO_UNID;CO_PAIS;SG_UF_NCM;CO_VIA;CO_URF;QT_ESTAT;KG_LIQUIDO;VL_FOB
-        k = (c[0], c[1], c[2], c[4], c[5]); a = agg.setdefault(k, [0, 0]); a[0] += float(c[9] or 0); a[1] += float(c[10] or 0); n += 1
-    print(f'Comex {ano}: {n} linhas das frutas', flush=True)
-json.dump({'pais': pais, 'ncm': ncms, 'linhas': [[*k, round(v[0]), round(v[1])] for k, v in sorted(agg.items())],
-           'colunas': ['ano', 'mes', 'ncm', 'pais', 'uf', 'kg', 'fob_usd']}, open(f'{OUT}/comex_exp.json', 'w', encoding='utf-8'), ensure_ascii=False)
+linhas = []
+up = None
+try: up = json.loads(urllib.request.urlopen(urllib.request.Request('https://api-comexstat.mdic.gov.br/general/dates/updated', headers=UA), timeout=60).read())['data']
+except Exception: pass
+ult = f"{up['year']}-{int(up['monthNumber']):02d}" if up else '2026-10'
+for ano in range(2019, int(ult[:4]) + 1):
+    if not ncms: break
+    ate = ult if ano == int(ult[:4]) else f'{ano}-12'
+    L = comex({'flow': 'export', 'monthDetail': True, 'period': {'from': f'{ano}-01', 'to': ate}, 'filters': [{'filter': 'ncm', 'values': list(ncms)}],
+               'details': ['ncm', 'country', 'state'], 'metrics': ['metricFOB', 'metricKG']})
+    if L is None: print(f'Comex {ano}: sem resposta', flush=True); continue
+    for r in L:
+        cod = str(campo(r, 'coNcm', 'ncmCode') or campo(r, 'ncm')); cod = cod if re.fullmatch(r'\d{8}', cod) else str(campo(r, 'ncm'))
+        linhas.append([str(campo(r, 'year', 'coAno')), int(campo(r, 'monthNumber', 'coMes') or 0), cod, campo(r, 'country', 'noPaispt') or '', campo(r, 'state', 'noUf', 'sgUf') or '',
+                       round(float(r.get('metricKG') or 0)), round(float(r.get('metricFOB') or 0))])
+    print(f'Comex {ano}: {len(L)} linhas', flush=True)
+json.dump({'atualizado': ult, 'ncm': ncms, 'linhas': linhas, 'colunas': ['ano', 'mes', 'ncm', 'pais', 'uf', 'kg', 'fob_usd']},
+          open(f'{OUT}/comex_exp.json', 'w', encoding='utf-8'), ensure_ascii=False)
 json.dump(catalogo, open(f'{OUT}/catalogo_{PARTE}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-print('resumo:', json.dumps({'ibge': len(catalogo['ibge']), 'pia': len(catalogo['pia']), 'ncm': len(ncms), 'comex_linhas': len(agg)}), flush=True)
+print('resumo:', json.dumps({'ncm': len(ncms), 'comex_linhas': len(linhas), 'ate': ult}), flush=True)
