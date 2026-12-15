@@ -3,6 +3,9 @@ name: Focos de queimada a cada 10 minutos (INPE → alertas por área)
 # O cron abaixo é só reserva para religar o ciclo se ele parar (o agendamento do GitHub atrasa ou pula horários).
 # Os focos vão para o KV da Cloudflare e as áreas dos assinantes nunca passam por aqui; o log mostra só contagens.
 on:
+  push:
+    branches: [main]
+    paths: ['tools/focos/**', '.github/workflows/focos.yml']   # um push nestes arquivos dá a primeira partida no ciclo
   schedule:
     - cron: '7 */4 * * *'
   workflow_dispatch:
