@@ -24,15 +24,17 @@ jobs:
         run: |
           mkdir -p frutas_br
           git fetch -q origin dados-brutos && git archive origin/dados-brutos frutas_br 2>/dev/null | tar -x || true
-          ls frutas_br | wc -l
+          ls frutas_br | wc -l; touch /tmp/marco_inicio; sleep 1
       - name: Levantar (${{ matrix.parte }})
         timeout-minutes: 310
         run: python -u tools/frutas/levanta.py --parte ${{ matrix.parte }}
       - name: Gravar na branch dados-brutos
         if: always()
         run: |
-          [ -n "$(ls frutas_br 2>/dev/null)" ] || exit 0
-          mv frutas_br /tmp/frutas_br
+          # grava só o que esta parte baixou ou alterou: as partes rodam em paralelo e não podem sobrescrever umas às outras
+          mkdir -p /tmp/frutas_br; find frutas_br -type f -newer /tmp/marco_inicio -exec cp {} /tmp/frutas_br/ \;
+          [ -n "$(ls /tmp/frutas_br)" ] || { echo "nada novo"; exit 0; }
+          rm -rf frutas_br
           git config user.name geozion-bot; git config user.email bot@geozion.invalid
           for i in 1 2 3 4 5; do
             git fetch -q origin dados-brutos && git checkout -q -B dados-brutos origin/dados-brutos
