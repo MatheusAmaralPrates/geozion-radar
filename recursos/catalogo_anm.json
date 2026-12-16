@@ -1,0 +1,29 @@
+{
+ "gerado": "2026-12-16T16:13:22Z",
+ "ibge": [],
+ "pia": [],
+ "ncm": [],
+ "anm": [
+  {
+   "pasta": "CFEM",
+   "arquivos": [
+    "/CFEM/CFEM_Arrecadacao.csv",
+    "/CFEM/CFEM_Arrecadacao_2002_2006.csv",
+    "/CFEM/CFEM_Arrecadacao_2007_2011.csv",
+    "/CFEM/CFEM_Arrecadacao_2012_2016.csv",
+    "/CFEM/CFEM_Arrecadacao_2017_2021.csv",
+    "/CFEM/CFEM_Arrecadacao_2022_2026.csv",
+    "/CFEM/CFEM_Autuacao.csv",
+    "/CFEM/CFEM_Distribuicao.csv"
+   ]
+  },
+  {
+   "pasta": "AMB",
+   "arquivos": [
+    "/AMB/Agua_Mineral_Producao.csv",
+    "/AMB/Producao_Beneficiada.csv",
+    "/AMB/Producao_Bruta.csv"
+   ]
+  }
+ ]
+}
