@@ -1,0 +1,637 @@
+{
+ "gerado": "2026-12-16T16:13:24Z",
+ "ibge": [
+  {
+   "fonte": "PAM",
+   "tabela": 1613,
+   "tabela_nome": "Área destinada à colheita, área colhida, quantidade produzida, rendimento médio e valor da produção das lavouras permanentes",
+   "classif": 82,
+   "classif_nome": "Produto das lavouras permanentes",
+   "cat": 2729,
+   "cat_nome": "Erva-mate (folha verde)",
+   "unidade": null,
+   "recursos": [
+    "mate"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     2313,
+     "Área destinada à colheita",
+     "Hectares"
+    ],
+    [
+     1002313,
+     "Área destinada à colheita - percentual do total geral",
+     "%"
+    ],
+    [
+     216,
+     "Área colhida",
+     "Hectares"
+    ],
+    [
+     1000216,
+     "Área colhida - percentual do total geral",
+     "%"
+    ],
+    [
+     214,
+     "Quantidade produzida",
+     "Toneladas"
+    ],
+    [
+     112,
+     "Rendimento médio da produção",
+     "Quilogramas por Hectare"
+    ],
+    [
+     215,
+     "Valor da produção",
+     "Mil Cruzeiros [1974 a 1985, 1990 a 1992], Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000215,
+     "Valor da produção - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_1613_2729.json"
+  },
+  {
+   "fonte": "PEVS",
+   "tabela": 289,
+   "tabela_nome": "Quantidade produzida e valor da produção na extração vegetal, por tipo de produto extrativo",
+   "classif": 193,
+   "classif_nome": "Tipo de produto extrativo",
+   "cat": 3406,
+   "cat_nome": "1.8 - Erva-mate",
+   "unidade": "Toneladas",
+   "recursos": [
+    "mate"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     144,
+     "Quantidade produzida na extração vegetal",
+     "Vide categorias da classificação 'Tipo de produto extrativo'"
+    ],
+    [
+     145,
+     "Valor da produção na extração vegetal",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000145,
+     "Valor da produção na extração vegetal - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_289_3406.json"
+  },
+  {
+   "fonte": "PEVS",
+   "tabela": 289,
+   "tabela_nome": "Quantidade produzida e valor da produção na extração vegetal, por tipo de produto extrativo",
+   "classif": 193,
+   "classif_nome": "Tipo de produto extrativo",
+   "cat": 3409,
+   "cat_nome": "1.14 - Pinhão",
+   "unidade": "Toneladas",
+   "recursos": [
+    "pinheiro"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     144,
+     "Quantidade produzida na extração vegetal",
+     "Vide categorias da classificação 'Tipo de produto extrativo'"
+    ],
+    [
+     145,
+     "Valor da produção na extração vegetal",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000145,
+     "Valor da produção na extração vegetal - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_289_3409.json"
+  },
+  {
+   "fonte": "PEVS",
+   "tabela": 289,
+   "tabela_nome": "Quantidade produzida e valor da produção na extração vegetal, por tipo de produto extrativo",
+   "classif": 193,
+   "classif_nome": "Tipo de produto extrativo",
+   "cat": 3433,
+   "cat_nome": "7.1 - Carvão vegetal",
+   "unidade": "Toneladas",
+   "recursos": [
+    "carvao"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     144,
+     "Quantidade produzida na extração vegetal",
+     "Vide categorias da classificação 'Tipo de produto extrativo'"
+    ],
+    [
+     145,
+     "Valor da produção na extração vegetal",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000145,
+     "Valor da produção na extração vegetal - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_289_3433.json"
+  },
+  {
+   "fonte": "PEVS",
+   "tabela": 289,
+   "tabela_nome": "Quantidade produzida e valor da produção na extração vegetal, por tipo de produto extrativo",
+   "classif": 193,
+   "classif_nome": "Tipo de produto extrativo",
+   "cat": 3448,
+   "cat_nome": "9.1 - Pinheiro brasileiro (nó de pinho)",
+   "unidade": "Metros cúbicos",
+   "recursos": [
+    "pinheiro"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     144,
+     "Quantidade produzida na extração vegetal",
+     "Vide categorias da classificação 'Tipo de produto extrativo'"
+    ],
+    [
+     145,
+     "Valor da produção na extração vegetal",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000145,
+     "Valor da produção na extração vegetal - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_289_3448.json"
+  },
+  {
+   "fonte": "PEVS",
+   "tabela": 289,
+   "tabela_nome": "Quantidade produzida e valor da produção na extração vegetal, por tipo de produto extrativo",
+   "classif": 193,
+   "classif_nome": "Tipo de produto extrativo",
+   "cat": 3449,
+   "cat_nome": "9.2 - Pinheiro brasileiro (árvores abatidas)",
+   "unidade": "Mil árvores",
+   "recursos": [
+    "pinheiro"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     144,
+     "Quantidade produzida na extração vegetal",
+     "Vide categorias da classificação 'Tipo de produto extrativo'"
+    ],
+    [
+     145,
+     "Valor da produção na extração vegetal",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000145,
+     "Valor da produção na extração vegetal - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_289_3449.json"
+  },
+  {
+   "fonte": "PEVS",
+   "tabela": 289,
+   "tabela_nome": "Quantidade produzida e valor da produção na extração vegetal, por tipo de produto extrativo",
+   "classif": 193,
+   "classif_nome": "Tipo de produto extrativo",
+   "cat": 3450,
+   "cat_nome": "9.3 - Pinheiro brasileiro (madeira em tora)",
+   "unidade": "Metros cúbicos",
+   "recursos": [
+    "pinheiro"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     144,
+     "Quantidade produzida na extração vegetal",
+     "Vide categorias da classificação 'Tipo de produto extrativo'"
+    ],
+    [
+     145,
+     "Valor da produção na extração vegetal",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000145,
+     "Valor da produção na extração vegetal - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_289_3450.json"
+  },
+  {
+   "fonte": "Silvicultura",
+   "tabela": 291,
+   "tabela_nome": "Quantidade produzida e valor da produção na silvicultura, por tipo de produto da silvicultura",
+   "classif": 194,
+   "classif_nome": "Tipo de produto da silvicultura",
+   "cat": 3455,
+   "cat_nome": "1.1 - Carvão vegetal",
+   "unidade": "Toneladas",
+   "recursos": [
+    "carvao"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     142,
+     "Quantidade produzida na silvicultura",
+     "Vide categorias da classificação 'Tipo de produto da silvicultura'"
+    ],
+    [
+     143,
+     "Valor da produção na silvicultura",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000143,
+     "Valor da produção na silvicultura - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_291_3455.json"
+  },
+  {
+   "fonte": "Silvicultura",
+   "tabela": 291,
+   "tabela_nome": "Quantidade produzida e valor da produção na silvicultura, por tipo de produto da silvicultura",
+   "classif": 194,
+   "classif_nome": "Tipo de produto da silvicultura",
+   "cat": 83420,
+   "cat_nome": "1.1.1 - Carvão vegetal de acácia negra",
+   "unidade": "Toneladas",
+   "recursos": [
+    "carvao"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     142,
+     "Quantidade produzida na silvicultura",
+     "Vide categorias da classificação 'Tipo de produto da silvicultura'"
+    ],
+    [
+     143,
+     "Valor da produção na silvicultura",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000143,
+     "Valor da produção na silvicultura - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_291_83420.json"
+  },
+  {
+   "fonte": "Silvicultura",
+   "tabela": 291,
+   "tabela_nome": "Quantidade produzida e valor da produção na silvicultura, por tipo de produto da silvicultura",
+   "classif": 194,
+   "classif_nome": "Tipo de produto da silvicultura",
+   "cat": 83421,
+   "cat_nome": "1.1.2 - Carvão vegetal de cedro australiano",
+   "unidade": "Toneladas",
+   "recursos": [
+    "carvao"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     142,
+     "Quantidade produzida na silvicultura",
+     "Vide categorias da classificação 'Tipo de produto da silvicultura'"
+    ],
+    [
+     143,
+     "Valor da produção na silvicultura",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000143,
+     "Valor da produção na silvicultura - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_291_83421.json"
+  },
+  {
+   "fonte": "Silvicultura",
+   "tabela": 291,
+   "tabela_nome": "Quantidade produzida e valor da produção na silvicultura, por tipo de produto da silvicultura",
+   "classif": 194,
+   "classif_nome": "Tipo de produto da silvicultura",
+   "cat": 33247,
+   "cat_nome": "1.1.3 - Carvão vegetal de eucalipto",
+   "unidade": "Toneladas",
+   "recursos": [
+    "carvao"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     142,
+     "Quantidade produzida na silvicultura",
+     "Vide categorias da classificação 'Tipo de produto da silvicultura'"
+    ],
+    [
+     143,
+     "Valor da produção na silvicultura",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000143,
+     "Valor da produção na silvicultura - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_291_33247.json"
+  },
+  {
+   "fonte": "Silvicultura",
+   "tabela": 291,
+   "tabela_nome": "Quantidade produzida e valor da produção na silvicultura, por tipo de produto da silvicultura",
+   "classif": 194,
+   "classif_nome": "Tipo de produto da silvicultura",
+   "cat": 83422,
+   "cat_nome": "1.1.4 - Carvão vegetal de mogno africano",
+   "unidade": "Toneladas",
+   "recursos": [
+    "carvao"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     142,
+     "Quantidade produzida na silvicultura",
+     "Vide categorias da classificação 'Tipo de produto da silvicultura'"
+    ],
+    [
+     143,
+     "Valor da produção na silvicultura",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000143,
+     "Valor da produção na silvicultura - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_291_83422.json"
+  },
+  {
+   "fonte": "Silvicultura",
+   "tabela": 291,
+   "tabela_nome": "Quantidade produzida e valor da produção na silvicultura, por tipo de produto da silvicultura",
+   "classif": 194,
+   "classif_nome": "Tipo de produto da silvicultura",
+   "cat": 33248,
+   "cat_nome": "1.1.5 - Carvão vegetal de pinus",
+   "unidade": "Toneladas",
+   "recursos": [
+    "pinheiro",
+    "carvao"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     142,
+     "Quantidade produzida na silvicultura",
+     "Vide categorias da classificação 'Tipo de produto da silvicultura'"
+    ],
+    [
+     143,
+     "Valor da produção na silvicultura",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000143,
+     "Valor da produção na silvicultura - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_291_33248.json"
+  },
+  {
+   "fonte": "Silvicultura",
+   "tabela": 291,
+   "tabela_nome": "Quantidade produzida e valor da produção na silvicultura, por tipo de produto da silvicultura",
+   "classif": 194,
+   "classif_nome": "Tipo de produto da silvicultura",
+   "cat": 83423,
+   "cat_nome": "1.1.6 - Carvão vegetal de teca",
+   "unidade": "Toneladas",
+   "recursos": [
+    "carvao"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     142,
+     "Quantidade produzida na silvicultura",
+     "Vide categorias da classificação 'Tipo de produto da silvicultura'"
+    ],
+    [
+     143,
+     "Valor da produção na silvicultura",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000143,
+     "Valor da produção na silvicultura - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_291_83423.json"
+  },
+  {
+   "fonte": "Silvicultura",
+   "tabela": 291,
+   "tabela_nome": "Quantidade produzida e valor da produção na silvicultura, por tipo de produto da silvicultura",
+   "classif": 194,
+   "classif_nome": "Tipo de produto da silvicultura",
+   "cat": 33249,
+   "cat_nome": "1.1.7 - Carvão vegetal de outras espécies",
+   "unidade": "Toneladas",
+   "recursos": [
+    "carvao"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     142,
+     "Quantidade produzida na silvicultura",
+     "Vide categorias da classificação 'Tipo de produto da silvicultura'"
+    ],
+    [
+     143,
+     "Valor da produção na silvicultura",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000143,
+     "Valor da produção na silvicultura - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_291_33249.json"
+  },
+  {
+   "fonte": "Silvicultura",
+   "tabela": 291,
+   "tabela_nome": "Quantidade produzida e valor da produção na silvicultura, por tipo de produto da silvicultura",
+   "classif": 194,
+   "classif_nome": "Tipo de produto da silvicultura",
+   "cat": 33251,
+   "cat_nome": "1.2.5 - Lenha de pinus",
+   "unidade": "Metros cúbicos",
+   "recursos": [
+    "pinheiro"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     142,
+     "Quantidade produzida na silvicultura",
+     "Vide categorias da classificação 'Tipo de produto da silvicultura'"
+    ],
+    [
+     143,
+     "Valor da produção na silvicultura",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000143,
+     "Valor da produção na silvicultura - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_291_33251.json"
+  },
+  {
+   "fonte": "Silvicultura",
+   "tabela": 291,
+   "tabela_nome": "Quantidade produzida e valor da produção na silvicultura, por tipo de produto da silvicultura",
+   "classif": 194,
+   "classif_nome": "Tipo de produto da silvicultura",
+   "cat": 33254,
+   "cat_nome": "1.3.1.5 - Madeira em tora de pinus para papel e celulose",
+   "unidade": "Metros cúbicos",
+   "recursos": [
+    "pinheiro"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     142,
+     "Quantidade produzida na silvicultura",
+     "Vide categorias da classificação 'Tipo de produto da silvicultura'"
+    ],
+    [
+     143,
+     "Valor da produção na silvicultura",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000143,
+     "Valor da produção na silvicultura - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_291_33254.json"
+  },
+  {
+   "fonte": "Silvicultura",
+   "tabela": 291,
+   "tabela_nome": "Quantidade produzida e valor da produção na silvicultura, por tipo de produto da silvicultura",
+   "classif": 194,
+   "classif_nome": "Tipo de produto da silvicultura",
+   "cat": 33257,
+   "cat_nome": "1.3.2.5 - Madeira em tora de pinus para outras finalidades",
+   "unidade": "Metros cúbicos",
+   "recursos": [
+    "pinheiro"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     142,
+     "Quantidade produzida na silvicultura",
+     "Vide categorias da classificação 'Tipo de produto da silvicultura'"
+    ],
+    [
+     143,
+     "Valor da produção na silvicultura",
+     "Mil Cruzados [1986 a 1988], Mil Cruzados Novos [1989], Mil Cruzeiros [1990 a 1992], Mil Cruzeiros Reais [1993], Mil Reais [1994 a 2025]"
+    ],
+    [
+     1000143,
+     "Valor da produção na silvicultura - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_291_33257.json"
+  },
+  {
+   "fonte": "Silvicultura · área por espécie",
+   "tabela": 5930,
+   "tabela_nome": "Área total existente em 31/12 dos efetivos da silvicultura, por espécie florestal",
+   "classif": 734,
+   "classif_nome": "Espécie florestal",
+   "cat": 39327,
+   "cat_nome": "Pinus",
+   "unidade": null,
+   "recursos": [
+    "pinheiro"
+   ],
+   "periodos": "2015-2025",
+   "variaveis": [
+    [
+     6549,
+     "Área total existente em 31/12 dos efetivos da silvicultura",
+     "Hectares"
+    ],
+    [
+     1006549,
+     "Área total existente em 31/12 dos efetivos da silvicultura - percentual do total geral",
+     "%"
+    ]
+   ],
+   "arquivo": "ibge_5930_39327.json"
+  }
+ ],
+ "pia": [],
+ "ncm": [],
+ "anm": []
+}
