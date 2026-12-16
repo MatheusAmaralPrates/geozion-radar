@@ -1,0 +1,4196 @@
+{
+ "gerado": "2026-12-16T11:17:24Z",
+ "ibge": [],
+ "pia": [
+  {
+   "fonte": "PIA-Produto",
+   "tabela": 7752,
+   "tabela_nome": "Produção e vendas dos produtos e/ou serviços industriais, segundo as classes de atividades e os produtos - Prodlists Indústria 2016, 2019 e 2022",
+   "classif": 1264,
+   "arquivo": "pia_7752_1264.json",
+   "periodos": [
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "produtos": [
+    [
+     51585,
+     "0500.2010 Carvão mineral e outros combustíveis sólidos (energético, metalúrgico, vapor, pré-lavado)",
+     []
+    ],
+    [
+     51586,
+     "0500.2030 Hulhas, mesmo em pó, finos de carvão, exceto aglomeradas, inclusive linhitas (hulhas castanhas), mesmo em pó, mas não aglomeradas",
+     []
+    ],
+    [
+     51798,
+     "1031.2020 Amendoins, castanhas de caju, castanha do Pará e semelhantes torrados, salgados, com adição de açúcar ou conservados de outro modo",
+     [
+      "castanha",
+      "caju"
+     ]
+    ],
+    [
+     51800,
+     "1031.2040 Castanha de caju, seca, descascada ou triturada, não torrada, salgada ou conservada de outro modo",
+     [
+      "caju"
+     ]
+    ],
+    [
+     51801,
+     "1031.2050 Castanha do Pará, seca, descascada ou triturada, não torrada, salgada ou conservada de outro modo",
+     [
+      "castanha"
+     ]
+    ],
+    [
+     51807,
+     "1031.2110 Doce de frutas em massa ou em pasta (purês) n.e., inclusive as preparações de frutas para recheios p. ex. açaí, acerola, manga, cupuaçú, mamão e etc.",
+     [
+      "acai",
+      "cupuacu"
+     ]
+    ],
+    [
+     51808,
+     "1031.2120 Doce de goiaba em massa ou em pasta (goiabada)",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     51812,
+     "1031.2160 Extrato, purês e polpas de tomate",
+     []
+    ],
+    [
+     51814,
+     "1031.2180 Frutas preparadas ou conservadas (congeladas, cozidas, adicionadas de açúcar, etc.), exceto polpa esterilizada e frutas em calda",
+     []
+    ],
+    [
+     51816,
+     "1031.2200 Geleia e marmelades de frutas, não especificadas (amora, banana, ameixa, cítricos, jabuticaba, etc.)",
+     [
+      "jabuticaba"
+     ]
+    ],
+    [
+     51817,
+     "1031.2210 Geleia de goiaba",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     51818,
+     "1031.2220 Geleia de morango",
+     []
+    ],
+    [
+     51819,
+     "1031.2230 Geleia de uva",
+     []
+    ],
+    [
+     51823,
+     "1031.2255 Polpas de açaí esterilizadas, congeladas ou não",
+     [
+      "acai"
+     ]
+    ],
+    [
+     51824,
+     "1031.2265 Polpas de frutas esterilizadas, congeladas ou não, exceto polpas de açaí",
+     [
+      "acai"
+     ]
+    ],
+    [
+     51858,
+     "1033 Fabricação de sucos de frutas, hortaliças e legumes",
+     []
+    ],
+    [
+     51868,
+     "1033.2022 Refrescos e néctares de laranja, aromatizadas com sucos ou essências naturais, prontos para consumo",
+     []
+    ],
+    [
+     51869,
+     "1033.2024 Refrescos e néctares de maracujá, aromatizadas com sucos ou essências naturais, prontos para consumo",
+     []
+    ],
+    [
+     51870,
+     "1033.2026 Refrescos e néctares de outras frutas, aromatizadas com sucos ou essências naturais, prontos para consumo",
+     []
+    ],
+    [
+     51871,
+     "1033.2030 Sucos concentrados de abacaxi",
+     []
+    ],
+    [
+     51872,
+     "1033.2040 Sucos concentrados de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     51873,
+     "1033.2045 Sucos concentrados de duas ou mais frutas (misturas de sucos)",
+     []
+    ],
+    [
+     51874,
+     "1033.2050 Sucos concentrados de laranja",
+     []
+    ],
+    [
+     51875,
+     "1033.2060 Sucos concentrados de limão ou de tangerina",
+     []
+    ],
+    [
+     51876,
+     "1033.2070 Sucos concentrados de maracujá",
+     []
+    ],
+    [
+     51877,
+     "1033.2080 Sucos concentrados de outras frutas",
+     []
+    ],
+    [
+     51878,
+     "1033.2085 Sucos concentrados de outras frutas, n.e.",
+     []
+    ],
+    [
+     51879,
+     "1033.2090 Sucos concentrados de uva (inclusive mosto de uvas não fermentado)",
+     []
+    ],
+    [
+     51880,
+     "1033.2128 Refrescos e néctares de uva, contendo suco de fruta, prontos para consumo",
+     []
+    ],
+    [
+     51881,
+     "1033.2135 Sucos de qualquer outra fruta, n.e.",
+     []
+    ],
+    [
+     51882,
+     "1033.2140 Sucos de tomate",
+     []
+    ],
+    [
+     51883,
+     "1033.2155 Sucos de hortaliças ou de legumes, n.e.",
+     []
+    ],
+    [
+     51884,
+     "1033.2160 Sucos integrais de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     51885,
+     "1033.2170 Sucos integrais de maracujá",
+     []
+    ],
+    [
+     51886,
+     "1033.2180 Sucos integrais, de outras frutas n.e.",
+     []
+    ],
+    [
+     51887,
+     "1033.2190 Sucos integrais de uva",
+     []
+    ],
+    [
+     51888,
+     "1033.9010 Serviços relacionados à produção de sucos ou refrescos de frutas ou de outros vegetais",
+     []
+    ],
+    [
+     52268,
+     "1052.2120 Lactose e xaropes de lactose",
+     []
+    ],
+    [
+     52283,
+     "1052.2220 Produtos diversos constituídos do leite, adicionados ou não de açúcar ou de outros edulcorantes, inclusive base líquida para sorvete",
+     []
+    ],
+    [
+     52296,
+     "1053 Fabricação de sorvetes e outros gelados comestíveis",
+     []
+    ],
+    [
+     52297,
+     "1053.2010 Sorvetes, picolés e outros produtos gelados comestíveis similares",
+     []
+    ],
+    [
+     52298,
+     "1053.9010 Serviço de preparação de sorvetes e serviços relacionados",
+     []
+    ],
+    [
+     52332,
+     "1065.2030 Frutose (ou levulose) e xarope de frutose",
+     []
+    ],
+    [
+     52333,
+     "1065.2040 Glicose e xarope de glicose; dextrose",
+     []
+    ],
+    [
+     52334,
+     "1065.2045 Maltose; açúcar invertido e outros açúcares e xaropes de açúcares, sem adição de aromatizantes ou de corantes; açúcares e melaços caramelizados",
+     []
+    ],
+    [
+     52342,
+     "1065.9030 Serviços relacionados à produção de amidos, féculas, xaropes de açúcares e semelhantes",
+     []
+    ],
+    [
+     52350,
+     "1069.2010 Alimentos à base de cereais ou de flocos de cereais (obtidos por expansão, torrefação, pré-cozimento, etc.), exceto de arroz, trigo ou de milho; p. ex. granola e barra de cereais; exceto contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52363,
+     "1071.2060 Bagaços de cana-de-açúcar, \"polpas\" de beterraba e outros resíduos da fabricação do açúcar, inclusive óleo fusel",
+     []
+    ],
+    [
+     52366,
+     "1071.2075 Outros resíduos da fabricação do açúcar (inclui óleo fusel e \"polpas\" de beterraba); exceto bagaços de cana-de-açúcar",
+     []
+    ],
+    [
+     52390,
+     "1072.2020 Açúcares refinados com adição de aromatizantes ou corantes; exceto pós para refrescos e sacarose quimicamente pura",
+     []
+    ],
+    [
+     52417,
+     "1092.2020 Casquinhas para sorvetes e outros produtos da indústria de biscoitos",
+     []
+    ],
+    [
+     52419,
+     "1093 Fabricação de produtos derivados do cacau, de chocolates e confeitos",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52421,
+     "1093.2020 Balas, pastilhas, chocolate branco e outros confeitos, sem cacau, inclusive sem açúcar",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52422,
+     "1093.2030 Bombons e chocolates em barras, recheados ou não, contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52423,
+     "1093.2040 Cacau ou chocolate em pó, com adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52424,
+     "1093.2050 Cacau ou chocolate em pó, sem adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52457,
+     "1093.2060 Chocolate granulado",
+     []
+    ],
+    [
+     52458,
+     "1093.2070 Chocolates e outras preparações alimentícias contendo cacau, com peso superior a 2 quilos, não destinado a consumo imediato",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52459,
+     "1093.2080 Confeitos, balas, pastilhas ou outros confeitos semelhantes contendo cacau; recheados ou não, inclusive creme de avelã com cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52462,
+     "1093.2110 Manteiga, gordura e óleo de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52463,
+     "1093.2120 Pasta de cacau, inclusive refinada (liquor de cacau)",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52464,
+     "1093.2130 Tortas (bagaços) de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52465,
+     "1093.9010 Serviços relacionados à preparação de derivados do cacau, chocolates, confeitos e semelhantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52498,
+     "1099.2080 Doces em massa, em calda ou preparado de outra forma, exceto doces de frutas ou de leite",
+     []
+    ],
+    [
+     52504,
+     "1099.2140 Geleia de mocotó",
+     []
+    ],
+    [
+     52508,
+     "1099.2190 Pós e outras preparações para pudins, cremes, sorvetes, flans, etc., exceto para gelatina",
+     []
+    ],
+    [
+     52518,
+     "1099.2290 Sucos e extratos vegetais; matérias pécticas; ágar-ágar e outros produtos mucilaginosos e espessantes, derivados dos vegetais",
+     []
+    ],
+    [
+     52520,
+     "1099.2310 Sucos e extratos de carnes, peixes, crustáceos, etc.",
+     []
+    ],
+    [
+     52552,
+     "1122 Fabricação de refrigerantes e de outras bebidas não-alcoólicas",
+     []
+    ],
+    [
+     52553,
+     "1122.2010 Águas com adoçantes ou aromatizantes, exceto refrigerantes",
+     []
+    ],
+    [
+     52554,
+     "1122.2015 Bebidas energéticas",
+     []
+    ],
+    [
+     52556,
+     "1122.2035 Bebidas não alcoólicas de outros tipos, exceto guaraná natural, sucos ou refrescos de frutas com aromatizantes ou essências naturais",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     52557,
+     "1122.2040 Guaraná natural pronto para consumo",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     52560,
+     "1122.2070 Preparações em xarope, exceto para fins industriais, para elaboração de bebidas",
+     []
+    ],
+    [
+     52561,
+     "1122.2080 Preparações em xarope, para fins industriais, para elaboração de bebidas",
+     []
+    ],
+    [
+     52562,
+     "1122.2090 Refrigerantes, exceto águas aromatizadas",
+     []
+    ],
+    [
+     52563,
+     "1122.9010 Serviços relacionados à produção de refrigerantes e de outras bebidas não alcoólicas",
+     []
+    ],
+    [
+     53192,
+     "1922.2088 Linhitas (hulhas castanhas) aglomeradas",
+     []
+    ],
+    [
+     55814,
+     "2823.2050 Máquinas para conservação de sorvetes, não domésticas",
+     []
+    ],
+    [
+     55822,
+     "2823.2130 Unidades fornecedoras de água ou sucos, inclusive bebedouros",
+     []
+    ],
+    [
+     55894,
+     "2829.2490 Torrefadores constituídos por recipientes rotativos, cilíndricos ou esféricos, para tratamento térmico de grãos (p. ex. café, cacau, cereais, nozes, etc.)",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     56033,
+     "2862.2060 Máquinas para fabricação de vinho, sidra, suco de frutas ou bebidas semelhantes",
+     []
+    ],
+    [
+     56036,
+     "2862.2090 Máquinas para indústria de confeitaria, cacau ou de chocolate",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     56045,
+     "2862.2180 Partes e peças para máquinas para fabricação de vinho, sidra e suco de frutas ou bebidas semelhantes",
+     []
+    ],
+    [
+     56050,
+     "2862.2230 Torrefadores constituídos por recipientes rotativos, cilíndricos ou esféricos, para tratamento térmico de grãos (p. ex. café, cacau, cereais, nozes, etc.)",
+     [
+      "cacau"
+     ]
+    ]
+   ]
+  },
+  {
+   "fonte": "PIA-Produto",
+   "tabela": 10476,
+   "tabela_nome": "Produção e vendas dos produtos e/ou serviços industriais, segundo as classes de atividades e os produtos - Prodlists Indústria 2016, 2019 e 2022 (série nova)",
+   "classif": 1264,
+   "arquivo": "pia_10476_1264.json",
+   "periodos": [
+    "2024"
+   ],
+   "produtos": [
+    [
+     51585,
+     "0500.2010 Carvão mineral e outros combustíveis sólidos (energético, metalúrgico, vapor, pré-lavado)",
+     []
+    ],
+    [
+     51586,
+     "0500.2030 Hulhas, mesmo em pó, finos de carvão, exceto aglomeradas, inclusive linhitas (hulhas castanhas), mesmo em pó, mas não aglomeradas",
+     []
+    ],
+    [
+     51798,
+     "1031.2020 Amendoins, castanhas de caju, castanha do Pará e semelhantes torrados, salgados, com adição de açúcar ou conservados de outro modo",
+     [
+      "castanha",
+      "caju"
+     ]
+    ],
+    [
+     51800,
+     "1031.2040 Castanha de caju, seca, descascada ou triturada, não torrada, salgada ou conservada de outro modo",
+     [
+      "caju"
+     ]
+    ],
+    [
+     51801,
+     "1031.2050 Castanha do Pará, seca, descascada ou triturada, não torrada, salgada ou conservada de outro modo",
+     [
+      "castanha"
+     ]
+    ],
+    [
+     51807,
+     "1031.2110 Doce de frutas em massa ou em pasta (purês) n.e., inclusive as preparações de frutas para recheios p. ex. açaí, acerola, manga, cupuaçú, mamão e etc.",
+     [
+      "acai",
+      "cupuacu"
+     ]
+    ],
+    [
+     51808,
+     "1031.2120 Doce de goiaba em massa ou em pasta (goiabada)",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     51812,
+     "1031.2160 Extrato, purês e polpas de tomate",
+     []
+    ],
+    [
+     51814,
+     "1031.2180 Frutas preparadas ou conservadas (congeladas, cozidas, adicionadas de açúcar, etc.), exceto polpa esterilizada e frutas em calda",
+     []
+    ],
+    [
+     51816,
+     "1031.2200 Geleia e marmelades de frutas, não especificadas (amora, banana, ameixa, cítricos, jabuticaba, etc.)",
+     [
+      "jabuticaba"
+     ]
+    ],
+    [
+     51817,
+     "1031.2210 Geleia de goiaba",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     51818,
+     "1031.2220 Geleia de morango",
+     []
+    ],
+    [
+     51819,
+     "1031.2230 Geleia de uva",
+     []
+    ],
+    [
+     51823,
+     "1031.2255 Polpas de açaí esterilizadas, congeladas ou não",
+     [
+      "acai"
+     ]
+    ],
+    [
+     51824,
+     "1031.2265 Polpas de frutas esterilizadas, congeladas ou não, exceto polpas de açaí",
+     [
+      "acai"
+     ]
+    ],
+    [
+     51858,
+     "1033 Fabricação de sucos de frutas, hortaliças e legumes",
+     []
+    ],
+    [
+     51868,
+     "1033.2022 Refrescos e néctares de laranja, aromatizadas com sucos ou essências naturais, prontos para consumo",
+     []
+    ],
+    [
+     51869,
+     "1033.2024 Refrescos e néctares de maracujá, aromatizadas com sucos ou essências naturais, prontos para consumo",
+     []
+    ],
+    [
+     51870,
+     "1033.2026 Refrescos e néctares de outras frutas, aromatizadas com sucos ou essências naturais, prontos para consumo",
+     []
+    ],
+    [
+     51871,
+     "1033.2030 Sucos concentrados de abacaxi",
+     []
+    ],
+    [
+     51872,
+     "1033.2040 Sucos concentrados de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     51873,
+     "1033.2045 Sucos concentrados de duas ou mais frutas (misturas de sucos)",
+     []
+    ],
+    [
+     51874,
+     "1033.2050 Sucos concentrados de laranja",
+     []
+    ],
+    [
+     51875,
+     "1033.2060 Sucos concentrados de limão ou de tangerina",
+     []
+    ],
+    [
+     51876,
+     "1033.2070 Sucos concentrados de maracujá",
+     []
+    ],
+    [
+     51877,
+     "1033.2080 Sucos concentrados de outras frutas",
+     []
+    ],
+    [
+     51878,
+     "1033.2085 Sucos concentrados de outras frutas, n.e.",
+     []
+    ],
+    [
+     51879,
+     "1033.2090 Sucos concentrados de uva (inclusive mosto de uvas não fermentado)",
+     []
+    ],
+    [
+     51880,
+     "1033.2128 Refrescos e néctares de uva, contendo suco de fruta, prontos para consumo",
+     []
+    ],
+    [
+     51881,
+     "1033.2135 Sucos de qualquer outra fruta, n.e.",
+     []
+    ],
+    [
+     51882,
+     "1033.2140 Sucos de tomate",
+     []
+    ],
+    [
+     51883,
+     "1033.2155 Sucos de hortaliças ou de legumes, n.e.",
+     []
+    ],
+    [
+     51884,
+     "1033.2160 Sucos integrais de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     51885,
+     "1033.2170 Sucos integrais de maracujá",
+     []
+    ],
+    [
+     51886,
+     "1033.2180 Sucos integrais, de outras frutas n.e.",
+     []
+    ],
+    [
+     51887,
+     "1033.2190 Sucos integrais de uva",
+     []
+    ],
+    [
+     51888,
+     "1033.9010 Serviços relacionados à produção de sucos ou refrescos de frutas ou de outros vegetais",
+     []
+    ],
+    [
+     52268,
+     "1052.2120 Lactose e xaropes de lactose",
+     []
+    ],
+    [
+     52283,
+     "1052.2220 Produtos diversos constituídos do leite, adicionados ou não de açúcar ou de outros edulcorantes, inclusive base líquida para sorvete",
+     []
+    ],
+    [
+     52296,
+     "1053 Fabricação de sorvetes e outros gelados comestíveis",
+     []
+    ],
+    [
+     52297,
+     "1053.2010 Sorvetes, picolés e outros produtos gelados comestíveis similares",
+     []
+    ],
+    [
+     52298,
+     "1053.9010 Serviço de preparação de sorvetes e serviços relacionados",
+     []
+    ],
+    [
+     52332,
+     "1065.2030 Frutose (ou levulose) e xarope de frutose",
+     []
+    ],
+    [
+     52333,
+     "1065.2040 Glicose e xarope de glicose; dextrose",
+     []
+    ],
+    [
+     52334,
+     "1065.2045 Maltose; açúcar invertido e outros açúcares e xaropes de açúcares, sem adição de aromatizantes ou de corantes; açúcares e melaços caramelizados",
+     []
+    ],
+    [
+     52342,
+     "1065.9030 Serviços relacionados à produção de amidos, féculas, xaropes de açúcares e semelhantes",
+     []
+    ],
+    [
+     52350,
+     "1069.2010 Alimentos à base de cereais ou de flocos de cereais (obtidos por expansão, torrefação, pré-cozimento, etc.), exceto de arroz, trigo ou de milho; p. ex. granola e barra de cereais; exceto contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52363,
+     "1071.2060 Bagaços de cana-de-açúcar, \"polpas\" de beterraba e outros resíduos da fabricação do açúcar, inclusive óleo fusel",
+     []
+    ],
+    [
+     52366,
+     "1071.2075 Outros resíduos da fabricação do açúcar (inclui óleo fusel e \"polpas\" de beterraba); exceto bagaços de cana-de-açúcar",
+     []
+    ],
+    [
+     52390,
+     "1072.2020 Açúcares refinados com adição de aromatizantes ou corantes; exceto pós para refrescos e sacarose quimicamente pura",
+     []
+    ],
+    [
+     52417,
+     "1092.2020 Casquinhas para sorvetes e outros produtos da indústria de biscoitos",
+     []
+    ],
+    [
+     52419,
+     "1093 Fabricação de produtos derivados do cacau, de chocolates e confeitos",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52421,
+     "1093.2020 Balas, pastilhas, chocolate branco e outros confeitos, sem cacau, inclusive sem açúcar",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52422,
+     "1093.2030 Bombons e chocolates em barras, recheados ou não, contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52423,
+     "1093.2040 Cacau ou chocolate em pó, com adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52424,
+     "1093.2050 Cacau ou chocolate em pó, sem adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52457,
+     "1093.2060 Chocolate granulado",
+     []
+    ],
+    [
+     52458,
+     "1093.2070 Chocolates e outras preparações alimentícias contendo cacau, com peso superior a 2 quilos, não destinado a consumo imediato",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52459,
+     "1093.2080 Confeitos, balas, pastilhas ou outros confeitos semelhantes contendo cacau; recheados ou não, inclusive creme de avelã com cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52462,
+     "1093.2110 Manteiga, gordura e óleo de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52463,
+     "1093.2120 Pasta de cacau, inclusive refinada (liquor de cacau)",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52464,
+     "1093.2130 Tortas (bagaços) de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52465,
+     "1093.9010 Serviços relacionados à preparação de derivados do cacau, chocolates, confeitos e semelhantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     52498,
+     "1099.2080 Doces em massa, em calda ou preparado de outra forma, exceto doces de frutas ou de leite",
+     []
+    ],
+    [
+     52504,
+     "1099.2140 Geleia de mocotó",
+     []
+    ],
+    [
+     52508,
+     "1099.2190 Pós e outras preparações para pudins, cremes, sorvetes, flans, etc., exceto para gelatina",
+     []
+    ],
+    [
+     52518,
+     "1099.2290 Sucos e extratos vegetais; matérias pécticas; ágar-ágar e outros produtos mucilaginosos e espessantes, derivados dos vegetais",
+     []
+    ],
+    [
+     52520,
+     "1099.2310 Sucos e extratos de carnes, peixes, crustáceos, etc.",
+     []
+    ],
+    [
+     52552,
+     "1122 Fabricação de refrigerantes e de outras bebidas não-alcoólicas",
+     []
+    ],
+    [
+     52553,
+     "1122.2010 Águas com adoçantes ou aromatizantes, exceto refrigerantes",
+     []
+    ],
+    [
+     52554,
+     "1122.2015 Bebidas energéticas",
+     []
+    ],
+    [
+     52556,
+     "1122.2035 Bebidas não alcoólicas de outros tipos, exceto guaraná natural, sucos ou refrescos de frutas com aromatizantes ou essências naturais",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     52557,
+     "1122.2040 Guaraná natural pronto para consumo",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     52560,
+     "1122.2070 Preparações em xarope, exceto para fins industriais, para elaboração de bebidas",
+     []
+    ],
+    [
+     52561,
+     "1122.2080 Preparações em xarope, para fins industriais, para elaboração de bebidas",
+     []
+    ],
+    [
+     52562,
+     "1122.2090 Refrigerantes, exceto águas aromatizadas",
+     []
+    ],
+    [
+     52563,
+     "1122.9010 Serviços relacionados à produção de refrigerantes e de outras bebidas não alcoólicas",
+     []
+    ],
+    [
+     53192,
+     "1922.2088 Linhitas (hulhas castanhas) aglomeradas",
+     []
+    ],
+    [
+     55814,
+     "2823.2050 Máquinas para conservação de sorvetes, não domésticas",
+     []
+    ],
+    [
+     55822,
+     "2823.2130 Unidades fornecedoras de água ou sucos, inclusive bebedouros",
+     []
+    ],
+    [
+     55894,
+     "2829.2490 Torrefadores constituídos por recipientes rotativos, cilíndricos ou esféricos, para tratamento térmico de grãos (p. ex. café, cacau, cereais, nozes, etc.)",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     56033,
+     "2862.2060 Máquinas para fabricação de vinho, sidra, suco de frutas ou bebidas semelhantes",
+     []
+    ],
+    [
+     56036,
+     "2862.2090 Máquinas para indústria de confeitaria, cacau ou de chocolate",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     56045,
+     "2862.2180 Partes e peças para máquinas para fabricação de vinho, sidra e suco de frutas ou bebidas semelhantes",
+     []
+    ],
+    [
+     56050,
+     "2862.2230 Torrefadores constituídos por recipientes rotativos, cilíndricos ou esféricos, para tratamento térmico de grãos (p. ex. café, cacau, cereais, nozes, etc.)",
+     [
+      "cacau"
+     ]
+    ]
+   ]
+  },
+  {
+   "fonte": "PIA-Produto",
+   "tabela": 3323,
+   "tabela_nome": "Produção e vendas dos produtos e/ou serviços industriais, segundo as classes de atividades e os produtos - Prodlist Indústria 2007 (série encerrada)",
+   "classif": 463,
+   "arquivo": "pia_3323_463.json",
+   "periodos": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009"
+   ],
+   "produtos": [
+    [
+     121917,
+     "0500.2010 Carvão mineral e outros combustíveis sólidos obtidos a partir da hulha (energético, metalúrgico, vapor, pré-lavado)",
+     []
+    ],
+    [
+     121920,
+     "0500.2040 Linhitas (hulhas castanhas), em pó ou aglomeradas - exceto azeviche",
+     []
+    ],
+    [
+     122101,
+     "1031.2020 Amendoins, castanhas de caju ou semelhantes torrados, salgados ou conservados de outro modo",
+     [
+      "caju"
+     ]
+    ],
+    [
+     122103,
+     "1031.2040 Castanha de caju beneficiada, exceto torrada, salgada ou conservada de outro modo",
+     [
+      "caju"
+     ]
+    ],
+    [
+     122104,
+     "1031.2050 Castanha do Pará beneficiada, exceto torrada, salgada ou conservada de outro modo",
+     [
+      "castanha"
+     ]
+    ],
+    [
+     122110,
+     "1031.2110 Doce de frutas em massa ou em pasta, não especificadas",
+     []
+    ],
+    [
+     122111,
+     "1031.2120 Doce de goiaba em massa ou em pasta (goiabada)",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     122115,
+     "1031.2160 Extrato, purês e polpas de tomate",
+     []
+    ],
+    [
+     122117,
+     "1031.2180 Frutas preparadas ou conservadas (congeladas, cozidas, adicionadas de açúcar, etc.), exceto polpa esterilizada e frutas em calda.",
+     []
+    ],
+    [
+     122119,
+     "1031.2200 Geléia de frutas, não especificadas (amora, banana, ameixa, cítricos, etc.)",
+     []
+    ],
+    [
+     122120,
+     "1031.2210 Geléia de goiaba",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     122121,
+     "1031.2220 Geléia de morango",
+     []
+    ],
+    [
+     122122,
+     "1031.2230 Geléia de uva",
+     []
+    ],
+    [
+     122125,
+     "1031.2260 Polpas de frutas esterilizadas, congeladas ou não",
+     []
+    ],
+    [
+     122143,
+     "1033 Fabricação de sucos de frutas, hortaliças e legumes",
+     []
+    ],
+    [
+     122145,
+     "1033.2020 Misturas de sucos de duas ou mais frutas",
+     []
+    ],
+    [
+     122146,
+     "1033.2030 Sucos concentrados de abacaxi",
+     []
+    ],
+    [
+     122147,
+     "1033.2040 Sucos concentrados de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     122148,
+     "1033.2050 Sucos concentrados de laranja",
+     []
+    ],
+    [
+     122149,
+     "1033.2060 Sucos concentrados de limão ou de tangerina",
+     []
+    ],
+    [
+     122150,
+     "1033.2070 Sucos concentrados de maracujá",
+     []
+    ],
+    [
+     122151,
+     "1033.2080 Sucos concentrados de outras frutas",
+     []
+    ],
+    [
+     122152,
+     "1033.2090 Sucos concentrados de uva (inclusive mosto de uvas não fermentado)",
+     []
+    ],
+    [
+     122153,
+     "1033.2100 Suco de laranja pronto para consumo (refresco)",
+     []
+    ],
+    [
+     122154,
+     "1033.2110 Sucos de maracujá prontos para consumo (refresco)",
+     []
+    ],
+    [
+     122155,
+     "1033.2120 Sucos de outras frutas prontos para consumo (refresco)",
+     []
+    ],
+    [
+     122156,
+     "1033.2130 Sucos de qualquer outra fruta ou produto hortícola, exceto sucos concentrados ou integrais",
+     []
+    ],
+    [
+     122157,
+     "1033.2140 Sucos de tomate",
+     []
+    ],
+    [
+     122158,
+     "1033.2150 Sucos de uva prontos para consumo (refresco)",
+     []
+    ],
+    [
+     122159,
+     "1033.2160 Sucos integrais de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     122160,
+     "1033.2170 Sucos integrais de maracujá",
+     []
+    ],
+    [
+     122161,
+     "1033.2180 Sucos integrais, de outras frutas",
+     []
+    ],
+    [
+     122162,
+     "1033.2190 Sucos integrais de uva",
+     []
+    ],
+    [
+     122163,
+     "1033.9010 Serviço de produção de sucos ou refrescos de frutas ou de outros vegetais",
+     []
+    ],
+    [
+     122220,
+     "1052.2120 Lactose ou xaropes de lactose",
+     []
+    ],
+    [
+     122243,
+     "1053 Fabricação de sorvetes e outros gelados comestíveis",
+     []
+    ],
+    [
+     122244,
+     "1053.2010 Sorvetes, picolés e produtos gelados comestíveis",
+     []
+    ],
+    [
+     122245,
+     "1053.9010 Serviço de preparação de sorvetes",
+     []
+    ],
+    [
+     122278,
+     "1065.2030 Frutose (ou levulose) ou xarope de frutose",
+     []
+    ],
+    [
+     122279,
+     "1065.2040 Glicose e xarope de glicose; dextrose",
+     []
+    ],
+    [
+     122280,
+     "1065.2050 Maltose, açúcar invertido, outros açúcares, caramelizados, caramelos corantes ou xaropes de açúcares",
+     []
+    ],
+    [
+     122288,
+     "1065.9030 Serviços relacionados à produção de amidos, féculas, xaropes de açúcares e semelhantes",
+     []
+    ],
+    [
+     122308,
+     "1071.2060 Bagaços de cana-de-açúcar, polpas de beterraba ou outros resíduos da fabricação do açúcar, inclusive óleo fusel",
+     []
+    ],
+    [
+     122314,
+     "1072.2020 Açúcares refinados com adição de aromatizantes ou corantes - exceto pós para refrescos",
+     []
+    ],
+    [
+     122339,
+     "1092.2020 Casquinhas para sorvetes ou outros produtos da indústria de biscoitos",
+     []
+    ],
+    [
+     122341,
+     "1093 Fabricação de produtos derivados do cacau, de chocolates e confeitos",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122343,
+     "1093.2020 Balas, pastilhas, chocolate branco e outros confeitos, sem cacau, inclusive sem açúcar",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122344,
+     "1093.2030 Bombons e chocolates em barras, contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122345,
+     "1093.2040 Cacau ou chocolate em pó, com adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122346,
+     "1093.2050 Cacau ou chocolate em pó, sem adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122347,
+     "1093.2060 Chocolate granulado",
+     []
+    ],
+    [
+     122348,
+     "1093.2070 Chocolates e outras preparações alimentícias contendo cacau, com peso superior a 2 quilos, não destinado a consumo imediato",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122349,
+     "1093.2080 Confeitos, pastilhas ou outros confeitos semelhantes contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122352,
+     "1093.2110 Manteiga, gordura ou óleo de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122353,
+     "1093.2120 Pasta de cacau, inclusive refinada (líquor de cacau)",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122354,
+     "1093.2130 Torta de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122355,
+     "1093.9010 Serviço de preparação de chocolates, balas ou semelhantes",
+     []
+    ],
+    [
+     122388,
+     "1099.2080 Doces em massa, em calda ou preparado de outra forma, exceto doces de frutas ou de leite",
+     []
+    ],
+    [
+     122394,
+     "1099.2140 Geléia de mocotó",
+     []
+    ],
+    [
+     122399,
+     "1099.2190 Pós preparados para pudins, cremes, sorvetes, flans, etc., exceto para gelatina",
+     []
+    ],
+    [
+     122409,
+     "1099.2290 Sucos ou extratos vegetais; matérias pécticas; ágar-ágar ou outros produtos mucilaginosos, espessantes ou derivados dos vegetais",
+     []
+    ],
+    [
+     122411,
+     "1099.2310 Sucos e extratos de carnes, peixes, crustáceos, etc.",
+     []
+    ],
+    [
+     122442,
+     "1122 Fabricação de refrigerantes e de outras bebidas não-alcoólicas",
+     []
+    ],
+    [
+     122445,
+     "1122.2030 Bebidas não alcoólicas de outros tipos (refrescos, chá mate, etc.) - exceto guaraná natural, sucos ou refrescos de frutas",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     122446,
+     "1122.2040 Guaraná natural pronto para consumo",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     122449,
+     "1122.2070 Preparações em xarope para elaboração de bebidas, exceto para fins industriais",
+     []
+    ],
+    [
+     122450,
+     "1122.2080 Preparações em xarope para elaboração de bebidas, para fins industriais",
+     []
+    ],
+    [
+     122451,
+     "1122.2090 Refrigerantes",
+     []
+    ],
+    [
+     122452,
+     "1122.9010 Serviço de produção de refrigerantes e de outras bebidas não-alcoólicas",
+     []
+    ],
+    [
+     124894,
+     "2823.2050 Máquinas para conservação de sorvetes, não-domésticas",
+     []
+    ],
+    [
+     124902,
+     "2823.2130 Unidades fornecedoras de água ou sucos, inclusive bebedouros",
+     []
+    ],
+    [
+     125103,
+     "2862.2060 Máquinas para fabricação de vinho, sidra ou suco de frutas",
+     []
+    ],
+    [
+     125106,
+     "2862.2090 Máquinas para indústria de confeitaria, cacau ou de chocolate",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     125115,
+     "2862.2180 Partes e peças para máquinas para fabricação de vinho, sidra e suco de frutas",
+     []
+    ]
+   ]
+  },
+  {
+   "fonte": "PIA-Produto",
+   "tabela": 3337,
+   "tabela_nome": "Produção e vendas dos produtos e/ou serviços industriais, segundo as classes de atividades e os produtos - CNAE 0500 até 1722 - Prodlist Indústria 2007 (série encerrada)",
+   "classif": 463,
+   "arquivo": "pia_3337_463.json",
+   "periodos": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009"
+   ],
+   "produtos": [
+    [
+     121917,
+     "0500.2010 Carvão mineral e outros combustíveis sólidos obtidos a partir da hulha (energético, metalúrgico, vapor, pré-lavado)",
+     []
+    ],
+    [
+     121920,
+     "0500.2040 Linhitas (hulhas castanhas), em pó ou aglomeradas - exceto azeviche",
+     []
+    ],
+    [
+     122101,
+     "1031.2020 Amendoins, castanhas de caju ou semelhantes torrados, salgados ou conservados de outro modo",
+     [
+      "caju"
+     ]
+    ],
+    [
+     122103,
+     "1031.2040 Castanha de caju beneficiada, exceto torrada, salgada ou conservada de outro modo",
+     [
+      "caju"
+     ]
+    ],
+    [
+     122104,
+     "1031.2050 Castanha do Pará beneficiada, exceto torrada, salgada ou conservada de outro modo",
+     [
+      "castanha"
+     ]
+    ],
+    [
+     122110,
+     "1031.2110 Doce de frutas em massa ou em pasta, não especificadas",
+     []
+    ],
+    [
+     122111,
+     "1031.2120 Doce de goiaba em massa ou em pasta (goiabada)",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     122115,
+     "1031.2160 Extrato, purês e polpas de tomate",
+     []
+    ],
+    [
+     122117,
+     "1031.2180 Frutas preparadas ou conservadas (congeladas, cozidas, adicionadas de açúcar, etc.), exceto polpa esterilizada e frutas em calda.",
+     []
+    ],
+    [
+     122119,
+     "1031.2200 Geléia de frutas, não especificadas (amora, banana, ameixa, cítricos, etc.)",
+     []
+    ],
+    [
+     122120,
+     "1031.2210 Geléia de goiaba",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     122121,
+     "1031.2220 Geléia de morango",
+     []
+    ],
+    [
+     122122,
+     "1031.2230 Geléia de uva",
+     []
+    ],
+    [
+     122125,
+     "1031.2260 Polpas de frutas esterilizadas, congeladas ou não",
+     []
+    ],
+    [
+     122143,
+     "1033 Fabricação de sucos de frutas, hortaliças e legumes",
+     []
+    ],
+    [
+     122145,
+     "1033.2020 Misturas de sucos de duas ou mais frutas",
+     []
+    ],
+    [
+     122146,
+     "1033.2030 Sucos concentrados de abacaxi",
+     []
+    ],
+    [
+     122147,
+     "1033.2040 Sucos concentrados de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     122148,
+     "1033.2050 Sucos concentrados de laranja",
+     []
+    ],
+    [
+     122149,
+     "1033.2060 Sucos concentrados de limão ou de tangerina",
+     []
+    ],
+    [
+     122150,
+     "1033.2070 Sucos concentrados de maracujá",
+     []
+    ],
+    [
+     122151,
+     "1033.2080 Sucos concentrados de outras frutas",
+     []
+    ],
+    [
+     122152,
+     "1033.2090 Sucos concentrados de uva (inclusive mosto de uvas não fermentado)",
+     []
+    ],
+    [
+     122153,
+     "1033.2100 Suco de laranja pronto para consumo (refresco)",
+     []
+    ],
+    [
+     122154,
+     "1033.2110 Sucos de maracujá prontos para consumo (refresco)",
+     []
+    ],
+    [
+     122155,
+     "1033.2120 Sucos de outras frutas prontos para consumo (refresco)",
+     []
+    ],
+    [
+     122156,
+     "1033.2130 Sucos de qualquer outra fruta ou produto hortícola, exceto sucos concentrados ou integrais",
+     []
+    ],
+    [
+     122157,
+     "1033.2140 Sucos de tomate",
+     []
+    ],
+    [
+     122158,
+     "1033.2150 Sucos de uva prontos para consumo (refresco)",
+     []
+    ],
+    [
+     122159,
+     "1033.2160 Sucos integrais de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     122160,
+     "1033.2170 Sucos integrais de maracujá",
+     []
+    ],
+    [
+     122161,
+     "1033.2180 Sucos integrais, de outras frutas",
+     []
+    ],
+    [
+     122162,
+     "1033.2190 Sucos integrais de uva",
+     []
+    ],
+    [
+     122163,
+     "1033.9010 Serviço de produção de sucos ou refrescos de frutas ou de outros vegetais",
+     []
+    ],
+    [
+     122220,
+     "1052.2120 Lactose ou xaropes de lactose",
+     []
+    ],
+    [
+     122243,
+     "1053 Fabricação de sorvetes e outros gelados comestíveis",
+     []
+    ],
+    [
+     122244,
+     "1053.2010 Sorvetes, picolés e produtos gelados comestíveis",
+     []
+    ],
+    [
+     122245,
+     "1053.9010 Serviço de preparação de sorvetes",
+     []
+    ],
+    [
+     122278,
+     "1065.2030 Frutose (ou levulose) ou xarope de frutose",
+     []
+    ],
+    [
+     122279,
+     "1065.2040 Glicose e xarope de glicose; dextrose",
+     []
+    ],
+    [
+     122280,
+     "1065.2050 Maltose, açúcar invertido, outros açúcares, caramelizados, caramelos corantes ou xaropes de açúcares",
+     []
+    ],
+    [
+     122288,
+     "1065.9030 Serviços relacionados à produção de amidos, féculas, xaropes de açúcares e semelhantes",
+     []
+    ],
+    [
+     122308,
+     "1071.2060 Bagaços de cana-de-açúcar, polpas de beterraba ou outros resíduos da fabricação do açúcar, inclusive óleo fusel",
+     []
+    ],
+    [
+     122314,
+     "1072.2020 Açúcares refinados com adição de aromatizantes ou corantes - exceto pós para refrescos",
+     []
+    ],
+    [
+     122339,
+     "1092.2020 Casquinhas para sorvetes ou outros produtos da indústria de biscoitos",
+     []
+    ],
+    [
+     122341,
+     "1093 Fabricação de produtos derivados do cacau, de chocolates e confeitos",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122343,
+     "1093.2020 Balas, pastilhas, chocolate branco e outros confeitos, sem cacau, inclusive sem açúcar",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122344,
+     "1093.2030 Bombons e chocolates em barras, contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122345,
+     "1093.2040 Cacau ou chocolate em pó, com adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122346,
+     "1093.2050 Cacau ou chocolate em pó, sem adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122347,
+     "1093.2060 Chocolate granulado",
+     []
+    ],
+    [
+     122348,
+     "1093.2070 Chocolates e outras preparações alimentícias contendo cacau, com peso superior a 2 quilos, não destinado a consumo imediato",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122349,
+     "1093.2080 Confeitos, pastilhas ou outros confeitos semelhantes contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122352,
+     "1093.2110 Manteiga, gordura ou óleo de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122353,
+     "1093.2120 Pasta de cacau, inclusive refinada (líquor de cacau)",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122354,
+     "1093.2130 Torta de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122355,
+     "1093.9010 Serviço de preparação de chocolates, balas ou semelhantes",
+     []
+    ],
+    [
+     122388,
+     "1099.2080 Doces em massa, em calda ou preparado de outra forma, exceto doces de frutas ou de leite",
+     []
+    ],
+    [
+     122394,
+     "1099.2140 Geléia de mocotó",
+     []
+    ],
+    [
+     122399,
+     "1099.2190 Pós preparados para pudins, cremes, sorvetes, flans, etc., exceto para gelatina",
+     []
+    ],
+    [
+     122409,
+     "1099.2290 Sucos ou extratos vegetais; matérias pécticas; ágar-ágar ou outros produtos mucilaginosos, espessantes ou derivados dos vegetais",
+     []
+    ],
+    [
+     122411,
+     "1099.2310 Sucos e extratos de carnes, peixes, crustáceos, etc.",
+     []
+    ],
+    [
+     122442,
+     "1122 Fabricação de refrigerantes e de outras bebidas não-alcoólicas",
+     []
+    ],
+    [
+     122445,
+     "1122.2030 Bebidas não alcoólicas de outros tipos (refrescos, chá mate, etc.) - exceto guaraná natural, sucos ou refrescos de frutas",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     122446,
+     "1122.2040 Guaraná natural pronto para consumo",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     122449,
+     "1122.2070 Preparações em xarope para elaboração de bebidas, exceto para fins industriais",
+     []
+    ],
+    [
+     122450,
+     "1122.2080 Preparações em xarope para elaboração de bebidas, para fins industriais",
+     []
+    ],
+    [
+     122451,
+     "1122.2090 Refrigerantes",
+     []
+    ],
+    [
+     122452,
+     "1122.9010 Serviço de produção de refrigerantes e de outras bebidas não-alcoólicas",
+     []
+    ]
+   ]
+  },
+  {
+   "fonte": "PIA-Produto",
+   "tabela": 3340,
+   "tabela_nome": "Produção e vendas dos produtos e/ou serviços industriais, segundo as classes de atividades e os produtos - CNAE 2823 até 3329 - Prodlist Indústria 2007 (série encerrada)",
+   "classif": 463,
+   "arquivo": "pia_3340_463.json",
+   "periodos": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009"
+   ],
+   "produtos": [
+    [
+     124894,
+     "2823.2050 Máquinas para conservação de sorvetes, não-domésticas",
+     []
+    ],
+    [
+     124902,
+     "2823.2130 Unidades fornecedoras de água ou sucos, inclusive bebedouros",
+     []
+    ],
+    [
+     125103,
+     "2862.2060 Máquinas para fabricação de vinho, sidra ou suco de frutas",
+     []
+    ],
+    [
+     125106,
+     "2862.2090 Máquinas para indústria de confeitaria, cacau ou de chocolate",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     125115,
+     "2862.2180 Partes e peças para máquinas para fabricação de vinho, sidra e suco de frutas",
+     []
+    ]
+   ]
+  },
+  {
+   "fonte": "PIA-Produto",
+   "tabela": 3463,
+   "tabela_nome": "Produção e vendas dos produtos e/ou serviços industriais, segundo as classes de atividades e os produtos - Prodlist Indústria 2010 (série encerrada)",
+   "classif": 463,
+   "arquivo": "pia_3463_463.json",
+   "periodos": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "produtos": [
+    [
+     121917,
+     "0500.2010 Carvão mineral e outros combustíveis sólidos obtidos a partir da hulha (energético, metalúrgico, vapor, pré-lavado)",
+     []
+    ],
+    [
+     125702,
+     "0500.2045 Linhitas (hulhas castanhas), mesmo em pó, mas não aglomeradas",
+     []
+    ],
+    [
+     122101,
+     "1031.2020 Amendoins, castanhas de caju ou semelhantes torrados, salgados ou conservados de outro modo",
+     [
+      "caju"
+     ]
+    ],
+    [
+     122103,
+     "1031.2040 Castanha de caju beneficiada, exceto torrada, salgada ou conservada de outro modo",
+     [
+      "caju"
+     ]
+    ],
+    [
+     122104,
+     "1031.2050 Castanha do Pará beneficiada, exceto torrada, salgada ou conservada de outro modo",
+     [
+      "castanha"
+     ]
+    ],
+    [
+     122110,
+     "1031.2110 Doce de frutas em massa ou em pasta, não especificadas",
+     []
+    ],
+    [
+     122111,
+     "1031.2120 Doce de goiaba em massa ou em pasta (goiabada)",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     122115,
+     "1031.2160 Extrato, purês e polpas de tomate",
+     []
+    ],
+    [
+     122117,
+     "1031.2180 Frutas preparadas ou conservadas (congeladas, cozidas, adicionadas de açúcar, etc.), exceto polpa esterilizada e frutas em calda.",
+     []
+    ],
+    [
+     122119,
+     "1031.2200 Geléia de frutas, não especificadas (amora, banana, ameixa, cítricos, etc.)",
+     []
+    ],
+    [
+     122120,
+     "1031.2210 Geléia de goiaba",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     122121,
+     "1031.2220 Geléia de morango",
+     []
+    ],
+    [
+     122122,
+     "1031.2230 Geléia de uva",
+     []
+    ],
+    [
+     122125,
+     "1031.2260 Polpas de frutas esterilizadas, congeladas ou não",
+     []
+    ],
+    [
+     122143,
+     "1033 Fabricação de sucos de frutas, hortaliças e legumes",
+     []
+    ],
+    [
+     125738,
+     "1033.2022 Refrescos, sucos ou néctares de laranja, prontos para consumo",
+     []
+    ],
+    [
+     125739,
+     "1033.2024 Refrescos, sucos ou néctares de maracujá, prontos para consumo",
+     []
+    ],
+    [
+     125740,
+     "1033.2026 Refrescos, sucos ou néctares de outras frutas, prontos para consumo",
+     []
+    ],
+    [
+     122146,
+     "1033.2030 Sucos concentrados de abacaxi",
+     []
+    ],
+    [
+     122147,
+     "1033.2040 Sucos concentrados de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     125741,
+     "1033.2045 Sucos concentrados de duas ou mais frutas (misturas de sucos)",
+     []
+    ],
+    [
+     122148,
+     "1033.2050 Sucos concentrados de laranja",
+     []
+    ],
+    [
+     122149,
+     "1033.2060 Sucos concentrados de limão ou de tangerina",
+     []
+    ],
+    [
+     122150,
+     "1033.2070 Sucos concentrados de maracujá",
+     []
+    ],
+    [
+     122151,
+     "1033.2080 Sucos concentrados de outras frutas",
+     []
+    ],
+    [
+     122152,
+     "1033.2090 Sucos concentrados de uva (inclusive mosto de uvas não fermentado)",
+     []
+    ],
+    [
+     125742,
+     "1033.2128 Refrescos, sucos ou néctares de uva, prontos para consumo",
+     []
+    ],
+    [
+     125743,
+     "1033.2135 Sucos de qualquer outra fruta, não especificada",
+     []
+    ],
+    [
+     122157,
+     "1033.2140 Sucos de tomate",
+     []
+    ],
+    [
+     125744,
+     "1033.2155 Sucos de vegetais, não especificados",
+     []
+    ],
+    [
+     122159,
+     "1033.2160 Sucos integrais de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     122160,
+     "1033.2170 Sucos integrais de maracujá",
+     []
+    ],
+    [
+     122161,
+     "1033.2180 Sucos integrais, de outras frutas",
+     []
+    ],
+    [
+     122162,
+     "1033.2190 Sucos integrais de uva",
+     []
+    ],
+    [
+     125745,
+     "1033.9010 Serviço relacionados à produção de sucos ou refrescos de frutas ou de outros vegetais",
+     []
+    ],
+    [
+     122220,
+     "1052.2120 Lactose ou xaropes de lactose",
+     []
+    ],
+    [
+     122243,
+     "1053 Fabricação de sorvetes e outros gelados comestíveis",
+     []
+    ],
+    [
+     122244,
+     "1053.2010 Sorvetes, picolés e produtos gelados comestíveis",
+     []
+    ],
+    [
+     125757,
+     "1053.9010 Serviço de preparação de sorvetes e serviços relacionados",
+     []
+    ],
+    [
+     122278,
+     "1065.2030 Frutose (ou levulose) ou xarope de frutose",
+     []
+    ],
+    [
+     122279,
+     "1065.2040 Glicose e xarope de glicose; dextrose",
+     []
+    ],
+    [
+     125764,
+     "1065.2055 Maltose; xaropes de açúcares, sem adição de aromatizantes ou de corantes; sucedâneos do mel, mesmo misturados com mel natural; açúcares e melaços caramelizados",
+     []
+    ],
+    [
+     122288,
+     "1065.9030 Serviços relacionados à produção de amidos, féculas, xaropes de açúcares e semelhantes",
+     []
+    ],
+    [
+     122308,
+     "1071.2060 Bagaços de cana-de-açúcar, polpas de beterraba ou outros resíduos da fabricação do açúcar, inclusive óleo fusel",
+     []
+    ],
+    [
+     122314,
+     "1072.2020 Açúcares refinados com adição de aromatizantes ou corantes - exceto pós para refrescos",
+     []
+    ],
+    [
+     125780,
+     "1092.2020 Casquinhas para sorvetes e outros produtos da indústria de biscoitos",
+     []
+    ],
+    [
+     122341,
+     "1093 Fabricação de produtos derivados do cacau, de chocolates e confeitos",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122343,
+     "1093.2020 Balas, pastilhas, chocolate branco e outros confeitos, sem cacau, inclusive sem açúcar",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122344,
+     "1093.2030 Bombons e chocolates em barras, contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122345,
+     "1093.2040 Cacau ou chocolate em pó, com adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122346,
+     "1093.2050 Cacau ou chocolate em pó, sem adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122347,
+     "1093.2060 Chocolate granulado",
+     []
+    ],
+    [
+     122348,
+     "1093.2070 Chocolates e outras preparações alimentícias contendo cacau, com peso superior a 2 quilos, não destinado a consumo imediato",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122349,
+     "1093.2080 Confeitos, pastilhas ou outros confeitos semelhantes contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122352,
+     "1093.2110 Manteiga, gordura ou óleo de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     125782,
+     "1093.2120 Pasta de cacau, inclusive refinada (licor de cacau)",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122354,
+     "1093.2130 Torta de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     125783,
+     "1093.9010 Serviços relacionados à preparação de chocolates, balas e semelhantes",
+     []
+    ],
+    [
+     122388,
+     "1099.2080 Doces em massa, em calda ou preparado de outra forma, exceto doces de frutas ou de leite",
+     []
+    ],
+    [
+     122394,
+     "1099.2140 Geléia de mocotó",
+     []
+    ],
+    [
+     122399,
+     "1099.2190 Pós preparados para pudins, cremes, sorvetes, flans, etc., exceto para gelatina",
+     []
+    ],
+    [
+     122409,
+     "1099.2290 Sucos ou extratos vegetais; matérias pécticas; ágar-ágar ou outros produtos mucilaginosos, espessantes ou derivados dos vegetais",
+     []
+    ],
+    [
+     122411,
+     "1099.2310 Sucos e extratos de carnes, peixes, crustáceos, etc.",
+     []
+    ],
+    [
+     125806,
+     "1122 Fabricação de refrigerantes e de outras bebidas não alcoólicas",
+     []
+    ],
+    [
+     125807,
+     "1122.2015 Bebidas energéticas",
+     []
+    ],
+    [
+     125808,
+     "1122.2035 Bebidas não alcoólicas de outros tipos, exceto guaraná natural, sucos ou refrescos de frutas",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     122446,
+     "1122.2040 Guaraná natural pronto para consumo",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     122449,
+     "1122.2070 Preparações em xarope para elaboração de bebidas, exceto para fins industriais",
+     []
+    ],
+    [
+     122450,
+     "1122.2080 Preparações em xarope para elaboração de bebidas, para fins industriais",
+     []
+    ],
+    [
+     122451,
+     "1122.2090 Refrigerantes",
+     []
+    ],
+    [
+     125809,
+     "1122.9010 Serviços relacionados à produção de refrigerantes e de outras bebidas não-alcoólicas",
+     []
+    ],
+    [
+     125894,
+     "1922.2088 Linhitas (hulhas castanhas) aglomeradas",
+     []
+    ],
+    [
+     126188,
+     "2823.2050 Máquinas para conservação de sorvetes, não domésticas",
+     []
+    ],
+    [
+     124902,
+     "2823.2130 Unidades fornecedoras de água ou sucos, inclusive bebedouros",
+     []
+    ],
+    [
+     126236,
+     "2862.2060 Máquinas para fabricação de vinho, sidra, suco de frutas ou bebidas semelhantes",
+     []
+    ],
+    [
+     125106,
+     "2862.2090 Máquinas para indústria de confeitaria, cacau ou de chocolate",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     126238,
+     "2862.2180 Partes e peças para máquinas para fabricação de vinho, sidra e suco de frutas ou bebidas semelhantes",
+     []
+    ]
+   ]
+  },
+  {
+   "fonte": "PIA-Produto",
+   "tabela": 3464,
+   "tabela_nome": "Produção e vendas dos produtos e/ou serviços industriais, segundo as classes de atividades e os produtos - CNAE 0500 até 1722 - Prodlist Indústria 2010 (série encerrada)",
+   "classif": 463,
+   "arquivo": "pia_3464_463.json",
+   "periodos": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "produtos": [
+    [
+     121917,
+     "0500.2010 Carvão mineral e outros combustíveis sólidos obtidos a partir da hulha (energético, metalúrgico, vapor, pré-lavado)",
+     []
+    ],
+    [
+     125702,
+     "0500.2045 Linhitas (hulhas castanhas), mesmo em pó, mas não aglomeradas",
+     []
+    ],
+    [
+     122101,
+     "1031.2020 Amendoins, castanhas de caju ou semelhantes torrados, salgados ou conservados de outro modo",
+     [
+      "caju"
+     ]
+    ],
+    [
+     122103,
+     "1031.2040 Castanha de caju beneficiada, exceto torrada, salgada ou conservada de outro modo",
+     [
+      "caju"
+     ]
+    ],
+    [
+     122104,
+     "1031.2050 Castanha do Pará beneficiada, exceto torrada, salgada ou conservada de outro modo",
+     [
+      "castanha"
+     ]
+    ],
+    [
+     122110,
+     "1031.2110 Doce de frutas em massa ou em pasta, não especificadas",
+     []
+    ],
+    [
+     122111,
+     "1031.2120 Doce de goiaba em massa ou em pasta (goiabada)",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     122115,
+     "1031.2160 Extrato, purês e polpas de tomate",
+     []
+    ],
+    [
+     122117,
+     "1031.2180 Frutas preparadas ou conservadas (congeladas, cozidas, adicionadas de açúcar, etc.), exceto polpa esterilizada e frutas em calda.",
+     []
+    ],
+    [
+     122119,
+     "1031.2200 Geléia de frutas, não especificadas (amora, banana, ameixa, cítricos, etc.)",
+     []
+    ],
+    [
+     122120,
+     "1031.2210 Geléia de goiaba",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     122121,
+     "1031.2220 Geléia de morango",
+     []
+    ],
+    [
+     122122,
+     "1031.2230 Geléia de uva",
+     []
+    ],
+    [
+     122125,
+     "1031.2260 Polpas de frutas esterilizadas, congeladas ou não",
+     []
+    ],
+    [
+     122143,
+     "1033 Fabricação de sucos de frutas, hortaliças e legumes",
+     []
+    ],
+    [
+     125738,
+     "1033.2022 Refrescos, sucos ou néctares de laranja, prontos para consumo",
+     []
+    ],
+    [
+     125739,
+     "1033.2024 Refrescos, sucos ou néctares de maracujá, prontos para consumo",
+     []
+    ],
+    [
+     125740,
+     "1033.2026 Refrescos, sucos ou néctares de outras frutas, prontos para consumo",
+     []
+    ],
+    [
+     122146,
+     "1033.2030 Sucos concentrados de abacaxi",
+     []
+    ],
+    [
+     122147,
+     "1033.2040 Sucos concentrados de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     125741,
+     "1033.2045 Sucos concentrados de duas ou mais frutas (misturas de sucos)",
+     []
+    ],
+    [
+     122148,
+     "1033.2050 Sucos concentrados de laranja",
+     []
+    ],
+    [
+     122149,
+     "1033.2060 Sucos concentrados de limão ou de tangerina",
+     []
+    ],
+    [
+     122150,
+     "1033.2070 Sucos concentrados de maracujá",
+     []
+    ],
+    [
+     122151,
+     "1033.2080 Sucos concentrados de outras frutas",
+     []
+    ],
+    [
+     122152,
+     "1033.2090 Sucos concentrados de uva (inclusive mosto de uvas não fermentado)",
+     []
+    ],
+    [
+     125742,
+     "1033.2128 Refrescos, sucos ou néctares de uva, prontos para consumo",
+     []
+    ],
+    [
+     125743,
+     "1033.2135 Sucos de qualquer outra fruta, não especificada",
+     []
+    ],
+    [
+     122157,
+     "1033.2140 Sucos de tomate",
+     []
+    ],
+    [
+     125744,
+     "1033.2155 Sucos de vegetais, não especificados",
+     []
+    ],
+    [
+     122159,
+     "1033.2160 Sucos integrais de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     122160,
+     "1033.2170 Sucos integrais de maracujá",
+     []
+    ],
+    [
+     122161,
+     "1033.2180 Sucos integrais, de outras frutas",
+     []
+    ],
+    [
+     122162,
+     "1033.2190 Sucos integrais de uva",
+     []
+    ],
+    [
+     125745,
+     "1033.9010 Serviço relacionados à produção de sucos ou refrescos de frutas ou de outros vegetais",
+     []
+    ],
+    [
+     122220,
+     "1052.2120 Lactose ou xaropes de lactose",
+     []
+    ],
+    [
+     122243,
+     "1053 Fabricação de sorvetes e outros gelados comestíveis",
+     []
+    ],
+    [
+     122244,
+     "1053.2010 Sorvetes, picolés e produtos gelados comestíveis",
+     []
+    ],
+    [
+     125757,
+     "1053.9010 Serviço de preparação de sorvetes e serviços relacionados",
+     []
+    ],
+    [
+     122278,
+     "1065.2030 Frutose (ou levulose) ou xarope de frutose",
+     []
+    ],
+    [
+     122279,
+     "1065.2040 Glicose e xarope de glicose; dextrose",
+     []
+    ],
+    [
+     125764,
+     "1065.2055 Maltose; xaropes de açúcares, sem adição de aromatizantes ou de corantes; sucedâneos do mel, mesmo misturados com mel natural; açúcares e melaços caramelizados",
+     []
+    ],
+    [
+     122288,
+     "1065.9030 Serviços relacionados à produção de amidos, féculas, xaropes de açúcares e semelhantes",
+     []
+    ],
+    [
+     122308,
+     "1071.2060 Bagaços de cana-de-açúcar, polpas de beterraba ou outros resíduos da fabricação do açúcar, inclusive óleo fusel",
+     []
+    ],
+    [
+     122314,
+     "1072.2020 Açúcares refinados com adição de aromatizantes ou corantes - exceto pós para refrescos",
+     []
+    ],
+    [
+     125780,
+     "1092.2020 Casquinhas para sorvetes e outros produtos da indústria de biscoitos",
+     []
+    ],
+    [
+     122341,
+     "1093 Fabricação de produtos derivados do cacau, de chocolates e confeitos",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122343,
+     "1093.2020 Balas, pastilhas, chocolate branco e outros confeitos, sem cacau, inclusive sem açúcar",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122344,
+     "1093.2030 Bombons e chocolates em barras, contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122345,
+     "1093.2040 Cacau ou chocolate em pó, com adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122346,
+     "1093.2050 Cacau ou chocolate em pó, sem adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122347,
+     "1093.2060 Chocolate granulado",
+     []
+    ],
+    [
+     122348,
+     "1093.2070 Chocolates e outras preparações alimentícias contendo cacau, com peso superior a 2 quilos, não destinado a consumo imediato",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122349,
+     "1093.2080 Confeitos, pastilhas ou outros confeitos semelhantes contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122352,
+     "1093.2110 Manteiga, gordura ou óleo de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     125782,
+     "1093.2120 Pasta de cacau, inclusive refinada (licor de cacau)",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     122354,
+     "1093.2130 Torta de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     125783,
+     "1093.9010 Serviços relacionados à preparação de chocolates, balas e semelhantes",
+     []
+    ],
+    [
+     122388,
+     "1099.2080 Doces em massa, em calda ou preparado de outra forma, exceto doces de frutas ou de leite",
+     []
+    ],
+    [
+     122394,
+     "1099.2140 Geléia de mocotó",
+     []
+    ],
+    [
+     122399,
+     "1099.2190 Pós preparados para pudins, cremes, sorvetes, flans, etc., exceto para gelatina",
+     []
+    ],
+    [
+     122409,
+     "1099.2290 Sucos ou extratos vegetais; matérias pécticas; ágar-ágar ou outros produtos mucilaginosos, espessantes ou derivados dos vegetais",
+     []
+    ],
+    [
+     122411,
+     "1099.2310 Sucos e extratos de carnes, peixes, crustáceos, etc.",
+     []
+    ],
+    [
+     125806,
+     "1122 Fabricação de refrigerantes e de outras bebidas não alcoólicas",
+     []
+    ],
+    [
+     125807,
+     "1122.2015 Bebidas energéticas",
+     []
+    ],
+    [
+     125808,
+     "1122.2035 Bebidas não alcoólicas de outros tipos, exceto guaraná natural, sucos ou refrescos de frutas",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     122446,
+     "1122.2040 Guaraná natural pronto para consumo",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     122449,
+     "1122.2070 Preparações em xarope para elaboração de bebidas, exceto para fins industriais",
+     []
+    ],
+    [
+     122450,
+     "1122.2080 Preparações em xarope para elaboração de bebidas, para fins industriais",
+     []
+    ],
+    [
+     122451,
+     "1122.2090 Refrigerantes",
+     []
+    ],
+    [
+     125809,
+     "1122.9010 Serviços relacionados à produção de refrigerantes e de outras bebidas não-alcoólicas",
+     []
+    ]
+   ]
+  },
+  {
+   "fonte": "PIA-Produto",
+   "tabela": 3465,
+   "tabela_nome": "Produção e vendas dos produtos e/ou serviços industriais, segundo as classes de atividades e os produtos - CNAE 1731 até 2221 - Prodlist Indústria 2010 (série encerrada)",
+   "classif": 463,
+   "arquivo": "pia_3465_463.json",
+   "periodos": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "produtos": [
+    [
+     125894,
+     "1922.2088 Linhitas (hulhas castanhas) aglomeradas",
+     []
+    ]
+   ]
+  },
+  {
+   "fonte": "PIA-Produto",
+   "tabela": 3467,
+   "tabela_nome": "Produção e vendas dos produtos e/ou serviços industriais, segundo as classes de atividades e os produtos - CNAE 2823 até 3329 - Prodlist Indústria 2010 (série encerrada)",
+   "classif": 463,
+   "arquivo": "pia_3467_463.json",
+   "periodos": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "produtos": [
+    [
+     126188,
+     "2823.2050 Máquinas para conservação de sorvetes, não domésticas",
+     []
+    ],
+    [
+     124902,
+     "2823.2130 Unidades fornecedoras de água ou sucos, inclusive bebedouros",
+     []
+    ],
+    [
+     126236,
+     "2862.2060 Máquinas para fabricação de vinho, sidra, suco de frutas ou bebidas semelhantes",
+     []
+    ],
+    [
+     125106,
+     "2862.2090 Máquinas para indústria de confeitaria, cacau ou de chocolate",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     126238,
+     "2862.2180 Partes e peças para máquinas para fabricação de vinho, sidra e suco de frutas ou bebidas semelhantes",
+     []
+    ]
+   ]
+  },
+  {
+   "fonte": "PIA-Produto",
+   "tabela": 5806,
+   "tabela_nome": "Produção e vendas dos produtos e/ou serviços industriais, segundo as classes de atividades e os produtos - Prodlist Indústria 2013",
+   "classif": 718,
+   "arquivo": "pia_5806_718.json",
+   "periodos": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013"
+   ],
+   "produtos": [
+    [
+     33647,
+     "0500.2010 Carvão mineral e outros combustíveis sólidos (energético, metalúrgico, vapor, pré-lavado)",
+     []
+    ],
+    [
+     33649,
+     "0500.2045 Linhitas (hulhas castanhas), mesmo em pó, mas não aglomeradas",
+     []
+    ],
+    [
+     33863,
+     "1031.2020 Amendoins, castanhas de caju, castanha do Pará e semelhantes torrados, salgados ou conservados de outro modo",
+     [
+      "castanha",
+      "caju"
+     ]
+    ],
+    [
+     33865,
+     "1031.2040 Castanha de caju beneficiada, exceto torrada, salgada ou conservada de outro modo",
+     [
+      "caju"
+     ]
+    ],
+    [
+     33866,
+     "1031.2050 Castanha do Pará beneficiada, exceto torrada, salgada ou conservada de outro modo",
+     [
+      "castanha"
+     ]
+    ],
+    [
+     33872,
+     "1031.2110 Doce de frutas em massa ou em pasta, não especificadas",
+     []
+    ],
+    [
+     33873,
+     "1031.2120 Doce de goiaba em massa ou em pasta (goiabada)",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     33877,
+     "1031.2160 Extrato, purês e polpas de tomate",
+     []
+    ],
+    [
+     33879,
+     "1031.2180 Frutas preparadas ou conservadas (congeladas, cozidas, adicionadas de açúcar, etc.), exceto polpa esterilizada e frutas em calda",
+     []
+    ],
+    [
+     33881,
+     "1031.2200 Geleia de frutas, não especificadas (amora, banana, ameixa, cítricos, etc.)",
+     []
+    ],
+    [
+     33882,
+     "1031.2210 Geleia de goiaba",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     33883,
+     "1031.2220 Geleia de morango",
+     []
+    ],
+    [
+     33884,
+     "1031.2230 Geleia de uva",
+     []
+    ],
+    [
+     33888,
+     "1031.2260 Polpas de frutas esterilizadas, congeladas ou não",
+     []
+    ],
+    [
+     33906,
+     "1033 Fabricação de sucos de frutas, hortaliças e legumes",
+     []
+    ],
+    [
+     33909,
+     "1033.2022 Refrescos, sucos ou néctares de laranja, prontos para consumo",
+     []
+    ],
+    [
+     33910,
+     "1033.2024 Refrescos, sucos ou néctares de maracujá, prontos para consumo",
+     []
+    ],
+    [
+     33911,
+     "1033.2026 Refrescos, sucos ou néctares de outras frutas, prontos para consumo",
+     []
+    ],
+    [
+     33912,
+     "1033.2030 Sucos concentrados de abacaxi",
+     []
+    ],
+    [
+     33913,
+     "1033.2040 Sucos concentrados de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     33914,
+     "1033.2045 Sucos concentrados de duas ou mais frutas (misturas de sucos)",
+     []
+    ],
+    [
+     33915,
+     "1033.2050 Sucos concentrados de laranja",
+     []
+    ],
+    [
+     33916,
+     "1033.2060 Sucos concentrados de limão ou de tangerina",
+     []
+    ],
+    [
+     33917,
+     "1033.2070 Sucos concentrados de maracujá",
+     []
+    ],
+    [
+     33918,
+     "1033.2080 Sucos concentrados de outras frutas",
+     []
+    ],
+    [
+     33919,
+     "1033.2090 Sucos concentrados de uva (inclusive mosto de uvas não fermentado)",
+     []
+    ],
+    [
+     33920,
+     "1033.2128 Refrescos, sucos ou néctares de uva, prontos para consumo",
+     []
+    ],
+    [
+     33921,
+     "1033.2135 Sucos de qualquer outra fruta, n.e.",
+     []
+    ],
+    [
+     33922,
+     "1033.2140 Sucos de tomate",
+     []
+    ],
+    [
+     33923,
+     "1033.2155 Sucos de hortaliças ou de legumes, n.e.",
+     []
+    ],
+    [
+     33924,
+     "1033.2160 Sucos integrais de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     33925,
+     "1033.2170 Sucos integrais de maracujá",
+     []
+    ],
+    [
+     33926,
+     "1033.2180 Sucos integrais, de outras frutas",
+     []
+    ],
+    [
+     33927,
+     "1033.2190 Sucos integrais de uva",
+     []
+    ],
+    [
+     33928,
+     "1033.9010 Serviço relacionados à produção de sucos ou refrescos de frutas ou de outros vegetais",
+     []
+    ],
+    [
+     33983,
+     "1052.2120 Lactose e xaropes de lactose",
+     []
+    ],
+    [
+     34006,
+     "1053 Fabricação de sorvetes e outros gelados comestíveis",
+     []
+    ],
+    [
+     34007,
+     "1053.2010 Sorvetes, picolés e produtos gelados comestíveis",
+     []
+    ],
+    [
+     34008,
+     "1053.9010 Serviço de preparação de sorvetes e serviços relacionados",
+     []
+    ],
+    [
+     34041,
+     "1065.2030 Frutose (ou levulose) e xarope de frutose",
+     []
+    ],
+    [
+     34042,
+     "1065.2040 Glicose e xarope de glicose; dextrose",
+     []
+    ],
+    [
+     34043,
+     "1065.2055 Maltose; xaropes de açúcares, sem adição de aromatizantes ou de corantes; sucedâneos do mel, mesmo misturados com mel natural; açúcares e melaços caramelizados",
+     []
+    ],
+    [
+     34051,
+     "1065.9030 Serviços relacionados à produção de amidos, féculas, xaropes de açúcares e semelhantes",
+     []
+    ],
+    [
+     34070,
+     "1071.2060 Bagaços de cana-de-açúcar, \"polpas\" de beterraba e outros resíduos da fabricação do açúcar, inclusive óleo fusel",
+     []
+    ],
+    [
+     34076,
+     "1072.2020 Açúcares refinados com adição de aromatizantes ou corantes - exceto pós para refrescos",
+     []
+    ],
+    [
+     34102,
+     "1092.2020 Casquinhas para sorvetes e outros produtos da indústria de biscoitos",
+     []
+    ],
+    [
+     34104,
+     "1093 Fabricação de produtos derivados do cacau, de chocolates e confeitos",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34106,
+     "1093.2020 Balas, pastilhas, chocolate branco e outros confeitos, sem cacau, inclusive sem açúcar",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34107,
+     "1093.2030 Bombons e chocolates em barras, contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34108,
+     "1093.2040 Cacau ou chocolate em pó, com adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34109,
+     "1093.2050 Cacau ou chocolate em pó, sem adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34110,
+     "1093.2060 Chocolate granulado",
+     []
+    ],
+    [
+     34111,
+     "1093.2070 Chocolates e outras preparações alimentícias contendo cacau, com peso superior a 2 quilos, não destinado a consumo imediato",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34112,
+     "1093.2080 Confeitos, pastilhas ou outros confeitos semelhantes contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34115,
+     "1093.2110 Manteiga, gordura e óleo de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34116,
+     "1093.2120 Pasta de cacau, inclusive refinada (líquor de cacau)",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34117,
+     "1093.2130 Torta de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34118,
+     "1093.9010 Serviços relacionados à preparação de derivados do cacau, chocolates, confeitos e semelhantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34290,
+     "1099.2080 Doces em massa, em calda ou preparado de outra forma, exceto doces de frutas ou de leite",
+     []
+    ],
+    [
+     34302,
+     "1099.2140 Geleia de mocotó",
+     []
+    ],
+    [
+     34306,
+     "1099.2190 Pós preparados para pudins, cremes, sorvetes, flans, etc., exceto para gelatina",
+     []
+    ],
+    [
+     34316,
+     "1099.2290 Sucos e extratos vegetais; matérias pécticas; ágar-ágar e outros produtos mucilaginosos e espessantes, derivados dos vegetais",
+     []
+    ],
+    [
+     34318,
+     "1099.2310 Sucos e extratos de carnes, peixes, crustáceos, etc.",
+     []
+    ],
+    [
+     34350,
+     "1122 Fabricação de refrigerantes e de outras bebidas não alcoólicas",
+     []
+    ],
+    [
+     34352,
+     "1122.2015 Bebidas energéticas",
+     []
+    ],
+    [
+     34354,
+     "1122.2035 Bebidas não alcoólicas de outros tipos, exceto guaraná natural, sucos ou refrescos de frutas",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     34355,
+     "1122.2040 Guaraná natural pronto para consumo",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     34358,
+     "1122.2070 Preparações em xarope para elaboração de bebidas, exceto para fins industriais",
+     []
+    ],
+    [
+     34359,
+     "1122.2080 Preparações em xarope para elaboração de bebidas, para fins industriais",
+     []
+    ],
+    [
+     34360,
+     "1122.2090 Refrigerantes",
+     []
+    ],
+    [
+     34361,
+     "1122.9010 Serviços relacionados à produção de refrigerantes e de outras bebidas não alcoólicas",
+     []
+    ],
+    [
+     35329,
+     "1922.2088 Linhitas (hulhas castanhas) aglomeradas",
+     []
+    ],
+    [
+     37967,
+     "2823.2050 Máquinas para conservação de sorvetes, não domésticas",
+     []
+    ],
+    [
+     37975,
+     "2823.2130 Unidades fornecedoras de água ou sucos, inclusive bebedouros",
+     []
+    ],
+    [
+     38184,
+     "2862.2060 Máquinas para fabricação de vinho, sidra, suco de frutas ou bebidas semelhantes",
+     []
+    ],
+    [
+     38187,
+     "2862.2090 Máquinas para indústria de confeitaria, cacau ou de chocolate",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     38196,
+     "2862.2180 Partes e peças para máquinas para fabricação de vinho, sidra e suco de frutas ou bebidas semelhantes",
+     []
+    ]
+   ]
+  },
+  {
+   "fonte": "PIA-Produto",
+   "tabela": 5807,
+   "tabela_nome": "Produção e vendas dos produtos e/ou serviços industriais, segundo as classes de atividades e os produtos - CNAE 0500 até 1722 - Prodlist Indústria 2013",
+   "classif": 718,
+   "arquivo": "pia_5807_718.json",
+   "periodos": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013"
+   ],
+   "produtos": [
+    [
+     33647,
+     "0500.2010 Carvão mineral e outros combustíveis sólidos (energético, metalúrgico, vapor, pré-lavado)",
+     []
+    ],
+    [
+     33649,
+     "0500.2045 Linhitas (hulhas castanhas), mesmo em pó, mas não aglomeradas",
+     []
+    ],
+    [
+     33863,
+     "1031.2020 Amendoins, castanhas de caju, castanha do Pará e semelhantes torrados, salgados ou conservados de outro modo",
+     [
+      "castanha",
+      "caju"
+     ]
+    ],
+    [
+     33865,
+     "1031.2040 Castanha de caju beneficiada, exceto torrada, salgada ou conservada de outro modo",
+     [
+      "caju"
+     ]
+    ],
+    [
+     33866,
+     "1031.2050 Castanha do Pará beneficiada, exceto torrada, salgada ou conservada de outro modo",
+     [
+      "castanha"
+     ]
+    ],
+    [
+     33872,
+     "1031.2110 Doce de frutas em massa ou em pasta, não especificadas",
+     []
+    ],
+    [
+     33873,
+     "1031.2120 Doce de goiaba em massa ou em pasta (goiabada)",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     33877,
+     "1031.2160 Extrato, purês e polpas de tomate",
+     []
+    ],
+    [
+     33879,
+     "1031.2180 Frutas preparadas ou conservadas (congeladas, cozidas, adicionadas de açúcar, etc.), exceto polpa esterilizada e frutas em calda",
+     []
+    ],
+    [
+     33881,
+     "1031.2200 Geleia de frutas, não especificadas (amora, banana, ameixa, cítricos, etc.)",
+     []
+    ],
+    [
+     33882,
+     "1031.2210 Geleia de goiaba",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     33883,
+     "1031.2220 Geleia de morango",
+     []
+    ],
+    [
+     33884,
+     "1031.2230 Geleia de uva",
+     []
+    ],
+    [
+     33888,
+     "1031.2260 Polpas de frutas esterilizadas, congeladas ou não",
+     []
+    ],
+    [
+     33906,
+     "1033 Fabricação de sucos de frutas, hortaliças e legumes",
+     []
+    ],
+    [
+     33909,
+     "1033.2022 Refrescos, sucos ou néctares de laranja, prontos para consumo",
+     []
+    ],
+    [
+     33910,
+     "1033.2024 Refrescos, sucos ou néctares de maracujá, prontos para consumo",
+     []
+    ],
+    [
+     33911,
+     "1033.2026 Refrescos, sucos ou néctares de outras frutas, prontos para consumo",
+     []
+    ],
+    [
+     33912,
+     "1033.2030 Sucos concentrados de abacaxi",
+     []
+    ],
+    [
+     33913,
+     "1033.2040 Sucos concentrados de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     33914,
+     "1033.2045 Sucos concentrados de duas ou mais frutas (misturas de sucos)",
+     []
+    ],
+    [
+     33915,
+     "1033.2050 Sucos concentrados de laranja",
+     []
+    ],
+    [
+     33916,
+     "1033.2060 Sucos concentrados de limão ou de tangerina",
+     []
+    ],
+    [
+     33917,
+     "1033.2070 Sucos concentrados de maracujá",
+     []
+    ],
+    [
+     33918,
+     "1033.2080 Sucos concentrados de outras frutas",
+     []
+    ],
+    [
+     33919,
+     "1033.2090 Sucos concentrados de uva (inclusive mosto de uvas não fermentado)",
+     []
+    ],
+    [
+     33920,
+     "1033.2128 Refrescos, sucos ou néctares de uva, prontos para consumo",
+     []
+    ],
+    [
+     33921,
+     "1033.2135 Sucos de qualquer outra fruta, n.e.",
+     []
+    ],
+    [
+     33922,
+     "1033.2140 Sucos de tomate",
+     []
+    ],
+    [
+     33923,
+     "1033.2155 Sucos de hortaliças ou de legumes, n.e.",
+     []
+    ],
+    [
+     33924,
+     "1033.2160 Sucos integrais de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     33925,
+     "1033.2170 Sucos integrais de maracujá",
+     []
+    ],
+    [
+     33926,
+     "1033.2180 Sucos integrais, de outras frutas",
+     []
+    ],
+    [
+     33927,
+     "1033.2190 Sucos integrais de uva",
+     []
+    ],
+    [
+     33928,
+     "1033.9010 Serviço relacionados à produção de sucos ou refrescos de frutas ou de outros vegetais",
+     []
+    ],
+    [
+     33983,
+     "1052.2120 Lactose e xaropes de lactose",
+     []
+    ],
+    [
+     34006,
+     "1053 Fabricação de sorvetes e outros gelados comestíveis",
+     []
+    ],
+    [
+     34007,
+     "1053.2010 Sorvetes, picolés e produtos gelados comestíveis",
+     []
+    ],
+    [
+     34008,
+     "1053.9010 Serviço de preparação de sorvetes e serviços relacionados",
+     []
+    ],
+    [
+     34041,
+     "1065.2030 Frutose (ou levulose) e xarope de frutose",
+     []
+    ],
+    [
+     34042,
+     "1065.2040 Glicose e xarope de glicose; dextrose",
+     []
+    ],
+    [
+     34043,
+     "1065.2055 Maltose; xaropes de açúcares, sem adição de aromatizantes ou de corantes; sucedâneos do mel, mesmo misturados com mel natural; açúcares e melaços caramelizados",
+     []
+    ],
+    [
+     34051,
+     "1065.9030 Serviços relacionados à produção de amidos, féculas, xaropes de açúcares e semelhantes",
+     []
+    ],
+    [
+     34070,
+     "1071.2060 Bagaços de cana-de-açúcar, \"polpas\" de beterraba e outros resíduos da fabricação do açúcar, inclusive óleo fusel",
+     []
+    ],
+    [
+     34076,
+     "1072.2020 Açúcares refinados com adição de aromatizantes ou corantes - exceto pós para refrescos",
+     []
+    ],
+    [
+     34102,
+     "1092.2020 Casquinhas para sorvetes e outros produtos da indústria de biscoitos",
+     []
+    ],
+    [
+     34104,
+     "1093 Fabricação de produtos derivados do cacau, de chocolates e confeitos",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34106,
+     "1093.2020 Balas, pastilhas, chocolate branco e outros confeitos, sem cacau, inclusive sem açúcar",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34107,
+     "1093.2030 Bombons e chocolates em barras, contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34108,
+     "1093.2040 Cacau ou chocolate em pó, com adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34109,
+     "1093.2050 Cacau ou chocolate em pó, sem adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34110,
+     "1093.2060 Chocolate granulado",
+     []
+    ],
+    [
+     34111,
+     "1093.2070 Chocolates e outras preparações alimentícias contendo cacau, com peso superior a 2 quilos, não destinado a consumo imediato",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34112,
+     "1093.2080 Confeitos, pastilhas ou outros confeitos semelhantes contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34115,
+     "1093.2110 Manteiga, gordura e óleo de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34116,
+     "1093.2120 Pasta de cacau, inclusive refinada (líquor de cacau)",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34117,
+     "1093.2130 Torta de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34118,
+     "1093.9010 Serviços relacionados à preparação de derivados do cacau, chocolates, confeitos e semelhantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     34290,
+     "1099.2080 Doces em massa, em calda ou preparado de outra forma, exceto doces de frutas ou de leite",
+     []
+    ],
+    [
+     34302,
+     "1099.2140 Geleia de mocotó",
+     []
+    ],
+    [
+     34306,
+     "1099.2190 Pós preparados para pudins, cremes, sorvetes, flans, etc., exceto para gelatina",
+     []
+    ],
+    [
+     34316,
+     "1099.2290 Sucos e extratos vegetais; matérias pécticas; ágar-ágar e outros produtos mucilaginosos e espessantes, derivados dos vegetais",
+     []
+    ],
+    [
+     34318,
+     "1099.2310 Sucos e extratos de carnes, peixes, crustáceos, etc.",
+     []
+    ],
+    [
+     34350,
+     "1122 Fabricação de refrigerantes e de outras bebidas não alcoólicas",
+     []
+    ],
+    [
+     34352,
+     "1122.2015 Bebidas energéticas",
+     []
+    ],
+    [
+     34354,
+     "1122.2035 Bebidas não alcoólicas de outros tipos, exceto guaraná natural, sucos ou refrescos de frutas",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     34355,
+     "1122.2040 Guaraná natural pronto para consumo",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     34358,
+     "1122.2070 Preparações em xarope para elaboração de bebidas, exceto para fins industriais",
+     []
+    ],
+    [
+     34359,
+     "1122.2080 Preparações em xarope para elaboração de bebidas, para fins industriais",
+     []
+    ],
+    [
+     34360,
+     "1122.2090 Refrigerantes",
+     []
+    ],
+    [
+     34361,
+     "1122.9010 Serviços relacionados à produção de refrigerantes e de outras bebidas não alcoólicas",
+     []
+    ]
+   ]
+  },
+  {
+   "fonte": "PIA-Produto",
+   "tabela": 5808,
+   "tabela_nome": "Produção e vendas dos produtos e/ou serviços industriais, segundo as classes de atividades e os produtos - CNAE 1731 até 2221 - Prodlist Indústria 2013",
+   "classif": 718,
+   "arquivo": "pia_5808_718.json",
+   "periodos": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013"
+   ],
+   "produtos": [
+    [
+     35329,
+     "1922.2088 Linhitas (hulhas castanhas) aglomeradas",
+     []
+    ]
+   ]
+  },
+  {
+   "fonte": "PIA-Produto",
+   "tabela": 5810,
+   "tabela_nome": "Produção e vendas dos produtos e/ou serviços industriais, segundo as classes de atividades e os produtos - CNAE 2823 até 3329 - Prodlist Indústria 2013",
+   "classif": 718,
+   "arquivo": "pia_5810_718.json",
+   "periodos": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013"
+   ],
+   "produtos": [
+    [
+     37967,
+     "2823.2050 Máquinas para conservação de sorvetes, não domésticas",
+     []
+    ],
+    [
+     37975,
+     "2823.2130 Unidades fornecedoras de água ou sucos, inclusive bebedouros",
+     []
+    ],
+    [
+     38184,
+     "2862.2060 Máquinas para fabricação de vinho, sidra, suco de frutas ou bebidas semelhantes",
+     []
+    ],
+    [
+     38187,
+     "2862.2090 Máquinas para indústria de confeitaria, cacau ou de chocolate",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     38196,
+     "2862.2180 Partes e peças para máquinas para fabricação de vinho, sidra e suco de frutas ou bebidas semelhantes",
+     []
+    ]
+   ]
+  },
+  {
+   "fonte": "PIA-Produto",
+   "tabela": 6705,
+   "tabela_nome": "Produção e vendas dos produtos e/ou serviços industriais, segundo as classes de atividades e os produtos - Prodlist Indústria 2016",
+   "classif": 816,
+   "arquivo": "pia_6705_816.json",
+   "periodos": [
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018"
+   ],
+   "produtos": [
+    [
+     41162,
+     "0500.2010 Carvão mineral e outros combustíveis sólidos (energético, metalúrgico, vapor, pré-lavado)",
+     []
+    ],
+    [
+     41163,
+     "0500.2030 Hulhas, mesmo em pó, finos de carvão, exceto aglomeradas, inclusive linhitas (hulhas castanhas), mesmo em pó, mas não aglomeradas",
+     []
+    ],
+    [
+     41365,
+     "1031.2020 Amendoins, castanhas de caju, castanha do Pará e semelhantes torrados, salgados ou conservados de outro modo",
+     [
+      "castanha",
+      "caju"
+     ]
+    ],
+    [
+     41367,
+     "1031.2040 Castanha de caju beneficiada, exceto torrada, salgada ou conservada de outro modo",
+     [
+      "caju"
+     ]
+    ],
+    [
+     41368,
+     "1031.2050 Castanha do Pará beneficiada, exceto torrada, salgada ou conservada de outro modo",
+     [
+      "castanha"
+     ]
+    ],
+    [
+     41385,
+     "1031.2110 Doce de frutas em massa ou em pasta n.e., inclusive as preparações de frutas para recheios",
+     []
+    ],
+    [
+     41386,
+     "1031.2120 Doce de goiaba em massa ou em pasta (goiabada)",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     41390,
+     "1031.2160 Extrato, purês e polpas de tomate",
+     []
+    ],
+    [
+     41392,
+     "1031.2180 Frutas preparadas ou conservadas (congeladas, cozidas, adicionadas de açúcar, etc.), exceto polpa esterilizada e frutas em calda",
+     []
+    ],
+    [
+     41394,
+     "1031.2200 Geleia de frutas, não especificadas (amora, banana, ameixa, cítricos, etc.)",
+     []
+    ],
+    [
+     41395,
+     "1031.2210 Geleia de goiaba",
+     [
+      "goiaba"
+     ]
+    ],
+    [
+     41396,
+     "1031.2220 Geleia de morango",
+     []
+    ],
+    [
+     41397,
+     "1031.2230 Geleia de uva",
+     []
+    ],
+    [
+     41401,
+     "1031.2255 Polpas de açaí esterilizadas, congeladas ou não",
+     [
+      "acai"
+     ]
+    ],
+    [
+     41402,
+     "1031.2265 Polpas de frutas esterilizadas, congeladas ou não, exceto polpas de açaí",
+     [
+      "acai"
+     ]
+    ],
+    [
+     41497,
+     "1033 Fabricação de sucos de frutas, hortaliças e legumes",
+     []
+    ],
+    [
+     41500,
+     "1033.2022 Refrescos, sucos ou néctares de laranja, prontos para consumo",
+     []
+    ],
+    [
+     41501,
+     "1033.2024 Refrescos, sucos ou néctares de maracujá, prontos para consumo",
+     []
+    ],
+    [
+     41502,
+     "1033.2026 Refrescos, sucos ou néctares de outras frutas, prontos para consumo",
+     []
+    ],
+    [
+     41503,
+     "1033.2030 Sucos concentrados de abacaxi",
+     []
+    ],
+    [
+     41504,
+     "1033.2040 Sucos concentrados de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     41505,
+     "1033.2045 Sucos concentrados de duas ou mais frutas (misturas de sucos)",
+     []
+    ],
+    [
+     41506,
+     "1033.2050 Sucos concentrados de laranja",
+     []
+    ],
+    [
+     41507,
+     "1033.2060 Sucos concentrados de limão ou de tangerina",
+     []
+    ],
+    [
+     41508,
+     "1033.2070 Sucos concentrados de maracujá",
+     []
+    ],
+    [
+     41509,
+     "1033.2080 Sucos concentrados de outras frutas",
+     []
+    ],
+    [
+     41510,
+     "1033.2090 Sucos concentrados de uva (inclusive mosto de uvas não fermentado)",
+     []
+    ],
+    [
+     41511,
+     "1033.2128 Refrescos, sucos ou néctares de uva, prontos para consumo",
+     []
+    ],
+    [
+     41512,
+     "1033.2135 Sucos de qualquer outra fruta, n.e.",
+     []
+    ],
+    [
+     41513,
+     "1033.2140 Sucos de tomate",
+     []
+    ],
+    [
+     41514,
+     "1033.2155 Sucos de hortaliças ou de legumes, n.e.",
+     []
+    ],
+    [
+     41515,
+     "1033.2160 Sucos integrais de caju",
+     [
+      "caju"
+     ]
+    ],
+    [
+     41516,
+     "1033.2170 Sucos integrais de maracujá",
+     []
+    ],
+    [
+     41517,
+     "1033.2180 Sucos integrais, de outras frutas",
+     []
+    ],
+    [
+     41518,
+     "1033.2190 Sucos integrais de uva",
+     []
+    ],
+    [
+     41519,
+     "1033.9010 Serviços relacionados à produção de sucos ou refrescos de frutas ou de outros vegetais",
+     []
+    ],
+    [
+     41590,
+     "1052.2120 Lactose e xaropes de lactose",
+     []
+    ],
+    [
+     41627,
+     "1053 Fabricação de sorvetes e outros gelados comestíveis",
+     []
+    ],
+    [
+     41628,
+     "1053.2010 Sorvetes, picolés e outros produtos gelados comestíveis similares",
+     []
+    ],
+    [
+     41629,
+     "1053.9010 Serviço de preparação de sorvetes e serviços relacionados",
+     []
+    ],
+    [
+     41662,
+     "1065.2030 Frutose (ou levulose) e xarope de frutose",
+     []
+    ],
+    [
+     41663,
+     "1065.2040 Glicose e xarope de glicose; dextrose",
+     []
+    ],
+    [
+     41664,
+     "1065.2045 Maltose; xaropes de açúcares, sem adição de aromatizantes ou de corantes; açúcares e melaços caramelizados",
+     []
+    ],
+    [
+     41672,
+     "1065.9030 Serviços relacionados à produção de amidos, féculas, xaropes de açúcares e semelhantes",
+     []
+    ],
+    [
+     41691,
+     "1071.2060 Bagaços de cana-de-açúcar, \"polpas\" de beterraba e outros resíduos da fabricação do açúcar, inclusive óleo fusel",
+     []
+    ],
+    [
+     41697,
+     "1072.2020 Açúcares refinados com adição de aromatizantes ou corantes - exceto pós para refrescos",
+     []
+    ],
+    [
+     41728,
+     "1092.2020 Casquinhas para sorvetes e outros produtos da indústria de biscoitos",
+     []
+    ],
+    [
+     41730,
+     "1093 Fabricação de produtos derivados do cacau, de chocolates e confeitos",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     41732,
+     "1093.2020 Balas, pastilhas, chocolate branco e outros confeitos, sem cacau, inclusive sem açúcar",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     41733,
+     "1093.2030 Bombons e chocolates em barras, contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     41734,
+     "1093.2040 Cacau ou chocolate em pó, com adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     41735,
+     "1093.2050 Cacau ou chocolate em pó, sem adição de açúcar ou de outros edulcorantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     41736,
+     "1093.2060 Chocolate granulado",
+     []
+    ],
+    [
+     41737,
+     "1093.2070 Chocolates e outras preparações alimentícias contendo cacau, com peso superior a 2 quilos, não destinado a consumo imediato",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     41839,
+     "1093.2080 Confeitos, balas, pastilhas ou outros confeitos semelhantes contendo cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     41842,
+     "1093.2110 Manteiga, gordura e óleo de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     41843,
+     "1093.2120 Pasta de cacau, inclusive refinada (líquor de cacau)",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     41844,
+     "1093.2130 Torta de cacau",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     41845,
+     "1093.9010 Serviços relacionados à preparação de derivados do cacau, chocolates, confeitos e semelhantes",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     41878,
+     "1099.2080 Doces em massa, em calda ou preparado de outra forma, exceto doces de frutas ou de leite",
+     []
+    ],
+    [
+     41884,
+     "1099.2140 Geleia de mocotó",
+     []
+    ],
+    [
+     41888,
+     "1099.2190 Pós preparados para pudins, cremes, sorvetes, flans, etc., exceto para gelatina",
+     []
+    ],
+    [
+     41898,
+     "1099.2290 Sucos e extratos vegetais; matérias pécticas; ágar-ágar e outros produtos mucilaginosos e espessantes, derivados dos vegetais",
+     []
+    ],
+    [
+     41900,
+     "1099.2310 Sucos e extratos de carnes, peixes, crustáceos, etc.",
+     []
+    ],
+    [
+     41932,
+     "1122 Fabricação de refrigerantes e de outras bebidas não-alcoólicas",
+     []
+    ],
+    [
+     41934,
+     "1122.2015 Bebidas energéticas",
+     []
+    ],
+    [
+     41936,
+     "1122.2035 Bebidas não alcoólicas de outros tipos, exceto guaraná natural, sucos ou refrescos de frutas",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     41937,
+     "1122.2040 Guaraná natural pronto para consumo",
+     [
+      "guarana"
+     ]
+    ],
+    [
+     41940,
+     "1122.2070 Preparações em xarope para elaboração de bebidas, exceto para fins industriais",
+     []
+    ],
+    [
+     41941,
+     "1122.2080 Preparações em xarope para elaboração de bebidas, para fins industriais",
+     []
+    ],
+    [
+     41942,
+     "1122.2090 Refrigerantes",
+     []
+    ],
+    [
+     41943,
+     "1122.9010 Serviços relacionados à produção de refrigerantes e de outras bebidas não alcoólicas",
+     []
+    ],
+    [
+     42589,
+     "1922.2088 Linhitas (hulhas castanhas) aglomeradas",
+     []
+    ],
+    [
+     44838,
+     "2823.2050 Máquinas para conservação de sorvetes, não domésticas",
+     []
+    ],
+    [
+     44846,
+     "2823.2130 Unidades fornecedoras de água ou sucos, inclusive bebedouros",
+     []
+    ],
+    [
+     44990,
+     "2829.2490 Torrefadores constituídos por recipientes rotativos, cilíndricos ou esféricos, para tratamento térmico de grãos (p. ex. café, cacau, cereais, nozes, etc.)",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     45126,
+     "2862.2060 Máquinas para fabricação de vinho, sidra, suco de frutas ou bebidas semelhantes",
+     []
+    ],
+    [
+     45129,
+     "2862.2090 Máquinas para indústria de confeitaria, cacau ou de chocolate",
+     [
+      "cacau"
+     ]
+    ],
+    [
+     45138,
+     "2862.2180 Partes e peças para máquinas para fabricação de vinho, sidra e suco de frutas ou bebidas semelhantes",
+     []
+    ]
+   ]
+  }
+ ],
+ "ncm": []
+}
