@@ -10,7 +10,7 @@ Grava em frutas_br/ (vai para a branch dados-brutos). Tudo é dado público; o l
 import csv, gzip, io, json, os, re, sys, time, unicodedata, urllib.request, urllib.parse
 UA = {'User-Agent': 'GeoZion-radar/1.0 (+https://geozion.com.br)'}
 OUT = 'frutas_br'; os.makedirs(OUT, exist_ok=True)
-PARTE = (sys.argv[sys.argv.index('--parte') + 1] if '--parte' in sys.argv else 'tudo')   # ibge | censo | comex | tudo
+PARTE = (sys.argv[sys.argv.index('--parte') + 1] if '--parte' in sys.argv else 'tudo')   # ibge | censo | pia | comex | tudo
 faz = lambda p: PARTE in (p, 'tudo')
 low = lambda s: unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
 FRUTAS = {   # chave do Monitor → expressão (texto sem acento, minúsculo)
@@ -79,24 +79,54 @@ for t, per, niv, fonte in TABS:
             json.dump(v, open(f"{OUT}/{reg['arquivo']}", 'w', encoding='utf-8'), ensure_ascii=False)
             catalogo['ibge'].append(reg)
 
-# ---------------------------------------------------------------- 2. IBGE: PIA-Produto (produção industrial por produto)
-todas = (get(API, 300) or []) if faz('censo') else []
-pia = [a for g in todas for a in g.get('agregados', []) if re.search(r'pia.produto|produtos? industria|prodlist', low(g.get('nome', '') + ' ' + a.get('nome', '')))]
-print('PIA-Produto: tabelas candidatas', len(pia), flush=True)
-for a in pia[:12]:
-    m = metadados(a['id'])
-    if not m: continue
-    per = '|'.join(str(p['id']) for p in get(f"{API}/{a['id']}/periodos", 120) or [])[-200:] or 'all'
-    for c in m.get('classificacoes', []):
-        for cat in c.get('categorias', []):
-            nm = low(cat.get('nome'))
-            if not (re.search(PRODUTOS, nm) and (acha(nm) or re.search(r'polpa|suco|xarope|energetic|chocolate|refrigerante', nm))): continue
-            reg = {'fonte': 'PIA-Produto', 'tabela': a['id'], 'tabela_nome': m.get('nome'), 'classif': c['id'], 'cat': cat['id'], 'cat_nome': cat['nome'], 'frutas': acha(nm),
-                   'variaveis': [[v['id'], v['nome'], v.get('unidade')] for v in m.get('variaveis', [])]}
-            print(f"PIA {a['id']}: {cat['nome']}", flush=True)
-            vs = '|'.join(str(v['id']) for v in m.get('variaveis', [])[:6]); reg['arquivo'] = f"pia_{a['id']}_{cat['id']}.json"
-            json.dump(baixa_valores(a['id'], vs, c['id'], cat['id'], 'all', ['N1'], cat['nome'], reg['arquivo']), open(f"{OUT}/{reg['arquivo']}", 'w', encoding='utf-8'), ensure_ascii=False)
-            catalogo['pia'].append(reg)
+# ---------------------------------------------------------------- 2. IBGE: PIA-Produto (produção industrial por produto, só Brasil)
+# Tabelas do SIDRA: 7752 (PRODLIST-Indústria 2019, anos 2019–2023) e 10476 (nova série, desde 2024). O catálogo
+# de agregados só serve para achar alguma tabela nova da pesquisa; as duas conhecidas são consultadas direto.
+IND = (r'polpa|suco|nectar|refresco|xarope|refrigerante|energetic|chocolate|cacau|\bacai|guarana|castanha|\bcaju|cajuina|'
+       r'doces? de fruta|geleia|goiabada|frutas? (em calda|cristalizad|congelad|desidratad|em conserva)|sorvete|picole')
+def junta(d, dados):
+    """Resposta do endpoint de valores → {categoria: {'nome', 'var': [[id, nome, unidade, {período: valor}]]}}."""
+    for v in d or []:
+        for r in v.get('resultados', []):
+            cl = r.get('classificacoes') or []
+            if not cl: continue
+            (cid, cnome), = list(cl[-1].get('categoria', {}).items())[:1] or [(None, None)]
+            if cid is None: continue
+            for se in r.get('series', [])[:1]:
+                x = dados.setdefault(str(cid), {'nome': cnome, 'var': []})
+                x['var'] = [y for y in x['var'] if y[0] != v.get('id')] + [[v.get('id'), v.get('variavel'), v.get('unidade'), se.get('serie', {})]]
+if faz('pia'):
+    tabs = [7752, 10476]
+    for g in (get(API, 300) or []):
+        for a in g.get('agregados', []):
+            if re.search(r'pia.produto|pesquisa industrial anual.{0,3}produto|prodlist', low(g.get('nome', '') + ' ' + a.get('nome', ''))) and int(a['id']) not in tabs:
+                tabs.append(int(a['id']))
+    print('PIA-Produto: tabelas', tabs, flush=True)
+    for t in tabs:
+        m = metadados(t)
+        if not m: continue
+        pers = [str(p['id']) for p in (get(f'{API}/{t}/periodos', 120) or [])]
+        print(f"PIA {t}: {(m.get('nome') or '')[:90]} · períodos {','.join(pers)} · variáveis {[v['id'] for v in m.get('variaveis', [])]}", flush=True)
+        if not pers: continue
+        vs = '|'.join(str(v['id']) for v in m.get('variaveis', [])[:8])
+        for c in m.get('classificacoes', []):
+            cats = [cat for cat in c.get('categorias', []) if re.search(IND, low(cat.get('nome')))]
+            if not cats: continue
+            print(f"PIA {t} · classificação {c['id']} ({(c.get('nome') or '')[:60]}): {len(cats)} de {len(c.get('categorias', []))} produtos ligados a frutas e bebidas", flush=True)
+            arq = f"pia_{t}_{c['id']}.json"; dados = {}
+            if os.path.exists(f'{OUT}/{arq}'):
+                try: dados = json.load(open(f'{OUT}/{arq}', encoding='utf-8'))
+                except Exception: dados = {}
+            falta = [x for x in cats if str(x['id']) not in dados]
+            for i in range(0, len(falta), 15):
+                lote = falta[i:i + 15]
+                d = get(f"{API}/{t}/periodos/{'|'.join(pers)}/variaveis/{vs}?localidades=N1[all]&classificacao={c['id']}[{','.join(str(x['id']) for x in lote)}]", 400)
+                if d is None: print(f'   lote {i // 15 + 1}: sem resposta', flush=True); continue
+                junta(d, dados); json.dump(dados, open(f'{OUT}/{arq}', 'w', encoding='utf-8'), ensure_ascii=False)
+            com = sum(1 for x in dados.values() for y in x['var'] for val in y[3].values() if val not in ('-', '...', 'X', '..', None))
+            print(f'   {arq}: {len(dados)} produtos, {com} valores publicados', flush=True)
+            catalogo['pia'].append({'fonte': 'PIA-Produto', 'tabela': t, 'tabela_nome': m.get('nome'), 'classif': c['id'], 'arquivo': arq, 'periodos': pers,
+                                    'produtos': [[x['id'], x['nome'], acha(x['nome'])] for x in cats]})
 json.dump(catalogo, open(f'{OUT}/catalogo_{PARTE}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 if not faz('comex'): print('resumo:', json.dumps({'parte': PARTE, 'ibge': len(catalogo['ibge']), 'pia': len(catalogo['pia'])}), flush=True); sys.exit(0)
 

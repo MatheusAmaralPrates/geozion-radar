@@ -1,0 +1,2 @@
+# partes que rodam no próximo envio: ibge (PAM + PEVS), censo (Censo 2017), pia (PIA-Produto), comex (exportações)
+pia

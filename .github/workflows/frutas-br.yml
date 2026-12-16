@@ -1,5 +1,6 @@
 name: Frutas do Brasil · levantamento IBGE (PAM, PEVS, Censo 2017, PIA-Produto) e Comex Stat
-# Três partes em paralelo (ibge = PAM + PEVS, censo = Censo 2017 + PIA-Produto, comex = exportações).
+# Partes em paralelo (ibge = PAM + PEVS, censo = Censo 2017, pia = PIA-Produto, comex = exportações).
+# Quais partes rodam está em tools/frutas/partes.txt (uma por linha), para não refazer as demais a cada envio.
 # Cada parte retoma o que já está em frutas_br/ na branch dados-brutos, então pode ser rodada de novo sem refazer tudo.
 on:
   push:
@@ -9,13 +10,24 @@ on:
 permissions:
   contents: write
 jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs:
+      partes: ${{ steps.p.outputs.partes }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          P=$(python3 -c "import json; print(json.dumps([l.split('#')[0].strip() for l in open('tools/frutas/partes.txt') if l.split('#')[0].strip()]))")
+          echo "partes: $P"; echo "partes=$P" >> "$GITHUB_OUTPUT"
   frutas:
+    needs: plano
     runs-on: ubuntu-latest
     timeout-minutes: 330
     strategy:
       fail-fast: false
       matrix:
-        parte: [ibge, censo, comex]
+        parte: ${{ fromJSON(needs.plano.outputs.partes) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
