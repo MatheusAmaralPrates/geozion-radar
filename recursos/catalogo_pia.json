@@ -1,0 +1,79 @@
+{
+ "gerado": "2026-12-16T16:13:24Z",
+ "ibge": [],
+ "pia": [
+  {
+   "tabela": 7752,
+   "classif": 1264,
+   "arquivo": "pia_7752_1264.json",
+   "periodos": [
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "produtos": [
+    [
+     52494,
+     "1099.2040 Chá mate beneficiado (chá mate tostado, erva-mate)",
+     [
+      "mate"
+     ]
+    ],
+    [
+     52500,
+     "1099.2100 Extratos, essências, concentrados e outras preparações do chá ou mate",
+     [
+      "mate"
+     ]
+    ],
+    [
+     52549,
+     "1121.2010 Águas minerais naturais e águas gaseificadas sem adoçantes ou aromatizantes",
+     [
+      "agua"
+     ]
+    ]
+   ]
+  },
+  {
+   "tabela": 10476,
+   "classif": 1264,
+   "arquivo": "pia_10476_1264.json",
+   "periodos": [
+    "2024"
+   ],
+   "produtos": [
+    [
+     52494,
+     "1099.2040 Chá mate beneficiado (chá mate tostado, erva-mate)",
+     [
+      "mate"
+     ]
+    ],
+    [
+     52500,
+     "1099.2100 Extratos, essências, concentrados e outras preparações do chá ou mate",
+     [
+      "mate"
+     ]
+    ],
+    [
+     52549,
+     "1121.2010 Águas minerais naturais e águas gaseificadas sem adoçantes ou aromatizantes",
+     [
+      "agua"
+     ]
+    ]
+   ]
+  }
+ ],
+ "ncm": [],
+ "anm": []
+}
