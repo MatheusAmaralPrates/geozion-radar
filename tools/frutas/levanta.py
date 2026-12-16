@@ -96,11 +96,7 @@ def junta(d, dados):
                 x = dados.setdefault(str(cid), {'nome': cnome, 'var': []})
                 x['var'] = [y for y in x['var'] if y[0] != v.get('id')] + [[v.get('id'), v.get('variavel'), v.get('unidade'), se.get('serie', {})]]
 if faz('pia'):
-    tabs = [7752, 10476]
-    for g in (get(API, 300) or []):
-        for a in g.get('agregados', []):
-            if re.search(r'pia.produto|pesquisa industrial anual.{0,3}produto|prodlist', low(g.get('nome', '') + ' ' + a.get('nome', ''))) and int(a['id']) not in tabs:
-                tabs.append(int(a['id']))
+    tabs = [7752, 10476]   # as tabelas antigas (3323, 5806…) usam outra Prodlist e não entram
     print('PIA-Produto: tabelas', tabs, flush=True)
     for t in tabs:
         m = metadados(t)
@@ -110,19 +106,25 @@ if faz('pia'):
         if not pers: continue
         vs = '|'.join(str(v['id']) for v in m.get('variaveis', [])[:8])
         for c in m.get('classificacoes', []):
-            cats = [cat for cat in c.get('categorias', []) if re.search(IND, low(cat.get('nome')))]
+            # só alimentos e bebidas (Prodlist 10xx e 11xx): evita "carvão energético", "hulhas castanhas" e máquinas
+            cats = [cat for cat in c.get('categorias', []) if re.match(r'1[01]\d\d', cat.get('nome') or '') and re.search(IND, low(cat.get('nome')))]
             if not cats: continue
             print(f"PIA {t} · classificação {c['id']} ({(c.get('nome') or '')[:60]}): {len(cats)} de {len(c.get('categorias', []))} produtos ligados a frutas e bebidas", flush=True)
-            arq = f"pia_{t}_{c['id']}.json"; dados = {}
+            arq = f"pia_{t}_{c['id']}_v2.json"; dados = {}   # v2: um produto por consulta (a unidade vem certa)
             if os.path.exists(f'{OUT}/{arq}'):
                 try: dados = json.load(open(f'{OUT}/{arq}', encoding='utf-8'))
                 except Exception: dados = {}
             falta = [x for x in cats if str(x['id']) not in dados]
-            for i in range(0, len(falta), 15):
-                lote = falta[i:i + 15]
-                d = get(f"{API}/{t}/periodos/{'|'.join(pers)}/variaveis/{vs}?localidades=N1[all]&classificacao={c['id']}[{','.join(str(x['id']) for x in lote)}]", 400)
-                if d is None: print(f'   lote {i // 15 + 1}: sem resposta', flush=True); continue
+            # um produto por consulta: com vários produtos juntos, a API devolve uma só unidade para todos
+            for x in falta:
+                d = get(f"{API}/{t}/periodos/{'|'.join(pers)}/variaveis/{vs}?localidades=N1[all]&classificacao={c['id']}[{x['id']}]", 400)
+                if d is None: print(f"   {x['nome'][:60]}: sem resposta", flush=True); continue
                 junta(d, dados); json.dump(dados, open(f'{OUT}/{arq}', 'w', encoding='utf-8'), ensure_ascii=False)
+            uni = {}
+            for x in dados.values():
+                for y in x['var']:
+                    if str(y[0]) == '214': uni[y[2]] = uni.get(y[2], 0) + 1
+            print(f'   unidades da quantidade produzida: {uni}', flush=True)
             com = sum(1 for x in dados.values() for y in x['var'] for val in y[3].values() if val not in ('-', '...', 'X', '..', None))
             print(f'   {arq}: {len(dados)} produtos, {com} valores publicados', flush=True)
             catalogo['pia'].append({'fonte': 'PIA-Produto', 'tabela': t, 'tabela_nome': m.get('nome'), 'classif': c['id'], 'arquivo': arq, 'periodos': pers,
