@@ -1,0 +1,78 @@
+{
+ "gerado": "2026-12-16T16:13:24Z",
+ "ibge": [],
+ "pia": [],
+ "ncm": [
+  {
+   "ncm": "44071100",
+   "nome": "Madeira serrada ou fendida longitudinalmente, cortada transversalmente ou desenrolada, mesmo aplainada, lixada ou unida pelas extremidades, de espessura superior a 6 mm, de pinheiro (Pinus spp.)",
+   "recursos": [
+    "pinheiro"
+   ]
+  },
+  {
+   "ncm": "09030090",
+   "nome": "Outros tipos de mate",
+   "recursos": [
+    "mate"
+   ]
+  },
+  {
+   "ncm": "22011000",
+   "nome": "Águas minerais e águas gaseificadas, não adicionadas de açúcar ou de outros edulcorantes nem aromatizadas",
+   "recursos": [
+    "agua"
+   ]
+  },
+  {
+   "ncm": "44029000",
+   "nome": "Outro carvão vegetal (incluindo o carvão de cascas ou de caroços), mesmo aglomerado",
+   "recursos": [
+    "carvao"
+   ]
+  },
+  {
+   "ncm": "44071300",
+   "nome": "Madeira serrada ou fendida longitudinalmente, cortada transversalmente ou desenrolada, mesmo aplainada, lixada ou unida pelas extremidades, de espessura superior a 6 mm, de S-P-F (espruce (pícea) (Picea spp.), pinheiro (Pinus spp.) e abeto (Abies spp.))",
+   "recursos": [
+    "pinheiro"
+   ]
+  },
+  {
+   "ncm": "44032200",
+   "nome": "Madeira em bruto, mesmo descascada, desalburnada ou esquadriada, de pinheiro (Pinus spp.)",
+   "recursos": [
+    "pinheiro"
+   ]
+  },
+  {
+   "ncm": "44022000",
+   "nome": "Carvão vegetal, mesmo aglomerado, de cascas ou de caroços",
+   "recursos": [
+    "carvao"
+   ]
+  },
+  {
+   "ncm": "09030010",
+   "nome": "Mate simplesmente cancheado",
+   "recursos": [
+    "mate"
+   ]
+  },
+  {
+   "ncm": "44032100",
+   "nome": "Madeira em bruto, mesmo descascada, desalburnada ou esquadriada, de pinheiro (Pinus spp.), cuja maior dimensão da seção transversal é igual ou superior a 15 cm",
+   "recursos": [
+    "pinheiro"
+   ]
+  },
+  {
+   "ncm": "44021000",
+   "nome": "Carvão vegetal (incluindo o carvão de cascas ou de caroços), mesmo aglomerado, de bambu",
+   "recursos": [
+    "carvao"
+   ]
+  }
+ ],
+ "anm": []
+}
