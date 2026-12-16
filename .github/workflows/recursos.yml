@@ -1,0 +1,59 @@
+name: Recursos · erva-mate, pinheiro, carvão vegetal e água mineral (IBGE, Comex Stat e ANM)
+# Partes em paralelo (ibge = PAM, PEVS, silvicultura e área por espécie; pia = PIA-Produto; comex = exportações;
+# anm = CFEM e Anuário Mineral, só somas por município/UF/ano). Quais partes rodam está em tools/recursos/partes.txt.
+# Cada parte retoma o que já está em recursos/ na branch dados-brutos, então pode ser rodada de novo sem refazer tudo.
+on:
+  push:
+    branches: [main]
+    paths: ['tools/recursos/**', '.github/workflows/recursos.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs:
+      partes: ${{ steps.p.outputs.partes }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          P=$(python3 -c "import json; print(json.dumps([l.split('#')[0].strip() for l in open('tools/recursos/partes.txt') if l.split('#')[0].strip()]))")
+          echo "partes: $P"; echo "partes=$P" >> "$GITHUB_OUTPUT"
+  recursos:
+    needs: plano
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: ${{ fromJSON(needs.plano.outputs.partes) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Retomar o que já foi baixado
+        run: |
+          mkdir -p recursos
+          git fetch -q origin dados-brutos && git archive origin/dados-brutos recursos 2>/dev/null | tar -x || true
+          ls recursos | wc -l; touch /tmp/marco_inicio; sleep 1
+      - name: Levantar (${{ matrix.parte }})
+        timeout-minutes: 180
+        run: python -u tools/recursos/levanta.py --parte ${{ matrix.parte }}
+      - name: Gravar na branch dados-brutos
+        if: always()
+        run: |
+          # grava só o que esta parte baixou ou alterou: as partes rodam em paralelo e não podem sobrescrever umas às outras
+          mkdir -p /tmp/recursos; find recursos -type f -newer /tmp/marco_inicio -exec cp {} /tmp/recursos/ \;
+          [ -n "$(ls /tmp/recursos)" ] || { echo "nada novo"; exit 0; }
+          rm -rf recursos
+          git config user.name geozion-bot; git config user.email bot@geozion.invalid
+          for i in 1 2 3 4 5; do
+            git fetch -q origin dados-brutos && git checkout -q -B dados-brutos origin/dados-brutos
+            mkdir -p recursos && cp /tmp/recursos/* recursos/
+            git add recursos
+            if git diff --cached --quiet; then echo "nada novo"; exit 0; fi
+            git commit -qm "recursos: ${{ matrix.parte }}" && git push -q origin dados-brutos && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1
