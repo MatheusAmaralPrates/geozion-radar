@@ -1,5 +1,2 @@
 # partes que rodam no próximo envio: ibge, pia, comex, anm
-ibge
-pia
-comex
 anm

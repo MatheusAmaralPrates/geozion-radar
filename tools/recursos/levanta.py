@@ -216,8 +216,10 @@ if faz('anm'):
                 if any(n in c for n in nomes) and not (c.startswith('anodo') and 'ano' in nomes): return i
             return None
         iA, iM, iS, iU = col('ano', exato=('ano',)), col('mes', exato=('mes',)), col('substancia'), col('uf', exato=('uf', 'siglaestado', 'estado'))
-        iMun, iQ, iUn, iV, iP = col('municipio'), col('quantidade'), col('unidade'), col('valor'), col('processo', exato=('processo',))
-        print(f'   índices ano={iA} mes={iM} substância={iS} uf={iU} município={iMun} qtd={iQ} unidade={iUn} valor={iV} processo={iP}', flush=True)
+        iMun, iQ, iUn, iV, iP = col('municipio', exato=('municipio',)), col('quantidade'), col('unidade'), col('valor'), col('processo', exato=('processo',))
+        iCod = col('codigomunicipio', exato=('codigomunicipio', 'codigoibge', 'codmunicipio'))
+        if iMun == iCod: iMun = next((i for i, c in enumerate(cab) if c == 'municipio'), None)
+        print(f'   índices ano={iA} mes={iM} substância={iS} uf={iU} código={iCod} município={iMun} qtd={iQ} unidade={iUn} valor={iV} processo={iP}', flush=True)
         mun, uf_, br, subs, unid, sem = {}, {}, {}, {}, {}, {}
         n = 0
         for row in rd:
@@ -228,17 +230,18 @@ if faz('anm'):
             n += 1; ano = g(iA)[:4] or '?'; u = g(iU).upper(); un = g(iUn).lower()
             q, v = num(g(iQ)), num(g(iV)); proc = g(iP)
             subs[s.strip()] = subs.get(s.strip(), 0) + 1; unid[un] = unid.get(un, 0) + 1
-            c_ = cod.get((u, chave_mun(g(iMun))))
+            c_ = g(iCod) if re.fullmatch(r'\d{7}', g(iCod)) else cod.get((u, chave_mun(g(iMun))))
             if not c_: sem[f'{g(iMun)}/{u}'] = sem.get(f'{g(iMun)}/{u}', 0) + 1
+            grupo = 'potavel' if 'potavel' in low(s) else 'mineral'   # água potável de mesa é outro produto
             for alvo_, k in ((br, 'BR'), (uf_, u), (mun, c_)):
                 if not k: continue
-                x = alvo_.setdefault(k, {}).setdefault(ano, {'q': {}, 'v': 0.0, 'p': set()})
+                x = alvo_.setdefault(grupo, {}).setdefault(k, {}).setdefault(ano, {'q': {}, 'v': 0.0, 'p': set()})
                 x['q'][un] = x['q'].get(un, 0.0) + q; x['v'] += v
                 if proc: x['p'].add(proc)
-        fecha = lambda D: {k: {a: {'q': {u: round(q, 2) for u, q in x['q'].items()}, 'v': round(x['v'], 2), 'processos': len(x['p'])} for a, x in Y.items()} for k, Y in D.items()}
+        fecha = lambda G: {g_: {k: {a: {'q': {u: round(q, 2) for u, q in x['q'].items()}, 'v': round(x['v'], 2), 'processos': len(x['p'])} for a, x in Y.items()} for k, Y in D.items()} for g_, D in G.items()}
         json.dump({'fonte': url, 'linhas_agua': n, 'substancias': subs, 'unidades': unid, 'nao_casados': len(sem), 'br': fecha(br), 'uf': fecha(uf_), 'mun': fecha(mun)},
                   open(f'{OUT}/anm_cfem_agua.json', 'w', encoding='utf-8'), ensure_ascii=False)
-        print(f'CFEM água mineral: {n} linhas · substâncias {subs} · unidades {unid} · {len(mun)} municípios · {len(sem)} nomes sem código (ex.: {list(sem)[:5]})', flush=True)
+        print(f"CFEM água: {n} linhas · substâncias {subs} · unidades {unid} · municípios {({g_: len(D) for g_, D in mun.items()})} · {len(sem)} sem código (ex.: {list(sem)[:5]})", flush=True)
         os.remove('/tmp/cfem.csv')
     # Anuário Mineral Brasileiro: produção e venda por UF (água mineral)
     amb = {}
@@ -246,10 +249,12 @@ if faz('anm'):
         if not a.lower().endswith('.csv'): continue
         url = a if a.startswith('http') else f"{ANM}/AMB/{a.lstrip('/').split('/')[-1]}"
         if not baixa_arquivo(url, '/tmp/amb.csv'): continue
-        rd = abre_csv('/tmp/amb.csv'); cab = next(rd); iS = next((i for i, c in enumerate(cab) if 'substancia' in low(c)), None)
+        rd = abre_csv('/tmp/amb.csv'); cab = next(rd)
+        iS = next((i for i, c in enumerate(cab) if low(c).strip().startswith('substancia')), None)
+        so_agua = 'agua' in low(url.split('/')[-1])   # Agua_Mineral_Producao.csv: só água, todas as linhas
         # nenhuma coluna que identifique pessoa ou empresa (CPF, CNPJ, titular, razão social)
         fica = [i for i, c in enumerate(cab) if not re.search(r'cpf|cnpj|titular|razao|nome|empresa|processo', low(c))]
-        linhas = [[r[i] for i in fica if i < len(r)] for r in rd if iS is not None and len(r) > iS and re.search(RECURSOS['agua'], low(r[iS]))]
+        linhas = [[r[i] for i in fica if i < len(r)] for r in rd if so_agua or (iS is not None and len(r) > iS and re.search(RECURSOS['agua'], low(r[iS])))]
         amb[url.split('/')[-1]] = {'colunas': [cab[i] for i in fica], 'linhas': linhas}
         print(f'AMB {url.split("/")[-1]}: colunas {cab} · {len(linhas)} linhas de água mineral', flush=True)
     if amb: json.dump(amb, open(f'{OUT}/anm_amb_agua.json', 'w', encoding='utf-8'), ensure_ascii=False)
