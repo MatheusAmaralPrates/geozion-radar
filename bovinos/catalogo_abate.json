@@ -1,0 +1,12 @@
+{
+ "gerado": "2026-12-17T17:57:48Z",
+ "ibge": [
+  {
+   "tabela": 1092,
+   "nome": "Número de informantes, Quantidade e Peso total das carcaças dos bovinos abatidos, no mês e no trimestre, por tipo de rebanho e tipo de inspeção",
+   "arquivo": "ibge_1092.json"
+  }
+ ],
+ "pia": [],
+ "ncm": []
+}
