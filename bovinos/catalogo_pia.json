@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-17T17:57:47Z",
+ "gerado": "2026-12-17T18:37:24Z",
  "ibge": [],
  "pia": [
   {
@@ -48,12 +48,28 @@
      "1011.2120 Produtos embutidos ou de salamaria e outras preparações de carnes de bovinos, tais como: carnes secas, salgadas, defumadas e temperadas; quando integrados ao abate; exceto pratos prontos congelados"
     ],
     [
-     51773,
-     "1013.2010 Carnes e miudezas comestíveis de animais; exceto bovinos e suínos; secas, salgadas ou defumadas; quando não integrado ao abate"
-    ],
-    [
      51774,
      "1013.2020 Carnes e miudezas comestíveis de bovinos, secas, salgadas ou defumadas; quando não integrado ao abate"
+    ],
+    [
+     52344,
+     "1066.2010 Farinhas e \"pellets\" de raízes e outros produtos forrageiros"
+    ],
+    [
+     52345,
+     "1066.2040 Rações e outras preparações utilizadas na alimentação de animais"
+    ],
+    [
+     52346,
+     "1066.2045 Preparações e misturas de minerais, vitaminas, contendo ou não medicamentos para alimentação animal; exceto rações"
+    ],
+    [
+     52347,
+     "1066.2050 Rações utilizadas na alimentação de animais"
+    ],
+    [
+     52348,
+     "1066.9010 Serviços relacionados à preparação de rações para animais"
     ],
     [
      52854,
@@ -68,12 +84,32 @@
      "1510.2040 Couros e peles com acabamento acamurçado (incluída a camurça combinada)"
     ],
     [
-     52863,
-     "1510.2070 Couros e peles com acabamento metalizado, envernizado ou revestido"
+     52857,
+     "1510.2045 Couros e peles de bovinos (incluindo os búfalos) e equídeos simplesmente curtidos (p. ex. pré-curtimento vegetal), exceto ao cromo (wet-blue) e recurtidos"
     ],
     [
-     52865,
-     "1510.2100 Couros ou peles de répteis ou de outros animais, curtidas ou \"crust\", apergaminhadas ou preparadas após curtimento"
+     52858,
+     "1510.2050 Couros e peles de bovinos e equídeos simplesmente curtidos (p. ex. pré-curtimento vegetal), exceto ao cromo (wet-blue), ou recurtidos"
+    ],
+    [
+     52859,
+     "1510.2060 Couros e peles de bovinos (incluindo os búfalos) e equídeos apergaminhados ou preparados após curtimento ou secagem (couros acabados)"
+    ],
+    [
+     52860,
+     "1510.2063 Couros e peles inteiros de bovinos (incluindo os búfalos), no estado seco (\"crust\") ou recurtidos"
+    ],
+    [
+     52861,
+     "1510.2065 Couros e peles inteiros, de bovinos (incluindo os búfalos), no estado seco (\"crust\")"
+    ],
+    [
+     52862,
+     "1510.2067 Couros e peles inteiros, de bovinos (incluindo os búfalos), simplesmente curtidos ao cromo (wet-blue)"
+    ],
+    [
+     52863,
+     "1510.2070 Couros e peles com acabamento metalizado, envernizado ou revestido"
     ],
     [
      52866,
@@ -98,6 +134,10 @@
     [
      52876,
      "1529.2010 Artigos de couro natural ou reconstituído para usos técnicos (correias transportadoras, correias de transmissão, juntas, tubos, mangueiras etc.)"
+    ],
+    [
+     52877,
+     "1529.2020 Artigos de seleiro ou de correeiro para quaisquer animais, de qualquer material (arreios, selas, focinheiras, coleiras, etc.)"
     ],
     [
      52878,
@@ -142,6 +182,10 @@
     [
      52889,
      "1531.9010 Serviços relacionados à confecção de calçados com a parte superior de couro natural"
+    ],
+    [
+     52918,
+     "1539.9030 Serviços relacionados à confecção de calçados de borracha (não sintética), têxtil ou de outros materiais, exceto material sintético, couro e tênis para uso casual"
     ]
    ]
   },
@@ -182,12 +226,28 @@
      "1011.2120 Produtos embutidos ou de salamaria e outras preparações de carnes de bovinos, tais como: carnes secas, salgadas, defumadas e temperadas; quando integrados ao abate; exceto pratos prontos congelados"
     ],
     [
-     51773,
-     "1013.2010 Carnes e miudezas comestíveis de animais; exceto bovinos e suínos; secas, salgadas ou defumadas; quando não integrado ao abate"
-    ],
-    [
      51774,
      "1013.2020 Carnes e miudezas comestíveis de bovinos, secas, salgadas ou defumadas; quando não integrado ao abate"
+    ],
+    [
+     52344,
+     "1066.2010 Farinhas e \"pellets\" de raízes e outros produtos forrageiros"
+    ],
+    [
+     52345,
+     "1066.2040 Rações e outras preparações utilizadas na alimentação de animais"
+    ],
+    [
+     52346,
+     "1066.2045 Preparações e misturas de minerais, vitaminas, contendo ou não medicamentos para alimentação animal; exceto rações"
+    ],
+    [
+     52347,
+     "1066.2050 Rações utilizadas na alimentação de animais"
+    ],
+    [
+     52348,
+     "1066.9010 Serviços relacionados à preparação de rações para animais"
     ],
     [
      52854,
@@ -202,12 +262,32 @@
      "1510.2040 Couros e peles com acabamento acamurçado (incluída a camurça combinada)"
     ],
     [
-     52863,
-     "1510.2070 Couros e peles com acabamento metalizado, envernizado ou revestido"
+     52857,
+     "1510.2045 Couros e peles de bovinos (incluindo os búfalos) e equídeos simplesmente curtidos (p. ex. pré-curtimento vegetal), exceto ao cromo (wet-blue) e recurtidos"
     ],
     [
-     52865,
-     "1510.2100 Couros ou peles de répteis ou de outros animais, curtidas ou \"crust\", apergaminhadas ou preparadas após curtimento"
+     52858,
+     "1510.2050 Couros e peles de bovinos e equídeos simplesmente curtidos (p. ex. pré-curtimento vegetal), exceto ao cromo (wet-blue), ou recurtidos"
+    ],
+    [
+     52859,
+     "1510.2060 Couros e peles de bovinos (incluindo os búfalos) e equídeos apergaminhados ou preparados após curtimento ou secagem (couros acabados)"
+    ],
+    [
+     52860,
+     "1510.2063 Couros e peles inteiros de bovinos (incluindo os búfalos), no estado seco (\"crust\") ou recurtidos"
+    ],
+    [
+     52861,
+     "1510.2065 Couros e peles inteiros, de bovinos (incluindo os búfalos), no estado seco (\"crust\")"
+    ],
+    [
+     52862,
+     "1510.2067 Couros e peles inteiros, de bovinos (incluindo os búfalos), simplesmente curtidos ao cromo (wet-blue)"
+    ],
+    [
+     52863,
+     "1510.2070 Couros e peles com acabamento metalizado, envernizado ou revestido"
     ],
     [
      52866,
@@ -232,6 +312,10 @@
     [
      52876,
      "1529.2010 Artigos de couro natural ou reconstituído para usos técnicos (correias transportadoras, correias de transmissão, juntas, tubos, mangueiras etc.)"
+    ],
+    [
+     52877,
+     "1529.2020 Artigos de seleiro ou de correeiro para quaisquer animais, de qualquer material (arreios, selas, focinheiras, coleiras, etc.)"
     ],
     [
      52878,
@@ -276,6 +360,10 @@
     [
      52889,
      "1531.9010 Serviços relacionados à confecção de calçados com a parte superior de couro natural"
+    ],
+    [
+     52918,
+     "1539.9030 Serviços relacionados à confecção de calçados de borracha (não sintética), têxtil ou de outros materiais, exceto material sintético, couro e tênis para uso casual"
     ]
    ]
   }
