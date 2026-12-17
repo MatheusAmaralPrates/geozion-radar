@@ -1,0 +1,489 @@
+{
+ "gerado": "2026-12-17T17:57:52Z",
+ "ibge": [
+  {
+   "tabela": "1025",
+   "nome": "Número de estabelecimentos agropecuários com mais de 50 cabeças em 31/12, Número de cabeças de bovinos nos estabelecimentos agropecuários com mais de 50 cabeças em 31/12 e Valor dos bovinos nos estabelecimentos agropecuários com mais de 50 cabeças em 31/12, por Movimento pecuário de bovinos nos estabelecimentos agropecuários com mais de 50 cabeças em 31/12, condição do produtor em relação às terras, finalidade da criaçãos, grupos de cabeças de bovinos e grupos de área de pastagem",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": [
+    [
+     7940,
+     "Finalidade da criação",
+     [
+      "Corte",
+      "Corte - cria",
+      "Corte - recria",
+      "Corte - engorda",
+      "Corte - cria e recria",
+      "Corte - cria e engorda",
+      "Corte - recria e engorda",
+      "Corte - cria, recria e engorda",
+      "Leite"
+     ]
+    ]
+   ]
+  },
+  {
+   "tabela": "1034",
+   "nome": "Efetivo de bovinos e Área média de pastagem por cabeça de bovino - série histórica (1920/2006)",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "1097",
+   "nome": "Produção e Venda de leite de vaca no ano nos estabelecimentos agropecuários, por condição do produtor em relação às terras, grupos de cabeças de bovinos, grupos de atividade econômica e grupos de área de pastagem",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "1224",
+   "nome": "Número de estabelecimentos agropecuários com bovinos e Número de cabeças de bovinos por agricultura familiar e não familiar",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "1729",
+   "nome": "Efetivo de bovinos nos estabelecimentos agropecuários em 31/12, por condição do produtor em relação às terras, grupos de cabeças, grupos de atividade econômica e grupos de área de pastagem - (MDA - PRONAF)",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "1982",
+   "nome": "Movimento pecuário de bovinos no ano nos estabelecimentos agropecuários, por condição do produtor em relação às terras - (MDA - PRONAF)",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "2218",
+   "nome": "Movimento pecuário de bovinos no ano nos estabelecimentos agropecuários, com agricultura familiar e não familiar, por grupos de cabeças e grupos de atividade econômica - (MDA)",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "2219",
+   "nome": "Movimento pecuário de bovinos no ano nos estabelecimentos agropecuários, com agricultura familiar e não familiar, por grupos de área de pastagem e grupos de área total - (MDA)",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "2360",
+   "nome": "Efetivo de bovinos nos estabelecimentos agropecuários em 31/12, com agricultura familiar e não familiar, por condição do produtor em relação às terras, grupos de cabeças, grupos de atividade econômica e grupos de área de pastagem - (MDA)",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "2370",
+   "nome": "Movimento pecuário de bovinos no ano nos estabelecimentos agropecuários, com agricultura familiar e não familiar, por condição do produtor em relação às terras - (MDA)",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "2379",
+   "nome": "Movimento pecuário de bovinos no ano nos estabelecimentos agropecuários, com agricultura familiar e não familiar, por condição do produtor em relação às terras, grupos de atividade econômica e grupos de área de pastagem - (MDA)",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "2380",
+   "nome": "Número de estabelecimentos agropecuários, com agricultura familiar e não familiar, Número de cabeças de bovinos e Valor dos bovinos, por movimento pecuário de bovinos no ano, condição do produtor em relação às terras, grupos de cabeças, grupos de atividade econômica e grupos de área de pastagem - (MDA)",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "2381",
+   "nome": "Produção e Venda de leite de vaca no ano nos estabelecimentos agropecuários, com agricultura familiar e não familiar, por condição do produtor em relação às terras, grupos de área total e grupos de cabeças de bovinos - (MDA)",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "2449",
+   "nome": "Movimento pecuário de bovinos no ano nos estabelecimentos agropecuários, por condição do produtor em relação às terras, grupos de atividade econômica e grupos de área de pastagem - (MDA - PRONAF)",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "2450",
+   "nome": "Número de estabelecimentos agropecuários, Número de cabeças de bovinos e Valor dos bovinos, por movimento pecuário de bovinos no ano, condição do produtor em relação às terras, grupos de cabeças, grupos de atividade econômica e grupos de área de pastagem - (MDA - PRONAF)",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "2512",
+   "nome": "Produção e Venda de leite de vaca no ano nos estabelecimentos agropecuários, com agricultura familiar e não familiar, por condição do produtor em relação às terras, grupos de cabeças de bovinos, grupos de atividade econômica e grupos de área de pastagem - (MDA)",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "3064",
+   "nome": "Produção e Venda de leite de vaca no ano nos estabelecimentos agropecuários, por condição do produtor em relação às terras, grupos de área total e grupos de cabeças de bovinos - (MDA - PRONAF)",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "4111",
+   "nome": "Produção e Venda de leite de vaca no ano nos estabelecimentos agropecuários, por grupos de cabeças de bovinos e classificações de médio produtor",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "488",
+   "nome": "Quantidade produzida de leite por finalidade do rebanho bovino e condição do produtor em relação às terras",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": [
+    [
+     225,
+     "Finalidade do rebanho bovino",
+     [
+      "Leite",
+      "Corte e leite"
+     ]
+    ]
+   ]
+  },
+  {
+   "tabela": "489",
+   "nome": "Quantidade produzida de leite por finalidade do rebanho bovino e grupo de atividade econômica",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": [
+    [
+     225,
+     "Finalidade do rebanho bovino",
+     [
+      "Leite",
+      "Corte e leite"
+     ]
+    ]
+   ]
+  },
+  {
+   "tabela": "490",
+   "nome": "Quantidade produzida de leite por grupos de área total e finalidade do rebanho bovino",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": [
+    [
+     225,
+     "Finalidade do rebanho bovino",
+     [
+      "Leite",
+      "Corte e leite"
+     ]
+    ]
+   ]
+  },
+  {
+   "tabela": "5450",
+   "nome": "Efetivo de bovinos nos estabelecimentos agropecuários em 31/12, por grupos de cabeças, classe de idade e nível de instrução da pessoa que dirige o estabelecimento",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "6910",
+   "nome": "Número de estabelecimentos agropecuários com bovinos, Efetivos e Venda, por tipologia, condição do produtor em relação às terras, grupos de cabeças de bovinos e grupos de atividade econômica",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "6911",
+   "nome": "Número de estabelecimentos agropecuários com bovinos, Efetivos e Venda, por tipologia, grupos de área de pastagem e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "6912",
+   "nome": "Número de estabelecimentos agropecuários que produziram leite de vaca, Vacas ordenhadas nos estabelecimentos agropecuários, Quantidade produzida de leite de vaca, Valor da produção de leite de vaca, Número de estabelecimentos agropecuários que venderam leite de vaca cru, Quantidade vendida de leite de vaca cru e Valor da venda de leite de vaca cru, por tipologia, condição do produtor em relação às terras e grupos de cabeças de bovinos",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "782",
+   "nome": "Movimento pecuário de bovinos no ano nos estabelecimentos agropecuários, por grupos de cabeças e grupos de atividade econômica",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "783",
+   "nome": "Movimento pecuário de bovinos no ano nos estabelecimentos agropecuários, por grupos de área de pastagem e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "8582",
+   "nome": "Número de estabelecimentos agropecuários com bovinos, Efetivos e Venda, por pertencimento a Unidade de Conservação (UC) versus Agricultura Familiar, condição do produtor em relação às terras, grupos de cabeças de bovinos e grupos de atividade econômica",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "8583",
+   "nome": "Número de estabelecimentos agropecuários com bovinos, Efetivos e Venda, por pertencimento a Unidade de Conservação (UC) versus Agricultura Familiar, grupos de área de pastagem e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "8584",
+   "nome": "Número de estabelecimentos agropecuários que produziram leite de vaca, Vacas ordenhadas nos estabelecimentos agropecuários, Quantidade produzida de leite de vaca, Valor da produção de leite de vaca, Número de estabelecimentos agropecuários que venderam leite de vaca cru, Quantidade vendida de leite de vaca cru e Valor da venda de leite de vaca cru, por pertencimento a Unidade de Conservação (UC) versus Agricultura Familiar, condição do produtor em relação às terras e grupos de cabeças de bovinos",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "8791",
+   "nome": "Número de estabelecimentos agropecuários com bovinos, Efetivos e Venda, por pertencimento a Terra Indígena (TI) versus Agricultura Familiar, condição do produtor em relação às terras, grupos de cabeças de bovinos e grupos de atividade econômica",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "8792",
+   "nome": "Número de estabelecimentos agropecuários com bovinos, Efetivos e Venda, por pertencimento a Terra Indígena (TI) versus Agricultura Familiar, grupos de área de pastagem e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "8793",
+   "nome": "Número de estabelecimentos agropecuários que produziram leite de vaca, Vacas ordenhadas nos estabelecimentos agropecuários, Quantidade produzida de leite de vaca, Valor da produção de leite de vaca, Número de estabelecimentos agropecuários que venderam leite de vaca cru, Quantidade vendida de leite de vaca cru e Valor da venda de leite de vaca cru, por pertencimento a Terra Indígena (TI) versus Agricultura Familiar, condição do produtor em relação às terras e grupos de cabeças de bovinos",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "8986",
+   "nome": "Número de estabelecimentos agropecuários com bovinos, Efetivos e Venda, por cor ou raça do produtor, condição do produtor em relação às terras, grupos de cabeças de bovinos e grupos de atividade econômica",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "8987",
+   "nome": "Número de estabelecimentos agropecuários com bovinos, Efetivos e Venda, por cor ou raça do produtor, grupos de área de pastagem e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "8988",
+   "nome": "Número de estabelecimentos agropecuários que produziram leite de vaca, Vacas ordenhadas nos estabelecimentos agropecuários, Quantidade produzida de leite de vaca, Valor da produção de leite de vaca, Número de estabelecimentos agropecuários que venderam leite de vaca cru, Quantidade vendida de leite de vaca cru e Valor da venda de leite de vaca cru, por cor ou raça do produtor, condição do produtor em relação às terras e grupos de cabeças de bovinos",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "9128",
+   "nome": "Número de estabelecimentos agropecuários com bovinos, Efetivos e Venda, por existência de dirigentes de cor ou raça preta ou parda (produtor ou cônjuge) versus agricultura familiar, condição do produtor em relação às terras, grupos de cabeças de bovinos e grupos de atividade econômica",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "9129",
+   "nome": "Número de estabelecimentos agropecuários com bovinos, Efetivos e Venda, por existência de dirigentes de cor ou raça preta ou parda (produtor ou cônjuge) versus agricultura familiar, grupos de área de pastagem e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "9130",
+   "nome": "Número de estabelecimentos agropecuários que produziram leite de vaca, Vacas ordenhadas nos estabelecimentos agropecuários, Quantidade produzida de leite de vaca, Valor da produção de leite de vaca, Número de estabelecimentos agropecuários que venderam leite de vaca cru, Quantidade vendida de leite de vaca cru e Valor da venda de leite de vaca cru, por existência de dirigentes de cor ou raça preta ou parda (produtor ou cônjuge) versus agricultura familiar, condição do produtor em relação às terras e grupos de cabeças de bovinos",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "919",
+   "nome": "Confinamento de bovinos nos estabelecimentos agropecuários com mais de 50 cabeças de bovinos em 31/12, por condição do produtor em relação às terras, grupos de atividade econômica e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "920",
+   "nome": "Utilização de pastos comuns ou alugados fora dos estabelecimentos agropecuários com mais de 50 cabeças de bovinos em 31/12, por condição do produtor em relação às terras, grupos de atividade econômica e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "921",
+   "nome": "Suplementação alimentar e rastreamento de animais nos estabelecimentos agropecuários com mais de 50 cabeças de bovinos em 31/12, por condição do produtor em relação às terras, grupos de atividade econômica e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "922",
+   "nome": "Efetivo de bovinos nos estabelecimentos agropecuários em 31/12, por condição do produtor em relação às terras, grupos de cabeças, grupos de atividade econômica, grupos de área de pastagem e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "923",
+   "nome": "Movimento pecuário de bovinos no ano nos estabelecimentos agropecuários, por condição do produtor em relação às terras",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "925",
+   "nome": "Efetivo de bovinos nos estabelecimentos agropecuários com mais de 50 cabeças em 31/12, por composição do efetivo, condição do produtor em relação às terras, finalidade da criação, grupos de atividade econômica, grupos de área de pastagem e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": [
+    [
+     12627,
+     "Composição do efetivo de bovinos nos estabelecimentos agropecuários com mais de 50 cabeças em 31/12",
+     [
+      "De 2 anos e mais - bois e garrotes para corte"
+     ]
+    ],
+    [
+     7940,
+     "Finalidade da criação",
+     [
+      "Corte",
+      "Corte - cria",
+      "Corte - recria",
+      "Corte - engorda",
+      "Corte - cria e recria",
+      "Corte - cria e engorda",
+      "Corte - recria e engorda",
+      "Corte - cria, recria e engorda",
+      "Leite"
+     ]
+    ]
+   ]
+  },
+  {
+   "tabela": "9250",
+   "nome": "Número de estabelecimentos agropecuários com bovinos, Efetivos e Venda, por existência de dirigentes de cor ou raça indígena (produtor ou cônjuge) versus agricultura familiar, condição do produtor em relação às terras, grupos de cabeças de bovinos e grupos de atividade econômica",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "9251",
+   "nome": "Número de estabelecimentos agropecuários com bovinos, Efetivos e Venda, por existência de dirigentes de cor ou raça indígena (produtor ou cônjuge) versus agricultura familiar, grupos de área de pastagem e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "9252",
+   "nome": "Número de estabelecimentos agropecuários que produziram leite de vaca, Vacas ordenhadas nos estabelecimentos agropecuários, Quantidade produzida de leite de vaca, Valor da produção de leite de vaca, Número de estabelecimentos agropecuários que venderam leite de vaca cru, Quantidade vendida de leite de vaca cru e Valor da venda de leite de vaca cru, por existência de dirigentes de cor ou raça indígena (produtor ou cônjuge) versus agricultura familiar, condição do produtor em relação às terras e grupos de cabeças de bovinos",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "926",
+   "nome": "Movimento pecuário de bovinos no ano nos estabelecimentos agropecuários por condição do produtor em relação às terras, grupos de atividade econômica, grupos de área de pastagem e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "927",
+   "nome": "Efetivo de bovinos nos estabelecimentos agropecuários com mais de 50 cabeças em 31/12, total, confinados e que usam pastos comuns ou alugados fora do estabelecimento, por condição do produtor em relação às terras, finalidade da criação, grupos de cabeças e grupos de área de pastagem",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": [
+    [
+     7940,
+     "Finalidade da criação",
+     [
+      "Corte",
+      "Corte - cria",
+      "Corte - recria",
+      "Corte - engorda",
+      "Corte - cria e recria",
+      "Corte - cria e engorda",
+      "Corte - recria e engorda",
+      "Corte - cria, recria e engorda",
+      "Leite"
+     ]
+    ]
+   ]
+  },
+  {
+   "tabela": "928",
+   "nome": "Número de estabelecimentos agropecuários, Número de cabeças de bovinos e Valor dos bovinos, por movimento pecuário de bovinos no ano, condição do produtor em relação às terras, grupos de cabeças, grupos de atividade econômica e grupos de área de pastagem",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "929",
+   "nome": "Número de estabelecimentos agropecuários com mais de 50 cabeças de bovinos em 31/12, Número de cabeças de bovinos nos estabelecimentos agropecuários com mais de 50 cabeças em 31/12 e Valor dos bovinos nos estabelecimentos agropecuários com mais de 50 cabeças em 31/12, por Movimento pecuário de bovinos nos estabelecimentos agropecuários com mais de 50 cabeças em 31/12, condição do produtor em relação às terras, finalidade da criaçãos, grupos de atividade econômica e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": [
+    [
+     7940,
+     "Finalidade da criação",
+     [
+      "Corte",
+      "Corte - cria",
+      "Corte - recria",
+      "Corte - engorda",
+      "Corte - cria e recria",
+      "Corte - cria e engorda",
+      "Corte - recria e engorda",
+      "Corte - cria, recria e engorda",
+      "Leite"
+     ]
+    ]
+   ]
+  },
+  {
+   "tabela": "930",
+   "nome": "Movimento pecuário de bovinos vendidos no ano nos estabelecimentos agropecuários com mais de 50 cabeças em 31/12 por condição do produtor em relação às terras, finalidade da criação, grupos de cabeças, grupos de atividade econômica e grupos de área de pastagem",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": [
+    [
+     7940,
+     "Finalidade da criação",
+     [
+      "Corte",
+      "Corte - cria",
+      "Corte - recria",
+      "Corte - engorda",
+      "Corte - cria e recria",
+      "Corte - cria e engorda",
+      "Corte - recria e engorda",
+      "Corte - cria, recria e engorda",
+      "Leite"
+     ]
+    ]
+   ]
+  },
+  {
+   "tabela": "931",
+   "nome": "Movimento pecuário de bovinos vendidos no ano nos estabelecimentos agropecuários com mais de 50 cabeças em 31/12 por condição do produtor em relação às terras, finalidade da criação, grupos de atividade econômica, grupos de área de pastagem e grupos de área total",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": [
+    [
+     7940,
+     "Finalidade da criação",
+     [
+      "Corte",
+      "Corte - cria",
+      "Corte - recria",
+      "Corte - engorda",
+      "Corte - cria e recria",
+      "Corte - cria e engorda",
+      "Corte - recria e engorda",
+      "Corte - cria, recria e engorda",
+      "Leite"
+     ]
+    ]
+   ]
+  },
+  {
+   "tabela": "933",
+   "nome": "Produção e Venda de leite de vaca no ano nos estabelecimentos agropecuários, por condição do produtor em relação às terras, grupos de área total e grupos de cabeças de bovinos",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": []
+  },
+  {
+   "tabela": "935",
+   "nome": "Inseminação artificial e transferência de embriões em vacas nos estabelecimentos agropecuários com mais de 50 bovinos em 31/12 por condição do produtor em relação `as terras, grupos de cabeças, finalidade da criação, grupos de atividade econômica e grupos de área de pastagem",
+   "pesquisa": "Censo Agropecuário",
+   "classificacoes": [
+    [
+     7940,
+     "Finalidade da criação",
+     [
+      "Corte",
+      "Corte - cria",
+      "Corte - recria",
+      "Corte - engorda",
+      "Corte - cria e recria",
+      "Corte - cria e engorda",
+      "Corte - recria e engorda",
+      "Corte - cria, recria e engorda",
+      "Leite"
+     ]
+    ]
+   ]
+  }
+ ],
+ "pia": [],
+ "ncm": []
+}
