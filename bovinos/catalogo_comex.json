@@ -1,0 +1,397 @@
+{
+ "gerado": "2026-12-17T17:57:46Z",
+ "ibge": [],
+ "pia": [],
+ "ncm": [
+  {
+   "ncm": "02023000",
+   "nome": "Carnes desossadas de bovino, congeladas",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "02013000",
+   "nome": "Carnes desossadas de bovino, frescas ou refrigeradas",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "01022990",
+   "nome": "Outros bovinos vivos",
+   "grupo": "vivo"
+  },
+  {
+   "ncm": "16025000",
+   "nome": "Preparações alimentícias e conservas, da espécie bovina",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "15021012",
+   "nome": "Sebo bovino fundido (incluindo o premier jus)",
+   "grupo": "sebo"
+  },
+  {
+   "ncm": "41071220",
+   "nome": "Outros couros e peles inteiros, de bovinos (incluindo os búfalos), divididos, com o lado flor",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "02062990",
+   "nome": "Outras miudezas comestíveis de bovino, congeladas",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "64039990",
+   "nome": "Outros calçados sola exterior borracha/plástico, de couro/natural",
+   "grupo": "calcado"
+  },
+  {
+   "ncm": "41041114",
+   "nome": "Outros couros e peles de bovinos (incluindo os búfalos), plena flor, não divididos, no estado úmido",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41041940",
+   "nome": "Outros couros e peles de bovinos (incluindo os búfalos), no estado úmido",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41079210",
+   "nome": "Couros e peles, incluindo as tiras, de bovinos (incluindo os búfalos), preparados, divididos, com o lado flor",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41044130",
+   "nome": "Outros couros e peles de bovinos (incluindo os búfalos), no estado seco (crust)",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41041124",
+   "nome": "Outros couros e peles de bovinos (incluindo os búfalos), divididos, com o lado flor, no estado úmido",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "02062100",
+   "nome": "Línguas de bovino, congeladas",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "41015010",
+   "nome": "Couros e peles em bruto, de bovinos, inteiros, de peso unitário superior a 16 kg, sem dividir",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "02062200",
+   "nome": "Fígados de bovino, congelados",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "64039190",
+   "nome": "Outros calçados sola exterior de couro natural, cobrindo o tornozelo",
+   "grupo": "calcado"
+  },
+  {
+   "ncm": "64035990",
+   "nome": "Outros calçados sola exterior de couro natural, cobrindo o tornozelo",
+   "grupo": "calcado"
+  },
+  {
+   "ncm": "02062910",
+   "nome": "Rabos de bovino, congelados",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "02022090",
+   "nome": "Outras peças não desossadas de bovino, congeladas",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "02102000",
+   "nome": "Carnes de bovinos, salgadas/em salmoura/secas/defumadas",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "41071210",
+   "nome": "Couros e peles inteiros, de bovinos (incluindo os búfalos), divididos, com o lado flor, de superfície unitária não superior a 2,6 m2",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "15021019",
+   "nome": "Outros sebos bovinos",
+   "grupo": "sebo"
+  },
+  {
+   "ncm": "02012010",
+   "nome": "Quartos dianteiros não desossadados de bovino, frescos/refrigerados",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "15021011",
+   "nome": "Sebo bovino, em bruto",
+   "grupo": "sebo"
+  },
+  {
+   "ncm": "64035190",
+   "nome": "Outros calçados sola exterior de couro natural, cobrindo o tornozelo",
+   "grupo": "calcado"
+  },
+  {
+   "ncm": "41079110",
+   "nome": "Couros e peles, incluindo as tiras, de bovinos (incluindo os búfalos), preparados, plena flor, não divididos",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "01022190",
+   "nome": "Outros bovinos reprodutores de raça pura",
+   "grupo": "vivo"
+  },
+  {
+   "ncm": "01029000",
+   "nome": "Outros animais vivos da espécie bovina",
+   "grupo": "vivo"
+  },
+  {
+   "ncm": "02012090",
+   "nome": "Outras peças não desossadas de bovino, frescas ou refrigeradas",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "05111000",
+   "nome": "Sêmen de bovino",
+   "grupo": "genetica"
+  },
+  {
+   "ncm": "41044120",
+   "nome": "Outros couros e peles de bovinos (incluindo os búfalos), curtidos ao vegetal, para solas, no estado seco (crust)",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "64034000",
+   "nome": "Outros calçados de couro natural, com biqueira protetora de metal",
+   "grupo": "calcado"
+  },
+  {
+   "ncm": "02022020",
+   "nome": "Quartos traseiros não desossados de bovino, congelados",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "41079910",
+   "nome": "Outros couros e peles, de bovinos, preparados",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41044910",
+   "nome": "Couros e peles inteiros, de bovinos (incluindo os búfalos), de superfície unitária não superior a 2,6 m2, no estado seco (crust)",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "02022010",
+   "nome": "Quartos dianteiros não desossados de bovino, congelados",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "42010090",
+   "nome": "Artigos de seleiro ou de correeiro, de outras matérias",
+   "grupo": "selaria"
+  },
+  {
+   "ncm": "15021090",
+   "nome": "Outras gorduras bovinas",
+   "grupo": "sebo"
+  },
+  {
+   "ncm": "42010010",
+   "nome": "Artigos de seleiro ou de correeiro, de couro natural ou reconstituído",
+   "grupo": "selaria"
+  },
+  {
+   "ncm": "02012020",
+   "nome": "Quartos traseiros não desossados de bovino, frescos/refrigados",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "41015030",
+   "nome": "Couros e peles em bruto, de bovinos, inteiros, de peso unitário superior a 16 kg, divididos, sem o lado flor",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "64031900",
+   "nome": "Calçados para outros esportes, de couro natural",
+   "grupo": "calcado"
+  },
+  {
+   "ncm": "41044920",
+   "nome": "Outros couros e peles de bovinos (incluindo os búfalos), no estado seco (crust)",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41071920",
+   "nome": "Outros couros e peles inteiros de bovinos (incluindo os búfalos), preparados",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41071120",
+   "nome": "Outros couros e peles inteiros, de bovinos (incluindo os búfalos), plena flor, não divididos",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "01022110",
+   "nome": "Bovinos reprodutores raça pura, prenhe ou com cria ao pé",
+   "grupo": "vivo"
+  },
+  {
+   "ncm": "41044110",
+   "nome": "Couros e peles inteiros, de bovinos (incluindo os búfalos), de superfície unitária não superior a 2,6 m2, no estado seco (crust)",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "02061000",
+   "nome": "Miudezas comestíveis de bovino, frescas ou refrigeradas",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "41071110",
+   "nome": "Couros e peles inteiros, de bovinos (incluindo os búfalos), plena flor, não divididos, de superfície unitária não superior a 2,6 m2",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41041121",
+   "nome": "Couros e peles inteiros, de bovinos (incluindo os búfalos), de superfície unitária não superior a 2,6 m2, simplesmente curtidos ao cromo (wet-blue), divididos, com o lado flor, no estado úmido",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41041123",
+   "nome": "Outros couros e peles de bovinos (incluindo os búfalos), com pré-curtimenta vegetal, divididos, com o lado flor, no estado úmido",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41071910",
+   "nome": "Couros e peles de bovinos (incluindo os búfalos), preparados, de superfície unitária não superior a 2,6 m2",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "64039910",
+   "nome": "Calçados com sola de madeira, sem palmilha e biqueira protetora de metal",
+   "grupo": "calcado"
+  },
+  {
+   "ncm": "41041113",
+   "nome": "Outros couros e peles de bovinos (incluindo os búfalos), com pré-curtimenta vegetal, plena flor, não divididos",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41019030",
+   "nome": "Outros couros e peles, de bovino, incluindo dorsos, meios-dorsos e flancos, divididos, sem o lado flor",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41019010",
+   "nome": "Outros couros e peles, de bovino, incluindo dorsos, meios-dorsos e flancos, divididos, sem dividir",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "64039110",
+   "nome": "Calçados com sola de madeira, sem palmilha e biqueira protetora de metal",
+   "grupo": "calcado"
+  },
+  {
+   "ncm": "64032000",
+   "nome": "Calçados de couro natural, com parte superior em tiras, etc.",
+   "grupo": "calcado"
+  },
+  {
+   "ncm": "41041111",
+   "nome": "Couros e peles inteiros, de bovinos (incluindo os búfalos), de superfície unitária não superior a 2,6 m2, simplesmente curtidos ao cromo (wet-blue), plena flor, não divididos, no estado úmido",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "02011000",
+   "nome": "Carcaças e meias carcaças de bovino, frescas ou refrigeradas",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "64035110",
+   "nome": "Calçados com sola de madeira, sem palmilha e biqueira protetora de metal",
+   "grupo": "calcado"
+  },
+  {
+   "ncm": "02021000",
+   "nome": "Carcaças e meias-carcaças de bovino, congeladas",
+   "grupo": "carne"
+  },
+  {
+   "ncm": "64035910",
+   "nome": "Calçados com sola de madeira, sem palmilha e biqueira protetora de metal",
+   "grupo": "calcado"
+  },
+  {
+   "ncm": "41041910",
+   "nome": "Couros e peles inteiros, de bovinos (incluindo os búfalos), de superfície unitária não superior a 2,6 m2, simplesmente curtidos ao cromo (wet-blue), no estado úmido",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41015020",
+   "nome": "Couros e peles em bruto, de bovinos, inteiros, de peso unitário superior a 16 kg, divididos, com o lado flor",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "64031200",
+   "nome": "Calçados para esqui e para surfe de neve, de couro natural",
+   "grupo": "calcado"
+  },
+  {
+   "ncm": "41019020",
+   "nome": "Outros couros e peles, de bovino, incluindo dorsos, meios-dorsos e flancos, divididos, com o lado flor",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41041122",
+   "nome": "Outros couros e peles inteiros, de bovinos (incluindo os búfalos), de superfície unitária não superior a 2,6 m2, divididos, com o lado flor, no estado úmido",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "01022911",
+   "nome": "Outros bovinos para reprodução, prenhe ou com cria ao pé",
+   "grupo": "vivo"
+  },
+  {
+   "ncm": "01022919",
+   "nome": "Outros bovinos para reprodução",
+   "grupo": "vivo"
+  },
+  {
+   "ncm": "01023990",
+   "nome": "Outros búfalos",
+   "grupo": "vivo"
+  },
+  {
+   "ncm": "41041920",
+   "nome": "Outros couros e peles inteiros, de bovinos (incluindo os búfalos), de superfície unitária não superior a 2,6 m2, no estado úmido",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "01023919",
+   "nome": "Outros búfalos para reprodução, exceto reprodutores de raça pura",
+   "grupo": "vivo"
+  },
+  {
+   "ncm": "01023110",
+   "nome": "Búfalos reprodutores de raça pura, prenhe ou com cria ao pé",
+   "grupo": "vivo"
+  },
+  {
+   "ncm": "41041930",
+   "nome": "Outros couros e peles de bovinos (incluindo os búfalos), com pré-curtimenta vegetal, no estado úmido",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "41041112",
+   "nome": "Outros couros e peles inteiros, de bovinos (incluindo os búfalos), de superfície unitária não superior a 2,6 m2, plena flor, não divididos, no estado úmido",
+   "grupo": "couro"
+  },
+  {
+   "ncm": "01023190",
+   "nome": "Outros búfalos reprodutores de raça pura",
+   "grupo": "vivo"
+  }
+ ]
+}
