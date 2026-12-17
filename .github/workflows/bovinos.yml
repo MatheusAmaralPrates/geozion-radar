@@ -1,0 +1,59 @@
+name: Bovinos · abate, carcaça, couro, indústria e exportações (IBGE e Comex Stat)
+# Partes em paralelo (abate = Pesquisa Trimestral do Abate; couro = Pesquisa Trimestral do Couro; pia = PIA-Produto;
+# comex = exportações e importação de genética; busca = só lista tabelas do Censo Agro). Quais partes rodam está em tools/bovinos/partes.txt.
+# Cada parte retoma o que já está em bovinos/ na branch dados-brutos, então pode ser rodada de novo sem refazer tudo.
+on:
+  push:
+    branches: [main]
+    paths: ['tools/bovinos/**', '.github/workflows/bovinos.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs:
+      partes: ${{ steps.p.outputs.partes }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          P=$(python3 -c "import json; print(json.dumps([l.split('#')[0].strip() for l in open('tools/bovinos/partes.txt') if l.split('#')[0].strip()]))")
+          echo "partes: $P"; echo "partes=$P" >> "$GITHUB_OUTPUT"
+  bovinos:
+    needs: plano
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: ${{ fromJSON(needs.plano.outputs.partes) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Retomar o que já foi baixado
+        run: |
+          mkdir -p bovinos
+          git fetch -q origin dados-brutos && git archive origin/dados-brutos bovinos 2>/dev/null | tar -x || true
+          ls bovinos | wc -l; touch /tmp/marco_inicio; sleep 1
+      - name: Levantar (${{ matrix.parte }})
+        timeout-minutes: 180
+        run: python -u tools/bovinos/levanta.py --parte ${{ matrix.parte }}
+      - name: Gravar na branch dados-brutos
+        if: always()
+        run: |
+          # grava só o que esta parte baixou ou alterou: as partes rodam em paralelo e não podem sobrescrever umas às outras
+          mkdir -p /tmp/bovinos; find bovinos -type f -newer /tmp/marco_inicio -exec cp {} /tmp/bovinos/ \;
+          [ -n "$(ls /tmp/bovinos)" ] || { echo "nada novo"; exit 0; }
+          rm -rf bovinos
+          git config user.name geozion-bot; git config user.email bot@geozion.invalid
+          for i in 1 2 3 4 5; do
+            git fetch -q origin dados-brutos && git checkout -q -B dados-brutos origin/dados-brutos
+            mkdir -p bovinos && cp /tmp/bovinos/* bovinos/
+            git add bovinos
+            if git diff --cached --quiet; then echo "nada novo"; exit 0; fi
+            git commit -qm "bovinos: ${{ matrix.parte }}" && git push -q origin dados-brutos && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1

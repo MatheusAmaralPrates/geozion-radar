@@ -1,0 +1,6 @@
+# partes que rodam no próximo envio: abate, couro, pia, comex, busca
+abate
+couro
+pia
+comex
+busca
