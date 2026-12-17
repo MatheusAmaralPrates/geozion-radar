@@ -1,0 +1,284 @@
+{
+ "gerado": "2026-12-17T17:57:47Z",
+ "ibge": [],
+ "pia": [
+  {
+   "tabela": 7752,
+   "classif": 1264,
+   "arquivo": "pia_7752_1264.json",
+   "periodos": [
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "produtos": [
+    [
+     51741,
+     "1011.2020 Carnes de bovinos congeladas"
+    ],
+    [
+     51742,
+     "1011.2030 Carnes de bovinos frescas ou refrigeradas"
+    ],
+    [
+     51745,
+     "1011.2055 Gorduras de bovinos, ovinos ou caprinos em bruto (não fundidas)"
+    ],
+    [
+     51746,
+     "1011.2065 Gorduras de bovinos, ovinos ou caprinos refinadas (fundidas); p. ex. sebos"
+    ],
+    [
+     51748,
+     "1011.2080 Miudezas comestíveis de bovinos (línguas, fígados, rabos, etc.) frescas, refrigeradas ou congeladas"
+    ],
+    [
+     51750,
+     "1011.2100 Peles e couros em bruto de bovinos e equídeos, frescos, salgados ou secos (não curtidos ou apergaminhados)"
+    ],
+    [
+     51752,
+     "1011.2120 Produtos embutidos ou de salamaria e outras preparações de carnes de bovinos, tais como: carnes secas, salgadas, defumadas e temperadas; quando integrados ao abate; exceto pratos prontos congelados"
+    ],
+    [
+     51773,
+     "1013.2010 Carnes e miudezas comestíveis de animais; exceto bovinos e suínos; secas, salgadas ou defumadas; quando não integrado ao abate"
+    ],
+    [
+     51774,
+     "1013.2020 Carnes e miudezas comestíveis de bovinos, secas, salgadas ou defumadas; quando não integrado ao abate"
+    ],
+    [
+     52854,
+     "1510.2010 Aparas e outros desperdícios de couro; serragem, pó e farinha de couro"
+    ],
+    [
+     52855,
+     "1510.2020 Couro reconstituído à base de couro ou de fibras de couro, em chapas, folhas ou tiras"
+    ],
+    [
+     52856,
+     "1510.2040 Couros e peles com acabamento acamurçado (incluída a camurça combinada)"
+    ],
+    [
+     52863,
+     "1510.2070 Couros e peles com acabamento metalizado, envernizado ou revestido"
+    ],
+    [
+     52865,
+     "1510.2100 Couros ou peles de répteis ou de outros animais, curtidas ou \"crust\", apergaminhadas ou preparadas após curtimento"
+    ],
+    [
+     52866,
+     "1510.9010 Serviço de curtimento e outras preparações do couro e serviços relacionados"
+    ],
+    [
+     52869,
+     "1521.2030 Estojos de viagem, de toucador, de costura, etc., de couro natural ou artificial ou de outras matérias têxteis"
+    ],
+    [
+     52870,
+     "1521.2040 Estojos para usos diversos (óculos, binóculos, máquinas fotográficas, instrumentos musicais), de couro natural ou artificial ou de matérias têxteis"
+    ],
+    [
+     52872,
+     "1521.2060 Pastas de couro para documentos ou para estudantes"
+    ],
+    [
+     52873,
+     "1521.2070 Pastas para documentos ou para estudantes de qualquer material, exceto couro"
+    ],
+    [
+     52876,
+     "1529.2010 Artigos de couro natural ou reconstituído para usos técnicos (correias transportadoras, correias de transmissão, juntas, tubos, mangueiras etc.)"
+    ],
+    [
+     52878,
+     "1529.2025 Artigos diversos de couro natural ou reconstituído (p. ex. ossos de brinquedos para cães, capas de couro para bancos de veículos, correias transportadoras, correias de transmissão, juntas, tubos, mangueiras etc.)"
+    ],
+    [
+     52879,
+     "1529.2030 Artigos diversos de couro natural ou reconstituído (p. ex. ossos de brinquedos para cães, capas de couro para bancos de veículos, etc.)"
+    ],
+    [
+     52880,
+     "1529.2033 Carteiras para dinheiro ou documentos, porta-níqueis, cigarreiras, etc., de couro natural ou artificial ou de outras matérias têxteis"
+    ],
+    [
+     52881,
+     "1529.2065 Pastas de couro para documentos ou para estudantes"
+    ],
+    [
+     52882,
+     "1529.9010 Serviço de confecção de artefatos de couro e serviços relacionados"
+    ],
+    [
+     52884,
+     "1531.2010 Calçados femininos com a parte superior de couro natural (p. ex. sapatos, botas, sandálias, chinelos, etc.); exceto para esportes, de segurança e tênis para uso casual"
+    ],
+    [
+     52885,
+     "1531.2020 Calçados infantis com a parte superior de couro natural (sapatos, botas, sandálias, chinelos, etc.)"
+    ],
+    [
+     52886,
+     "1531.2030 Calçados masculinos com a parte superior de couro natural (p. ex. sapatos, sapatênis, botas, sandálias, chinelos, etc.); exceto para esportes, de segurança e tênis para uso casual"
+    ],
+    [
+     52887,
+     "1531.2045 Calçados de segurança (uso profissional) de couro natural, masculino ou feminino"
+    ],
+    [
+     52888,
+     "1531.2060 Calçados para esportes com a parte superior de couro natural, masculino ou feminino; exceto tênis para uso casual"
+    ],
+    [
+     52889,
+     "1531.9010 Serviços relacionados à confecção de calçados com a parte superior de couro natural"
+    ]
+   ]
+  },
+  {
+   "tabela": 10476,
+   "classif": 1264,
+   "arquivo": "pia_10476_1264.json",
+   "periodos": [
+    "2024"
+   ],
+   "produtos": [
+    [
+     51741,
+     "1011.2020 Carnes de bovinos congeladas"
+    ],
+    [
+     51742,
+     "1011.2030 Carnes de bovinos frescas ou refrigeradas"
+    ],
+    [
+     51745,
+     "1011.2055 Gorduras de bovinos, ovinos ou caprinos em bruto (não fundidas)"
+    ],
+    [
+     51746,
+     "1011.2065 Gorduras de bovinos, ovinos ou caprinos refinadas (fundidas); p. ex. sebos"
+    ],
+    [
+     51748,
+     "1011.2080 Miudezas comestíveis de bovinos (línguas, fígados, rabos, etc.) frescas, refrigeradas ou congeladas"
+    ],
+    [
+     51750,
+     "1011.2100 Peles e couros em bruto de bovinos e equídeos, frescos, salgados ou secos (não curtidos ou apergaminhados)"
+    ],
+    [
+     51752,
+     "1011.2120 Produtos embutidos ou de salamaria e outras preparações de carnes de bovinos, tais como: carnes secas, salgadas, defumadas e temperadas; quando integrados ao abate; exceto pratos prontos congelados"
+    ],
+    [
+     51773,
+     "1013.2010 Carnes e miudezas comestíveis de animais; exceto bovinos e suínos; secas, salgadas ou defumadas; quando não integrado ao abate"
+    ],
+    [
+     51774,
+     "1013.2020 Carnes e miudezas comestíveis de bovinos, secas, salgadas ou defumadas; quando não integrado ao abate"
+    ],
+    [
+     52854,
+     "1510.2010 Aparas e outros desperdícios de couro; serragem, pó e farinha de couro"
+    ],
+    [
+     52855,
+     "1510.2020 Couro reconstituído à base de couro ou de fibras de couro, em chapas, folhas ou tiras"
+    ],
+    [
+     52856,
+     "1510.2040 Couros e peles com acabamento acamurçado (incluída a camurça combinada)"
+    ],
+    [
+     52863,
+     "1510.2070 Couros e peles com acabamento metalizado, envernizado ou revestido"
+    ],
+    [
+     52865,
+     "1510.2100 Couros ou peles de répteis ou de outros animais, curtidas ou \"crust\", apergaminhadas ou preparadas após curtimento"
+    ],
+    [
+     52866,
+     "1510.9010 Serviço de curtimento e outras preparações do couro e serviços relacionados"
+    ],
+    [
+     52869,
+     "1521.2030 Estojos de viagem, de toucador, de costura, etc., de couro natural ou artificial ou de outras matérias têxteis"
+    ],
+    [
+     52870,
+     "1521.2040 Estojos para usos diversos (óculos, binóculos, máquinas fotográficas, instrumentos musicais), de couro natural ou artificial ou de matérias têxteis"
+    ],
+    [
+     52872,
+     "1521.2060 Pastas de couro para documentos ou para estudantes"
+    ],
+    [
+     52873,
+     "1521.2070 Pastas para documentos ou para estudantes de qualquer material, exceto couro"
+    ],
+    [
+     52876,
+     "1529.2010 Artigos de couro natural ou reconstituído para usos técnicos (correias transportadoras, correias de transmissão, juntas, tubos, mangueiras etc.)"
+    ],
+    [
+     52878,
+     "1529.2025 Artigos diversos de couro natural ou reconstituído (p. ex. ossos de brinquedos para cães, capas de couro para bancos de veículos, correias transportadoras, correias de transmissão, juntas, tubos, mangueiras etc.)"
+    ],
+    [
+     52879,
+     "1529.2030 Artigos diversos de couro natural ou reconstituído (p. ex. ossos de brinquedos para cães, capas de couro para bancos de veículos, etc.)"
+    ],
+    [
+     52880,
+     "1529.2033 Carteiras para dinheiro ou documentos, porta-níqueis, cigarreiras, etc., de couro natural ou artificial ou de outras matérias têxteis"
+    ],
+    [
+     52881,
+     "1529.2065 Pastas de couro para documentos ou para estudantes"
+    ],
+    [
+     52882,
+     "1529.9010 Serviço de confecção de artefatos de couro e serviços relacionados"
+    ],
+    [
+     52884,
+     "1531.2010 Calçados femininos com a parte superior de couro natural (p. ex. sapatos, botas, sandálias, chinelos, etc.); exceto para esportes, de segurança e tênis para uso casual"
+    ],
+    [
+     52885,
+     "1531.2020 Calçados infantis com a parte superior de couro natural (sapatos, botas, sandálias, chinelos, etc.)"
+    ],
+    [
+     52886,
+     "1531.2030 Calçados masculinos com a parte superior de couro natural (p. ex. sapatos, sapatênis, botas, sandálias, chinelos, etc.); exceto para esportes, de segurança e tênis para uso casual"
+    ],
+    [
+     52887,
+     "1531.2045 Calçados de segurança (uso profissional) de couro natural, masculino ou feminino"
+    ],
+    [
+     52888,
+     "1531.2060 Calçados para esportes com a parte superior de couro natural, masculino ou feminino; exceto tênis para uso casual"
+    ],
+    [
+     52889,
+     "1531.9010 Serviços relacionados à confecção de calçados com a parte superior de couro natural"
+    ]
+   ]
+  }
+ ],
+ "ncm": []
+}
