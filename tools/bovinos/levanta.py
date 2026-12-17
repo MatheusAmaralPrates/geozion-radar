@@ -1,11 +1,14 @@
-"""Levantamento da cadeia bovina para o Monitor (geozion.com.br): abate e carcaça, couro, indústria e exportações.
+"""Levantamento da cadeia bovina para o Monitor (geozion.com.br): abate e carcaça, couro, indústria, confinamento e exportações.
 
 Partes (--parte; quais rodam está em tools/bovinos/partes.txt):
   abate = IBGE, Pesquisa Trimestral do Abate (tabela 1092): cabeças e peso das carcaças por tipo de rebanho (bois,
-          vacas, novilhos, novilhas), Brasil e UF, trimestral desde 2010
-  couro = IBGE, Pesquisa Trimestral do Couro (tabela 1088): couro cru adquirido e curtido, Brasil e UF
-  pia   = IBGE, PIA-Produto (7752 e 10476): carne bovina, rações para bovinos, couro curtido, calçados de couro, selaria
-  comex = exportações por NCM, mês, país e UF (carne, miúdos, boi vivo, sebo, couro, calçados de couro, selaria)
+          vacas, novilhos, novilhas, vitelos), Brasil e UF, série inteira
+  couro = IBGE, Pesquisa Trimestral do Couro: couro cru adquirido por procedência (1088) e couro curtido por método (1090)
+  pia   = IBGE, PIA-Produto (7752 e 10476): carne bovina, rações, couro curtido, artefatos de couro, selaria, calçados de couro
+  comex = exportações por NCM, mês, país e UF (carne, miúdos, boi vivo, sebo, couro, calçados de couro, selaria, genética)
+          e importação de genética e boi vivo
+  censo = Censo Agro 2006: bovinos confinados (927) e inseminação/transferência de embriões (935); o Censo 2017 não perguntou
+  busca = só lista tabelas do Censo Agro sobre bovinos e confinamento
 Grava em bovinos/ (vai para a branch dados-brutos). O log mostra só o que achou e contagens.
 """
 import json, os, re, sys, time, unicodedata, urllib.request
@@ -29,7 +32,7 @@ def salva_catalogo(): json.dump(catalogo, open(f'{OUT}/catalogo_{PARTE}.json', '
 def trimestral(t, nome):
     m = get(f'{API}/{t}/metadados', 120)
     if not m: print(f'{nome} {t}: sem metadados', flush=True); return
-    pers = [str(p['id']) for p in (get(f'{API}/{t}/periodos', 120) or []) if str(p.get('id', '')) >= '201001']
+    pers = [str(p['id']) for p in (get(f'{API}/{t}/periodos', 120) or [])]   # série inteira (desde 1997)
     vs = '|'.join(str(v['id']) for v in m.get('variaveis', [])[:8])
     filtro, desc = [], []
     for c in m.get('classificacoes', []):
@@ -63,7 +66,31 @@ def acha(pesq, *palavras, padrao=None):
     ids = [int(x[1]) for x in achou]
     return padrao if (padrao in ids or not ids) else ids[0]
 if faz('abate'): trimestral(acha('abate', 'bovinos', 'carca', padrao=1092), 'Abate'); salva_catalogo()
-if faz('couro'): trimestral(acha('couro', 'couro', padrao=1088), 'Couro'); salva_catalogo()
+if faz('couro'):
+    trimestral(acha('couro', 'couro', padrao=1088), 'Couro')
+    trimestral(acha('couro', 'curtido', 'metodo', padrao=1090), 'Couro curtido'); salva_catalogo()
+def simples(t, nome, todas=r'finalidade'):
+    """Tabela do Censo Agro: 'Total' em cada classificação, menos as que casam com `todas` (vêm todas as categorias). Brasil e UFs."""
+    m = get(f'{API}/{t}/metadados', 120)
+    if not m: print(f'{nome} {t}: sem metadados', flush=True); return
+    pers = [str(p['id']) for p in (get(f'{API}/{t}/periodos', 120) or [])]
+    filtro, desc = [], []
+    for c in m.get('classificacoes', []):
+        cats = c.get('categorias', [])
+        esc = cats if re.search(todas, low(c.get('nome'))) else ([x for x in cats if low(x['nome']).strip() == 'total'] or cats[:1])
+        filtro.append(f"{c['id']}[{','.join(str(x['id']) for x in esc)}]"); desc.append([c['id'], c.get('nome'), [[x['id'], x['nome']] for x in esc]])
+    print(f"{nome} {t}: {(m.get('nome') or '')[:140]} · períodos {pers} · variáveis {[[v['id'], v['nome'], v.get('unidade')] for v in m.get('variaveis', [])]}", flush=True)
+    for d_ in desc: print(f'   classificação {d_[0]} {d_[1]}: {[x[1] for x in d_[2]]}', flush=True)
+    vs = '|'.join(str(v['id']) for v in m.get('variaveis', []))
+    out = {'tabela': t, 'nome': m.get('nome'), 'variaveis': [[v['id'], v['nome'], v.get('unidade')] for v in m.get('variaveis', [])], 'classificacoes': desc, 'periodos': pers}
+    for nv in ('N1', 'N3'):
+        d = get(f"{API}/{t}/periodos/{'|'.join(pers)}/variaveis/{vs}?localidades={nv}[all]&classificacao={'|'.join(filtro)}", 400)
+        n = sum(1 for v in d or [] for r in v.get('resultados', []) for s_ in r.get('series', []) for x in s_.get('serie', {}).values() if x not in ('-', '...', 'X', None))
+        print(f'   {nv}: {n} valores', flush=True); out[nv] = [d] if d else []
+    json.dump(out, open(f'{OUT}/ibge_{t}.json', 'w', encoding='utf-8'), ensure_ascii=False)
+    catalogo['ibge'].append({'tabela': t, 'nome': m.get('nome'), 'arquivo': f'ibge_{t}.json'})
+if faz('censo'):   # Censo Agro 2006: bovinos confinados (927) e inseminação artificial e transferência de embriões (935); o Censo 2017 não perguntou
+    simples(927, 'Confinamento 2006'); simples(935, 'Inseminação 2006'); salva_catalogo()
 if faz('busca'):   # só lista: onde o IBGE tem confinamento, sistema de criação ou finalidade do rebanho bovino
     achados = []
     for p in lista():
@@ -84,11 +111,12 @@ if faz('busca'):   # só lista: onde o IBGE tem confinamento, sistema de criaç�
 # ---------------------------------------------------------------- 2. PIA-Produto (indústria; só Brasil; um produto por consulta)
 def da_cadeia(nome):
     n = low(nome); cod = (nome or '').split(' ')[0]
-    if re.match(r'101\d\.', cod): return 'bovin' in n            # abate e carnes: só bovinos
-    if cod.startswith('1066.'): return bool(re.search(r'bovin|ruminant', n))   # rações
-    if re.search(r'ovino|caprino|suino|reptil|peixe|sintetic', n): return False
-    if re.match(r'15[0-2]\d\.', cod): return bool(re.search(r'couro|selar|correar|bovin', n))   # curtume, selaria, artefatos
-    if re.match(r'153\d\.', cod): return 'couro' in n             # calçados de couro
+    bov = 'bovin' in n and 'exceto bovin' not in n
+    outras = re.search(r'\bovin|caprin|suin|reptei|reptil|peixe|sintetic|plastic', n)   # \bovin não pega "bovinos"
+    if re.match(r'101\d\.', cod): return bov                                  # abate e carnes: só bovinos
+    if cod.startswith('1066.'): return True                                    # rações: o IBGE não separa por espécie; vem tudo para ver os nomes
+    if re.match(r'15[0-2]\d\.', cod): return bool(bov or (not outras and re.search(r'couro|sela|seleir|correei|correar|arreio', n)))
+    if re.match(r'153\d\.', cod): return 'couro' in n                        # calçados de couro
     return False
 def junta(d, dados):
     for v in d or []:
