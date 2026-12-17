@@ -1,10 +1,15 @@
 {
- "gerado": "2026-12-17T17:57:46Z",
+ "gerado": "2026-12-17T18:37:20Z",
  "ibge": [
   {
    "tabela": 1088,
    "nome": "Número de informantes e Quantidade de couro cru inteiro de bovino adquirido para curtimento, no mês e no trimestre, por procedência",
    "arquivo": "ibge_1088.json"
+  },
+  {
+   "tabela": 1090,
+   "nome": "Número de informantes e Quantidade de couro inteiro curtido de bovino, no mês e no trimestre, por método de curtimento",
+   "arquivo": "ibge_1090.json"
   }
  ],
  "pia": [],
