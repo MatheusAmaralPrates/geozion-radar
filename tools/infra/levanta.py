@@ -40,7 +40,7 @@ def esri2geo(g):
     if 'rings' in g: return {'type': 'Polygon', 'coordinates': g['rings']}   # anéis Esri: aproximação suficiente para distância e sobreposição
     return None
 
-def baixa_camada(url, chave, bbox=BBOX, mao=None, campos='*'):
+def baixa_camada(url, chave, bbox=BBOX, mao=None, campos='*', lote_max=500):
     """Baixa uma camada ArcGIS (FeatureServer/MapServer) em GeoJSON 4326, recortada no bbox, por lotes de objectIds."""
     meta = get(url, {'f': 'json'})
     if not meta or 'error' in meta:
@@ -50,7 +50,7 @@ def baixa_camada(url, chave, bbox=BBOX, mao=None, campos='*'):
     ids = get(url + '/query', {'where': '1=1', 'returnIdsOnly': 'true', 'f': 'json', **geo}, t=180)
     oids = sorted((ids or {}).get('objectIds') or [])
     print(f"{chave}: {meta.get('name')} · {meta.get('geometryType')} · {len(oids)} feições no recorte · campos {[f[0] for f in flds][:25]}", flush=True)
-    lote = max(50, min(int(meta.get('maxRecordCount') or 1000), 500)); feats = []
+    lote = max(20, min(int(meta.get('maxRecordCount') or 1000), lote_max)); feats = []
     for i in range(0, len(oids), lote):
         p = {'objectIds': ','.join(map(str, oids[i:i + lote])), 'outFields': campos, 'outSR': 4326, 'returnGeometry': 'true'}
         if mao: p['maxAllowableOffset'] = mao
@@ -136,7 +136,10 @@ if faz('energia'):
     sub = [l for l in lay if re.search(r'substation|subesta', low(l[1])) and op(l[1])]
     lin = [l for l in lay if re.search(r'transmission line|linhas? de transmiss', low(l[1])) and op(l[1])]
     for i, l in enumerate(sub[:2]): baixa_camada(f'{EPE}/{l[0]}', f'energia_subestacoes_{i}', bbox=BBOX)
-    for i, l in enumerate(lin[:2]): baixa_camada(f'{EPE}/{l[0]}', f'energia_linhas_{i}', bbox=BBOX, mao=0.002)
+    for i, l in enumerate(lin[:2]): baixa_camada(f'{EPE}/{l[0]}', f'energia_linhas_{i}', bbox=BBOX, mao=0.01, lote_max=25)   # linhas pesadas: lotes pequenos
+    # para a logística do etanol: bases de distribuição de combustíveis; usinas de etanol e de biodiesel da EPE para conferência
+    for rx, ch in ((r'fuel distribution depots', 'combustivel_bases'), (r'^ethanol plants', 'epe_usinas_etanol'), (r'^biodiesel plants', 'epe_usinas_biodiesel')):
+        for l in [l for l in lay if re.search(rx, low(l[1]))][:1]: baixa_camada(f'{EPE}/{l[0]}', ch, bbox=BBOX)
     if not sub or not lin:
         PAD = {'subestacao': r'subesta|substation', 'linha': r'linhas? de transmiss|transmission line'}
         ach = []
