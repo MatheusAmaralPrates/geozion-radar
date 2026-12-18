@@ -1,142 +1,75 @@
 {
- "gerado": "2026-12-18T01:53:32Z",
+ "gerado": "2026-12-18T02:51:10Z",
  "parte": "armazens",
- "camadas": [],
- "descoberta": [
+ "camadas": [
   {
-   "chave": "armazem",
-   "url": "https://geo.infrasa.gov.br/server/rest/services/MAPA_GRANEL_MIL1/MapServer/4",
-   "nome": "MAPA_GRANEL_MIL1 › FNS - EXTENSÃO SUL - OURO VERDE-ESTRELA D'OESTE",
-   "geometria": "esriGeometryPolyline"
-  },
-  {
-   "chave": "armazem",
-   "url": "https://geo.infrasa.gov.br/server/rest/services/MAPA_GRANEL_MIL1/MapServer/0",
-   "nome": "MAPA_GRANEL_MIL1 › EIXO - GRANEL",
-   "geometria": "esriGeometryPolyline"
-  },
-  {
-   "chave": "armazem",
-   "url": "https://geo.infrasa.gov.br/server/rest/services/MAPA_GRANEL_MIL1/MapServer/1",
-   "nome": "MAPA_GRANEL_MIL1 › PÁTIO",
-   "geometria": "esriGeometryPolyline"
-  },
-  {
-   "chave": "armazem",
-   "url": "https://geo.infrasa.gov.br/server/rest/services/MAPA_GRANEL_MIL1/MapServer/2",
-   "nome": "MAPA_GRANEL_MIL1 › PLATÔ",
-   "geometria": "esriGeometryPolyline"
-  },
-  {
-   "chave": "armazem",
-   "url": "https://geo.infrasa.gov.br/server/rest/services/MAPA_GRANEL_MIL1/MapServer/3",
-   "nome": "MAPA_GRANEL_MIL1 › ÁREA TOTAL - GRANEL",
-   "geometria": "esriGeometryPolygon"
-  },
-  {
-   "chave": "armazem",
-   "url": "https://geo.infrasa.gov.br/server/rest/services/MAPA_GRANEL_MIL1/MapServer/5",
-   "nome": "MAPA_GRANEL_MIL1 › ARCGIS.DBO.FNS_FIOL_FICO_FAIXA_DE_CONTROLE_VALEC_ATUAL_V57",
-   "geometria": "esriGeometryPolygon"
-  },
-  {
-   "chave": "armazem",
-   "url": "https://geo.infrasa.gov.br/server/rest/services/Hosted/Armazenagem/FeatureServer/0",
-   "nome": "Hosted/Armazenagem › Armazenagem",
-   "geometria": "esriGeometryPolygon"
-  },
-  {
-   "chave": "armazem",
+   "chave": "armazens_conab",
    "url": "https://geo.infrasa.gov.br/server/rest/services/Hosted/Armazens_CONAB/FeatureServer/0",
-   "nome": "Hosted/Armazens_CONAB › ArmazensCadastrados",
-   "geometria": "esriGeometryPoint"
+   "nome": "ArmazensCadastrados",
+   "n": 18775,
+   "arquivo": "infra/armazens_conab.json",
+   "kb": 172
   },
   {
-   "chave": "armazem",
+   "chave": "armazens_silos",
    "url": "https://geo.infrasa.gov.br/server/rest/services/Hosted/armazens_e_silos/FeatureServer/0",
-   "nome": "Hosted/armazens_e_silos › armazens-silos",
-   "geometria": "esriGeometryPoint"
+   "nome": "armazens-silos",
+   "n": 16676,
+   "arquivo": "infra/armazens_silos.json",
+   "kb": 176
   },
   {
-   "chave": "armazem",
+   "chave": "armazens_compilacao_2021",
    "url": "https://geo.infrasa.gov.br/server/rest/services/Hosted/Autoriza%C3%A7%C3%B5es_Ferrovi%C3%A1rias_WFL1/FeatureServer/39",
-   "nome": "Hosted/Autorizações_Ferroviárias_WFL1 › Armazéns_Brasil___2021___Compilação",
-   "geometria": "esriGeometryPoint"
+   "nome": "Armazéns_Brasil___2021___Compilação",
+   "n": 19187,
+   "arquivo": "infra/armazens_compilacao_2021.json",
+   "kb": 228
   },
   {
-   "chave": "armazem",
+   "chave": "armazens_deficit_ontl",
    "url": "https://geo.infrasa.gov.br/server/rest/services/Hosted/ONTL_Ind02_Deficit_Armazenagem/FeatureServer/0",
-   "nome": "Hosted/ONTL_Ind02_Deficit_Armazenagem › ONTL_Ind02_Deficit_Armazenagem",
-   "geometria": "esriGeometryPolygon"
+   "nome": "ONTL_Ind02_Deficit_Armazenagem",
+   "n": 5570,
+   "campos": [
+    "objectid",
+    "cd_mun",
+    "nm_mun",
+    "sg_uf",
+    "regiao",
+    "prod_ton",
+    "cap_ton",
+    "qtd_arm",
+    "deficit_t",
+    "pct_def",
+    "pnl_2050",
+    "idx_ind02",
+    "SHAPE__Length",
+    "SHAPE__Area"
+   ],
+   "arquivo": "infra/armazens_deficit_ontl.json",
+   "kb": 1430
   },
   {
-   "chave": "conab_link",
-   "url": "https://consultaweb.conab.gov.br/precospaa/home"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://portaldecomercializacao.conab.gov.br"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://portaldecomercializacao.conab.gov.br/#/home"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://portaldeinformacoes.conab.gov.br/produtos-360.html"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://sistemas.conab.gov.br/transparencia-armazem/consultar-armazens"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://sistemas.conab.gov.br/transparencia-armazem/consultar-solicitacao"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://sistemas.conab.gov.br/transparencia-armazem/recuperar-protocolo"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://sistemas.conab.gov.br/transparencia-armazem/solicitar-alteracao"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://solicitacaoarmazem.conab.gov.br/passo-1"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://www.gov.br/conab/pt-br/atuacao/armazenagem"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://www.gov.br/conab/pt-br/atuacao/armazenagem/legislacao-de-armazenagem"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://www.gov.br/conab/pt-br/atuacao/armazenagem/rede-armazenadora-da-conab"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://www.gov.br/conab/pt-br/atuacao/armazenagem/rede-armazenadora-privada-credenciada"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://www.gov.br/conab/pt-br/atuacao/armazenagem/saiba-mais-sobre-o-cadastro"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://www.gov.br/conab/pt-br/atuacao/armazenagem/saiba-mais-sobre-o-cadastro/sistema-de-cadastro-nacional-de-unidades-armazenadoras-sicarm"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://www.gov.br/conab/pt-br/atuacao/armazenagem/saiba-mais-sobre-o-cadastro/sistema-de-cadastro-nacional-de-unidades-armazenadoras-sicarm/"
-  },
-  {
-   "chave": "conab_link",
-   "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-plataforma-de-automacao/cidadao/consultar-as-minhas-solicitacoes"
+   "chave": "armazens_armazenagem",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/Hosted/Armazenagem/FeatureServer/0",
+   "nome": "Armazenagem",
+   "n": 44,
+   "campos": [
+    "fid0",
+    "id",
+    "nome_id",
+    "tipo_da_in",
+    "capacidade",
+    "area_m_",
+    "volume_m_",
+    "SHAPE__Length",
+    "SHAPE__Area"
+   ],
+   "arquivo": "infra/armazens_armazenagem.json",
+   "kb": 8
   }
  ],
+ "descoberta": [],
  "erros": []
 }
