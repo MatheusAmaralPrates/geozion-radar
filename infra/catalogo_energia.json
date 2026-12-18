@@ -1,19 +1,14 @@
 {
- "gerado": "2026-12-18T01:53:32Z",
+ "gerado": "2026-12-18T02:24:43Z",
  "parte": "energia",
  "camadas": [
   {
    "chave": "energia_subestacoes_0",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SE_Teste_aula1/MapServer/0",
-   "nome": "Subestações_-_Base_Existente",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/22",
+   "nome": "Electrical Substations - In Operation",
    "geometria": "esriGeometryPoint",
-   "n": 102,
+   "n": 109,
    "campos": [
-    [
-     "FID",
-     "FID",
-     "esriFieldTypeOID"
-    ],
     [
      "Shape",
      "Shape",
@@ -21,686 +16,604 @@
     ],
     [
      "Nome",
-     "Nome",
-     "esriFieldTypeString"
-    ],
-    [
-     "Concession",
-     "Concession",
+     "Name",
      "esriFieldTypeString"
     ],
     [
      "Ano_Opera",
-     "Ano_Opera",
+     "Year (COD)",
      "esriFieldTypeString"
     ],
     [
      "Tensao",
-     "Tensao",
+     "Voltage (kV)",
      "esriFieldTypeString"
     ],
     [
+     "Concession",
+     "Owner",
+     "esriFieldTypeString"
+    ],
+    [
+     "OBJECTID",
+     "OBJECTID",
+     "esriFieldTypeOID"
+    ],
+    [
      "longitude",
-     "longitude",
+     "Longitude",
      "esriFieldTypeDouble"
     ],
     [
      "latitude",
-     "latitude",
+     "Latitude",
      "esriFieldTypeDouble"
-    ],
-    [
-     "CD_MUN",
-     "CD_MUN",
-     "esriFieldTypeString"
     ]
    ],
    "arquivo": "infra/energia_subestacoes_0.geojson",
    "kb": 31,
-   "descricao": "Base de Subestaçõesde Energia da EPE (Planejadas e Em operação).Os pontos das subestações tem origem noponto central dá área sugerida nos dos Relatórios R1, nos locais indicados nos Relatórios R3, localização estudada nos estudos de impacto ambiental (EIA) eDeclarações de Utilidade Pública (DUP).É apresentado o pontodo estágio mais avançado. Data da atualização:14/09/2022"
-  },
-  {
-   "chave": "energia_subestacoes_1",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/EolicaOffshore_DB1/MapServer/3",
-   "nome": "Subestações - Existente",
-   "geometria": "esriGeometryPoint",
-   "n": 101,
-   "campos": [
-    [
-     "OBJECTID",
-     "OBJECTID",
-     "esriFieldTypeOID"
-    ],
-    [
-     "Id",
-     "Id",
-     "esriFieldTypeInteger"
-    ],
-    [
-     "Nome",
-     "Nome",
-     "esriFieldTypeString"
-    ],
-    [
-     "Concession",
-     "Concession",
-     "esriFieldTypeString"
-    ],
-    [
-     "Ano_Opera",
-     "Ano_Opera",
-     "esriFieldTypeString"
-    ],
-    [
-     "Tensao",
-     "Tensao",
-     "esriFieldTypeString"
-    ],
-    [
-     "Shape",
-     "Shape",
-     "esriFieldTypeGeometry"
-    ],
-    [
-     "created_user",
-     "created_user",
-     "esriFieldTypeString"
-    ],
-    [
-     "created_date",
-     "created_date",
-     "esriFieldTypeDate"
-    ],
-    [
-     "last_edited_user",
-     "last_edited_user",
-     "esriFieldTypeString"
-    ],
-    [
-     "last_edited_date",
-     "last_edited_date",
-     "esriFieldTypeDate"
-    ],
-    [
-     "longitude",
-     "longitude",
-     "esriFieldTypeDouble"
-    ],
-    [
-     "latitude",
-     "latitude",
-     "esriFieldTypeDouble"
-    ],
-    [
-     "CD_MUN",
-     "CD_MUN",
-     "esriFieldTypeString"
-    ]
-   ],
-   "arquivo": "infra/energia_subestacoes_1.geojson",
-   "kb": 42,
    "descricao": ""
   },
   {
    "chave": "energia_linhas_0",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/EolicaOffshore_DB1/MapServer/5",
-   "nome": "Linhas de Transmissão - Existente",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/23",
+   "nome": "Transmission Lines - In Operation",
    "geometria": "esriGeometryPolyline",
-   "n": 296,
+   "n": 0,
    "campos": [
-    [
-     "OBJECTID",
-     "OBJECTID",
-     "esriFieldTypeOID"
-    ],
-    [
-     "Id",
-     "Id",
-     "esriFieldTypeInteger"
-    ],
-    [
-     "Nome",
-     "Nome",
-     "esriFieldTypeString"
-    ],
-    [
-     "Concession",
-     "Concession",
-     "esriFieldTypeString"
-    ],
-    [
-     "Tensao",
-     "Tensao",
-     "esriFieldTypeDouble"
-    ],
-    [
-     "Extensao",
-     "Extensao",
-     "esriFieldTypeDouble"
-    ],
-    [
-     "created_us",
-     "created_us",
-     "esriFieldTypeString"
-    ],
-    [
-     "created_da",
-     "created_da",
-     "esriFieldTypeDate"
-    ],
-    [
-     "last_edite",
-     "last_edite",
-     "esriFieldTypeString"
-    ],
-    [
-     "last_edi_1",
-     "last_edi_1",
-     "esriFieldTypeDate"
-    ],
-    [
-     "Shape_STLe",
-     "Shape_STLe",
-     "esriFieldTypeDouble"
-    ],
     [
      "Shape",
      "Shape",
      "esriFieldTypeGeometry"
     ],
     [
+     "Nome",
+     "Name",
+     "esriFieldTypeString"
+    ],
+    [
      "Ano_Opera",
-     "Ano_Opera",
+     "Year (COD)",
      "esriFieldTypeSmallInteger"
     ],
     [
-     "created_user",
-     "created_user",
+     "Concession",
+     "Owner",
      "esriFieldTypeString"
     ],
     [
-     "created_date",
-     "created_date",
-     "esriFieldTypeDate"
-    ],
-    [
-     "last_edited_user",
-     "last_edited_user",
-     "esriFieldTypeString"
-    ],
-    [
-     "last_edited_date",
-     "last_edited_date",
-     "esriFieldTypeDate"
-    ],
-    [
-     "Shape_Length",
-     "Shape_Length",
+     "Tensao",
+     "Voltage (kV)",
      "esriFieldTypeDouble"
+    ],
+    [
+     "Extensao",
+     "Length",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "OBJECTID",
+     "OBJECTID",
+     "esriFieldTypeOID"
     ]
    ],
    "arquivo": "infra/energia_linhas_0.geojson",
-   "kb": 244,
-   "descricao": ""
-  },
-  {
-   "chave": "energia_linhas_1",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/EolicaOffshore_DB/MapServer/3",
-   "nome": "Linhas de Transmissão - Existente",
-   "geometria": "esriGeometryPolyline",
-   "n": 296,
-   "campos": [
-    [
-     "OBJECTID",
-     "OBJECTID",
-     "esriFieldTypeOID"
-    ],
-    [
-     "Id",
-     "Id",
-     "esriFieldTypeInteger"
-    ],
-    [
-     "Nome",
-     "Nome",
-     "esriFieldTypeString"
-    ],
-    [
-     "Concession",
-     "Concession",
-     "esriFieldTypeString"
-    ],
-    [
-     "Tensao",
-     "Tensao",
-     "esriFieldTypeDouble"
-    ],
-    [
-     "Extensao",
-     "Extensao",
-     "esriFieldTypeDouble"
-    ],
-    [
-     "created_us",
-     "created_us",
-     "esriFieldTypeString"
-    ],
-    [
-     "created_da",
-     "created_da",
-     "esriFieldTypeDate"
-    ],
-    [
-     "last_edite",
-     "last_edite",
-     "esriFieldTypeString"
-    ],
-    [
-     "last_edi_1",
-     "last_edi_1",
-     "esriFieldTypeDate"
-    ],
-    [
-     "Shape_STLe",
-     "Shape_STLe",
-     "esriFieldTypeDouble"
-    ],
-    [
-     "Shape",
-     "Shape",
-     "esriFieldTypeGeometry"
-    ],
-    [
-     "Ano_Opera",
-     "Ano_Opera",
-     "esriFieldTypeSmallInteger"
-    ],
-    [
-     "created_user",
-     "created_user",
-     "esriFieldTypeString"
-    ],
-    [
-     "created_date",
-     "created_date",
-     "esriFieldTypeDate"
-    ],
-    [
-     "last_edited_user",
-     "last_edited_user",
-     "esriFieldTypeString"
-    ],
-    [
-     "last_edited_date",
-     "last_edited_date",
-     "esriFieldTypeDate"
-    ],
-    [
-     "Shape_Length",
-     "Shape_Length",
-     "esriFieldTypeDouble"
-    ]
-   ],
-   "arquivo": "infra/energia_linhas_1.geojson",
-   "kb": 244,
+   "kb": 0,
    "descricao": ""
   }
  ],
  "descoberta": [
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SE_Teste_aula1/MapServer/0",
-   "nome": "SE_Teste_aula1 › Subestações_-_Base_Existente",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/0",
+   "nome": "Planned Power System"
   },
   {
-   "chave": "linha",
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/1",
+   "nome": "Wind - Planned Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/2",
+   "nome": "Photovoltaic - Planned Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/3",
+   "nome": "Hydroelectric - Planned Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/4",
+   "nome": "Small Hydroelectric - Planned Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/5",
+   "nome": "Micro Hydroelectric - Planned Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/6",
+   "nome": "Biomass Thermoelectric - Planned Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/7",
+   "nome": "Fossil Thermoelectric - Planned Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/8",
+   "nome": "Nuclear Thermoelectric - Planned Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/9",
+   "nome": "Electrical Substations - Planned"
+  },
+  {
+   "chave": "epe_webmap",
    "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/10",
-   "nome": "WMS_Webmap_EPE_Data › Transmission Lines - Planned",
-   "geometria": "esriGeometryPolyline"
+   "nome": "Transmission Lines - Planned"
   },
   {
-   "chave": "linha",
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/11",
+   "nome": "Subsystem of National Interconnected System (SIN)"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/12",
+   "nome": "States"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/13",
+   "nome": "Existing Power System"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/14",
+   "nome": "Wind - Existing Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/15",
+   "nome": "Photovoltaic - Existing Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/16",
+   "nome": "Hydroelectric - Existing Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/17",
+   "nome": "Small Hydroeletric - Existing Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/18",
+   "nome": "Micro Hydroelectric - Existing Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/19",
+   "nome": "Biomass Thermoelectric - Existing Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/20",
+   "nome": "Fossil fuel Thermoelectric - Existing Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/21",
+   "nome": "Nuclear thermoelectric - Existing Power Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/22",
+   "nome": "Electrical Substations - In Operation"
+  },
+  {
+   "chave": "epe_webmap",
    "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/23",
-   "nome": "WMS_Webmap_EPE_Data › Transmission Lines - In Operation",
-   "geometria": "esriGeometryPolyline"
+   "nome": "Transmission Lines - In Operation"
   },
   {
-   "chave": "linha",
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/24",
+   "nome": "Subsystem of National Interconnected System (SIN)"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/25",
+   "nome": "States"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/26",
+   "nome": "Isolated Systems"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/27",
+   "nome": "Isolated Systems"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/28",
+   "nome": "Biofuels Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/29",
+   "nome": "Ethanol plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/30",
+   "nome": "Biodiesel plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/109",
+   "nome": "Biomethane plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/108",
+   "nome": "Liquid Fuels Infrastructure"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/31",
+   "nome": "Fuel Distribution Depots"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/32",
+   "nome": "LPG Distribution Depots"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/33",
+   "nome": "Processing facilities"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/34",
+   "nome": "Oil and Fuels Terminals"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/35",
+   "nome": "Railroads (liquid fuels)"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/36",
+   "nome": "Indicative Oil Pipeline Plan "
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/37",
+   "nome": "Araucária Cuiabá Pipeline"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/38",
+   "nome": "Araucária Cuiabá Pipeline Terminals"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/39",
+   "nome": "Araucária Cuiabá Pipeline"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/40",
+   "nome": "Uberaba Cuiabá Pipeline"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/41",
+   "nome": "Uberaba Cuiabá Pipeline Terminals"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/42",
+   "nome": "Uberaba Cuiabá Pipeline"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/43",
+   "nome": "Paranaguá Araucária Pipeline"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/44",
+   "nome": "Paranaguá Araucária Pipeline Terminals"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/132",
+   "nome": "Paranaguá Araucária Pipeline"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/131",
+   "nome": "Paulínia Uberaba Pipeline"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/134",
+   "nome": "Paulínia Uberaba Pipeline"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/130",
+   "nome": "Araucária Itajaí Pipeline"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/135",
+   "nome": "Araucária Itajaí Pipeline"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/49",
+   "nome": "Natural Gas Infrastructure"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/50",
+   "nome": "LNG Terminals"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/51",
+   "nome": "Processing Plants"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/52",
+   "nome": "Compression stations"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/53",
+   "nome": "Citygates"
+  },
+  {
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/54",
+   "nome": "Outflow pipelines"
+  },
+  {
+   "chave": "epe_webmap",
    "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/55",
-   "nome": "WMS_Webmap_EPE_Data › Transmission pipelines",
-   "geometria": "esriGeometryPolyline"
+   "nome": "Transmission pipelines"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/EolicaOffshore_DB1/MapServer/3",
-   "nome": "SEE/EolicaOffshore_DB1 › Subestações - Existente",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/56",
+   "nome": "Distribution pipelines"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/EolicaOffshore_DB1/MapServer/4",
-   "nome": "SEE/EolicaOffshore_DB1 › Subestações - Planejada",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/57",
+   "nome": "Exploration and Production of Oil and Natural Gas"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/EolicaOffshore_DB1/MapServer/5",
-   "nome": "SEE/EolicaOffshore_DB1 › Linhas de Transmissão - Existente",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/58",
+   "nome": "Production Units"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/EolicaOffshore_DB1/MapServer/6",
-   "nome": "SEE/EolicaOffshore_DB1 › Linhas de Transmissão - Planejada",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/59",
+   "nome": "Contracted Areas"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/EolicaOffshore_DB/MapServer/1",
-   "nome": "SEE/EolicaOffshore_DB › Subestações - Existente",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/60",
+   "nome": "Union Areas"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/EolicaOffshore_DB/MapServer/2",
-   "nome": "SEE/EolicaOffshore_DB › Subestações - Planejada",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/61",
+   "nome": "Bid Rounds History"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/EolicaOffshore_DB/MapServer/3",
-   "nome": "SEE/EolicaOffshore_DB › Linhas de Transmissão - Existente",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/62",
+   "nome": "Bid Rounds History"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/EolicaOffshore_DB/MapServer/4",
-   "nome": "SEE/EolicaOffshore_DB › Linhas de Transmissão - Planejada",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/63",
+   "nome": "Open Acreage"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/H2_DB/MapServer/14",
-   "nome": "SEE/H2_DB › Subestações - Existente",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/64",
+   "nome": "Summary of National Zoning of Oil and Gas Resources"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/H2_DB/MapServer/15",
-   "nome": "SEE/H2_DB › Subestações - Planejada",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/65",
+   "nome": "Effective Geographic Basin"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/H2_DB/MapServer/16",
-   "nome": "SEE/H2_DB › Linhas de Transmissão - Existente",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/66",
+   "nome": "Probabilistic Effective Basin"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SEE/H2_DB/MapServer/17",
-   "nome": "SEE/H2_DB › Linhas de Transmissão - Planejada",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/67",
+   "nome": "Main Fluid"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/01_EIA_UHE_Bem_Querer_e_Avaliacao_do_potencial_espeleologico_p2/MapServer/4",
-   "nome": "SMA/01_EIA_UHE_Bem_Querer_e_Avaliacao_do_potencial_espeleologico_p2 › Linha de transmissão da usina",
-   "geometria": null
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/68",
+   "nome": "Unconventional Resources"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/01_EIA_UHE_Bem_Querer_e_Avaliacao_do_potencial_espeleologico_p2/MapServer/5",
-   "nome": "SMA/01_EIA_UHE_Bem_Querer_e_Avaliacao_do_potencial_espeleologico_p2 › LT 500 kV UHE Bem Querer - SE Boa Vista",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/69",
+   "nome": "Petroleum Importance of the Area"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/01_EIA_UHE_Bem_Querer_e_Avaliacao_do_potencial_espeleologico_p2/MapServer/6",
-   "nome": "SMA/01_EIA_UHE_Bem_Querer_e_Avaliacao_do_potencial_espeleologico_p2 › Subestação",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/70",
+   "nome": "IPA Total"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/01_EIA_UHE_Bem_Querer_e_Avaliacao_do_potencial_espeleologico_p2/MapServer/8",
-   "nome": "SMA/01_EIA_UHE_Bem_Querer_e_Avaliacao_do_potencial_espeleologico_p2 › Subestação",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/71",
+   "nome": "IPA Exploitatory Intensity"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/02_Ocorrencia_de_cavernas_na_bacia_do_rio_branco_p3/MapServer/0",
-   "nome": "SMA/02_Ocorrencia_de_cavernas_na_bacia_do_rio_branco_p3 › Subestação",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/72",
+   "nome": "IPA Exploratory Activity"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/02_Ocorrencia_de_cavernas_na_bacia_do_rio_branco_p3/MapServer/3",
-   "nome": "SMA/02_Ocorrencia_de_cavernas_na_bacia_do_rio_branco_p3 › LT 500 kV UHE Bem Querer - SE Boa Vista",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/73",
+   "nome": "IPA Prospectivity"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/03_Canie_p4/MapServer/1",
-   "nome": "SMA/03_Canie_p4 › Subestação",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/74",
+   "nome": "IPA Hydrocarbons Direct Evidence"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/03_Canie_p4/MapServer/4",
-   "nome": "SMA/03_Canie_p4 › LT 500 kV UHE Bem Querer - SE Boa Vista",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/75",
+   "nome": "IPA Need for knowledge"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/04_Analise_de_dados_e_mapeamentos_p6/MapServer/0",
-   "nome": "SMA/04_Analise_de_dados_e_mapeamentos_p6 › Subestação",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/76",
+   "nome": "IPA Supply Infrastructure"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/04_Analise_de_dados_e_mapeamentos_p6/MapServer/1",
-   "nome": "SMA/04_Analise_de_dados_e_mapeamentos_p6 › LT 500 kV UHE Bem Querer - SE Boa Vista",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/77",
+   "nome": "Cultural Data"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/05_Coletas_de_dados_em_campo_p7/MapServer/0",
-   "nome": "SMA/05_Coletas_de_dados_em_campo_p7 › Subestação",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/78",
+   "nome": "Pre-Salt Legal Polygon"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/05_Coletas_de_dados_em_campo_p7/MapServer/3",
-   "nome": "SMA/05_Coletas_de_dados_em_campo_p7 › LT 500 kV UHE Bem Querer - SE Boa Vista",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/79",
+   "nome": "E&P environment"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/06_Organizacao_e_interpretacao_de_dados_p10/MapServer/1",
-   "nome": "SMA/06_Organizacao_e_interpretacao_de_dados_p10 › Subestação",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/80",
+   "nome": "Sedimentary basins"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/06_Organizacao_e_interpretacao_de_dados_p10/MapServer/2",
-   "nome": "SMA/06_Organizacao_e_interpretacao_de_dados_p10 › Subestação",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/81",
+   "nome": "Basement"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/06_Organizacao_e_interpretacao_de_dados_p10/MapServer/4",
-   "nome": "SMA/06_Organizacao_e_interpretacao_de_dados_p10 › LT 500 kV UHE Bem Querer - SE Boa Vista",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/82",
+   "nome": "Environment"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/07_Lapa_Mucaja%C3%AD_p11/MapServer/0",
-   "nome": "SMA/07_Lapa_Mucajaí_p11 › Subestação",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/92",
+   "nome": "EPE Studies and Energy Resources"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/07_Lapa_Mucaja%C3%AD_p11/MapServer/2",
-   "nome": "SMA/07_Lapa_Mucajaí_p11 › Subestação",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/93",
+   "nome": "EPE Studies"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/07_Lapa_Mucaja%C3%AD_p11/MapServer/4",
-   "nome": "SMA/07_Lapa_Mucajaí_p11 › LT 500 kV UHE Bem Querer - SE Boa Vista",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/94",
+   "nome": "Hydropower Feasibility Studies"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/A_geracao_de_energia_pag8/MapServer/6",
-   "nome": "SMA/A_geracao_de_energia_pag8 › Subestações",
-   "geometria": null
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/95",
+   "nome": "Hydroelectric Inventory Studies and AAI"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/A_geracao_de_energia_pag8/MapServer/9",
-   "nome": "SMA/A_geracao_de_energia_pag8 › Linhas de transmissão",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/96",
+   "nome": "Environmental Study of Solimões Sedimentary Area"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/A_geracao_de_energia_pag8/MapServer/11",
-   "nome": "SMA/A_geracao_de_energia_pag8 › Linha de transmissão da usina",
-   "geometria": null
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/97",
+   "nome": "Energy Resources"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/A_geracao_de_energia_pag8/MapServer/12",
-   "nome": "SMA/A_geracao_de_energia_pag8 › LT 500 kV UHE Bem Querer - SE Boa Vista",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/98",
+   "nome": "AMA Meteorological Masts"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/A_geracao_de_energia_pag8/MapServer/13",
-   "nome": "SMA/A_geracao_de_energia_pag8 › Subestação",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/99",
+   "nome": "Wind (Global Atlas)"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/ENG_Webmap_EPE_Infraestrutura_de_Gas_Natural/MapServer/5",
-   "nome": "SMA/ENG_Webmap_EPE_Infraestrutura_de_Gas_Natural › Transmission pipelines",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/100",
+   "nome": "Wind Speed at 100 meters height (m/s)"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/ENG_Webmap_EPE_Sistema_Eletrico_Existente/MapServer/9",
-   "nome": "SMA/ENG_Webmap_EPE_Sistema_Eletrico_Existente › Transmission Lines - In Operation",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/101",
+   "nome": "Wind Speed at 150 meters height (m/s)"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/ENG_Webmap_EPE_Sistema_Eletrico_Planejado/MapServer/9",
-   "nome": "SMA/ENG_Webmap_EPE_Sistema_Eletrico_Planejado › Transmission Lines - Planned",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/102",
+   "nome": "Wind Speed at 200 meters height (m/s)"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/Etapa_atual_pag4_/MapServer/4",
-   "nome": "SMA/Etapa_atual_pag4_ › Linha de transmissão da usina",
-   "geometria": null
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/103",
+   "nome": "Solar (INPE)"
   },
   {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/Etapa_atual_pag4_/MapServer/5",
-   "nome": "SMA/Etapa_atual_pag4_ › LT 500 kV UHE Bem Querer - SE Boa Vista",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/104",
+   "nome": "Global Horizontal Irradiation - GHI (Wh/m².day)"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/Etapa_atual_pag4_/MapServer/6",
-   "nome": "SMA/Etapa_atual_pag4_ › Subestação",
-   "geometria": "esriGeometryPoint"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/105",
+   "nome": "Direct Normal Irradiation - DNI (Wh/m².day)"
   },
   {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/Etapa_atual_pag4_/MapServer/8",
-   "nome": "SMA/Etapa_atual_pag4_ › Subestação",
-   "geometria": "esriGeometryPolyline"
-  },
-  {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/O_reservatorio_pag6/MapServer/4",
-   "nome": "SMA/O_reservatorio_pag6 › Subestação",
-   "geometria": "esriGeometryPolyline"
-  },
-  {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/Webmap_EPE_Sistema_Eletrico_Existente/MapServer/8",
-   "nome": "SMA/Webmap_EPE_Sistema_Eletrico_Existente › Subestações - Base Existente",
-   "geometria": "esriGeometryPoint"
-  },
-  {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/Webmap_EPE_Sistema_Eletrico_Existente/MapServer/9",
-   "nome": "SMA/Webmap_EPE_Sistema_Eletrico_Existente › Linhas de Transmissão - Base Existente",
-   "geometria": "esriGeometryPolyline"
-  },
-  {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/Webmap_EPE_Sistema_Eletrico_Planejado/MapServer/8",
-   "nome": "SMA/Webmap_EPE_Sistema_Eletrico_Planejado › Subestações - Expansão Planejada",
-   "geometria": "esriGeometryPoint"
-  },
-  {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/Webmap_EPE_Sistema_Eletrico_Planejado/MapServer/9",
-   "nome": "SMA/Webmap_EPE_Sistema_Eletrico_Planejado › Linhas de Transmissão - Expansão Planejada",
-   "geometria": "esriGeometryPolyline"
-  },
-  {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/WFS_Webmap_EPE/MapServer/8",
-   "nome": "SMA/WFS_Webmap_EPE › Subestações - Expansão Planejada",
-   "geometria": "esriGeometryPoint"
-  },
-  {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/WFS_Webmap_EPE/MapServer/9",
-   "nome": "SMA/WFS_Webmap_EPE › Linhas de Transmissão - Expansão Planejada",
-   "geometria": "esriGeometryPolyline"
-  },
-  {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/WFS_Webmap_EPE/MapServer/19",
-   "nome": "SMA/WFS_Webmap_EPE › Subestações - Base Existente",
-   "geometria": "esriGeometryPoint"
-  },
-  {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/WFS_Webmap_EPE/MapServer/20",
-   "nome": "SMA/WFS_Webmap_EPE › Linhas de Transmissão - Base Existente",
-   "geometria": "esriGeometryPolyline"
-  },
-  {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/WMS_Webmap_EPE/MapServer/9",
-   "nome": "SMA/WMS_Webmap_EPE › Subestações - Expansão Planejada",
-   "geometria": "esriGeometryPoint"
-  },
-  {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/WMS_Webmap_EPE/MapServer/10",
-   "nome": "SMA/WMS_Webmap_EPE › Linhas de Transmissão - Expansão Planejada",
-   "geometria": "esriGeometryPolyline"
-  },
-  {
-   "chave": "subestacao",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/WMS_Webmap_EPE/MapServer/20",
-   "nome": "SMA/WMS_Webmap_EPE › Subestações - Base Existente",
-   "geometria": "esriGeometryPoint"
-  },
-  {
-   "chave": "linha",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/SMA/WMS_Webmap_EPE/MapServer/21",
-   "nome": "SMA/WMS_Webmap_EPE › Linhas de Transmissão - Base Existente",
-   "geometria": "esriGeometryPolyline"
+   "chave": "epe_webmap",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/106",
+   "nome": "Diffuse Irradiation (Wh/m².day)"
   }
  ],
- "erros": []
+ "erros": [
+  {
+   "chave": "energia_linhas_0",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/23",
+   "erro": "lote 0 sem resposta"
+  }
+ ]
 }
