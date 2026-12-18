@@ -1,0 +1,211 @@
+{
+ "gerado": "2026-12-18T01:53:51Z",
+ "parte": "ferrovias",
+ "camadas": [
+  {
+   "chave": "ferro_patios",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/P%C3%A1tio_Ferrovi%C3%A1rio/FeatureServer/0",
+   "nome": "Pátio Ferroviário",
+   "geometria": "esriGeometryPoint",
+   "n": 2110,
+   "campos": [
+    [
+     "objectid",
+     "OBJECTID",
+     "esriFieldTypeOID"
+    ],
+    [
+     "nomeestaca",
+     "NomeEstaca",
+     "esriFieldTypeString"
+    ],
+    [
+     "codigotres",
+     "CodigoTres",
+     "esriFieldTypeString"
+    ],
+    [
+     "vhr_ferrov",
+     "vhr_ferrovia",
+     "esriFieldTypeString"
+    ],
+    [
+     "vhr_nomeli",
+     "vhr_nomelinha",
+     "esriFieldTypeString"
+    ],
+    [
+     "trafego_cr",
+     "trafego_crescente",
+     "esriFieldTypeString"
+    ],
+    [
+     "trafego_de",
+     "trafego_decrescente",
+     "esriFieldTypeString"
+    ],
+    [
+     "uf",
+     "UF",
+     "esriFieldTypeString"
+    ]
+   ],
+   "arquivo": "infra/ferro_patios.geojson",
+   "kb": 607,
+   "descricao": "Camada dos pátios ferroviários declarados pelas concessionárias à ANTT. Esses pátios representam áreas estratégicas para operações de manobra, composição e deslocamento de trens, sendo essenciais para a gestão da malha ferroviária nacional. Integrada ao sistema ONTL, permite análises de capacidade operacional e planejamento logístico.Informação técnicaTipo de representação: Vetorial - PontoSistema"
+  },
+  {
+   "chave": "ferro_operacao",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/Ferrovias_Concedidas_em_opera%C3%A7%C3%A3o/FeatureServer/0",
+   "nome": "Ferrovias Concedidas em operação",
+   "geometria": "esriGeometryPolyline",
+   "n": 142,
+   "campos": [
+    [
+     "objectid",
+     "OBJECTID",
+     "esriFieldTypeOID"
+    ],
+    [
+     "numerosequ",
+     "NumeroSequ",
+     "esriFieldTypeInteger"
+    ],
+    [
+     "int_idgeo",
+     "int_idgeo",
+     "esriFieldTypeSmallInteger"
+    ],
+    [
+     "vhr_ferrov",
+     "vhr_ferrovia",
+     "esriFieldTypeString"
+    ],
+    [
+     "vhr_nomeli",
+     "vhr_nomelinha",
+     "esriFieldTypeString"
+    ],
+    [
+     "vhr_siglap",
+     "vhr_siglapatioinicial",
+     "esriFieldTypeString"
+    ],
+    [
+     "vhr_sigl_1",
+     "vhr_siglapatiofinal",
+     "esriFieldTypeString"
+    ],
+    [
+     "nome_patioinicial",
+     "nome_patioinicial",
+     "esriFieldTypeString"
+    ],
+    [
+     "nome_patiofinal",
+     "nome_patiofinal",
+     "esriFieldTypeString"
+    ],
+    [
+     "trafego_crescente",
+     "trafego_crescente",
+     "esriFieldTypeString"
+    ],
+    [
+     "trafego_decrescente",
+     "trafego_decrescente",
+     "esriFieldTypeString"
+    ],
+    [
+     "globalid",
+     "globalid",
+     "esriFieldTypeString"
+    ],
+    [
+     "Shape__Length",
+     "st_length(shape)",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "ext",
+     "ext",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "id",
+     "id",
+     "esriFieldTypeInteger"
+    ],
+    [
+     "uf",
+     "uf",
+     "esriFieldTypeString"
+    ]
+   ],
+   "arquivo": "infra/ferro_operacao.geojson",
+   "kb": 123,
+   "descricao": "Camada que representa os trechos da malha ferroviária nacional atualmente concedidos à iniciativa privada e em operação regular, conforme declarado na Declaração de Rede 2024. Inclui informações sobre concessionárias, extensão, tipo de operação (carga/passageiros) e desempenho contratual. Dados provenientes da ANTT.Informação técnicaTipo de representação: Vetorial - LinhaSistema de referência de c"
+  }
+ ],
+ "descoberta": [
+  {
+   "chave": "ferro",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/Ferrovias_Concedidas_em_opera%C3%A7%C3%A3o/FeatureServer/0",
+   "nome": "Ferrovias_Concedidas_em_operação › Ferrovias Concedidas em operação",
+   "geometria": "esriGeometryPolyline"
+  },
+  {
+   "chave": "ferro",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/MAPA_GRANEL_MIL1/MapServer/1",
+   "nome": "MAPA_GRANEL_MIL1 › PÁTIO",
+   "geometria": "esriGeometryPolyline"
+  },
+  {
+   "chave": "ferro",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/Mapa_Hidrovias_e_Hidrografia/MapServer/0",
+   "nome": "Mapa_Hidrovias_e_Hidrografia › Terminais Hidroviarios de Rondônia",
+   "geometria": "esriGeometryPoint"
+  },
+  {
+   "chave": "ferro",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/P%C3%A1tio_Ferrovi%C3%A1rio/FeatureServer/0",
+   "nome": "Pátio_Ferroviário › Pátio Ferroviário",
+   "geometria": "esriGeometryPoint"
+  },
+  {
+   "chave": "ferro",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/Terminais_Portu%C3%A1rias/FeatureServer/0",
+   "nome": "Terminais_Portuárias › Terminais Portuárias",
+   "geometria": "esriGeometryPoint"
+  }
+ ],
+ "erros": [
+  {
+   "chave": "ferro_terminais",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/Ferroviario/Terminais_Ferroviarios/FeatureServer/0",
+   "erro": {
+    "code": 500,
+    "details": [],
+    "message": "Error handling service request :GISService not instantiated and set in the thread local storage."
+   }
+  },
+  {
+   "chave": "ferro_projetos",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/Ferroviario/Projetos_Ferroviarios/FeatureServer/0",
+   "erro": {
+    "code": 500,
+    "details": [],
+    "message": "Error handling service request :GISService not instantiated and set in the thread local storage."
+   }
+  },
+  {
+   "chave": "ferro_base",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/Ferroviario/Base_Ferroviaria/FeatureServer/0",
+   "erro": {
+    "code": 500,
+    "details": [],
+    "message": "Error handling service request :GISService not instantiated and set in the thread local storage."
+   }
+  }
+ ]
+}
