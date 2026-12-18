@@ -61,6 +61,8 @@ def baixa_camada(url, chave, bbox=BBOX, mao=None, campos='*'):
             feats += [{'type': 'Feature', 'properties': f.get('attributes') or {}, 'geometry': esri2geo(f.get('geometry'))} for f in d['features']]
         else:
             catalogo['erros'].append({'chave': chave, 'url': url, 'erro': f'lote {i} sem resposta'})
+    for f in feats:   # tira campos de controle de edição (usuário e data de quem editou a camada)
+        f['properties'] = {k: v for k, v in (f.get('properties') or {}).items() if not SEM.match(k)}
     arq = f'{OUT}/{chave}.geojson'
     json.dump({'type': 'FeatureCollection', 'fonte': url, 'baixado': catalogo['gerado'], 'features': feats}, open(arq, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     catalogo['camadas'].append({'chave': chave, 'url': url, 'nome': meta.get('name'), 'geometria': meta.get('geometryType'), 'n': len(feats), 'campos': flds,
@@ -84,6 +86,7 @@ def descobre(raiz, padroes, pastas=None, tipos=('MapServer', 'FeatureServer')):
         if s.get('type') not in tipos: continue
         nome_s = s['name']
         if nome_s in vistos and s['type'] == 'MapServer': continue   # o mesmo serviço costuma vir como Feature e MapServer
+        if re.search(r'teste|test_|aula', low(nome_s)): continue      # serviços de teste e de aula não servem de fonte
         vistos.add(nome_s)
         u = f"{raiz}/{urllib.parse.quote(nome_s)}/{s['type']}"; L = get(u, {'f': 'json'}, t=60, tent=2) or {}
         for l in (L.get('layers') or []):
@@ -96,6 +99,7 @@ def descobre(raiz, padroes, pastas=None, tipos=('MapServer', 'FeatureServer')):
     return achados
 
 q = urllib.parse.quote
+SEM = re.compile(r'^(created|last_edit|last_edi|edited|creator|editor|globalid)', re.I)
 # ---------------------------------------------------------------- 1. ferrovias (Infra S.A.)
 if faz('ferrovias'):
     baixa_camada(f'{INFRA}/Ferroviario/Terminais_Ferroviarios/FeatureServer/0', 'ferro_terminais', bbox=None)
@@ -116,21 +120,37 @@ if faz('restricoes'):
     baixa_camada(f"{INFRA}/{q('Terras_Indígenas')}/FeatureServer/0", 'restr_terras_indigenas', bbox=BBOX, mao=0.004)
     baixa_camada(f"{INFRA}/{q('Unidades_de_Conservação')}/FeatureServer/0", 'restr_unidades_conservacao', bbox=BBOX, mao=0.004)
 
-# ---------------------------------------------------------------- 4. energia (ANEEL SIGEL; EPE se o SIGEL não responder)
+# ---------------------------------------------------------------- 4. energia: Webmap da EPE (base do SIN em operação); SIGEL/ANEEL só se a EPE falhar
 if faz('energia'):
-    PAD = {'subestacao': r'subesta', 'linha': r'linhas? de transmiss|linhas?_de_transmiss|\blt\b|transmission'}
-    ach = []
-    for raiz in ('https://sigel.aneel.gov.br/arcgis/rest/services', 'https://gisepeprd2.epe.gov.br/arcgis/rest/services'):
-        print(f'procurando camadas de energia em {raiz}', flush=True)
-        a = descobre(raiz, PAD)
-        if a: ach = a; break
-    def escolhe(ch):   # prefere a base existente, sem planejado/leilão/futuro
-        c = [a for a in ach if a[0] == ch]
-        boa = [a for a in c if re.search(r'existente|base existente|operac', low(a[2])) and not re.search(r'planej|leil|futur|previst|expans', low(a[2]))]
-        return (boa or [a for a in c if not re.search(r'planej|leil|futur|previst|expans', low(a[2]))] or c)[:2]
-    for i, a in enumerate(escolhe('subestacao')): baixa_camada(a[1], f'energia_subestacoes_{i}', bbox=BBOX)
-    for i, a in enumerate(escolhe('linha')): baixa_camada(a[1], f'energia_linhas_{i}', bbox=BBOX, mao=0.002)
-    if not ach: catalogo['erros'].append({'chave': 'energia', 'erro': 'nenhuma camada de subestação ou linha encontrada'}); salva_catalogo()
+    for f in os.listdir(OUT):   # zera os arquivos de energia da rodada anterior (vinham de um serviço de teste e de um retrato de 2021)
+        if f.startswith('energia_') and f.endswith('.geojson'):
+            json.dump({'type': 'FeatureCollection', 'features': [], 'nota': 'substituído'}, open(f'{OUT}/{f}', 'w'))
+    sig = get('https://sigel.aneel.gov.br/arcgis/rest/services', {'f': 'json'}, t=60, tent=2)
+    print(f"SIGEL/ANEEL: {'respondeu, pastas ' + str((sig or {}).get('folders')) if sig else 'sem resposta daqui'}", flush=True)
+    EPE = 'https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer'
+    L = get(EPE, {'f': 'json'}) or {}
+    lay = [(l['id'], l['name']) for l in L.get('layers') or []]
+    print(f'camadas do Webmap EPE ({len(lay)}): {lay}', flush=True)
+    catalogo['descoberta'] += [{'chave': 'epe_webmap', 'url': f'{EPE}/{i}', 'nome': n} for i, n in lay]
+    op = lambda n: re.search(r'operation|operac|existe', low(n)) and not re.search(r'planned|planej|futur', low(n))
+    sub = [l for l in lay if re.search(r'substation|subesta', low(l[1])) and op(l[1])]
+    lin = [l for l in lay if re.search(r'transmission line|linhas? de transmiss', low(l[1])) and op(l[1])]
+    for i, l in enumerate(sub[:2]): baixa_camada(f'{EPE}/{l[0]}', f'energia_subestacoes_{i}', bbox=BBOX)
+    for i, l in enumerate(lin[:2]): baixa_camada(f'{EPE}/{l[0]}', f'energia_linhas_{i}', bbox=BBOX, mao=0.002)
+    if not sub or not lin:
+        PAD = {'subestacao': r'subesta|substation', 'linha': r'linhas? de transmiss|transmission line'}
+        ach = []
+        for raiz in ('https://sigel.aneel.gov.br/arcgis/rest/services', 'https://gisepeprd2.epe.gov.br/arcgis/rest/services'):
+            print(f'procurando camadas de energia em {raiz}', flush=True); ach = descobre(raiz, PAD)
+            if ach: break
+        def escolhe(ch):
+            c = [a for a in ach if a[0] == ch and op(a[2])]
+            return c[:1]
+        if not sub:
+            for i, a in enumerate(escolhe('subestacao')): baixa_camada(a[1], f'energia_subestacoes_{i}', bbox=BBOX)
+        if not lin:
+            for i, a in enumerate(escolhe('linha')): baixa_camada(a[1], f'energia_linhas_{i}', bbox=BBOX, mao=0.002)
+    salva_catalogo()
 
 # ---------------------------------------------------------------- 5. armazéns: só descoberta
 if faz('armazens'):
