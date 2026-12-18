@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T01:53:51Z",
+ "gerado": "2026-12-18T02:35:47Z",
  "parte": "ferrovias",
  "camadas": [
   {
@@ -143,7 +143,7 @@
     ]
    ],
    "arquivo": "infra/ferro_operacao.geojson",
-   "kb": 123,
+   "kb": 116,
    "descricao": "Camada que representa os trechos da malha ferroviária nacional atualmente concedidos à iniciativa privada e em operação regular, conforme declarado na Declaração de Rede 2024. Inclui informações sobre concessionárias, extensão, tipo de operação (carga/passageiros) e desempenho contratual. Dados provenientes da ANTT.Informação técnicaTipo de representação: Vetorial - LinhaSistema de referência de c"
   }
  ],
