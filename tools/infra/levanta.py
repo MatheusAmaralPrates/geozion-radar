@@ -1,0 +1,148 @@
+"""Infraestrutura para o Score de localização do Monitor (geozion.com.br): ferrovias, portos, energia, restrições e armazéns.
+
+Partes (--parte; quais rodam está em tools/infra/partes.txt):
+  ferrovias  = Infra S.A. (Ministério dos Transportes, base ANTT): terminais ferroviários, pátios, malha em operação e
+               projetos ferroviários
+  portos     = Infra S.A.: terminais portuários (Brasil inteiro)
+  restricoes = Infra S.A.: terras indígenas e unidades de conservação na região de Mato Grosso (geometria simplificada)
+  energia    = ANEEL (SIGEL) e, se não responder, EPE: procura as camadas de subestações e linhas de transmissão existentes
+  armazens   = só descoberta: procura camadas de armazéns/SICARM nos serviços da Infra S.A. e os links oficiais da Conab
+Grava em infra/ (vai para a branch dados-brutos). São dados públicos de infraestrutura; o log mostra só nomes de camadas,
+campos e contagens. Nada de pessoas físicas é gravado.
+"""
+import json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+UA = {'User-Agent': 'GeoZion-radar/1.0 (+https://geozion.com.br)'}
+OUT = 'infra'; os.makedirs(OUT, exist_ok=True)
+PARTE = (sys.argv[sys.argv.index('--parte') + 1] if '--parte' in sys.argv else 'tudo')
+faz = lambda p: PARTE in (p, 'tudo')
+low = lambda s: unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
+BBOX = (-64.0, -20.5, -48.0, -5.3)   # Mato Grosso com folga de ~250 km (lon_min, lat_min, lon_max, lat_max)
+INFRA = 'https://geo.infrasa.gov.br/server/rest/services'
+catalogo = {'gerado': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'parte': PARTE, 'camadas': [], 'descoberta': [], 'erros': []}
+def salva_catalogo(): json.dump(catalogo, open(f'{OUT}/catalogo_{PARTE}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+def get(url, params=None, t=120, bruto=False, tent=3):
+    if params: url = url + ('&' if '?' in url else '?') + urllib.parse.urlencode(params)
+    for k in range(tent):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=t) as r:
+                b = r.read(); return b if bruto else json.loads(b)
+        except Exception as e:
+            print(f'   tentativa {k + 1} falhou ({type(e).__name__}: {str(e)[:80]}): {url[:140]}', flush=True); time.sleep(6 * (k + 1))
+    return None
+
+def esri2geo(g):
+    """Converte geometria Esri JSON (já em 4326) para GeoJSON, para servidores sem f=geojson."""
+    if not g: return None
+    if 'x' in g: return {'type': 'Point', 'coordinates': [g['x'], g['y']]}
+    if 'points' in g: return {'type': 'MultiPoint', 'coordinates': g['points']}
+    if 'paths' in g: return {'type': 'MultiLineString', 'coordinates': g['paths']}
+    if 'rings' in g: return {'type': 'Polygon', 'coordinates': g['rings']}   # anéis Esri: aproximação suficiente para distância e sobreposição
+    return None
+
+def baixa_camada(url, chave, bbox=BBOX, mao=None, campos='*'):
+    """Baixa uma camada ArcGIS (FeatureServer/MapServer) em GeoJSON 4326, recortada no bbox, por lotes de objectIds."""
+    meta = get(url, {'f': 'json'})
+    if not meta or 'error' in meta:
+        catalogo['erros'].append({'chave': chave, 'url': url, 'erro': (meta or {}).get('error', 'sem resposta')}); print(f'{chave}: sem metadados', flush=True); return None
+    flds = [[f.get('name'), f.get('alias'), f.get('type')] for f in meta.get('fields') or []]
+    geo = {'geometry': f'{bbox[0]},{bbox[1]},{bbox[2]},{bbox[3]}', 'geometryType': 'esriGeometryEnvelope', 'inSR': 4326, 'spatialRel': 'esriSpatialRelIntersects'} if bbox else {}
+    ids = get(url + '/query', {'where': '1=1', 'returnIdsOnly': 'true', 'f': 'json', **geo}, t=180)
+    oids = sorted((ids or {}).get('objectIds') or [])
+    print(f"{chave}: {meta.get('name')} · {meta.get('geometryType')} · {len(oids)} feições no recorte · campos {[f[0] for f in flds][:25]}", flush=True)
+    lote = max(50, min(int(meta.get('maxRecordCount') or 1000), 500)); feats = []
+    for i in range(0, len(oids), lote):
+        p = {'objectIds': ','.join(map(str, oids[i:i + lote])), 'outFields': campos, 'outSR': 4326, 'returnGeometry': 'true'}
+        if mao: p['maxAllowableOffset'] = mao
+        d = get(url + '/query', {**p, 'f': 'geojson'}, t=240)
+        if d and d.get('type') == 'FeatureCollection': feats += d.get('features') or []; continue
+        d = get(url + '/query', {**p, 'f': 'json'}, t=240)
+        if d and 'features' in d:
+            feats += [{'type': 'Feature', 'properties': f.get('attributes') or {}, 'geometry': esri2geo(f.get('geometry'))} for f in d['features']]
+        else:
+            catalogo['erros'].append({'chave': chave, 'url': url, 'erro': f'lote {i} sem resposta'})
+    arq = f'{OUT}/{chave}.geojson'
+    json.dump({'type': 'FeatureCollection', 'fonte': url, 'baixado': catalogo['gerado'], 'features': feats}, open(arq, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    catalogo['camadas'].append({'chave': chave, 'url': url, 'nome': meta.get('name'), 'geometria': meta.get('geometryType'), 'n': len(feats), 'campos': flds,
+                                'arquivo': arq, 'kb': os.path.getsize(arq) // 1024, 'descricao': (meta.get('description') or '')[:400]})
+    print(f'   {len(feats)} feições gravadas em {arq} ({os.path.getsize(arq) // 1024} KB)', flush=True)
+    if feats:   # amostra dos atributos (infraestrutura pública) para conferir os campos
+        print(f"   exemplo: {json.dumps(feats[0].get('properties'), ensure_ascii=False)[:400]}", flush=True)
+    salva_catalogo(); return feats
+
+def servicos(raiz, pastas=None):
+    top = get(raiz, {'f': 'json'}) or {}
+    svs = list(top.get('services') or [])
+    for p in (pastas if pastas is not None else top.get('folders') or []):
+        s = get(f'{raiz}/{p}', {'f': 'json'}) or {}; svs += s.get('services') or []
+    return svs
+
+def descobre(raiz, padroes, pastas=None, tipos=('MapServer', 'FeatureServer')):
+    """Lista as camadas de todos os serviços sob a raiz cujo nome casa com algum padrão. Devolve [(chave, url, nome, geometria)]."""
+    achados, vistos = [], set()
+    for s in servicos(raiz, pastas):
+        if s.get('type') not in tipos: continue
+        nome_s = s['name']
+        if nome_s in vistos and s['type'] == 'MapServer': continue   # o mesmo serviço costuma vir como Feature e MapServer
+        vistos.add(nome_s)
+        u = f"{raiz}/{urllib.parse.quote(nome_s)}/{s['type']}"; L = get(u, {'f': 'json'}, t=60, tent=2) or {}
+        for l in (L.get('layers') or []):
+            alvo = low(f"{nome_s} {l.get('name')}")
+            for ch, rx in padroes.items():
+                if re.search(rx, alvo):
+                    achados.append((ch, f"{u}/{l['id']}", f"{nome_s} › {l.get('name')}", l.get('geometryType')))
+    for a in achados: print(f'   achou [{a[0]}] {a[2]} ({a[3]}): {a[1]}', flush=True)
+    catalogo['descoberta'] += [{'chave': a[0], 'url': a[1], 'nome': a[2], 'geometria': a[3]} for a in achados]; salva_catalogo()
+    return achados
+
+q = urllib.parse.quote
+# ---------------------------------------------------------------- 1. ferrovias (Infra S.A.)
+if faz('ferrovias'):
+    baixa_camada(f'{INFRA}/Ferroviario/Terminais_Ferroviarios/FeatureServer/0', 'ferro_terminais', bbox=None)
+    baixa_camada(f"{INFRA}/{q('Pátio_Ferroviário')}/FeatureServer/0", 'ferro_patios', bbox=None)
+    baixa_camada(f'{INFRA}/Ferroviario/Projetos_Ferroviarios/FeatureServer/0', 'ferro_projetos', bbox=BBOX, mao=0.002)
+    baixa_camada(f"{INFRA}/{q('Ferrovias_Concedidas_em_operação')}/FeatureServer/0", 'ferro_operacao', bbox=BBOX, mao=0.002)
+    baixa_camada(f'{INFRA}/Ferroviario/Base_Ferroviaria/FeatureServer/0', 'ferro_base', bbox=BBOX, mao=0.002)
+    # se alguma camada tiver outro número, a descoberta mostra os nomes certos
+    descobre(INFRA, {'ferro': r'terminai|patio|base_ferrov|projetos_ferrov|ferrovias_concedidas'}, pastas=['Ferroviario'])
+
+# ---------------------------------------------------------------- 2. portos (Infra S.A.)
+if faz('portos'):
+    baixa_camada(f"{INFRA}/{q('Terminais_Portuárias')}/FeatureServer/0", 'portos_terminais', bbox=None)
+    descobre(INFRA, {'porto': r'terminais_portuar|porto'}, pastas=['Portal_Aquaviario'])
+
+# ---------------------------------------------------------------- 3. restrições: terras indígenas e unidades de conservação (Infra S.A.)
+if faz('restricoes'):
+    baixa_camada(f"{INFRA}/{q('Terras_Indígenas')}/FeatureServer/0", 'restr_terras_indigenas', bbox=BBOX, mao=0.004)
+    baixa_camada(f"{INFRA}/{q('Unidades_de_Conservação')}/FeatureServer/0", 'restr_unidades_conservacao', bbox=BBOX, mao=0.004)
+
+# ---------------------------------------------------------------- 4. energia (ANEEL SIGEL; EPE se o SIGEL não responder)
+if faz('energia'):
+    PAD = {'subestacao': r'subesta', 'linha': r'linhas? de transmiss|linhas?_de_transmiss|\blt\b|transmission'}
+    ach = []
+    for raiz in ('https://sigel.aneel.gov.br/arcgis/rest/services', 'https://gisepeprd2.epe.gov.br/arcgis/rest/services'):
+        print(f'procurando camadas de energia em {raiz}', flush=True)
+        a = descobre(raiz, PAD)
+        if a: ach = a; break
+    def escolhe(ch):   # prefere a base existente, sem planejado/leilão/futuro
+        c = [a for a in ach if a[0] == ch]
+        boa = [a for a in c if re.search(r'existente|base existente|operac', low(a[2])) and not re.search(r'planej|leil|futur|previst|expans', low(a[2]))]
+        return (boa or [a for a in c if not re.search(r'planej|leil|futur|previst|expans', low(a[2]))] or c)[:2]
+    for i, a in enumerate(escolhe('subestacao')): baixa_camada(a[1], f'energia_subestacoes_{i}', bbox=BBOX)
+    for i, a in enumerate(escolhe('linha')): baixa_camada(a[1], f'energia_linhas_{i}', bbox=BBOX, mao=0.002)
+    if not ach: catalogo['erros'].append({'chave': 'energia', 'erro': 'nenhuma camada de subestação ou linha encontrada'}); salva_catalogo()
+
+# ---------------------------------------------------------------- 5. armazéns: só descoberta
+if faz('armazens'):
+    descobre(INFRA, {'armazem': r'armaz|silo|granel|sicarm|unidades? armazen'})
+    html = get('https://www.gov.br/conab/pt-br/atuacao/armazenagem/saiba-mais-sobre-o-cadastro', bruto=True)
+    if html:
+        links = sorted(set(re.findall(r'href="([^"]+)"', html.decode('utf-8', 'ignore'))))
+        rel = [l for l in links if re.search(r'armaz|sicarm|consulta|portal.*conab|portaldeinformacoes', low(l))]
+        print(f'links da Conab sobre armazéns ({len(rel)}):', flush=True)
+        for l in rel: print('   ', l[:200], flush=True)
+        catalogo['descoberta'] += [{'chave': 'conab_link', 'url': l} for l in rel]
+    salva_catalogo()
+
+salva_catalogo()
+print(f"fim · {len(catalogo['camadas'])} camadas gravadas · {len(catalogo['descoberta'])} achados na descoberta · {len(catalogo['erros'])} erros", flush=True)

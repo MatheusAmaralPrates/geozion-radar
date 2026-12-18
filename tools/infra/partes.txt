@@ -1,0 +1,6 @@
+# partes que rodam no próximo envio: ferrovias, portos, restricoes, energia, armazens
+ferrovias
+portos
+restricoes
+energia
+armazens
