@@ -4,7 +4,7 @@ Cada rodada:
   1. lista os arquivos novos em dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/10min/
   2. localiza cada foco no município e estado (malha do IBGE em tools/focos/municipios.json)
   3. grava no KV da Cloudflare a chave focos:dados = {recentes (48 h), arquivos já lidos, colunas}
-  4. grava focos:disparo:<código> com os focos novos e chama /api/focos/disparo, que confere as áreas
+  4. grava a ordem (código + focos novos) dentro de focos:dados e chama /api/focos/disparo, que confere as áreas
      dos assinantes e manda os e-mails. As áreas e os e-mails ficam só na Cloudflare.
 O log mostra só contagens (repositório público). --seco roda sem gravar nada.
 """
@@ -129,21 +129,28 @@ def main():
         json.dump(dados, open('focos_teste.json', 'w')); print(json.dumps(conta, ensure_ascii=False), flush=True); return
     recentes = [r for r in novos if r[2] >= int(AGORA.timestamp() // 60) - ALERTA_H * 60]
     conta['para_alerta'] = 0 if primeira else len(recentes)
-    emails = 0
+    # números do sistema por dia (horário de Brasília), lidos pelo resumo diário do admin
+    dia = (AGORA - dt.timedelta(hours=3)).strftime('%Y-%m-%d'); st = dados.setdefault('stats', {})
+    x = st.setdefault(dia, {'rodadas': 0, 'arquivos': 0, 'falhas_arquivo': 0, 'focos': 0, 'emails': 0, 'falhas_disparo': 0})
+    x['rodadas'] += 1; x['arquivos'] += len(lidos); x['falhas_arquivo'] += conta.get('arq_falha', 0); x['focos'] += len(novos)
+    dados['stats'] = {k: st[k] for k in sorted(st)[-4:]}
+    # a ordem do disparo vai dentro de focos:dados (uma gravação por rodada, em vez de put + delete de focos:disparo:<código>):
+    # o limite grátis do KV é de 1.000 gravações/exclusões por dia e o ciclo roda a cada 10 min
+    n = None
     if not primeira:   # toda rodada chama o disparo: alertas imediatos e, uma vez por manhã, os resumos diários
-        n = secrets.token_hex(16); kv_put('focos:disparo:' + n, {'novos': recentes}, ttl=900)
+        n = secrets.token_hex(16); dados['disparo'] = {'n': n, 'novos': recentes}
+    else: dados.pop('disparo', None)
+    kv_put('focos:dados', dados)
+    if n:
+        emails = 0
         try:
             r = json.loads(baixa(f'{SITE}/api/focos/disparo?n={n}', 180, b'{}', {'Content-Type': 'application/json'}))
             emails = r.get('enviados', 0); conta['emails'] = emails; conta['assinantes_com_aviso'] = r.get('avisados', 0)
             if r.get('resumos'): conta['resumos'] = r['resumos']
         except Exception as e: conta['erro_disparo'] = type(e).__name__
-    # números do sistema por dia (horário de Brasília), lidos pelo resumo diário do admin
-    dia = (AGORA - dt.timedelta(hours=3)).strftime('%Y-%m-%d'); st = dados.setdefault('stats', {})
-    x = st.setdefault(dia, {'rodadas': 0, 'arquivos': 0, 'falhas_arquivo': 0, 'focos': 0, 'emails': 0, 'falhas_disparo': 0})
-    x['rodadas'] += 1; x['arquivos'] += len(lidos); x['falhas_arquivo'] += conta.get('arq_falha', 0); x['focos'] += len(novos); x['emails'] += emails
-    x['falhas_disparo'] += 1 if 'erro_disparo' in conta else 0
-    dados['stats'] = {k: st[k] for k in sorted(st)[-4:]}
-    kv_put('focos:dados', dados)
+        if emails or 'erro_disparo' in conta:   # segunda gravação só quando há algo a contar
+            x['emails'] += emails; x['falhas_disparo'] += 1 if 'erro_disparo' in conta else 0
+            dados.pop('disparo', None); kv_put('focos:dados', dados)
     conta['segundos'] = round(time.time() - t0, 1)
     print(json.dumps(conta, ensure_ascii=False), flush=True)
 
