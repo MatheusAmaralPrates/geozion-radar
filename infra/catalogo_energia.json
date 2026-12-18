@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T02:24:43Z",
+ "gerado": "2026-12-18T02:35:49Z",
  "parte": "energia",
  "camadas": [
   {
@@ -59,7 +59,7 @@
    "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/23",
    "nome": "Transmission Lines - In Operation",
    "geometria": "esriGeometryPolyline",
-   "n": 0,
+   "n": 377,
    "campos": [
     [
      "Shape",
@@ -98,7 +98,218 @@
     ]
    ],
    "arquivo": "infra/energia_linhas_0.geojson",
-   "kb": 0,
+   "kb": 155,
+   "descricao": ""
+  },
+  {
+   "chave": "combustivel_bases",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/31",
+   "nome": "Fuel Distribution Depots",
+   "geometria": "esriGeometryPoint",
+   "n": 60,
+   "campos": [
+    [
+     "OBJECTID",
+     "OBJECTID_1",
+     "esriFieldTypeOID"
+    ],
+    [
+     "nome_base",
+     "Distribution Depot Name",
+     "esriFieldTypeString"
+    ],
+    [
+     "munic",
+     "City",
+     "esriFieldTypeString"
+    ],
+    [
+     "uf",
+     "State",
+     "esriFieldTypeString"
+    ],
+    [
+     "razao_soci",
+     "Corporate Name",
+     "esriFieldTypeString"
+    ],
+    [
+     "lat",
+     "Latitude",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "long",
+     "Longitude",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "cap",
+     "Capacity (m³)",
+     "esriFieldTypeDouble"
+    ]
+   ],
+   "arquivo": "infra/combustivel_bases.geojson",
+   "kb": 15,
+   "descricao": "Informações sobre as bases de distribuição de combustíveis contendo: nome da base, razão social, município, UF, latitude, longitude e capacidade. Data: 2020-10-30; atualização."
+  },
+  {
+   "chave": "epe_usinas_etanol",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/29",
+   "nome": "Ethanol plants",
+   "geometria": "esriGeometryPoint",
+   "n": 132,
+   "campos": [
+    [
+     "Shape",
+     "Shape",
+     "esriFieldTypeGeometry"
+    ],
+    [
+     "Região",
+     "Region",
+     "esriFieldTypeString"
+    ],
+    [
+     "UF",
+     "State",
+     "esriFieldTypeString"
+    ],
+    [
+     "Nome",
+     "Name",
+     "esriFieldTypeString"
+    ],
+    [
+     "Cidade",
+     "City",
+     "esriFieldTypeString"
+    ],
+    [
+     "Latitude",
+     "Latitude",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "Longitude",
+     "Longitude",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "Tipo",
+     "Type",
+     "esriFieldTypeString"
+    ],
+    [
+     "Situacao",
+     "Status",
+     "esriFieldTypeString"
+    ],
+    [
+     "Classecap",
+     "Sugarcane processing capacity class (tonnes)",
+     "esriFieldTypeString"
+    ],
+    [
+     "Caprocmi",
+     "Corn processing capacity class (tonnes)",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "Cpanhm3d",
+     "Anhydrous ethanol production capacity (m3/day)",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "Cphidrm3d",
+     "Hydrous ethanol production capacity (m3/day)",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "OBJECTID",
+     "FID",
+     "esriFieldTypeOID"
+    ]
+   ],
+   "arquivo": "infra/epe_usinas_etanol.geojson",
+   "kb": 52,
+   "descricao": ""
+  },
+  {
+   "chave": "epe_usinas_biodiesel",
+   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/30",
+   "nome": "Biodiesel plants",
+   "geometria": "esriGeometryPoint",
+   "n": 39,
+   "campos": [
+    [
+     "Regiao",
+     "Region",
+     "esriFieldTypeString"
+    ],
+    [
+     "UF",
+     "State",
+     "esriFieldTypeString"
+    ],
+    [
+     "Nome",
+     "Name",
+     "esriFieldTypeString"
+    ],
+    [
+     "Municipio",
+     "Municipality",
+     "esriFieldTypeString"
+    ],
+    [
+     "Latitude",
+     "Latitude",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "Longitude",
+     "Longitude",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "CNPJ",
+     "CNPJ",
+     "esriFieldTypeString"
+    ],
+    [
+     "Capm3dia",
+     "Capacity (m3/day)",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "Capm3ano",
+     "Capacity (m3/year)",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "AutANP",
+     "Commercial authorization",
+     "esriFieldTypeString"
+    ],
+    [
+     "SeloBSoc",
+     "Social Biofuel Seal",
+     "esriFieldTypeString"
+    ],
+    [
+     "Prodm3",
+     "Production in 2019 (m3/year)",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "OBJECTID",
+     "OID",
+     "esriFieldTypeOID"
+    ]
+   ],
+   "arquivo": "infra/epe_usinas_biodiesel.geojson",
+   "kb": 12,
    "descricao": ""
   }
  ],
@@ -609,11 +820,5 @@
    "nome": "Diffuse Irradiation (Wh/m².day)"
   }
  ],
- "erros": [
-  {
-   "chave": "energia_linhas_0",
-   "url": "https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer/23",
-   "erro": "lote 0 sem resposta"
-  }
- ]
+ "erros": []
 }
