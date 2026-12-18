@@ -6,7 +6,8 @@ Partes (--parte; quais rodam está em tools/infra/partes.txt):
   portos     = Infra S.A.: terminais portuários (Brasil inteiro)
   restricoes = Infra S.A.: terras indígenas e unidades de conservação na região de Mato Grosso (geometria simplificada)
   energia    = ANEEL (SIGEL) e, se não responder, EPE: procura as camadas de subestações e linhas de transmissão existentes
-  armazens   = só descoberta: procura camadas de armazéns/SICARM nos serviços da Infra S.A. e os links oficiais da Conab
+  armazens   = capacidade estática somada por município (cadastro da Conab publicado pela Infra S.A.) e o indicador de
+               déficit de armazenagem da ONTL; nome, CPF e CNPJ de armazenadores não são baixados nem gravados
 Grava em infra/ (vai para a branch dados-brutos). São dados públicos de infraestrutura; o log mostra só nomes de camadas,
 campos e contagens. Nada de pessoas físicas é gravado.
 """
@@ -155,17 +156,82 @@ if faz('energia'):
             for i, a in enumerate(escolhe('linha')): baixa_camada(a[1], f'energia_linhas_{i}', bbox=BBOX, mao=0.002)
     salva_catalogo()
 
-# ---------------------------------------------------------------- 5. armazéns: só descoberta
-if faz('armazens'):
-    descobre(INFRA, {'armazem': r'armaz|silo|granel|sicarm|unidades? armazen'})
-    html = get('https://www.gov.br/conab/pt-br/atuacao/armazenagem/saiba-mais-sobre-o-cadastro', bruto=True)
-    if html:
-        links = sorted(set(re.findall(r'href="([^"]+)"', html.decode('utf-8', 'ignore'))))
-        rel = [l for l in links if re.search(r'armaz|sicarm|consulta|portal.*conab|portaldeinformacoes', low(l))]
-        print(f'links da Conab sobre armazéns ({len(rel)}):', flush=True)
-        for l in rel: print('   ', l[:200], flush=True)
-        catalogo['descoberta'] += [{'chave': 'conab_link', 'url': l} for l in rel]
+# ---------------------------------------------------------------- 5. armazéns: capacidade estática SOMADA por município
+# As camadas de armazéns podem ter nome, CPF ou CNPJ do armazenador (muitos são produtores pessoa física). Aqui nada disso
+# é pedido ao servidor: só município, UF, capacidade e tipo. O que se grava é a soma por município; o log mostra só nomes
+# de campos e totais, nunca uma linha.
+PESSOAL = re.compile(r'nome|razao|raz_|cpf|cnpj|propriet|armazenador|deposit|endere|email|e_mail|telefone|fone|contato|respons|socio|bairro|cep|logradouro|complemento|^numero|inscri', re.I)
+def campo(fl, rx, evita=None):
+    for f in fl:
+        if re.search(rx, low(f)) and not (evita and re.search(evita, low(f))): return f
+    return None
+def agrega_armazens(url, chave):
+    meta = get(url, {'f': 'json'})
+    if not meta or 'error' in meta:
+        catalogo['erros'].append({'chave': chave, 'url': url, 'erro': (meta or {}).get('error', 'sem resposta')}); print(f'{chave}: sem metadados', flush=True); return
+    fl = [f['name'] for f in meta.get('fields') or []]
+    seg = [f for f in fl if not PESSOAL.search(f)]
+    cod = campo(seg, r'(cod|cd|geoc).*(ibge|mun)|^ibge|ibge$|geocod')
+    mun = campo(seg, r'munic|cidade', evita=r'cod|cd_|ibge')
+    uf = campo(seg, r'^uf$|_uf$|^uf_|^sigla|estado|^uf ')
+    cap = campo(seg, r'capac|cap_est|^cap$|cap_t|capt|toneladas')
+    tipo = campo(seg, r'tipo')
+    print(f"{chave}: {meta.get('name')} · {len(fl)} campos; usados: código={cod} município={mun} UF={uf} capacidade={cap} tipo={tipo}", flush=True)
+    print(f"   campos disponíveis (só nomes): {fl}", flush=True)
+    usar = [c for c in (cod, mun, uf, cap, tipo) if c]
+    ids = get(url + '/query', {'where': '1=1', 'returnIdsOnly': 'true', 'f': 'json'}, t=180)
+    oids = sorted((ids or {}).get('objectIds') or [])
+    agg, n_tot, cap_tot, sem_mun = {}, 0, 0.0, 0
+    for i in range(0, len(oids), 500):
+        d = get(url + '/query', {'objectIds': ','.join(map(str, oids[i:i + 500])), 'outFields': ','.join(usar) or 'OBJECTID',
+                                 'returnGeometry': 'false' if (cod or mun) else 'true', 'outSR': 4326, 'f': 'json'}, t=240)
+        for f in (d or {}).get('features') or []:
+            a = f.get('attributes') or {}
+            try: c = float(a.get(cap) or 0) if cap else 0.0
+            except (TypeError, ValueError): c = 0.0
+            if cod and a.get(cod): k = str(a.get(cod)).split('.')[0]
+            elif mun and a.get(mun): k = f"{str(a.get(mun)).strip().upper()}|{str(a.get(uf) or '').strip().upper()}"
+            else:   # sem município: célula de 0,1 grau (nada que identifique uma unidade)
+                g = f.get('geometry') or {}
+                if 'x' not in g: sem_mun += 1; continue
+                k = f"g{round(g['y'], 1)}|{round(g['x'], 1)}"
+            t = str(a.get(tipo) or '').strip()[:30] if tipo else ''
+            e = agg.setdefault(k, {'cap': 0.0, 'n': 0, 'tipos': {}})
+            e['cap'] += c; e['n'] += 1
+            if t: e['tipos'][t] = round(e['tipos'].get(t, 0.0) + c, 1)
+            n_tot += 1; cap_tot += c
+    for e in agg.values(): e['cap'] = round(e['cap'], 1)
+    mt = sum(e['cap'] for k, e in agg.items() if k.endswith('|MT') or k.startswith('51'))
+    arq = f'{OUT}/armazens_{chave}.json'
+    json.dump({'fonte': url, 'nome': meta.get('name'), 'baixado': catalogo['gerado'], 'campos_usados': {'codigo': cod, 'municipio': mun, 'uf': uf, 'capacidade': cap, 'tipo': tipo},
+               'unidades': n_tot, 'capacidade_total': round(cap_tot, 1), 'sem_municipio': sem_mun, 'por_municipio': agg},
+              open(arq, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    catalogo['camadas'].append({'chave': f'armazens_{chave}', 'url': url, 'nome': meta.get('name'), 'n': n_tot, 'arquivo': arq, 'kb': os.path.getsize(arq) // 1024})
+    print(f"   {n_tot} unidades em {len(agg)} municípios/células · capacidade somada {cap_tot:,.0f} · em MT {mt:,.0f} · sem município {sem_mun}", flush=True)
     salva_catalogo()
+def baixa_atributos(url, chave):
+    """Camada já agregada (indicador da ONTL, por exemplo): só a tabela de atributos, sem geometria."""
+    meta = get(url, {'f': 'json'})
+    if not meta or 'error' in meta: catalogo['erros'].append({'chave': chave, 'url': url, 'erro': (meta or {}).get('error', 'sem resposta')}); return
+    fl = [f['name'] for f in meta.get('fields') or []]
+    seg = [f for f in fl if not PESSOAL.search(f) or re.search(r'nm_mun|nome_mun|nm_uf|municipio', low(f))]
+    ids = get(url + '/query', {'where': '1=1', 'returnIdsOnly': 'true', 'f': 'json'}, t=180)
+    oids = sorted((ids or {}).get('objectIds') or []); linhas = []
+    for i in range(0, len(oids), 1000):
+        d = get(url + '/query', {'objectIds': ','.join(map(str, oids[i:i + 1000])), 'outFields': ','.join(seg), 'returnGeometry': 'false', 'f': 'json'}, t=240)
+        linhas += [f.get('attributes') or {} for f in (d or {}).get('features') or []]
+    arq = f'{OUT}/{chave}.json'
+    json.dump({'fonte': url, 'nome': meta.get('name'), 'baixado': catalogo['gerado'], 'campos': fl, 'linhas': linhas}, open(arq, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    catalogo['camadas'].append({'chave': chave, 'url': url, 'nome': meta.get('name'), 'n': len(linhas), 'campos': fl, 'arquivo': arq, 'kb': os.path.getsize(arq) // 1024})
+    print(f"{chave}: {meta.get('name')} · {len(linhas)} linhas · campos {fl}", flush=True); salva_catalogo()
+
+if faz('armazens'):
+    H = f'{INFRA}/Hosted'
+    agrega_armazens(f'{H}/Armazens_CONAB/FeatureServer/0', 'conab')
+    agrega_armazens(f'{H}/armazens_e_silos/FeatureServer/0', 'silos')
+    agrega_armazens(f"{H}/{q('Autorizações_Ferroviárias_WFL1')}/FeatureServer/39", 'compilacao_2021')
+    baixa_atributos(f'{H}/ONTL_Ind02_Deficit_Armazenagem/FeatureServer/0', 'armazens_deficit_ontl')
+    baixa_atributos(f'{H}/Armazenagem/FeatureServer/0', 'armazens_armazenagem')
 
 salva_catalogo()
 print(f"fim · {len(catalogo['camadas'])} camadas gravadas · {len(catalogo['descoberta'])} achados na descoberta · {len(catalogo['erros'])} erros", flush=True)
