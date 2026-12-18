@@ -1,0 +1,100 @@
+{
+ "gerado": "2026-12-18T01:53:47Z",
+ "parte": "portos",
+ "camadas": [
+  {
+   "chave": "portos_terminais",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/Terminais_Portu%C3%A1rias/FeatureServer/0",
+   "nome": "Terminais Portuárias",
+   "geometria": "esriGeometryPoint",
+   "n": 696,
+   "campos": [
+    [
+     "objectid",
+     "OBJECTID",
+     "esriFieldTypeOID"
+    ],
+    [
+     "nome",
+     "Nome",
+     "esriFieldTypeString"
+    ],
+    [
+     "tipo",
+     "Tipo",
+     "esriFieldTypeString"
+    ],
+    [
+     "uf",
+     "UF",
+     "esriFieldTypeString"
+    ],
+    [
+     "municipio",
+     "Municipio",
+     "esriFieldTypeString"
+    ],
+    [
+     "hidrovia",
+     "Hidrovia",
+     "esriFieldTypeString"
+    ],
+    [
+     "situacao",
+     "situacao",
+     "esriFieldTypeString"
+    ],
+    [
+     "gestao",
+     "gestao",
+     "esriFieldTypeString"
+    ],
+    [
+     "zty",
+     "ZTY",
+     "esriFieldTypeString"
+    ],
+    [
+     "idi_tuaria",
+     "idi_tuaria",
+     "esriFieldTypeDouble"
+    ],
+    [
+     "cdi_tuaria",
+     "cdi_tuaria",
+     "esriFieldTypeString"
+    ]
+   ],
+   "arquivo": "infra/portos_terminais.geojson",
+   "kb": 256,
+   "descricao": "Camada referente aos terminais, portos públicos e privados, incluindo áreas de atracação, pátios e estruturas de apoio. Desmembramento da antiga base Base Outorgas, conforme explicitado no PDA ANTAQ 2023-2025. O arquivo geográfico denominado Instalações Portuárias é vetorial, atualizado trimestralmente, do tipo polígono e tem o objetivo de ilustrar a localização das instalações portuárias pelo Bra"
+  }
+ ],
+ "descoberta": [
+  {
+   "chave": "porto",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/Aeroportos/FeatureServer/0",
+   "nome": "Aeroportos › Aeroportos",
+   "geometria": "esriGeometryPoint"
+  },
+  {
+   "chave": "porto",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/PELTSE_MIL1/MapServer/0",
+   "nome": "PELTSE_MIL1 › Aeroportos",
+   "geometria": "esriGeometryPoint"
+  },
+  {
+   "chave": "porto",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/PELTSE_MIL1/MapServer/1",
+   "nome": "PELTSE_MIL1 › Portos",
+   "geometria": "esriGeometryPoint"
+  },
+  {
+   "chave": "porto",
+   "url": "https://geo.infrasa.gov.br/server/rest/services/Terminais_Portu%C3%A1rias/FeatureServer/0",
+   "nome": "Terminais_Portuárias › Terminais Portuárias",
+   "geometria": "esriGeometryPoint"
+  }
+ ],
+ "erros": []
+}
