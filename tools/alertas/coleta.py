@@ -1,4 +1,4 @@
-"""GeoZion · alertas premium do Monitor (cotas, sanidade, mercados, clima, fogo e preços).
+"""GeoZion · alertas premium do Monitor (cotas, sanidade, mercados, clima, fogo, preços e etanol).
 
 Junta fontes abertas, gera alertas novos, mistura com os que já estão no KV da Cloudflare e grava:
   alertas:lista  últimos 300 alertas (mais novo primeiro)
@@ -52,11 +52,16 @@ def kv_put(chave, obj, ttl=None):
 # ---------------------------------------------------------------- notícias (Google Notícias RSS, título + link para a fonte)
 # tema: (consultas PT, consultas EN, termos que o título precisa ter, termos que sobem a severidade, produtos)
 NOTICIAS = {
-  'sanidade': (['"gripe aviária" Brasil', '"influenza aviária" granja', '"febre aftosa" Brasil', '"peste suína" Brasil', '"doença de Newcastle"', '"vaca louca" OR "encefalopatia espongiforme" Brasil', 'MAPA foco doença animal'],
-               ['Brazil "bird flu"', 'Brazil "avian influenza"', 'Brazil "foot-and-mouth"', 'Brazil "swine fever"', 'Brazil "Newcastle disease"', 'Brazil "mad cow" OR "BSE"'],
-               ['aviar', 'aviaria', 'influenza', 'aftosa', 'suina', 'newcastle', 'vaca louca', 'encefalopatia', 'eeb', 'sanitari', 'foco', 'bird flu', 'avian', 'foot and mouth', 'swine fever', 'mad cow', 'bse', 'outbreak'],
-               ['confirma', 'foco', 'caso', 'granja comercial', 'emergencia', 'confirmed', 'outbreak', 'commercial farm', 'emergency'],
-               {'aviar': 'frango', 'avian': 'frango', 'bird': 'frango', 'newcastle': 'frango', 'aftosa': 'boi', 'foot and mouth': 'boi', 'vaca': 'boi', 'bse': 'boi', 'mad cow': 'boi', 'encefalopatia': 'boi', 'suina': 'suino', 'swine': 'suino'}),
+  'sanidade': (['"gripe aviária" Brasil', '"influenza aviária" granja', '"febre aftosa" Brasil', '"peste suína" Brasil', '"doença de Newcastle"', '"vaca louca" OR "encefalopatia espongiforme" Brasil', 'MAPA foco doença animal',
+                '"doença de Aujeszky"', 'Aujeszky OR pseudorraiva Argentina OR Paraguai OR Uruguai', '"gripe aviária" OR "influenza aviária" Argentina OR Paraguai OR Uruguai',
+                '"peste suína" OR "febre aftosa" Argentina OR Paraguai OR Uruguai'],
+               ['Brazil "bird flu"', 'Brazil "avian influenza"', 'Brazil "foot-and-mouth"', 'Brazil "swine fever"', 'Brazil "Newcastle disease"', 'Brazil "mad cow" OR "BSE"',
+                'Aujeszky OR pseudorabies Argentina OR Paraguay OR Uruguay', '"bird flu" OR "avian influenza" Argentina OR Paraguay OR Uruguay',
+                '"swine fever" OR "foot-and-mouth" Argentina OR Paraguay OR Uruguay'],
+               ['aviar', 'aviaria', 'influenza', 'aftosa', 'suina', 'newcastle', 'vaca louca', 'encefalopatia', 'eeb', 'sanitari', 'foco', 'bird flu', 'avian', 'foot and mouth', 'swine fever', 'mad cow', 'bse', 'outbreak',
+                'aujeszky', 'pseudorraiva', 'pseudo raiva', 'pseudorabies'],
+               ['confirma', 'foco', 'caso', 'granja comercial', 'emergencia', 'confirm', 'outbreak', 'commercial farm', 'emergency'],
+               {'aviar': 'frango', 'avian': 'frango', 'bird': 'frango', 'newcastle': 'frango', 'aftosa': 'boi', 'foot and mouth': 'boi', 'vaca': 'boi', 'bse': 'boi', 'mad cow': 'boi', 'encefalopatia': 'boi', 'suina': 'suino', 'swine': 'suino', 'aujeszky': 'suino', 'pseudorraiva': 'suino', 'pseudo raiva': 'suino', 'pseudorabies': 'suino'}),
   'mercados': (['tarifa Estados Unidos produtos agrícolas Brasil', 'suspende importação carne Brasil', 'embargo carne brasileira', 'habilitação frigoríficos exportação China', 'abertura de mercado agropecuária MAPA', 'suspensão exportação frigorífico Brasil', 'China suspende soja Brasil'],
                ['suspends imports Brazilian meat', 'ban Brazilian beef', 'China approves Brazilian meat plants', 'Brazil agriculture market access opened', 'suspends Brazilian chicken imports'],
                ['suspend', 'embargo', 'habilit', 'abertura de mercado', 'abre mercado', 'proib', 'veta', 'barra', 'retoma', 'ban', 'approv', 'lift', 'market access', 'reopen', 'halt', 'block', 'tarifa', 'tariff', 'sobretaxa'],
@@ -95,8 +100,9 @@ def noticias():
                     tit = re.sub(r'\s+-\s+[^-]{2,60}$', '', it['tit']).strip()
                     k = chave_txt(tit)
                     if not any(p in k for p in preciso): continue
-                    if lang == 'pt' and not re.search(r'brasil|brasileir|\bmapa\b|frigorific|granja|' + '|'.join(n for n in NOME_UF if n != 'para'), k): continue
-                    if lang == 'en' and 'brazil' not in k: continue
+                    viz = r'|argentin|paragua|urugua' if tema == 'sanidade' else ''   # doença em país vizinho também interessa a quem cria no Sul e no Centro-Oeste
+                    if lang == 'pt' and not re.search(r'brasil|brasileir|\bmapa\b|frigorific|granja|' + '|'.join(n for n in NOME_UF if n != 'para') + viz, k): continue
+                    if lang == 'en' and not re.search(r'brazil' + viz, k): continue
                     d = quando(it['data'])
                     if (AGORA - d).days > 4: continue
                     sev = 1 if re.search(r'nao afeta|does not affect|descart|negativ|ruled out', k) else 2 if any(f in k for f in forte) else 1
@@ -123,7 +129,7 @@ def mapa():
     conta('mapa_lidas', len(itens))
     for it in itens[:40]:
         k = chave_txt(it['tit'] + ' ' + it['desc'][:300])
-        tema = 'sanidade' if re.search(r'influenza|aviaria|aftosa|peste suina|newcastle|sanitari|foco|emergencia zoo|encefalopatia', k) else \
+        tema = 'sanidade' if re.search(r'influenza|aviaria|aftosa|peste suina|newcastle|aujeszky|pseudorraiva|sanitari|foco|emergencia zoo|encefalopatia', k) else \
                'mercados' if re.search(r'abertura de mercado|novos mercados|habilit|suspens|embargo|exportacao de|mercado para', k) else \
                'cotas' if re.search(r'\bcota|salvaguarda', k) else None
         if not tema: continue
@@ -292,6 +298,60 @@ def precos(snap, estado):
     except Exception: conta('erro_fert')
     return out
 
+# ---------------------------------------------------------------- etanol (preço semanal do MAPA e vendas mensais da UNICA, lidos do JSON do site)
+MESES = [('janeiro', 'January'), ('fevereiro', 'February'), ('março', 'March'), ('abril', 'April'), ('maio', 'May'), ('junho', 'June'), ('julho', 'July'),
+         ('agosto', 'August'), ('setembro', 'September'), ('outubro', 'October'), ('novembro', 'November'), ('dezembro', 'December')]
+GAL = 264.172   # galões por m³
+def nbr(x, d=1): return f'{x:,.{d}f}'.replace(',', '§').replace('.', ',').replace('§', '.')
+def pct(v, lang='pt'):
+    if v is None: return '—'
+    s = ('+' if v >= 0 else '−') + (nbr(abs(v)) if lang == 'pt' else f'{abs(v):.1f}')
+    return s + '%'
+def etanol(snap, estado):
+    out = []
+    try: E = json.loads(baixa(SITE + '/sidra/etanol.json', 30))
+    except Exception: conta('erro_etanol'); return out
+    # preço semanal: um alerta por planilha nova do MAPA, com a semana mais recente
+    W = (E.get('mapa') or {}).get('semanas') or []
+    if len(W) >= 2 and estado.get('etanol_mapa') != W[-1][0]:
+        estado['etanol_mapa'] = W[-1][0]
+        ini, fim, h, an = W[-1]
+        d0 = dt.date.fromisoformat(ini)
+        def perto(dias):    # semana mais próxima de N dias antes (tolerância de 4 dias)
+            alvo = d0 - dt.timedelta(days=dias); c = [r for r in W[:-1] if r[2] and abs((dt.date.fromisoformat(r[0]) - alvo).days) <= 4]
+            return min(c, key=lambda r: abs((dt.date.fromisoformat(r[0]) - alvo).days))[2] if c else None
+        var = lambda b: (h / b - 1) * 100 if b else None
+        v1, v4, v52 = var(perto(7)), var(perto(28)), var(perto(364))
+        df = dt.date.fromisoformat(fim)
+        sev = 2 if (v1 is not None and abs(v1) >= 5) or (v4 is not None and abs(v4) >= 10) else 1
+        ptax = (snap.get('ptax') or {}).get('v') or 5.5    # precos() roda antes e guarda a PTAX do dia
+        out.append({'id': hid('etanol_mapa', ini), 't': ISO(AGORA), 'd': fim + 'T18:00Z', 'tema': 'etanol', 'sev': sev, 'lang': 'both',
+                    'tit': [f"Etanol hidratado em SP: R$ {nbr(h, 3)}/l ao produtor na semana de {d0:%d/%m} a {df:%d/%m}" + (f" ({pct(v1)} na semana)" if v1 is not None else ''),
+                            f"Hydrous ethanol in São Paulo: US${h / ptax * 3.78541:.2f}/gal at the mill, week of {d0:%b} {d0.day}–" + (f"{df.day}" if df.month == d0.month else f"{df:%b} {df.day}") + (f" ({pct(v1, 'en')} w/w in BRL)" if v1 is not None else '')],
+                    'txt': ['; '.join([f"Em 4 semanas: {pct(v4)}"] + ([f"em 12 meses: {pct(v52)}"] if v52 is not None else [])) + ". Preço médio pago ao produtor em São Paulo, sem frete e sem impostos (MAPA).",
+                            'In BRL terms, ' + '; '.join([f"over 4 weeks: {pct(v4, 'en')}"] + ([f"over 12 months: {pct(v52, 'en')}"] if v52 is not None else [])) + ". Average mill price in São Paulo, excluding freight and taxes (Brazil's Agriculture Ministry, MAPA). Converted at the PTAX rate."],
+                    'fonte': 'MAPA', 'url': (E['mapa'].get('url') or 'https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/agroenergia/precos'),
+                    'prod': ['etanol'], 'uf': ['SP'], 'oficial': 1})
+    # vendas: um alerta por relatório mensal novo da UNICA (mercado interno, Centro-Sul)
+    U = E.get('unica') or {}
+    sf = sorted((U.get('safras') or {}).keys())
+    if U.get('posicao') and len(sf) >= 2 and estado.get('etanol_unica') != U['posicao']:
+        estado['etanol_unica'] = U['posicao']
+        cur, ant = U['safras'][sf[-1]]['hidratado']['int'], U['safras'][sf[-2]]['hidratado']['int']
+        i = max([j for j, x in enumerate(cur) if x], default=-1)
+        if i >= 0 and ant[i]:
+            m = (i + 3) % 12; ano = int(sf[-1][:4]) + (1 if i >= 9 else 0)      # a safra começa em abril
+            v = (cur[i] / ant[i] - 1) * 100
+            ac, aa = sum(x or 0 for x in cur[:i + 1]), sum(x or 0 for x in ant[:i + 1])
+            va = (ac / aa - 1) * 100 if aa else None
+            out.append({'id': hid('etanol_unica', U['posicao']), 't': ISO(AGORA), 'd': (U.get('publicado') or U['posicao']) + 'T18:00Z', 'tema': 'etanol', 'sev': 2 if abs(v) >= 15 else 1, 'lang': 'both',
+                        'tit': [f"Etanol hidratado: vendas no mercado interno somam {nbr(cur[i] / 1e6, 2)} bilhões de litros em {MESES[m][0]} de {ano} ({pct(v)} em 12 meses)",
+                                f"Hydrous ethanol: domestic sales reach {cur[i] * GAL / 1e6:,.0f} million gallons in {MESES[m][1]} {ano} ({pct(v, 'en')} y/y)"],
+                        'txt': [f"UNICA, unidades do Centro-Sul. Safra {sf[-1]} até {MESES[m][0]}: {nbr(ac / 1e6, 2)} bilhões de litros ({pct(va)}). A UNICA publica um relatório por mês, com cerca de dois meses e meio de atraso.",
+                                f"UNICA, Center-South mills. {sf[-1]} season through {MESES[m][1]}: {ac * GAL / 1e9:.2f} billion gallons ({pct(va, 'en')}). UNICA publishes one report a month, about two and a half months after the period."],
+                        'fonte': 'UNICA', 'url': U.get('url') or 'https://unicadata.com.br/listagem.php?idMn=63', 'prod': ['etanol'], 'uf': [], 'oficial': 1})
+    return out
+
 # ---------------------------------------------------------------- junta, tira repetidos e grava
 def main():
     estado = kv_get('alertas:estado') or {}
@@ -304,7 +364,7 @@ def main():
     snap = {'gerado': ISO(AGORA)}
     novos = []
     for nome, f in (('noticias', lambda: noticias()), ('mapa', lambda: mapa()), ('inmet', lambda: inmet(snap)), ('focos', lambda: focos(snap, estado)),
-                    ('cotas', lambda: cotas(snap, estado)), ('precos', lambda: precos(snap, estado))):
+                    ('cotas', lambda: cotas(snap, estado)), ('precos', lambda: precos(snap, estado)), ('etanol', lambda: etanol(snap, estado))):
         try: r = f(); conta('gerados_' + nome, len(r)); novos += r
         except Exception as e: conta('falha_' + nome); print('falha em', nome, type(e).__name__, flush=True)
     ids = {a['id'] for a in lista}

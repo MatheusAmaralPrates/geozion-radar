@@ -1,4 +1,4 @@
-name: Alertas premium do Monitor (cotas, sanidade, mercados, clima, fogo, preços)
+name: Alertas premium do Monitor (cotas, sanidade, mercados, clima, fogo, preços, etanol)
 # Ciclo contínuo, como o radar marítimo: cada execução coleta a cada 2 horas por ~5h40 e, no fim, dispara a próxima.
 # O agendamento do GitHub atrasa ou pula horários; o cron abaixo é só reserva para religar o ciclo se ele parar.
 # Às 11h UTC (8h de Brasília) a coleta pede também o resumo diário por e-mail.
