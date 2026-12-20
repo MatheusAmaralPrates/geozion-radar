@@ -34,7 +34,7 @@ jobs:
       - name: Dependências
         run: |
           sudo apt-get install -y -qq poppler-utils >/dev/null
-          pip install -q pandas lxml html5lib beautifulsoup4
+          pip install -q pandas openpyxl lxml html5lib beautifulsoup4
           mkdir -p novos; touch /tmp/marco_inicio; sleep 1
       - name: Levantar (${{ matrix.parte }})
         timeout-minutes: 50

@@ -5,10 +5,11 @@ Partes (tools/novos/partes.txt):
   etanol  preço semanal do etanol pago ao produtor em SP (MAPA, PDF) e relatórios quinzenais da UNICA (vendas de etanol)
   feijao  preços agropecuários da Conab (arquivos do Portal de Informações), só as linhas de feijão
   trigo   importações e exportações de trigo e farinha de trigo (Comex Stat/MDIC), por país, NCM, estado e ano
+  anp     preço semanal nos postos (ANP, Levantamento de Preços de Combustíveis): resumos das últimas semanas e série por estado desde 2013
 
 Grava tudo em novos/ (a workflow leva para a branch dados-brutos). O repositório é público:
 nada de dado pessoal; o log mostra só contagens, nomes de arquivo e erros.
-Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo
+Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp
 """
 import datetime as dt, html as H, io, json, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
 
@@ -470,10 +471,45 @@ def precos():
         except Exception as e:
             log('conab_erro_' + nome, f'{type(e).__name__}: {str(e)[:120]}')
 
+# ------------------------------------------------------------------ ANP (preço semanal de revenda nos postos, por estado)
+ANP_PAG = 'https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas'
+ANP_HIST = 'https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/'
+
+
+def cabecalho_xlsx(b, linhas=22):
+    """Primeiras linhas de cada aba, como texto, para conhecer o formato sem subir planilha inteira para o log."""
+    import pandas as pd
+    x = pd.ExcelFile(io.BytesIO(b))
+    return x.sheet_names, {sh: x.parse(sh, header=None, nrows=linhas).astype(str).values.tolist() for sh in x.sheet_names}
+
+
+def anp():
+    h = baixa(ANP_PAG, 120).decode('utf-8', 'replace')
+    grava('anp_pagina.html', h)
+    L = [(re.sub(r'/view$', '', u), t) for u, t in links(h, ANP_PAG) if re.search(r'\.xlsx?(/view)?$', u, re.I)]
+    grava('anp_links.json', L[:120])
+    res = [u for u, t in L if 'resumo_semanal' in u.lower()]
+    log('anp_planilhas', len(L)); log('anp_resumos', len(res)); log('anp_resumos_primeiros', res[:4])
+    for u in res[:4]:     # as últimas semanas: só os preços médios (o arquivo por posto revendedor não interessa)
+        nome = 'anp_' + u.rsplit('/', 1)[-1]
+        try:
+            b = baixa(u, 180); grava(nome, b)
+            abas, cab = cabecalho_xlsx(b); grava(nome + '.cabecalho.json', cab)
+            log(nome, f'{len(b)} bytes, abas {abas}')
+        except Exception as e:
+            log('anp_erro_' + nome, f'{type(e).__name__}: {str(e)[:160]}')
+    for arq in ('semanal-estados-desde-2013.xlsx', 'semanal-brasil-desde-2013.xlsx'):
+        try:
+            b = baixa(ANP_HIST + arq, 300); grava('anp_' + arq, b)
+            abas, cab = cabecalho_xlsx(b); grava('anp_' + arq + '.cabecalho.json', cab)
+            log('anp_' + arq, f'{len(b)} bytes, abas {abas}')
+        except Exception as e:
+            log('anp_erro_' + arq, f'{type(e).__name__}: {str(e)[:160]}')
+
 
 if __name__ == '__main__':
     parte = sys.argv[sys.argv.index('--parte') + 1]
     try:
-        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos}[parte]()
+        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp}[parte]()
     finally:
         grava(f'log_{parte}.json', LOG)

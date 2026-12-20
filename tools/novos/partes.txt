@@ -1,3 +1,2 @@
-# 3ª rodada: pêssego (IBGE PAM e Comex Stat) e preços da Conab (boi gordo por praça e pêssego)
-pessego
-precos
+# 4ª rodada: ANP (preço semanal do etanol e da gasolina nos postos, por estado)
+anp
