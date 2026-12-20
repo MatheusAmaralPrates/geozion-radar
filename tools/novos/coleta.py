@@ -369,9 +369,111 @@ def trigo():
     grava('trigo_comex.json', res)
 
 
+# ------------------------------------------------------------------ pêssego (PAM 1613, produto 2742) e comércio exterior
+SIDRA = 'https://apisidra.ibge.gov.br/values'
+UFC = {'11': 'RO', '12': 'AC', '13': 'AM', '14': 'RR', '15': 'PA', '16': 'AP', '17': 'TO', '21': 'MA', '22': 'PI', '23': 'CE', '24': 'RN',
+       '25': 'PB', '26': 'PE', '27': 'AL', '28': 'SE', '29': 'BA', '31': 'MG', '32': 'ES', '33': 'RJ', '35': 'SP', '41': 'PR', '42': 'SC',
+       '43': 'RS', '50': 'MS', '51': 'MT', '52': 'GO', '53': 'DF'}
+VK = {'214': 'q', '215': 'v', '216': 'a'}
+
+
+def sidra(url):
+    for i in range(5):
+        try:
+            return json.loads(baixa(url, 180, tentativas=1))
+        except Exception as e:
+            print('   sidra tentativa', i + 1, type(e).__name__, flush=True)
+            time.sleep(20 * (i + 1))
+    raise RuntimeError('SIDRA sem resposta')
+
+
+def num(v):
+    return float(v) if re.fullmatch(r'-?\d+(\.\d+)?', v or '') else None
+
+
+def pessego():
+    # mesma série que o tools/sidra_cache.py do site grava em site/sidra/serie_<produto>.json (Brasil, UFs e municípios ano a ano)
+    base, c, v, y0 = '/t/1613', 'c82/2742', '214,215,216', 2001
+    br, uf, mun = {}, {}, {}
+    for r in sidra(f'{SIDRA}{base}/n1/all/v/{v}/p/all/{c}')[1:]:
+        y, k, x = int(r['D3C']), VK.get(r['D2C']), num(r['V'])
+        if k and y >= y0 and x is not None: br.setdefault(y, {})[k] = x
+    for r in sidra(f'{SIDRA}{base}/n3/all/v/{v}/p/all/{c}')[1:]:
+        y, k, x, s_ = int(r['D3C']), VK.get(r['D2C']), num(r['V']), UFC.get(r['D1C'])
+        if k and s_ and y >= y0 and x is not None: uf.setdefault(s_, {}).setdefault(y, {})[k] = x
+    fim = max(br)
+    for y in range(y0, fim + 1):
+        for r in sidra(f'{SIDRA}{base}/n6/all/v/{v}/p/{y}/{c}')[1:]:
+            k, x = VK.get(r['D2C']), num(r['V'])
+            if k and x and x > 0: mun.setdefault(r['D1C'], {}).setdefault(y, {})[k] = x
+        time.sleep(2)
+    anos = range(y0, fim + 1)
+    ks = ['q', 'v', 'a']
+    M = {cod: [[int(d.get(y, {}).get(k, 0)) for y in anos] for k in ks] for cod, d in mun.items()}
+    grava('serie_pessego.json', {'y0': y0, 'br': br, 'uf': uf, 'mun': {cod: x for cod, x in M.items() if any(x[0])}})
+    log('pessego_sidra', f'Brasil {min(br)}–{fim}, {len(uf)} UFs, {len(M)} municípios')
+    # Comex Stat: pêssego e nectarina frescos (0809.30) e pêssego preparado/em calda (2008.70)
+    up = json.loads(baixa(API + '/general/dates/updated', 60))['data']
+    ano, mes = int(up['year']), int(up['monthNumber'])
+    ncm = ['08093010', '08093020', '20087010', '20087020', '20087090']
+    res = {'atualizado': f'{ano}-{mes:02d}'}
+    for fl in ('import', 'export'):
+        L = []
+        try:
+            L += comex({'flow': fl, 'monthDetail': True, 'period': {'from': '2015-01', 'to': f'{ano}-{mes:02d}'}, 'filters': [{'filter': 'ncm', 'values': ncm}],
+                        'details': ['country', 'ncm'], 'metrics': ['metricFOB', 'metricKG']})
+            if mes < 12:
+                L += comex({'flow': fl, 'monthDetail': True, 'period': {'from': f'2015-{mes + 1:02d}', 'to': f'{ano - 1}-12'}, 'filters': [{'filter': 'ncm', 'values': ncm}],
+                            'details': ['country', 'ncm'], 'metrics': ['metricFOB', 'metricKG']})
+        except Exception as e:
+            log('pessego_comex_erro_' + fl, f'{type(e).__name__}: {e}')
+        res[fl] = L
+        log('pessego_comex_' + fl, len(L))
+    grava('pessego_comex.json', res)
+
+
+# ------------------------------------------------------------------ preços da Conab: boi gordo (e outros bovinos) e pêssego, por UF e por praça
+ALVO = re.compile(r'BOI|VACA|BEZERR|NOVILH|GARROT|PESSEG|PÊSSEG|NECTAR', re.I)
+
+
+def precos():
+    base = 'https://portaldeinformacoes.conab.gov.br/'
+    try:   # nomes dos arquivos de download citados no app do portal (só a lista, para saber se há histórico)
+        h = baixa(base, 60).decode('utf-8', 'replace')
+        js = [x for x in re.findall(r'src="([^"]+\.js)"', h)]
+        nomes = set()
+        for j in js:
+            t = baixa(base + j, 120).decode('utf-8', 'replace')
+            nomes |= set(re.findall(r'downloads/arquivos/[A-Za-z0-9_./-]+', t))
+        grava('conab_downloads.json', sorted(nomes))
+        log('conab_downloads', len(nomes))
+    except Exception as e:
+        log('conab_downloads_erro', type(e).__name__)
+    for nome in CONAB_CANDIDATOS:
+        u = base + 'downloads/arquivos/' + nome
+        try:
+            req = urllib.request.Request(u, headers=UA)
+            cat, linhas, cab, n = {}, [], None, 0
+            with urllib.request.urlopen(req, timeout=300) as r:
+                for raw in r:
+                    s_ = raw.decode('latin-1').rstrip('\r\n')
+                    if cab is None:
+                        cab = s_; continue
+                    n += 1
+                    c = [x.strip() for x in s_.split(';')]
+                    k = ' | '.join(c[:2]) + ' | ' + (c[-2] if len(c) > 2 else '')
+                    cat[k] = cat.get(k, 0) + 1
+                    if ALVO.search(c[0] + ' ' + c[1]): linhas.append(s_)
+            grava('conab_bov_' + nome, cab + '\n' + '\n'.join(linhas))
+            grava('conab_catalogo_' + nome + '.json', {'cabecalho': cab, 'linhas': n, 'produtos': sorted(cat.items())})
+            log('conab_' + nome, f'{n} linhas, {len(linhas)} de bovinos/pêssego, {len(cat)} produtos-níveis')
+        except Exception as e:
+            log('conab_erro_' + nome, f'{type(e).__name__}: {str(e)[:120]}')
+
+
 if __name__ == '__main__':
     parte = sys.argv[sys.argv.index('--parte') + 1]
     try:
-        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo}[parte]()
+        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos}[parte]()
     finally:
         grava(f'log_{parte}.json', LOG)
