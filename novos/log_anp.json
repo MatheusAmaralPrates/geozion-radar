@@ -1,0 +1,16 @@
+{
+ "anp_planilhas": 462,
+ "anp_resumos": 212,
+ "anp_resumos_primeiros": [
+  "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arquivos-lpc/2026/resumo_semanal_lpc_2026-12-13_2026-12-19.xlsx",
+  "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arquivos-lpc/2026/resumo_semanal_lpc_2026-12-06_2026-12-12.xlsx",
+  "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arquivos-lpc/2026/resumo_semanal_lpc_2026_11_29-2026_12_05.xlsx",
+  "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arquivos-lpc/2026/resumo_semanal_lpc_2026_11_22-2026_11_28.xlsx"
+ ],
+ "anp_resumo_semanal_lpc_2026-12-13_2026-12-19.xlsx": "293340 bytes, abas ['CAPITAIS', 'MUNICIPIOS', 'ESTADOS', 'REGIOES', 'BRASIL']",
+ "anp_resumo_semanal_lpc_2026-12-06_2026-12-12.xlsx": "295524 bytes, abas ['CAPITAIS', 'MUNICIPIOS', 'ESTADOS', 'REGIOES', 'BRASIL']",
+ "anp_resumo_semanal_lpc_2026_11_29-2026_12_05.xlsx": "295543 bytes, abas ['CAPITAIS', 'MUNICIPIOS', 'ESTADOS', 'REGIOES', 'BRASIL']",
+ "anp_resumo_semanal_lpc_2026_11_22-2026_11_28.xlsx": "294467 bytes, abas ['CAPITAIS', 'MUNICIPIOS', 'ESTADOS', 'REGIOES', 'BRASIL']",
+ "anp_semanal-estados-desde-2013.xlsx": "12795932 bytes, abas ['ESTADOS - DESDE 30.12.2012']",
+ "anp_semanal-brasil-desde-2013.xlsx": "472825 bytes, abas ['BRASIL - DESDE 30.12.2012']"
+}
