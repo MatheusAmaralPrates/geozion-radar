@@ -1,4 +1,4 @@
-"""GeoZion · alertas premium do Monitor (cotas, sanidade, mercados, clima, fogo, preços e etanol).
+"""GeoZion · alertas premium do Monitor (cotas, sanidade, mercados, clima, fogo, preços e etanol: MAPA, UNICA e ANP).
 
 Junta fontes abertas, gera alertas novos, mistura com os que já estão no KV da Cloudflare e grava:
   alertas:lista  últimos 300 alertas (mais novo primeiro)
@@ -332,6 +332,36 @@ def etanol(snap, estado):
                             'In BRL terms, ' + '; '.join([f"over 4 weeks: {pct(v4, 'en')}"] + ([f"over 12 months: {pct(v52, 'en')}"] if v52 is not None else [])) + ". Average mill price in São Paulo, excluding freight and taxes (Brazil's Agriculture Ministry, MAPA). Converted at the PTAX rate."],
                     'fonte': 'MAPA', 'url': (E['mapa'].get('url') or 'https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/agroenergia/precos'),
                     'prod': ['etanol'], 'uf': ['SP'], 'oficial': 1})
+    # nos postos: um alerta por semana nova do levantamento de preços da ANP (preço médio de revenda e paridade com a gasolina)
+    try: A = json.loads(baixa(SITE + '/sidra/anp.json', 30))
+    except Exception: A = None; conta('erro_anp')
+    if A and len(A.get('semanas') or []) >= 2 and estado.get('etanol_anp') != A['semanas'][-1]:
+        estado['etanol_anp'] = A['semanas'][-1]
+        i = len(A['semanas']) - 1
+        e, g = A['br']['e'], A['br']['g']
+        par = lambda E, G, j: E[j] / G[j] * 100 if j >= 0 and E[j] and G[j] else None
+        pU, pP = par(e, g, i), par(e, g, i - 1)
+        if e[i] and pU is not None:
+            v1 = (e[i] / e[i - 1] - 1) * 100 if e[i - 1] else None
+            vg = (g[i] / g[i - 1] - 1) * 100 if g[i - 1] else None
+            L = sorted((par(D['e'], D['g'], i), u) for u, D in A['uf'].items() if par(D['e'], D['g'], i) is not None)
+            comp = [u for p, u in L if p < 70]
+            cruzou = pP is not None and (pP < 70) != (pU < 70)
+            d0 = dt.date.fromisoformat(A['semanas'][i]); df = dt.date.fromisoformat(A['fim'][i] or A['semanas'][i])
+            ptax = (snap.get('ptax') or {}).get('v') or 5.5
+            gal = lambda v: v / ptax * 3.78541
+            out.append({'id': hid('etanol_anp', A['semanas'][i]), 't': ISO(AGORA), 'd': A['semanas'][i] + 'T18:00Z', 'tema': 'etanol',
+                        'sev': 2 if cruzou or (v1 is not None and abs(v1) >= 3) else 1, 'lang': 'both',
+                        'tit': [f"Etanol nos postos: R$ {nbr(e[i], 2)}/l na média do Brasil" + (f" ({pct(v1)} na semana)" if v1 is not None else '') + f"; paridade com a gasolina em {nbr(pU)}%"
+                                + (' (passou a compensar)' if cruzou and pU < 70 else ' (deixou de compensar)' if cruzou else ''),
+                                f"Ethanol at the pump: US${gal(e[i]):.2f}/gal national average" + (f" ({pct(v1, 'en')} w/w in BRL)" if v1 is not None else '') + f"; {pU:.1f}% of the gasoline price"
+                                + (' (now pays off)' if cruzou and pU < 70 else ' (no longer pays off)' if cruzou else '')],
+                        'txt': [f"O etanol compensa (paridade abaixo de 70%) em {len(comp)} de {len(L)} estados" + (f": {', '.join(comp)}" if comp else '') + f". Gasolina comum: R$ {nbr(g[i], 2)}/l" + (f" ({pct(vg)})" if vg is not None else '')
+                                + f". Semana de {d0:%d/%m} a {df:%d/%m}, levantamento de preços da ANP nos postos.",
+                                f"Ethanol beats gasoline (ratio below 70%) in {len(comp)} of {len(L)} states" + (f": {', '.join(comp)}" if comp else '') + f". Regular gasoline: US${gal(g[i]):.2f}/gal" + (f" ({pct(vg, 'en')} in BRL)" if vg is not None else '')
+                                + f". Week of {d0:%b} {d0.day}–" + (f"{df.day}" if df.month == d0.month else f"{df:%b} {df.day}") + ", ANP retail fuel price survey (US$ at the PTAX rate)."],
+                        'fonte': 'ANP', 'url': A.get('url') or 'https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas',
+                        'prod': ['etanol'], 'uf': [], 'oficial': 1})
     # vendas: um alerta por relatório mensal novo da UNICA (mercado interno, Centro-Sul)
     U = E.get('unica') or {}
     sf = sorted((U.get('safras') or {}).keys())
