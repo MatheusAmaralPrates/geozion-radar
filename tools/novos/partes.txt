@@ -1,0 +1,5 @@
+# partes do levantamento inicial (uma por linha)
+defeso
+etanol
+feijao
+trigo
