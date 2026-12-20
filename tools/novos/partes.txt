@@ -1,5 +1,4 @@
-# partes do levantamento inicial (uma por linha)
+# 2ª rodada: defeso (IPv4), UNICA (formato das listagens) e trigo (meses que a API não trouxe)
 defeso
 etanol
-feijao
 trigo

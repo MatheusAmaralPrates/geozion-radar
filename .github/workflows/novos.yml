@@ -38,6 +38,7 @@ jobs:
           mkdir -p novos; touch /tmp/marco_inicio; sleep 1
       - name: Levantar (${{ matrix.parte }})
         timeout-minutes: 50
+        env: { SO_UNICA: '1' }
         run: python -u tools/novos/coleta.py --parte ${{ matrix.parte }}
       - name: Gravar na branch dados-brutos
         if: always()

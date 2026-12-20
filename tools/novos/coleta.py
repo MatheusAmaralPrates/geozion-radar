@@ -10,7 +10,11 @@ Grava tudo em novos/ (a workflow leva para a branch dados-brutos). O repositóri
 nada de dado pessoal; o log mostra só contagens, nomes de arquivo e erros.
 Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo
 """
-import datetime as dt, html as H, io, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+import datetime as dt, html as H, io, json, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
+
+# só IPv4: no runner do GitHub o gov.br do MPA respondeu por IPv6 com "Network is unreachable"
+_gai = socket.getaddrinfo
+socket.getaddrinfo = lambda host, port, family=0, type=0, proto=0, flags=0: _gai(host, port, socket.AF_INET, type, proto, flags)
 
 UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) GeoZion-Monitor/1.0 (+https://geozion.com.br)'}
 OUT = 'novos'
@@ -105,6 +109,8 @@ MAPA_ANTIGOS = [   # versões anteriores do mesmo PDF (série do ano anterior, p
 
 
 def etanol():
+    if os.environ.get('SO_UNICA'):
+        return unica()
     # MAPA: página de preços e todos os PDFs listados (nomes e datas), com o texto do 009 (semanal SP)
     try:
         pg = baixa(MAPA_PRECOS).decode('utf-8', 'replace')
@@ -142,6 +148,72 @@ def etanol():
     except Exception as e:
         log('mapa_pasta_erro', type(e).__name__)
 
+    unica()
+
+
+PDF_RE = re.compile(r'(?:https?://(?:www\.)?unicadata\.com\.br/)?(arquivos/pdfs/\d{4}/\d{2}/[0-9a-fA-F]{32}\.pdf)')
+
+
+def unica():
+    # listagens do unicadata: guarda o HTML cru (para entender o formato) e procura PDFs em qualquer lugar do texto
+    achados = {}
+    for n in (63, 135, 157):
+        u = f'https://unicadata.com.br/listagem.php?idMn={n}'
+        try:
+            p = baixa(u, 60).decode('utf-8', 'replace')
+            grava(f'unica_listagem_{n}.html', p)
+            pdfs = sorted(set(PDF_RE.findall(p)))
+            outros = sorted(set(re.findall(r'(?:href|action|src|onclick)\s*=\s*["\']([^"\']+)', p)))
+            achados[n] = {'pdfs': pdfs, 'links': [x for x in outros if not re.search(r'\.(css|js|png|jpe?g|svg|ico)(\?|$)', x)][:200]}
+            log(f'unica_listagem_{n}', f'{len(p)} bytes, {len(pdfs)} PDFs')
+        except Exception as e:
+            log(f'unica_listagem_{n}_erro', type(e).__name__)
+    # páginas de detalhe da listagem 63 (relatórios de safra): segue até 40 links internos e junta os PDFs
+    vistos = set()
+    for x in achados.get(63, {}).get('links', []):
+        if len(vistos) >= 40: break
+        if not re.search(r'(conteudo|listagem|detalhe|relatorio|download)[^/]*\.php', x, re.I) or 'idMn=63' == x.split('?')[-1]: continue
+        u = urllib.parse.urljoin('https://unicadata.com.br/', x)
+        if u in vistos: continue
+        vistos.add(u)
+        try:
+            p = baixa(u, 60).decode('utf-8', 'replace')
+            if len(vistos) <= 3: grava(f'unica_detalhe_{len(vistos)}.html', p)
+            for q in PDF_RE.findall(p): achados.setdefault('detalhes', {'pdfs': []})['pdfs'].append(q)
+            time.sleep(1)
+        except Exception as e:
+            log('unica_detalhe_erro', type(e).__name__)
+    try:
+        p = baixa('https://observatoriodacana.com.br/', 60).decode('utf-8', 'replace')
+        grava('observatorio_home.html', p)
+        achados['observatorio'] = {'pdfs': sorted(set(re.findall(r'https?://[^"\'\s>]+\.pdf', p))),
+                                   'links': sorted(set(re.findall(r'href\s*=\s*["\']([^"\']+)', p)))[:300]}
+        log('observatorio_home', len(p))
+    except Exception as e:
+        log('observatorio_erro', type(e).__name__)
+    grava('unica_achados.json', achados)
+    todos = []
+    for v in achados.values():
+        for q in v.get('pdfs', []):
+            q = q if q.startswith('http') else 'https://unicadata.com.br/' + q
+            if q not in todos: todos.append(q)
+    log('unica_pdfs_achados', len(todos))
+    n = 0
+    for x in todos[:80]:
+        try:
+            txt = pdf_txt(baixa(x, 90))
+            if not re.search(r'quinzen', txt, re.I): continue
+            pos = re.search(r'Posi[cç][aã]o at[eé]\s*(\d{2})/(\d{2})/(\d{4})', txt)
+            nome = f'unica_{pos.group(3)}{pos.group(2)}{pos.group(1)}.txt' if pos else f'unica_sem_data_{n:03d}.txt'
+            grava(nome, f'# fonte: {x}\n' + txt)
+            n += 1
+            time.sleep(1)
+        except Exception as e:
+            log('unica_pdf_erro', type(e).__name__)
+    log('unica_pdfs_baixados', n)
+
+
+def unica_antigo():
     # UNICA: catálogo das listagens do unicadata e os PDFs quinzenais mais recentes
     cat = {}
     try:
@@ -283,6 +355,17 @@ def trigo():
         log('exp_pais_mensal', len(res['exp_pais_mensal']))
     except Exception as e:
         log('erro_exp', f'{type(e).__name__}: {e}')
+    if mes < 12:
+        de = f'2015-{mes + 1:02d}'; ate = f'{ano - 1}-12'
+        for k, fl, flt, det in (('imp_pais_ncm_mensal', 'import', [{'filter': 'ncm', 'values': ncm}], ['country', 'ncm']),
+                                ('imp_uf_mensal', 'import', [{'filter': 'heading', 'values': ['1001']}], ['state']),
+                                ('exp_pais_mensal', 'export', [{'filter': 'heading', 'values': ['1001']}], ['country'])):
+            try:
+                L = comex({'flow': fl, 'monthDetail': True, 'period': {'from': de, 'to': ate}, 'filters': flt, 'details': det, 'metrics': ['metricFOB', 'metricKG']})
+                res[k] = res.get(k, []) + L
+                log(k + '_meses_restantes', len(L))
+            except Exception as e:
+                log('erro_restantes_' + k, f'{type(e).__name__}: {e}')
     grava('trigo_comex.json', res)
 
 
