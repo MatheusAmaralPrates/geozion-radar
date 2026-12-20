@@ -1,0 +1,487 @@
+{
+ "cabecalho": "produto;classificao_produto;id_produto;uf;regiao;ano;mes;data_inicial_final_semana;semana;dsc_nivel_comercializacao;valor_produto_kg",
+ "linhas_total": 110251,
+ "linhas_feijao": 3340,
+ "valores_frequentes": [
+  [
+   "BANANA                   ",
+   5837
+  ],
+  [
+   "NÃO INFORMADO       ",
+   4810
+  ],
+  [
+   "PRATA               ",
+   3259
+  ],
+  [
+   "ARROZ                    ",
+   2534
+  ],
+  [
+   "NANICA              ",
+   2305
+  ],
+  [
+   "ABACAXI                  ",
+   1888
+  ],
+  [
+   "PÉROLA              ",
+   1749
+  ],
+  [
+   "LONGO FINO TIPO 1 BE",
+   1588
+  ],
+  [
+   "ACUCAR                   ",
+   1543
+  ],
+  [
+   "ALHO                     ",
+   1459
+  ],
+  [
+   "BATATA                   ",
+   1393
+  ],
+  [
+   "CRISTAL             ",
+   1273
+  ],
+  [
+   "ABOBORA                  ",
+   1248
+  ],
+  [
+   "BATATA-DOCE              ",
+   739
+  ],
+  [
+   "LONGO FINO EM CASCA ",
+   668
+  ],
+  [
+   "CABOTIÁ             ",
+   658
+  ],
+  [
+   "ADMINISTRADOR RURAL      ",
+   487
+  ],
+  [
+   "TIPO BÁSICO - SLM 41",
+   474
+  ],
+  [
+   "ALGODAO EM PLUMA         ",
+   459
+  ],
+  [
+   "LEITE               ",
+   376
+  ],
+  [
+   "INGLESA             ",
+   337
+  ],
+  [
+   "FRUTO               ",
+   316
+  ],
+  [
+   "ANALISE DE LABORATORIO   ",
+   298
+  ],
+  [
+   "REFINADO            ",
+   270
+  ],
+  [
+   "ACAI                     ",
+   240
+  ],
+  [
+   "SEM ENCARGOS        ",
+   217
+  ],
+  [
+   "JACAREZINHO         ",
+   214
+  ],
+  [
+   "ALUGUEL DE MAQUINA E IMPL",
+   203
+  ],
+  [
+   "ABOBRINHA                ",
+   188
+  ],
+  [
+   "AZEITE DE BABACU         ",
+   162
+  ],
+  [
+   "AMENDOIM                 ",
+   159
+  ],
+  [
+   "LONGO FINO TIPO 1 58",
+   157
+  ],
+  [
+   "EM CASCA            ",
+   154
+  ],
+  [
+   "ITALIANA            ",
+   141
+  ],
+  [
+   "ALUGUEL DE TRATOR        ",
+   141
+  ],
+  [
+   "AMENDOA DE BARU          ",
+   130
+  ],
+  [
+   "PACOVAN             ",
+   112
+  ],
+  [
+   "DA TERRA            ",
+   108
+  ],
+  [
+   "AMENDOA DE ANDIROBA      ",
+   107
+  ],
+  [
+   "IMPERIAL            ",
+   101
+  ],
+  [
+   "COMUM               ",
+   89
+  ],
+  [
+   "BALDE                    ",
+   88
+  ],
+  [
+   "AGRICULTURA FAMILIAR",
+   83
+  ],
+  [
+   "ASSIST                   ",
+   83
+  ],
+  [
+   "BARU                     ",
+   76
+  ],
+  [
+   "APLICACAO DE AGROTOXICOS ",
+   70
+  ],
+  [
+   "SOLO COMPLETA MACRON",
+   69
+  ],
+  [
+   "2,4 D FERSOL 867 G/L",
+   62
+  ],
+  [
+   "ARRENDAMENTO DE TERRA    ",
+   62
+  ],
+  [
+   "SOLO (QUÍMICA E FÍSI",
+   61
+  ],
+  [
+   "ABACUS HC                ",
+   60
+  ],
+  [
+   "SOLO                ",
+   59
+  ],
+  [
+   "VERMELHO EM CASCA   ",
+   57
+  ],
+  [
+   "260G/L + 160G/L PIRA",
+   56
+  ],
+  [
+   "ARAME                    ",
+   56
+  ],
+  [
+   "ACTARA                   ",
+   54
+  ],
+  [
+   "LONGO FINO ORGÂNICO(",
+   54
+  ],
+  [
+   "AZEITE DE MACAUBA        ",
+   54
+  ],
+  [
+   "EXTRA PACOVAN       ",
+   53
+  ],
+  [
+   "NACIONAL            ",
+   52
+  ],
+  [
+   "756 G/L ÓLEO MINERAL",
+   52
+  ],
+  [
+   "250 WG 250 G/KG TIAM",
+   50
+  ],
+  [
+   "APROACH PRIMA            ",
+   49
+  ],
+  [
+   "200 + 80 G/L PICOXYS",
+   49
+  ],
+  [
+   "MENINA BRASILEIRA   ",
+   47
+  ],
+  [
+   "ADUBO ORGANICO           ",
+   46
+  ],
+  [
+   "AGRAL                    ",
+   43
+  ],
+  [
+   "200 G/L NONI POLI (E",
+   43
+  ],
+  [
+   "BAZUCA GRANELEIRA        ",
+   38
+  ],
+  [
+   "500 SC 500 G/L ATRAZ",
+   36
+  ],
+  [
+   "BALANCA DE CAMINHAO      ",
+   35
+  ],
+  [
+   "ABAMECTIN NORTOXA        ",
+   32
+  ],
+  [
+   "18 G/L ABAMECTINA AV",
+   32
+  ],
+  [
+   "SOLO (QUÍMICA)      ",
+   32
+  ],
+  [
+   "ARADO                    ",
+   32
+  ],
+  [
+   "ACEFATO                  ",
+   31
+  ],
+  [
+   "ALOJAMENTO DE ALVENARIA  ",
+   31
+  ],
+  [
+   "AMPLIGO                  ",
+   31
+  ],
+  [
+   "BASAGRAN                 ",
+   31
+  ],
+  [
+   "AMPLO                    ",
+   30
+  ],
+  [
+   "BENZOTIADIAZINONA+IM",
+   30
+  ],
+  [
+   "ALUGUEL DE COLHEITADEIRA ",
+   29
+  ],
+  [
+   "ACIDO BORICO             ",
+   28
+  ],
+  [
+   "ALLY                     ",
+   28
+  ],
+  [
+   "600 G/KG METSULFUROM",
+   28
+  ],
+  [
+   "20 LITROS PLÁSTICO  ",
+   28
+  ],
+  [
+   "ABAMEX                   ",
+   27
+  ],
+  [
+   "NORTOX 750 G/L ACEFA",
+   27
+  ],
+  [
+   "ATRAZINA                 ",
+   27
+  ],
+  [
+   "AURORA                   ",
+   27
+  ],
+  [
+   "BARRA PULVERIZADORA      ",
+   26
+  ],
+  [
+   "NOBRE               ",
+   24
+  ],
+  [
+   "ALTACOR                  ",
+   24
+  ],
+  [
+   "TRATOR 75 CV + IMPLE",
+   23
+  ],
+  [
+   "AMINOSAN                 ",
+   23
+  ],
+  [
+   "400 EC 400 G/L CARFE",
+   23
+  ],
+  [
+   "BENEFICIAMENTO DO CAFE   ",
+   23
+  ],
+  [
+   "BARBANTE                 ",
+   22
+  ],
+  [
+   "600 600 G/L BENTAZON",
+   22
+  ],
+  [
+   "ALUGUEL DE RETROESCAVADEI",
+   21
+  ],
+  [
+   "HAVAÍ               ",
+   19
+  ],
+  [
+   "TERRA DE AREIA      ",
+   19
+  ],
+  [
+   "BALAIO                   ",
+   19
+  ],
+  [
+   "ALUGUEL DE PA CARREGADEIR",
+   18
+  ],
+  [
+   "AMISTAR TOP              ",
+   18
+  ],
+  [
+   "ATIVUM                   ",
+   18
+  ],
+  [
+   "ATOMIZADOR               ",
+   18
+  ],
+  [
+   "ATRANEX                  ",
+   18
+  ],
+  [
+   "AZIMUT                   ",
+   18
+  ],
+  [
+   "BACIA DE CONTENCAO PARA T",
+   18
+  ],
+  [
+   "AMINOL                   ",
+   17
+  ],
+  [
+   "BALANÇA RODOVIÁRIA -",
+   17
+  ],
+  [
+   "TRATOR DE 100 CV + G",
+   16
+  ],
+  [
+   "SOLO COMPLETA MICRON",
+   16
+  ],
+  [
+   "AGUADOR (ARROZ IRRIGADO) ",
+   15
+  ],
+  [
+   "ALGODAO EM CAROCO        ",
+   15
+  ],
+  [
+   "ALUGUEL DE ESCAVADEIRA   ",
+   14
+  ],
+  [
+   "SOLO (MACRONUTRIENTE",
+   14
+  ],
+  [
+   "03 DISCOS DE 28 POL.",
+   14
+  ],
+  [
+   "BALANCA                  ",
+   14
+  ]
+ ]
+}

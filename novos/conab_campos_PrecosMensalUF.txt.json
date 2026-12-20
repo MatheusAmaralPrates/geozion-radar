@@ -1,0 +1,487 @@
+{
+ "cabecalho": "produto;classificao_produto;id_produto;uf;regiao;ano;mes;dsc_nivel_comercializacao;valor_produto_kg",
+ "linhas_total": 25526,
+ "linhas_feijao": 767,
+ "valores_frequentes": [
+  [
+   "BANANA                   ",
+   1345
+  ],
+  [
+   "NÃO INFORMADO       ",
+   1125
+  ],
+  [
+   "PRATA               ",
+   751
+  ],
+  [
+   "ARROZ                    ",
+   577
+  ],
+  [
+   "NANICA              ",
+   533
+  ],
+  [
+   "ABACAXI                  ",
+   433
+  ],
+  [
+   "PÉROLA              ",
+   400
+  ],
+  [
+   "LONGO FINO TIPO 1 BE",
+   362
+  ],
+  [
+   "ACUCAR                   ",
+   352
+  ],
+  [
+   "ALHO                     ",
+   345
+  ],
+  [
+   "BATATA                   ",
+   323
+  ],
+  [
+   "ABOBORA                  ",
+   292
+  ],
+  [
+   "CRISTAL             ",
+   290
+  ],
+  [
+   "BATATA-DOCE              ",
+   169
+  ],
+  [
+   "CABOTIÁ             ",
+   154
+  ],
+  [
+   "LONGO FINO EM CASCA ",
+   152
+  ],
+  [
+   "TIPO BÁSICO - SLM 41",
+   108
+  ],
+  [
+   "ADMINISTRADOR RURAL      ",
+   106
+  ],
+  [
+   "ALGODAO EM PLUMA         ",
+   104
+  ],
+  [
+   "LEITE               ",
+   88
+  ],
+  [
+   "INGLESA             ",
+   77
+  ],
+  [
+   "FRUTO               ",
+   76
+  ],
+  [
+   "ANALISE DE LABORATORIO   ",
+   70
+  ],
+  [
+   "REFINADO            ",
+   62
+  ],
+  [
+   "ACAI                     ",
+   58
+  ],
+  [
+   "JACAREZINHO         ",
+   50
+  ],
+  [
+   "ALUGUEL DE MAQUINA E IMPL",
+   49
+  ],
+  [
+   "SEM ENCARGOS        ",
+   45
+  ],
+  [
+   "ABOBRINHA                ",
+   44
+  ],
+  [
+   "ALUGUEL DE TRATOR        ",
+   37
+  ],
+  [
+   "AMENDOIM                 ",
+   36
+  ],
+  [
+   "LONGO FINO TIPO 1 58",
+   36
+  ],
+  [
+   "AZEITE DE BABACU         ",
+   36
+  ],
+  [
+   "EM CASCA            ",
+   35
+  ],
+  [
+   "ITALIANA            ",
+   33
+  ],
+  [
+   "AMENDOA DE BARU          ",
+   33
+  ],
+  [
+   "PACOVAN             ",
+   25
+  ],
+  [
+   "AMENDOA DE ANDIROBA      ",
+   24
+  ],
+  [
+   "DA TERRA            ",
+   24
+  ],
+  [
+   "IMPERIAL            ",
+   23
+  ],
+  [
+   "COMUM               ",
+   20
+  ],
+  [
+   "BALDE                    ",
+   20
+  ],
+  [
+   "AGRICULTURA FAMILIAR",
+   19
+  ],
+  [
+   "ASSIST                   ",
+   19
+  ],
+  [
+   "BARU                     ",
+   18
+  ],
+  [
+   "SOLO COMPLETA MACRON",
+   17
+  ],
+  [
+   "APLICACAO DE AGROTOXICOS ",
+   17
+  ],
+  [
+   "ARRENDAMENTO DE TERRA    ",
+   15
+  ],
+  [
+   "2,4 D FERSOL 867 G/L",
+   14
+  ],
+  [
+   "ABACUS HC                ",
+   14
+  ],
+  [
+   "SOLO                ",
+   14
+  ],
+  [
+   "SOLO (QUÍMICA E FÍSI",
+   14
+  ],
+  [
+   "260G/L + 160G/L PIRA",
+   13
+  ],
+  [
+   "ACTARA                   ",
+   13
+  ],
+  [
+   "ARAME                    ",
+   13
+  ],
+  [
+   "VERMELHO EM CASCA   ",
+   13
+  ],
+  [
+   "250 WG 250 G/KG TIAM",
+   12
+  ],
+  [
+   "NACIONAL            ",
+   12
+  ],
+  [
+   "LONGO FINO ORGÂNICO(",
+   12
+  ],
+  [
+   "756 G/L ÓLEO MINERAL",
+   12
+  ],
+  [
+   "AZEITE DE MACAUBA        ",
+   12
+  ],
+  [
+   "EXTRA PACOVAN       ",
+   12
+  ],
+  [
+   "MENINA BRASILEIRA   ",
+   11
+  ],
+  [
+   "ADUBO ORGANICO           ",
+   11
+  ],
+  [
+   "APROACH PRIMA            ",
+   11
+  ],
+  [
+   "200 + 80 G/L PICOXYS",
+   11
+  ],
+  [
+   "AGRAL                    ",
+   10
+  ],
+  [
+   "200 G/L NONI POLI (E",
+   10
+  ],
+  [
+   "BAZUCA GRANELEIRA        ",
+   9
+  ],
+  [
+   "ABAMECTIN NORTOXA        ",
+   8
+  ],
+  [
+   "18 G/L ABAMECTINA AV",
+   8
+  ],
+  [
+   "500 SC 500 G/L ATRAZ",
+   8
+  ],
+  [
+   "BALANCA DE CAMINHAO      ",
+   8
+  ],
+  [
+   "BENEFICIAMENTO DO CAFE   ",
+   8
+  ],
+  [
+   "ACEFATO                  ",
+   7
+  ],
+  [
+   "ACIDO BORICO             ",
+   7
+  ],
+  [
+   "ALLY                     ",
+   7
+  ],
+  [
+   "600 G/KG METSULFUROM",
+   7
+  ],
+  [
+   "ALOJAMENTO DE ALVENARIA  ",
+   7
+  ],
+  [
+   "ALUGUEL DE COLHEITADEIRA ",
+   7
+  ],
+  [
+   "AMPLIGO                  ",
+   7
+  ],
+  [
+   "AMPLO                    ",
+   7
+  ],
+  [
+   "BENZOTIADIAZINONA+IM",
+   7
+  ],
+  [
+   "SOLO (QUÍMICA)      ",
+   7
+  ],
+  [
+   "ARADO                    ",
+   7
+  ],
+  [
+   "BASAGRAN                 ",
+   7
+  ],
+  [
+   "ABAMEX                   ",
+   6
+  ],
+  [
+   "NORTOX 750 G/L ACEFA",
+   6
+  ],
+  [
+   "NOBRE               ",
+   6
+  ],
+  [
+   "ALTACOR                  ",
+   6
+  ],
+  [
+   "TRATOR 75 CV + IMPLE",
+   6
+  ],
+  [
+   "ALUGUEL DE RETROESCAVADEI",
+   6
+  ],
+  [
+   "AMINOSAN                 ",
+   6
+  ],
+  [
+   "ATRAZINA                 ",
+   6
+  ],
+  [
+   "AURORA                   ",
+   6
+  ],
+  [
+   "20 LITROS PLÁSTICO  ",
+   6
+  ],
+  [
+   "BARBANTE                 ",
+   6
+  ],
+  [
+   "BARRA PULVERIZADORA      ",
+   6
+  ],
+  [
+   "HAVAÍ               ",
+   5
+  ],
+  [
+   "TERRA DE AREIA      ",
+   5
+  ],
+  [
+   "ALUGUEL DE PA CARREGADEIR",
+   5
+  ],
+  [
+   "400 EC 400 G/L CARFE",
+   5
+  ],
+  [
+   "AZIMUT                   ",
+   5
+  ],
+  [
+   "600 600 G/L BENTAZON",
+   5
+  ],
+  [
+   "AGUADOR (ARROZ IRRIGADO) ",
+   4
+  ],
+  [
+   "ALGODAO EM CAROCO        ",
+   4
+  ],
+  [
+   "NOBRE 5 EXTRA ROXO  ",
+   4
+  ],
+  [
+   "ALUGUEL DE ESCAVADEIRA   ",
+   4
+  ],
+  [
+   "TRATOR DE 100 CV + G",
+   4
+  ],
+  [
+   "AMINOL                   ",
+   4
+  ],
+  [
+   "AMISTAR TOP              ",
+   4
+  ],
+  [
+   "SOLO COMPLETA MICRON",
+   4
+  ],
+  [
+   "APLICACAO DE ADUBO       ",
+   4
+  ],
+  [
+   "ATIVUM                   ",
+   4
+  ],
+  [
+   "ATOMIZADOR               ",
+   4
+  ],
+  [
+   "ATRANEX                  ",
+   4
+  ],
+  [
+   "BACIA DE CONTENCAO PARA T",
+   4
+  ],
+  [
+   "BALAIO                   ",
+   4
+  ],
+  [
+   "BALANÇA RODOVIÁRIA -",
+   4
+  ],
+  [
+   "806 G/L 2,4-D ÁCIDO ",
+   3
+  ]
+ ]
+}

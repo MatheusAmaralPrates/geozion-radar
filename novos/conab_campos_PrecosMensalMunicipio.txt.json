@@ -1,0 +1,487 @@
+{
+ "cabecalho": "produto;classificao_produto;id_produto;nom_municipio;cod_ibge;uf;regiao;ano;mes;dsc_nivel_comercializacao;valor_produto_kg",
+ "linhas_total": 15550,
+ "linhas_feijao": 496,
+ "valores_frequentes": [
+  [
+   "BANANA                   ",
+   1071
+  ],
+  [
+   "NÃO INFORMADO       ",
+   635
+  ],
+  [
+   "BISCOITO                 ",
+   594
+  ],
+  [
+   "PRATA               ",
+   550
+  ],
+  [
+   "NANICA              ",
+   514
+  ],
+  [
+   "CAFE                     ",
+   417
+  ],
+  [
+   "ARROZ                    ",
+   413
+  ],
+  [
+   "LONGO FINO TIPO 1 BE",
+   362
+  ],
+  [
+   "ACUCAR                   ",
+   352
+  ],
+  [
+   "MOÍDO E TORRADO     ",
+   349
+  ],
+  [
+   "ALHO                     ",
+   319
+  ],
+  [
+   "CREAM CRACKER       ",
+   297
+  ],
+  [
+   "MAISENA             ",
+   297
+  ],
+  [
+   "ABOBORA                  ",
+   292
+  ],
+  [
+   "CRISTAL             ",
+   290
+  ],
+  [
+   "BATATA                   ",
+   252
+  ],
+  [
+   "ABACAXI                  ",
+   250
+  ],
+  [
+   "PÉROLA              ",
+   236
+  ],
+  [
+   "BRASÍLIA-DF                                       ",
+   162
+  ],
+  [
+   "CAMPO GRANDE-MS                                   ",
+   156
+  ],
+  [
+   "CUIABÁ-MT                                         ",
+   156
+  ],
+  [
+   "CABOTIÁ             ",
+   154
+  ],
+  [
+   "RIO BRANCO-AC                                     ",
+   144
+  ],
+  [
+   "PORTO ALEGRE-RS                                   ",
+   144
+  ],
+  [
+   "MACEIÓ-AL                                         ",
+   141
+  ],
+  [
+   "PORTO VELHO-RO                                    ",
+   141
+  ],
+  [
+   "CURITIBA-PR                                       ",
+   141
+  ],
+  [
+   "FLORIANÓPOLIS-SC                                  ",
+   141
+  ],
+  [
+   "MACAPÁ-AP                                         ",
+   140
+  ],
+  [
+   "JOÃO PESSOA-PB                                    ",
+   139
+  ],
+  [
+   "RECIFE-PE                                         ",
+   139
+  ],
+  [
+   "TERESINA-PI                                       ",
+   139
+  ],
+  [
+   "NATAL-RN                                          ",
+   139
+  ],
+  [
+   "BOA VISTA-RR                                      ",
+   139
+  ],
+  [
+   "ARACAJU-SE                                        ",
+   139
+  ],
+  [
+   "PALMAS-TO                                         ",
+   139
+  ],
+  [
+   "MANAUS-AM                                         ",
+   138
+  ],
+  [
+   "SALVADOR-BA                                       ",
+   135
+  ],
+  [
+   "FORTALEZA-CE                                      ",
+   134
+  ],
+  [
+   "SÃO PAULO-SP                                      ",
+   134
+  ],
+  [
+   "BELO HORIZONTE-MG                                 ",
+   133
+  ],
+  [
+   "RIO DE JANEIRO-RJ                                 ",
+   133
+  ],
+  [
+   "LEITE               ",
+   88
+  ],
+  [
+   "REFINADO            ",
+   62
+  ],
+  [
+   "JACAREZINHO         ",
+   50
+  ],
+  [
+   "ABOBRINHA                ",
+   44
+  ],
+  [
+   "LONGO FINO EM CASCA ",
+   35
+  ],
+  [
+   "ITALIANA            ",
+   33
+  ],
+  [
+   "BETERRABA                ",
+   33
+  ],
+  [
+   "FRUTO               ",
+   28
+  ],
+  [
+   "GORDO               ",
+   27
+  ],
+  [
+   "ARÁBICA TIPO 6, BEBI",
+   24
+  ],
+  [
+   "BORRACHA NATURAL         ",
+   23
+  ],
+  [
+   "BATATA-DOCE              ",
+   22
+  ],
+  [
+   "ALGODAO EM PLUMA         ",
+   20
+  ],
+  [
+   "TIPO BÁSICO - SLM 41",
+   20
+  ],
+  [
+   "BORRACHA                 ",
+   20
+  ],
+  [
+   "CERNAMBI VIRGEM PREN",
+   20
+  ],
+  [
+   "CONILLON TIPO 7     ",
+   19
+  ],
+  [
+   "ACAI                     ",
+   18
+  ],
+  [
+   "ARÁBICA TIPO 7      ",
+   16
+  ],
+  [
+   "CANA DE ACUCAR           ",
+   14
+  ],
+  [
+   "IMPERIAL            ",
+   12
+  ],
+  [
+   "NACIONAL            ",
+   12
+  ],
+  [
+   "LONGO FINO TIPO 1 58",
+   12
+  ],
+  [
+   "MENINA BRASILEIRA   ",
+   11
+  ],
+  [
+   "INGLESA             ",
+   7
+  ],
+  [
+   "BURITI                   ",
+   7
+  ],
+  [
+   "AMENDOA DE ANDIROBA      ",
+   6
+  ],
+  [
+   "AMENDOA DE BARU          ",
+   6
+  ],
+  [
+   "CACAU EXTRATIVO          ",
+   6
+  ],
+  [
+   "AMÊNDOA             ",
+   6
+  ],
+  [
+   "CONILLON BICA CORRID",
+   6
+  ],
+  [
+   "CRISTALINA-GO                                     ",
+   5
+  ],
+  [
+   "SÃO GOTARDO-MG                                    ",
+   5
+  ],
+  [
+   "AZEITE DE BABACU         ",
+   5
+  ],
+  [
+   "BARU                     ",
+   5
+  ],
+  [
+   "CACAU CULTIVADO          ",
+   5
+  ],
+  [
+   "CARA                     ",
+   5
+  ],
+  [
+   "PINHAIS-PR                                        ",
+   4
+  ],
+  [
+   "AMENDOIM                 ",
+   4
+  ],
+  [
+   "CACOAL-RO                                         ",
+   3
+  ],
+  [
+   "COMUM               ",
+   3
+  ],
+  [
+   "EM CASCA            ",
+   3
+  ],
+  [
+   "DA TERRA            ",
+   3
+  ],
+  [
+   "DOMINGOS MARTINS-ES                               ",
+   3
+  ],
+  [
+   "LINHARES-ES                                       ",
+   3
+  ],
+  [
+   "PACOVAN             ",
+   3
+  ],
+  [
+   "ARAPIRACA-AL                                      ",
+   2
+  ],
+  [
+   "MARAGOGI-AL                                       ",
+   2
+  ],
+  [
+   "ITACOATIARA-AM                                    ",
+   2
+  ],
+  [
+   "PORTO GRANDE-AP                                   ",
+   2
+  ],
+  [
+   "ITAPEMIRIM-ES                                     ",
+   2
+  ],
+  [
+   "MARATAÍZES-ES                                     ",
+   2
+  ],
+  [
+   "FRUTAL-MG                                         ",
+   2
+  ],
+  [
+   "VALE DO ANARI-RO                                  ",
+   2
+  ],
+  [
+   "BARREIRAS-BA                                      ",
+   2
+  ],
+  [
+   "SORRISO-MT                                        ",
+   2
+  ],
+  [
+   "NOBRE 5 EXTRA ROXO  ",
+   2
+  ],
+  [
+   "NOBRE               ",
+   2
+  ],
+  [
+   "GUARAPUAVA-PR                                     ",
+   2
+  ],
+  [
+   "CANUTAMA-AM                                       ",
+   2
+  ],
+  [
+   "CARAUARI-AM                                       ",
+   2
+  ],
+  [
+   "DIORAMA-GO                                        ",
+   2
+  ],
+  [
+   "IPORÁ-GO                                          ",
+   2
+  ],
+  [
+   "PIRENÓPOLIS-GO                                    ",
+   2
+  ],
+  [
+   "BURITIZEIRO-MG                                    ",
+   2
+  ],
+  [
+   "ITABAIANA-SE                                      ",
+   2
+  ],
+  [
+   "RIO VERDE-GO                                      ",
+   2
+  ],
+  [
+   "PARAGOMINAS-PA                                    ",
+   2
+  ],
+  [
+   "JACINTO MACHADO-SC                                ",
+   2
+  ],
+  [
+   "MASSARANDUBA-SC                                   ",
+   2
+  ],
+  [
+   "BARBALHA-CE                                       ",
+   2
+  ],
+  [
+   "ACRELÂNDIA-AC                                     ",
+   2
+  ],
+  [
+   "UNIÃO DOS PALMARES-AL                             ",
+   2
+  ],
+  [
+   "PRESIDENTE FIGUEIREDO-AM                          ",
+   2
+  ],
+  [
+   "SÃO LUÍS DE MONTES BELOS-GO                       ",
+   2
+  ],
+  [
+   "SÃO JOSÉ DOS PINHAIS-PR                           ",
+   2
+  ],
+  [
+   "TRAJANO DE MORAES-RJ                              ",
+   2
+  ],
+  [
+   "ARAÇATUBA-SP                                      ",
+   2
+  ]
+ ]
+}

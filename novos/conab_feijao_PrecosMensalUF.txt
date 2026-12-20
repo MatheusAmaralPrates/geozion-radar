@@ -1,0 +1,768 @@
+produto;classificao_produto;id_produto;uf;regiao;ano;mes;dsc_nivel_comercializacao;valor_produto_kg
+COLHEITA                 ;FEIJÃO CEIFADOR E EN;11524;MG        ;SUDESTE        ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;
+COLHEITA                 ;DE FEIJÃO           ;12869;PR        ;SUL            ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;
+FEIJAO                   ;COMUM CORES         ;8778;AC        ;NORTE          ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,71
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AC        ;NORTE          ;2025;12;VAREJO                                                      ;6,54
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AC        ;NORTE          ;2025;12;ATACADO                                                     ;5,45
+FEIJAO                   ;COMUM CORES         ;8778;AL        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,1
+FEIJAO                   ;CAUPI TIPO 1        ;8786;AL        ;NORDESTE       ;2025;12;ATACADO                                                     ;6,93
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AL        ;NORDESTE       ;2025;12;ATACADO                                                     ;6,65
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AL        ;NORDESTE       ;2025;12;VAREJO                                                      ;6,69
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;AL        ;NORDESTE       ;2025;12;ATACADO                                                     ;5,62
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;AM        ;NORTE          ;2025;12;ATACADO                                                     ;6,01
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AM        ;NORTE          ;2025;12;VAREJO                                                      ;6,82
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AM        ;NORTE          ;2025;12;ATACADO                                                     ;5,98
+FEIJAO                   ;CAUPI TIPO 1        ;8786;AM        ;NORTE          ;2025;12;ATACADO                                                     ;5,8
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AP        ;NORTE          ;2025;12;VAREJO                                                      ;5,79
+FEIJAO                   ;CAUPI               ;8629;AP        ;NORTE          ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,88
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AP        ;NORTE          ;2025;12;ATACADO                                                     ;5,18
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;BA        ;NORDESTE       ;2025;12;ATACADO                                                     ;5,71
+FEIJAO                   ;COMUM CORES         ;8778;BA        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,67
+FEIJAO                   ;CAUPI TIPO 1        ;8786;BA        ;NORDESTE       ;2025;12;ATACADO                                                     ;5,72
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;BA        ;NORDESTE       ;2025;12;ATACADO                                                     ;5,35
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;BA        ;NORDESTE       ;2025;12;VAREJO                                                      ;6,96
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;CE        ;NORDESTE       ;2025;12;VAREJO                                                      ;6,03
+FEIJAO                   ;CAUPI TIPO 1        ;8786;CE        ;NORDESTE       ;2025;12;ATACADO                                                     ;3,5
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;CE        ;NORDESTE       ;2025;12;ATACADO                                                     ;4,88
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;CE        ;NORDESTE       ;2025;12;ATACADO                                                     ;4,88
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;DF        ;CENTRO-OESTE   ;2025;12;VAREJO                                                      ;6,08
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;DF        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;5,8
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;DF        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;5,4
+FEIJAO                   ;COMUM CORES         ;8778;DF        ;CENTRO-OESTE   ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,4
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;ES        ;SUDESTE        ;2025;12;VAREJO                                                      ;5,27
+FEIJAO                   ;COMUM PRETO         ;8777;ES        ;SUDESTE        ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,55
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;ES        ;SUDESTE        ;2025;12;ATACADO                                                     ;5,03
+FEIJAO                   ;COMUM CORES         ;8778;ES        ;SUDESTE        ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,94
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;6,41
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;GO        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;7,63
+FEIJAO                   ;COMUM CORES         ;8778;GO        ;CENTRO-OESTE   ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,72
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2025;12;VAREJO                                                      ;7,26
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MA        ;NORDESTE       ;2025;12;VAREJO                                                      ;6,06
+FEIJAO                   ;CAUPI               ;8629;MA        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,13
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MA        ;NORDESTE       ;2025;12;ATACADO                                                     ;5,44
+FEIJAO                   ;CAUPI TIPO 1        ;8786;MA        ;NORDESTE       ;2025;12;ATACADO                                                     ;5,45
+FEIJAO                   ;COMUM CORES         ;8778;MG        ;SUDESTE        ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,68
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MG        ;SUDESTE        ;2025;12;VAREJO                                                      ;6,9
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;MG        ;SUDESTE        ;2025;12;ATACADO                                                     ;4,87
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MG        ;SUDESTE        ;2025;12;ATACADO                                                     ;6,31
+FEIJAO                   ;COMUM CORES         ;8778;MS        ;CENTRO-OESTE   ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,28
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;MS        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;5,48
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MS        ;CENTRO-OESTE   ;2025;12;VAREJO                                                      ;6,78
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MS        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;6,79
+FEIJAO                   ;COMUM CORES         ;8778;MT        ;CENTRO-OESTE   ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,2
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MT        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;5,35
+FEIJAO                   ;CAUPI               ;8629;MT        ;CENTRO-OESTE   ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,11
+FEIJAO                   ;CAUPI TIPO 1        ;8786;MT        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;6,64
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MT        ;CENTRO-OESTE   ;2025;12;VAREJO                                                      ;5,93
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;MT        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;6,3
+FEIJAO                   ;CAUPI TIPO 1        ;8786;PA        ;NORTE          ;2025;12;ATACADO                                                     ;5,06
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PA        ;NORTE          ;2025;12;ATACADO                                                     ;5,05
+FEIJAO                   ;CAUPI               ;8629;PA        ;NORTE          ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,5
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PA        ;NORTE          ;2025;12;ATACADO                                                     ;5,26
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PA        ;NORTE          ;2025;12;VAREJO                                                      ;5,5
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PB        ;NORDESTE       ;2025;12;VAREJO                                                      ;7,35
+FEIJAO                   ;CAUPI TIPO 1        ;8786;PB        ;NORDESTE       ;2025;12;ATACADO                                                     ;7,49
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PB        ;NORDESTE       ;2025;12;ATACADO                                                     ;6,99
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PB        ;NORDESTE       ;2025;12;ATACADO                                                     ;6,11
+FEIJAO                   ;CAUPI               ;8629;PE        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,83
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PE        ;NORDESTE       ;2025;12;VAREJO                                                      ;6,94
+FEIJAO                   ;CAUPI TIPO 1        ;8786;PE        ;NORDESTE       ;2025;12;ATACADO                                                     ;6,34
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PE        ;NORDESTE       ;2025;12;ATACADO                                                     ;6,18
+FEIJAO                   ;COMUM CORES         ;8778;PE        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,71
+FEIJAO                   ;CAUPI TIPO 1        ;8786;PI        ;NORDESTE       ;2025;12;ATACADO                                                     ;4,62
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PI        ;NORDESTE       ;2025;12;VAREJO                                                      ;6,17
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PI        ;NORDESTE       ;2025;12;ATACADO                                                     ;5,29
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PI        ;NORDESTE       ;2025;12;ATACADO                                                     ;5,93
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,77
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PR        ;SUL            ;2025;12;ATACADO                                                     ;4,57
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PR        ;SUL            ;2025;12;VAREJO                                                      ;4,59
+FEIJAO                   ;COMUM CORES         ;8778;PR        ;SUL            ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,82
+FEIJAO                   ;COMUM PRETO         ;8777;PR        ;SUL            ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,99
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PR        ;SUL            ;2025;12;ATACADO                                                     ;6,33
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RJ        ;SUDESTE        ;2025;12;VAREJO                                                      ;5,18
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RJ        ;SUDESTE        ;2025;12;ATACADO                                                     ;4,47
+FEIJAO                   ;COMUM PRETO         ;8777;RJ        ;SUDESTE        ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,63
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RJ        ;SUDESTE        ;2025;12;ATACADO                                                     ;5,25
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RN        ;NORDESTE       ;2025;12;ATACADO                                                     ;5,69
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RN        ;NORDESTE       ;2025;12;VAREJO                                                      ;7,02
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RN        ;NORDESTE       ;2025;12;ATACADO                                                     ;6,23
+FEIJAO                   ;CAUPI TIPO 1        ;8786;RN        ;NORDESTE       ;2025;12;ATACADO                                                     ;6,2
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RO        ;NORTE          ;2025;12;ATACADO                                                     ;5,44
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RO        ;NORTE          ;2025;12;VAREJO                                                      ;5,87
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RO        ;NORTE          ;2025;12;ATACADO                                                     ;4,92
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RR        ;NORTE          ;2025;12;VAREJO                                                      ;7,09
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RR        ;NORTE          ;2025;12;ATACADO                                                     ;8,15
+FEIJAO                   ;COMUM PRETO         ;8777;RS        ;SUL            ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,77
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RS        ;SUL            ;2025;12;VAREJO                                                      ;5,23
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RS        ;SUL            ;2025;12;ATACADO                                                     ;8,2
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RS        ;SUL            ;2025;12;ATACADO                                                     ;4,79
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SC        ;SUL            ;2025;12;ATACADO                                                     ;6,59
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SC        ;SUL            ;2025;12;VAREJO                                                      ;5,27
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SC        ;SUL            ;2025;12;ATACADO                                                     ;4,03
+FEIJAO                   ;COMUM CORES         ;8778;SC        ;SUL            ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,42
+FEIJAO                   ;COMUM PRETO         ;8777;SC        ;SUL            ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,86
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SE        ;NORDESTE       ;2025;12;VAREJO                                                      ;7,04
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SE        ;NORDESTE       ;2025;12;ATACADO                                                     ;5,37
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SE        ;NORDESTE       ;2025;12;ATACADO                                                     ;6,07
+FEIJAO                   ;CAUPI TIPO 1        ;8786;SE        ;NORDESTE       ;2025;12;ATACADO                                                     ;6,21
+FEIJAO                   ;COMUM CORES         ;8778;SP        ;SUDESTE        ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,03
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SP        ;SUDESTE        ;2025;12;VAREJO                                                      ;6,91
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SP        ;SUDESTE        ;2025;12;ATACADO                                                     ;4,8
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SP        ;SUDESTE        ;2025;12;ATACADO                                                     ;5,38
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;TO        ;NORTE          ;2025;12;ATACADO                                                     ;5,64
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;TO        ;NORTE          ;2025;12;ATACADO                                                     ;6,32
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;TO        ;NORTE          ;2025;12;VAREJO                                                      ;7,7
+FEIJAO                   ;CAUPI               ;8629;TO        ;NORTE          ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,25
+FEIJAO                   ;COMUM CORES         ;8778;TO        ;NORTE          ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,0
+FEIJAO                   ;CAUPI TIPO 1        ;8786;TO        ;NORTE          ;2025;12;ATACADO                                                     ;6,99
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AC        ;NORTE          ;2026;1;VAREJO                                                      ;6,31
+FEIJAO                   ;COMUM CORES         ;8778;AC        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;10,0
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;AL        ;NORDESTE       ;2026;1;ATACADO                                                     ;5,85
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AL        ;NORDESTE       ;2026;1;ATACADO                                                     ;6,92
+FEIJAO                   ;COMUM CORES         ;8778;AL        ;NORDESTE       ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,27
+FEIJAO                   ;CAUPI TIPO 1        ;8786;AL        ;NORDESTE       ;2026;1;ATACADO                                                     ;6,76
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AL        ;NORDESTE       ;2026;1;VAREJO                                                      ;6,71
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AM        ;NORTE          ;2026;1;VAREJO                                                      ;6,72
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AP        ;NORTE          ;2026;1;VAREJO                                                      ;5,76
+FEIJAO                   ;CAUPI               ;8629;AP        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;BA        ;NORDESTE       ;2026;1;VAREJO                                                      ;6,97
+FEIJAO                   ;COMUM CORES         ;8778;BA        ;NORDESTE       ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,91
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;1;VAREJO                                                      ;6,27
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;CE        ;NORDESTE       ;2026;1;VAREJO                                                      ;6,15
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;DF        ;CENTRO-OESTE   ;2026;1;VAREJO                                                      ;6,33
+FEIJAO                   ;COMUM CORES         ;8778;DF        ;CENTRO-OESTE   ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,86
+FEIJAO                   ;COMUM PRETO         ;8777;ES        ;SUDESTE        ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,96
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;ES        ;SUDESTE        ;2026;1;VAREJO                                                      ;5,28
+FEIJAO                   ;COMUM CORES         ;8778;GO        ;CENTRO-OESTE   ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,83
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;GO        ;CENTRO-OESTE   ;2026;1;ATACADO                                                     ;7,11
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;1;VAREJO                                                      ;7,53
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;1;ATACADO                                                     ;6,17
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MA        ;NORDESTE       ;2026;1;VAREJO                                                      ;6,27
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MG        ;SUDESTE        ;2026;1;VAREJO                                                      ;7,03
+FEIJAO                   ;COMUM CORES         ;8778;MG        ;SUDESTE        ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,94
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MS        ;CENTRO-OESTE   ;2026;1;VAREJO                                                      ;6,44
+FEIJAO                   ;COMUM CORES         ;8778;MS        ;CENTRO-OESTE   ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,83
+FEIJAO                   ;CAUPI               ;8629;MT        ;CENTRO-OESTE   ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,07
+FEIJAO                   ;COMUM CORES         ;8778;MT        ;CENTRO-OESTE   ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,37
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MT        ;CENTRO-OESTE   ;2026;1;VAREJO                                                      ;6,03
+FEIJAO                   ;CAUPI               ;8629;PA        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,62
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PA        ;NORTE          ;2026;1;VAREJO                                                      ;5,69
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PB        ;NORDESTE       ;2026;1;VAREJO                                                      ;7,38
+FEIJAO                   ;CAUPI               ;8629;PE        ;NORDESTE       ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,35
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PE        ;NORDESTE       ;2026;1;VAREJO                                                      ;7,07
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,9
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;1;VAREJO                                                      ;6,15
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PI        ;NORDESTE       ;2026;1;VAREJO                                                      ;6,15
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PR        ;SUL            ;2026;1;VAREJO                                                      ;4,6
+FEIJAO                   ;COMUM PRETO         ;8777;PR        ;SUL            ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,48
+FEIJAO                   ;COMUM CORES         ;8778;PR        ;SUL            ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,76
+FEIJAO                   ;COMUM PRETO         ;8777;RJ        ;SUDESTE        ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,17
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RJ        ;SUDESTE        ;2026;1;VAREJO                                                      ;4,99
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RN        ;NORDESTE       ;2026;1;VAREJO                                                      ;7,09
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RO        ;NORTE          ;2026;1;VAREJO                                                      ;5,73
+FEIJAO                   ;COMUM CORES         ;8778;RO        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,0
+FEIJAO                   ;CAUPI               ;8629;RR        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;8,37
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RR        ;NORTE          ;2026;1;VAREJO                                                      ;7,06
+FEIJAO                   ;COMUM PRETO         ;8777;RS        ;SUL            ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,82
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RS        ;SUL            ;2026;1;VAREJO                                                      ;5,28
+FEIJAO                   ;COMUM PRETO         ;8777;SC        ;SUL            ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,15
+FEIJAO                   ;COMUM CORES         ;8778;SC        ;SUL            ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,48
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SC        ;SUL            ;2026;1;VAREJO                                                      ;5,09
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SE        ;NORDESTE       ;2026;1;VAREJO                                                      ;7,15
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SP        ;SUDESTE        ;2026;1;VAREJO                                                      ;6,88
+FEIJAO                   ;COMUM CORES         ;8778;SP        ;SUDESTE        ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,91
+FEIJAO                   ;CAUPI               ;8629;TO        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,29
+FEIJAO                   ;COMUM CORES         ;8778;TO        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,17
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;TO        ;NORTE          ;2026;1;VAREJO                                                      ;7,57
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AC        ;NORTE          ;2026;2;VAREJO                                                      ;6,47
+FEIJAO                   ;COMUM CORES         ;8778;AC        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;10,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AL        ;NORDESTE       ;2026;2;VAREJO                                                      ;7,09
+FEIJAO                   ;COMUM CORES         ;8778;AL        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,47
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AM        ;NORTE          ;2026;2;VAREJO                                                      ;6,84
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AP        ;NORTE          ;2026;2;VAREJO                                                      ;5,91
+FEIJAO                   ;CAUPI               ;8629;AP        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;BA        ;NORDESTE       ;2026;2;VAREJO                                                      ;7,69
+FEIJAO                   ;CAUPI               ;8629;BA        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,28
+FEIJAO                   ;COMUM CORES         ;8778;BA        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,22
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;CE        ;NORDESTE       ;2026;2;VAREJO                                                      ;6,94
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;2;VAREJO                                                      ;6,34
+FEIJAO                   ;COMUM CORES         ;8778;DF        ;CENTRO-OESTE   ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,61
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;DF        ;CENTRO-OESTE   ;2026;2;VAREJO                                                      ;6,97
+FEIJAO                   ;COMUM PRETO         ;8777;ES        ;SUDESTE        ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,29
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;ES        ;SUDESTE        ;2026;2;VAREJO                                                      ;6,01
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;GO        ;CENTRO-OESTE   ;2026;2;ATACADO                                                     ;8,58
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;2;ATACADO                                                     ;7,63
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;2;VAREJO                                                      ;8,35
+FEIJAO                   ;COMUM CORES         ;8778;GO        ;CENTRO-OESTE   ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,77
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MA        ;NORDESTE       ;2026;2;VAREJO                                                      ;6,3
+FEIJAO                   ;COMUM CORES         ;8778;MG        ;SUDESTE        ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,08
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MG        ;SUDESTE        ;2026;2;VAREJO                                                      ;7,98
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MS        ;CENTRO-OESTE   ;2026;2;VAREJO                                                      ;7,86
+FEIJAO                   ;COMUM CORES         ;8778;MS        ;CENTRO-OESTE   ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,04
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MT        ;CENTRO-OESTE   ;2026;2;VAREJO                                                      ;6,65
+FEIJAO                   ;CAUPI               ;8629;MT        ;CENTRO-OESTE   ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,28
+FEIJAO                   ;COMUM CORES         ;8778;MT        ;CENTRO-OESTE   ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,42
+FEIJAO                   ;CAUPI               ;8629;PA        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,5
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PA        ;NORTE          ;2026;2;VAREJO                                                      ;6,75
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PB        ;NORDESTE       ;2026;2;VAREJO                                                      ;8,06
+FEIJAO                   ;CAUPI               ;8629;PE        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,25
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PE        ;NORDESTE       ;2026;2;VAREJO                                                      ;7,79
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PI        ;NORDESTE       ;2026;2;VAREJO                                                      ;6,73
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;2;VAREJO                                                      ;6,21
+FEIJAO                   ;COMUM PRETO         ;8777;PR        ;SUL            ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,98
+FEIJAO                   ;COMUM CORES         ;8778;PR        ;SUL            ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,91
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PR        ;SUL            ;2026;2;VAREJO                                                      ;4,77
+FEIJAO                   ;COMUM PRETO         ;8777;RJ        ;SUDESTE        ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,67
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RJ        ;SUDESTE        ;2026;2;VAREJO                                                      ;5,43
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RN        ;NORDESTE       ;2026;2;VAREJO                                                      ;7,56
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RO        ;NORTE          ;2026;2;VAREJO                                                      ;6,46
+FEIJAO                   ;COMUM CORES         ;8778;RO        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,21
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RR        ;NORTE          ;2026;2;VAREJO                                                      ;6,89
+FEIJAO                   ;CAUPI               ;8629;RR        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,67
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RS        ;SUL            ;2026;2;VAREJO                                                      ;5,57
+FEIJAO                   ;COMUM PRETO         ;8777;RS        ;SUL            ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,15
+FEIJAO                   ;COMUM CORES         ;8778;SC        ;SUL            ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,46
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SC        ;SUL            ;2026;2;VAREJO                                                      ;5,16
+FEIJAO                   ;COMUM PRETO         ;8777;SC        ;SUL            ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,31
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SE        ;NORDESTE       ;2026;2;VAREJO                                                      ;7,52
+FEIJAO                   ;COMUM CORES         ;8778;SP        ;SUDESTE        ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,95
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SP        ;SUDESTE        ;2026;2;VAREJO                                                      ;7,36
+FEIJAO                   ;CAUPI               ;8629;TO        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,42
+FEIJAO                   ;COMUM CORES         ;8778;TO        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,17
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;TO        ;NORTE          ;2026;2;VAREJO                                                      ;7,74
+FEIJAO                   ;COMUM CORES         ;8778;AC        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;10,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AC        ;NORTE          ;2026;3;VAREJO                                                      ;7,13
+FEIJAO                   ;COMUM CORES         ;8778;AL        ;NORDESTE       ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,83
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AL        ;NORDESTE       ;2026;3;VAREJO                                                      ;7,8
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AM        ;NORTE          ;2026;3;VAREJO                                                      ;7,22
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AP        ;NORTE          ;2026;3;VAREJO                                                      ;6,02
+FEIJAO                   ;CAUPI               ;8629;AP        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,0
+FEIJAO                   ;CAUPI               ;8629;BA        ;NORDESTE       ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,94
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;BA        ;NORDESTE       ;2026;3;VAREJO                                                      ;8,9
+FEIJAO                   ;COMUM CORES         ;8778;BA        ;NORDESTE       ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,63
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;CE        ;NORDESTE       ;2026;3;VAREJO                                                      ;7,99
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;3;VAREJO                                                      ;6,45
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;DF        ;CENTRO-OESTE   ;2026;3;VAREJO                                                      ;7,87
+FEIJAO                   ;COMUM CORES         ;8778;DF        ;CENTRO-OESTE   ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,99
+FEIJAO                   ;COMUM PRETO         ;8777;ES        ;SUDESTE        ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,32
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;ES        ;SUDESTE        ;2026;3;VAREJO                                                      ;6,21
+FEIJAO                   ;COMUM CORES         ;8778;GO        ;CENTRO-OESTE   ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,09
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;GO        ;CENTRO-OESTE   ;2026;3;ATACADO                                                     ;8,21
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;3;VAREJO                                                      ;9,66
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;3;ATACADO                                                     ;8,29
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MA        ;NORDESTE       ;2026;3;VAREJO                                                      ;6,58
+FEIJAO                   ;COMUM CORES         ;8778;MG        ;SUDESTE        ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,56
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MG        ;SUDESTE        ;2026;3;VAREJO                                                      ;9,32
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MS        ;CENTRO-OESTE   ;2026;3;VAREJO                                                      ;8,92
+FEIJAO                   ;COMUM CORES         ;8778;MS        ;CENTRO-OESTE   ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,83
+FEIJAO                   ;COMUM CORES         ;8778;MT        ;CENTRO-OESTE   ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,95
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MT        ;CENTRO-OESTE   ;2026;3;VAREJO                                                      ;7,55
+FEIJAO                   ;CAUPI               ;8629;MT        ;CENTRO-OESTE   ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,51
+FEIJAO                   ;CAUPI               ;8629;PA        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,96
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PA        ;NORTE          ;2026;3;VAREJO                                                      ;8,2
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PB        ;NORDESTE       ;2026;3;VAREJO                                                      ;8,86
+FEIJAO                   ;CAUPI               ;8629;PE        ;NORDESTE       ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,99
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PE        ;NORDESTE       ;2026;3;VAREJO                                                      ;8,64
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;3;VAREJO                                                      ;5,98
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PI        ;NORDESTE       ;2026;3;VAREJO                                                      ;7,71
+FEIJAO                   ;COMUM PRETO         ;8777;PR        ;SUL            ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,93
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PR        ;SUL            ;2026;3;VAREJO                                                      ;4,85
+FEIJAO                   ;COMUM CORES         ;8778;PR        ;SUL            ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,03
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RJ        ;SUDESTE        ;2026;3;VAREJO                                                      ;5,67
+FEIJAO                   ;COMUM PRETO         ;8777;RJ        ;SUDESTE        ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,28
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RN        ;NORDESTE       ;2026;3;VAREJO                                                      ;8,28
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RO        ;NORTE          ;2026;3;VAREJO                                                      ;7,41
+FEIJAO                   ;COMUM CORES         ;8778;RO        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,63
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RR        ;NORTE          ;2026;3;VAREJO                                                      ;7,36
+FEIJAO                   ;CAUPI               ;8629;RR        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,23
+FEIJAO                   ;COMUM PRETO         ;8777;RS        ;SUL            ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,33
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RS        ;SUL            ;2026;3;VAREJO                                                      ;5,81
+FEIJAO                   ;COMUM PRETO         ;8777;SC        ;SUL            ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,61
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SC        ;SUL            ;2026;3;VAREJO                                                      ;5,53
+FEIJAO                   ;COMUM CORES         ;8778;SC        ;SUL            ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,83
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SE        ;NORDESTE       ;2026;3;VAREJO                                                      ;8,34
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SP        ;SUDESTE        ;2026;3;VAREJO                                                      ;8,53
+FEIJAO                   ;COMUM CORES         ;8778;SP        ;SUDESTE        ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,32
+FEIJAO                   ;CAUPI               ;8629;TO        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,44
+FEIJAO                   ;COMUM CORES         ;8778;TO        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,25
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;TO        ;NORTE          ;2026;3;VAREJO                                                      ;8,12
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AC        ;NORTE          ;2026;4;VAREJO                                                      ;7,94
+FEIJAO                   ;COMUM CORES         ;8778;AC        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;10,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AL        ;NORDESTE       ;2026;4;VAREJO                                                      ;8,33
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AM        ;NORTE          ;2026;4;VAREJO                                                      ;7,36
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AP        ;NORTE          ;2026;4;VAREJO                                                      ;6,6
+FEIJAO                   ;CAUPI               ;8629;AP        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,05
+FEIJAO                   ;COMUM CORES         ;8778;BA        ;NORDESTE       ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,34
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;BA        ;NORDESTE       ;2026;4;VAREJO                                                      ;9,17
+FEIJAO                   ;CAUPI               ;8629;BA        ;NORDESTE       ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,39
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;CE        ;NORDESTE       ;2026;4;VAREJO                                                      ;8,21
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;4;VAREJO                                                      ;6,44
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,33
+FEIJAO                   ;COMUM CORES         ;8778;DF        ;CENTRO-OESTE   ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,11
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;DF        ;CENTRO-OESTE   ;2026;4;VAREJO                                                      ;8,08
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;ES        ;SUDESTE        ;2026;4;VAREJO                                                      ;6,21
+FEIJAO                   ;COMUM PRETO         ;8777;ES        ;SUDESTE        ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,53
+FEIJAO                   ;COMUM CORES         ;8778;GO        ;CENTRO-OESTE   ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,04
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;GO        ;CENTRO-OESTE   ;2026;4;ATACADO                                                     ;8,33
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;4;VAREJO                                                      ;9,72
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;4;ATACADO                                                     ;8,33
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MA        ;NORDESTE       ;2026;4;VAREJO                                                      ;6,58
+FEIJAO                   ;COMUM CORES         ;8778;MG        ;SUDESTE        ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,47
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MG        ;SUDESTE        ;2026;4;VAREJO                                                      ;9,22
+FEIJAO                   ;COMUM CORES         ;8778;MS        ;CENTRO-OESTE   ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,92
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MS        ;CENTRO-OESTE   ;2026;4;VAREJO                                                      ;9,2
+FEIJAO                   ;CAUPI               ;8629;MT        ;CENTRO-OESTE   ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,52
+FEIJAO                   ;COMUM CORES         ;8778;MT        ;CENTRO-OESTE   ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,79
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MT        ;CENTRO-OESTE   ;2026;4;VAREJO                                                      ;7,95
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PA        ;NORTE          ;2026;4;VAREJO                                                      ;8,52
+FEIJAO                   ;CAUPI               ;8629;PA        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,01
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PB        ;NORDESTE       ;2026;4;VAREJO                                                      ;9,23
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PE        ;NORDESTE       ;2026;4;VAREJO                                                      ;8,87
+FEIJAO                   ;CAUPI               ;8629;PE        ;NORDESTE       ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,84
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PI        ;NORDESTE       ;2026;4;VAREJO                                                      ;8,46
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;4;VAREJO                                                      ;6,02
+FEIJAO                   ;COMUM CORES         ;8778;PR        ;SUL            ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,95
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PR        ;SUL            ;2026;4;VAREJO                                                      ;5,02
+FEIJAO                   ;COMUM PRETO         ;8777;PR        ;SUL            ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,67
+FEIJAO                   ;COMUM PRETO         ;8777;RJ        ;SUDESTE        ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,33
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RJ        ;SUDESTE        ;2026;4;VAREJO                                                      ;5,92
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RN        ;NORDESTE       ;2026;4;VAREJO                                                      ;8,65
+FEIJAO                   ;COMUM CORES         ;8778;RO        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,34
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RO        ;NORTE          ;2026;4;VAREJO                                                      ;7,68
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RR        ;NORTE          ;2026;4;VAREJO                                                      ;7,8
+FEIJAO                   ;CAUPI               ;8629;RR        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,07
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RS        ;SUL            ;2026;4;VAREJO                                                      ;6,13
+FEIJAO                   ;COMUM PRETO         ;8777;RS        ;SUL            ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,48
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SC        ;SUL            ;2026;4;VAREJO                                                      ;5,91
+FEIJAO                   ;COMUM PRETO         ;8777;SC        ;SUL            ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,73
+FEIJAO                   ;COMUM CORES         ;8778;SC        ;SUL            ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,12
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SE        ;NORDESTE       ;2026;4;VAREJO                                                      ;8,74
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SP        ;SUDESTE        ;2026;4;VAREJO                                                      ;8,84
+FEIJAO                   ;COMUM CORES         ;8778;SP        ;SUDESTE        ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,14
+FEIJAO                   ;COMUM CORES         ;8778;TO        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,5
+FEIJAO                   ;CAUPI               ;8629;TO        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;TO        ;NORTE          ;2026;4;VAREJO                                                      ;9,57
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AC        ;NORTE          ;2026;5;VAREJO                                                      ;8,2
+FEIJAO                   ;COMUM CORES         ;8778;AC        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;10,93
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AL        ;NORDESTE       ;2026;5;VAREJO                                                      ;8,89
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AM        ;NORTE          ;2026;5;VAREJO                                                      ;7,77
+FEIJAO                   ;CAUPI               ;8629;AP        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,05
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AP        ;NORTE          ;2026;5;VAREJO                                                      ;8,67
+FEIJAO                   ;CAUPI               ;8629;BA        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,64
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;BA        ;NORDESTE       ;2026;5;VAREJO                                                      ;9,65
+FEIJAO                   ;COMUM CORES         ;8778;BA        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,91
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;5;VAREJO                                                      ;6,47
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,34
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;CE        ;NORDESTE       ;2026;5;VAREJO                                                      ;8,67
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;DF        ;CENTRO-OESTE   ;2026;5;VAREJO                                                      ;9,13
+FEIJAO                   ;COMUM CORES         ;8778;DF        ;CENTRO-OESTE   ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,87
+FEIJAO                   ;COMUM PRETO         ;8777;ES        ;SUDESTE        ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,6
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;ES        ;SUDESTE        ;2026;5;VAREJO                                                      ;6,3
+FEIJAO                   ;COMUM CORES         ;8778;GO        ;CENTRO-OESTE   ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,66
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;GO        ;CENTRO-OESTE   ;2026;5;ATACADO                                                     ;8,41
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;5;VAREJO                                                      ;11,4
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;5;ATACADO                                                     ;10,95
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MA        ;NORDESTE       ;2026;5;VAREJO                                                      ;6,58
+FEIJAO                   ;CAUPI               ;8629;MA        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,13
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MG        ;SUDESTE        ;2026;5;VAREJO                                                      ;10,46
+FEIJAO                   ;COMUM CORES         ;8778;MG        ;SUDESTE        ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;7,16
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MS        ;CENTRO-OESTE   ;2026;5;VAREJO                                                      ;9,97
+FEIJAO                   ;COMUM CORES         ;8778;MS        ;CENTRO-OESTE   ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,28
+FEIJAO                   ;CAUPI               ;8629;MT        ;CENTRO-OESTE   ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,33
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MT        ;CENTRO-OESTE   ;2026;5;VAREJO                                                      ;8,04
+FEIJAO                   ;COMUM CORES         ;8778;MT        ;CENTRO-OESTE   ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,95
+FEIJAO                   ;CAUPI               ;8629;PA        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,98
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PA        ;NORTE          ;2026;5;VAREJO                                                      ;8,65
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PB        ;NORDESTE       ;2026;5;VAREJO                                                      ;9,93
+FEIJAO                   ;CAUPI               ;8629;PE        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,54
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PE        ;NORDESTE       ;2026;5;VAREJO                                                      ;9,92
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;5;VAREJO                                                      ;6,14
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PI        ;NORDESTE       ;2026;5;VAREJO                                                      ;8,83
+FEIJAO                   ;COMUM PRETO         ;8777;PR        ;SUL            ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,32
+FEIJAO                   ;COMUM CORES         ;8778;PR        ;SUL            ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,11
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PR        ;SUL            ;2026;5;VAREJO                                                      ;5,19
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RJ        ;SUDESTE        ;2026;5;VAREJO                                                      ;6,09
+FEIJAO                   ;COMUM PRETO         ;8777;RJ        ;SUDESTE        ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,67
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RN        ;NORDESTE       ;2026;5;VAREJO                                                      ;9,45
+FEIJAO                   ;COMUM CORES         ;8778;RO        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,19
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RO        ;NORTE          ;2026;5;VAREJO                                                      ;8,02
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RR        ;NORTE          ;2026;5;VAREJO                                                      ;8,31
+FEIJAO                   ;CAUPI               ;8629;RR        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,11
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RS        ;SUL            ;2026;5;VAREJO                                                      ;6,1
+FEIJAO                   ;COMUM PRETO         ;8777;RS        ;SUL            ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,8
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SC        ;SUL            ;2026;5;VAREJO                                                      ;6,13
+FEIJAO                   ;COMUM PRETO         ;8777;SC        ;SUL            ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,77
+FEIJAO                   ;COMUM CORES         ;8778;SC        ;SUL            ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,46
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SE        ;NORDESTE       ;2026;5;VAREJO                                                      ;9,65
+FEIJAO                   ;COMUM CORES         ;8778;SP        ;SUDESTE        ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,67
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SP        ;SUDESTE        ;2026;5;VAREJO                                                      ;9,38
+FEIJAO                   ;CAUPI               ;8629;TO        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+FEIJAO                   ;COMUM CORES         ;8778;TO        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,52
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;TO        ;NORTE          ;2026;5;VAREJO                                                      ;9,85
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AC        ;NORTE          ;2026;6;VAREJO                                                      ;8,61
+FEIJAO                   ;COMUM CORES         ;8778;AC        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;11,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AL        ;NORDESTE       ;2026;6;VAREJO                                                      ;9,93
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AM        ;NORTE          ;2026;6;VAREJO                                                      ;9,24
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AP        ;NORTE          ;2026;6;VAREJO                                                      ;9,05
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;BA        ;NORDESTE       ;2026;6;VAREJO                                                      ;10,65
+FEIJAO                   ;COMUM CORES         ;8778;BA        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,84
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,6
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;6;VAREJO                                                      ;6,44
+FEIJAO                   ;COMUM CORES         ;8778;CE        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;CE        ;NORDESTE       ;2026;6;VAREJO                                                      ;9,47
+FEIJAO                   ;COMUM CORES         ;8778;DF        ;CENTRO-OESTE   ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,4
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;DF        ;CENTRO-OESTE   ;2026;6;VAREJO                                                      ;10,02
+FEIJAO                   ;COMUM PRETO         ;8777;ES        ;SUDESTE        ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,65
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;ES        ;SUDESTE        ;2026;6;VAREJO                                                      ;7,07
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;GO        ;CENTRO-OESTE   ;2026;6;ATACADO                                                     ;8,33
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;6;VAREJO                                                      ;12,89
+FEIJAO                   ;COMUM CORES         ;8778;GO        ;CENTRO-OESTE   ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,84
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;6;ATACADO                                                     ;9,92
+FEIJAO                   ;CAUPI               ;8629;MA        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,61
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MA        ;NORDESTE       ;2026;6;VAREJO                                                      ;6,77
+FEIJAO                   ;COMUM CORES         ;8778;MG        ;SUDESTE        ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,19
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MG        ;SUDESTE        ;2026;6;VAREJO                                                      ;10,68
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MS        ;CENTRO-OESTE   ;2026;6;VAREJO                                                      ;10,24
+FEIJAO                   ;COMUM CORES         ;8778;MS        ;CENTRO-OESTE   ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,33
+FEIJAO                   ;COMUM CORES         ;8778;MT        ;CENTRO-OESTE   ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,7
+FEIJAO                   ;CAUPI               ;8629;MT        ;CENTRO-OESTE   ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,27
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MT        ;CENTRO-OESTE   ;2026;6;VAREJO                                                      ;8,95
+FEIJAO                   ;CAUPI               ;8629;PA        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,73
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PA        ;NORTE          ;2026;6;VAREJO                                                      ;9,17
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PB        ;NORDESTE       ;2026;6;VAREJO                                                      ;10,93
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PE        ;NORDESTE       ;2026;6;VAREJO                                                      ;11,31
+FEIJAO                   ;CAUPI               ;8629;PE        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,76
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PI        ;NORDESTE       ;2026;6;VAREJO                                                      ;9,93
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;6;VAREJO                                                      ;6,13
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PR        ;SUL            ;2026;6;VAREJO                                                      ;5,66
+FEIJAO                   ;COMUM PRETO         ;8777;PR        ;SUL            ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,3
+FEIJAO                   ;COMUM CORES         ;8778;PR        ;SUL            ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,74
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RJ        ;SUDESTE        ;2026;6;VAREJO                                                      ;6,32
+FEIJAO                   ;COMUM PRETO         ;8777;RJ        ;SUDESTE        ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,83
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RN        ;NORDESTE       ;2026;6;VAREJO                                                      ;10,0
+FEIJAO                   ;COMUM CORES         ;8778;RO        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;9,58
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RO        ;NORTE          ;2026;6;VAREJO                                                      ;8,85
+FEIJAO                   ;CAUPI               ;8629;RR        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,73
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RR        ;NORTE          ;2026;6;VAREJO                                                      ;8,96
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RS        ;SUL            ;2026;6;VAREJO                                                      ;6,58
+FEIJAO                   ;COMUM PRETO         ;8777;RS        ;SUL            ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,1
+FEIJAO                   ;COMUM CORES         ;8778;SC        ;SUL            ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,88
+FEIJAO                   ;COMUM PRETO         ;8777;SC        ;SUL            ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,63
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SC        ;SUL            ;2026;6;VAREJO                                                      ;6,73
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SE        ;NORDESTE       ;2026;6;VAREJO                                                      ;10,46
+FEIJAO                   ;COMUM CORES         ;8778;SP        ;SUDESTE        ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,82
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SP        ;SUDESTE        ;2026;6;VAREJO                                                      ;10,51
+FEIJAO                   ;CAUPI               ;8629;TO        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;TO        ;NORTE          ;2026;6;VAREJO                                                      ;11,66
+FEIJAO                   ;COMUM CORES         ;8778;TO        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,58
+FEIJAO                   ;COMUM CORES         ;8778;AC        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;11,13
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AC        ;NORTE          ;2026;7;VAREJO                                                      ;8,9
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AL        ;NORDESTE       ;2026;7;VAREJO                                                      ;10,11
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AM        ;NORTE          ;2026;7;VAREJO                                                      ;9,63
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AP        ;NORTE          ;2026;7;VAREJO                                                      ;9,2
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;BA        ;NORDESTE       ;2026;7;VAREJO                                                      ;10,81
+FEIJAO                   ;COMUM CORES         ;8778;BA        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,69
+FEIJAO                   ;COMUM CORES         ;8778;CE        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,67
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;7;VAREJO                                                      ;6,47
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;CE        ;NORDESTE       ;2026;7;VAREJO                                                      ;9,74
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,7
+FEIJAO                   ;COMUM CORES         ;8778;DF        ;CENTRO-OESTE   ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,36
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;DF        ;CENTRO-OESTE   ;2026;7;VAREJO                                                      ;9,89
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;ES        ;SUDESTE        ;2026;7;VAREJO                                                      ;7,2
+FEIJAO                   ;COMUM PRETO         ;8777;ES        ;SUDESTE        ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,42
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;7;ATACADO                                                     ;9,95
+FEIJAO                   ;COMUM CORES         ;8778;GO        ;CENTRO-OESTE   ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,43
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;7;VAREJO                                                      ;12,99
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;GO        ;CENTRO-OESTE   ;2026;7;ATACADO                                                     ;9,58
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MA        ;NORDESTE       ;2026;7;VAREJO                                                      ;6,84
+FEIJAO                   ;CAUPI               ;8629;MA        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,67
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MG        ;SUDESTE        ;2026;7;VAREJO                                                      ;9,71
+FEIJAO                   ;COMUM CORES         ;8778;MG        ;SUDESTE        ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,51
+FEIJAO                   ;COMUM CORES         ;8778;MS        ;CENTRO-OESTE   ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,1
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MS        ;CENTRO-OESTE   ;2026;7;VAREJO                                                      ;9,43
+FEIJAO                   ;CAUPI               ;8629;MT        ;CENTRO-OESTE   ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,42
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MT        ;CENTRO-OESTE   ;2026;7;VAREJO                                                      ;8,99
+FEIJAO                   ;COMUM CORES         ;8778;MT        ;CENTRO-OESTE   ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,25
+FEIJAO                   ;CAUPI               ;8629;PA        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,82
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PA        ;NORTE          ;2026;7;VAREJO                                                      ;8,9
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PB        ;NORDESTE       ;2026;7;VAREJO                                                      ;10,5
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PE        ;NORDESTE       ;2026;7;VAREJO                                                      ;10,9
+FEIJAO                   ;CAUPI               ;8629;PE        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,86
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;7;VAREJO                                                      ;6,22
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PI        ;NORDESTE       ;2026;7;VAREJO                                                      ;9,87
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,93
+FEIJAO                   ;COMUM PRETO         ;8777;PR        ;SUL            ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,22
+FEIJAO                   ;COMUM CORES         ;8778;PR        ;SUL            ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,66
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PR        ;SUL            ;2026;7;VAREJO                                                      ;6,08
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RJ        ;SUDESTE        ;2026;7;VAREJO                                                      ;6,68
+FEIJAO                   ;COMUM PRETO         ;8777;RJ        ;SUDESTE        ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,83
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RN        ;NORDESTE       ;2026;7;VAREJO                                                      ;9,84
+FEIJAO                   ;COMUM CORES         ;8778;RO        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;10,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RO        ;NORTE          ;2026;7;VAREJO                                                      ;8,87
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RR        ;NORTE          ;2026;7;VAREJO                                                      ;9,43
+FEIJAO                   ;CAUPI               ;8629;RR        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,17
+FEIJAO                   ;COMUM PRETO         ;8777;RS        ;SUL            ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,13
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RS        ;SUL            ;2026;7;VAREJO                                                      ;6,87
+FEIJAO                   ;COMUM CORES         ;8778;SC        ;SUL            ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,67
+FEIJAO                   ;COMUM PRETO         ;8777;SC        ;SUL            ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,33
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SC        ;SUL            ;2026;7;VAREJO                                                      ;7,17
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SE        ;NORDESTE       ;2026;7;VAREJO                                                      ;10,14
+FEIJAO                   ;COMUM CORES         ;8778;SP        ;SUDESTE        ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,1
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SP        ;SUDESTE        ;2026;7;VAREJO                                                      ;10,16
+FEIJAO                   ;COMUM CORES         ;8778;TO        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,64
+FEIJAO                   ;CAUPI               ;8629;TO        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;TO        ;NORTE          ;2026;7;VAREJO                                                      ;12,3
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AC        ;NORTE          ;2026;8;VAREJO                                                      ;8,85
+FEIJAO                   ;COMUM CORES         ;8778;AC        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;12,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AL        ;NORDESTE       ;2026;8;VAREJO                                                      ;9,58
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AM        ;NORTE          ;2026;8;VAREJO                                                      ;8,93
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AP        ;NORTE          ;2026;8;VAREJO                                                      ;9,22
+FEIJAO                   ;COMUM CORES         ;8778;BA        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,53
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;BA        ;NORDESTE       ;2026;8;VAREJO                                                      ;10,04
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,89
+FEIJAO                   ;COMUM CORES         ;8778;CE        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;7,0
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;8;VAREJO                                                      ;6,46
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;CE        ;NORDESTE       ;2026;8;VAREJO                                                      ;9,18
+FEIJAO                   ;COMUM CORES         ;8778;DF        ;CENTRO-OESTE   ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,88
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;DF        ;CENTRO-OESTE   ;2026;8;VAREJO                                                      ;8,98
+FEIJAO                   ;COMUM PRETO         ;8777;ES        ;SUDESTE        ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,17
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;ES        ;SUDESTE        ;2026;8;VAREJO                                                      ;7,24
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;8;VAREJO                                                      ;10,98
+FEIJAO                   ;COMUM CORES         ;8778;GO        ;CENTRO-OESTE   ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,5
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;8;ATACADO                                                     ;8,88
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;GO        ;CENTRO-OESTE   ;2026;8;ATACADO                                                     ;7,67
+FEIJAO                   ;CAUPI               ;8629;MA        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,09
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MA        ;NORDESTE       ;2026;8;VAREJO                                                      ;7,01
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MG        ;SUDESTE        ;2026;8;VAREJO                                                      ;9,29
+FEIJAO                   ;COMUM CORES         ;8778;MG        ;SUDESTE        ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,6
+FEIJAO                   ;COMUM CORES         ;8778;MS        ;CENTRO-OESTE   ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,29
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MS        ;CENTRO-OESTE   ;2026;8;VAREJO                                                      ;8,95
+FEIJAO                   ;CAUPI               ;8629;MT        ;CENTRO-OESTE   ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,49
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MT        ;CENTRO-OESTE   ;2026;8;VAREJO                                                      ;8,45
+FEIJAO                   ;COMUM CORES         ;8778;MT        ;CENTRO-OESTE   ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,24
+FEIJAO                   ;CAUPI               ;8629;PA        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,28
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PA        ;NORTE          ;2026;8;VAREJO                                                      ;8,66
+FEIJAO                   ;CAUPI               ;8629;PB        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PB        ;NORDESTE       ;2026;8;VAREJO                                                      ;10,34
+FEIJAO                   ;COMUM CORES         ;8778;PB        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,16
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PE        ;NORDESTE       ;2026;8;VAREJO                                                      ;10,13
+FEIJAO                   ;CAUPI               ;8629;PE        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,87
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PI        ;NORDESTE       ;2026;8;VAREJO                                                      ;9,52
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;8;VAREJO                                                      ;6,07
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,87
+FEIJAO                   ;COMUM CORES         ;8778;PR        ;SUL            ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,38
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PR        ;SUL            ;2026;8;VAREJO                                                      ;6,34
+FEIJAO                   ;COMUM PRETO         ;8777;PR        ;SUL            ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,1
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RJ        ;SUDESTE        ;2026;8;VAREJO                                                      ;6,67
+FEIJAO                   ;COMUM PRETO         ;8777;RJ        ;SUDESTE        ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,11
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RN        ;NORDESTE       ;2026;8;VAREJO                                                      ;9,8
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RO        ;NORTE          ;2026;8;VAREJO                                                      ;8,47
+FEIJAO                   ;COMUM CORES         ;8778;RO        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;10,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RR        ;NORTE          ;2026;8;VAREJO                                                      ;9,52
+FEIJAO                   ;CAUPI               ;8629;RR        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,89
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RS        ;SUL            ;2026;8;VAREJO                                                      ;6,89
+FEIJAO                   ;COMUM PRETO         ;8777;RS        ;SUL            ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,04
+FEIJAO                   ;COMUM PRETO         ;8777;SC        ;SUL            ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,32
+FEIJAO                   ;COMUM CORES         ;8778;SC        ;SUL            ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,5
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SC        ;SUL            ;2026;8;VAREJO                                                      ;7,43
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SE        ;NORDESTE       ;2026;8;VAREJO                                                      ;9,52
+FEIJAO                   ;COMUM CORES         ;8778;SP        ;SUDESTE        ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SP        ;SUDESTE        ;2026;8;VAREJO                                                      ;9,74
+FEIJAO                   ;COMUM CORES         ;8778;TO        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,67
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;TO        ;NORTE          ;2026;8;VAREJO                                                      ;11,76
+FEIJAO                   ;CAUPI               ;8629;TO        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+FEIJAO                   ;COMUM CORES         ;8778;AC        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;12,37
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AC        ;NORTE          ;2026;9;VAREJO                                                      ;8,55
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AL        ;NORDESTE       ;2026;9;VAREJO                                                      ;9,21
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AM        ;NORTE          ;2026;9;VAREJO                                                      ;9,05
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AP        ;NORTE          ;2026;9;VAREJO                                                      ;9,29
+FEIJAO                   ;CAUPI               ;8629;AP        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,17
+FEIJAO                   ;COMUM CORES         ;8778;BA        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,48
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;BA        ;NORDESTE       ;2026;9;VAREJO                                                      ;9,23
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;CE        ;NORDESTE       ;2026;9;VAREJO                                                      ;8,99
+FEIJAO                   ;COMUM CORES         ;8778;CE        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;8,18
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,93
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;9;VAREJO                                                      ;6,51
+FEIJAO                   ;COMUM CORES         ;8778;DF        ;CENTRO-OESTE   ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;DF        ;CENTRO-OESTE   ;2026;9;VAREJO                                                      ;8,69
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;ES        ;SUDESTE        ;2026;9;VAREJO                                                      ;7,27
+FEIJAO                   ;COMUM PRETO         ;8777;ES        ;SUDESTE        ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,15
+FEIJAO                   ;COMUM CORES         ;8778;GO        ;CENTRO-OESTE   ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,96
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;9;VAREJO                                                      ;10,44
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;GO        ;CENTRO-OESTE   ;2026;9;ATACADO                                                     ;8,03
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;9;ATACADO                                                     ;8,68
+FEIJAO                   ;CAUPI               ;8629;MA        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,92
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MA        ;NORDESTE       ;2026;9;VAREJO                                                      ;8,97
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MG        ;SUDESTE        ;2026;9;VAREJO                                                      ;8,98
+FEIJAO                   ;COMUM CORES         ;8778;MG        ;SUDESTE        ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,08
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MS        ;CENTRO-OESTE   ;2026;9;VAREJO                                                      ;8,64
+FEIJAO                   ;COMUM CORES         ;8778;MS        ;CENTRO-OESTE   ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,59
+FEIJAO                   ;COMUM CORES         ;8778;MT        ;CENTRO-OESTE   ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,5
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MT        ;CENTRO-OESTE   ;2026;9;VAREJO                                                      ;8,13
+FEIJAO                   ;CAUPI               ;8629;MT        ;CENTRO-OESTE   ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PA        ;NORTE          ;2026;9;VAREJO                                                      ;8,43
+FEIJAO                   ;CAUPI               ;8629;PA        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,43
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PB        ;NORDESTE       ;2026;9;VAREJO                                                      ;10,12
+FEIJAO                   ;CAUPI               ;8629;PE        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,85
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PE        ;NORDESTE       ;2026;9;VAREJO                                                      ;9,75
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,82
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PI        ;NORDESTE       ;2026;9;VAREJO                                                      ;9,54
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;9;VAREJO                                                      ;6,14
+FEIJAO                   ;COMUM PRETO         ;8777;PR        ;SUL            ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,72
+FEIJAO                   ;COMUM CORES         ;8778;PR        ;SUL            ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,31
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PR        ;SUL            ;2026;9;VAREJO                                                      ;6,42
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RJ        ;SUDESTE        ;2026;9;VAREJO                                                      ;6,8
+FEIJAO                   ;COMUM PRETO         ;8777;RJ        ;SUDESTE        ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,38
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RN        ;NORDESTE       ;2026;9;VAREJO                                                      ;9,65
+FEIJAO                   ;CAUPI               ;8629;RN        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,67
+FEIJAO                   ;COMUM CORES         ;8778;RO        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;10,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RO        ;NORTE          ;2026;9;VAREJO                                                      ;8,19
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RR        ;NORTE          ;2026;9;VAREJO                                                      ;9,24
+FEIJAO                   ;CAUPI               ;8629;RR        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;7,91
+FEIJAO                   ;COMUM PRETO         ;8777;RS        ;SUL            ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,02
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RS        ;SUL            ;2026;9;VAREJO                                                      ;6,91
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SC        ;SUL            ;2026;9;VAREJO                                                      ;7,48
+FEIJAO                   ;COMUM PRETO         ;8777;SC        ;SUL            ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,52
+FEIJAO                   ;COMUM CORES         ;8778;SC        ;SUL            ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,65
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SE        ;NORDESTE       ;2026;9;VAREJO                                                      ;9,27
+FEIJAO                   ;COMUM CORES         ;8778;SE        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,69
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SP        ;SUDESTE        ;2026;9;VAREJO                                                      ;9,42
+FEIJAO                   ;COMUM CORES         ;8778;SP        ;SUDESTE        ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,57
+FEIJAO                   ;CAUPI               ;8629;TO        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;TO        ;NORTE          ;2026;9;VAREJO                                                      ;10,98
+FEIJAO                   ;COMUM CORES         ;8778;TO        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,77
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AC        ;NORTE          ;2026;10;VAREJO                                                      ;8,4
+FEIJAO                   ;COMUM CORES         ;8778;AC        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;12,37
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AL        ;NORDESTE       ;2026;10;VAREJO                                                      ;8,91
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AM        ;NORTE          ;2026;10;VAREJO                                                      ;8,82
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AP        ;NORTE          ;2026;10;VAREJO                                                      ;9,34
+FEIJAO                   ;CAUPI               ;8629;AP        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,17
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;BA        ;NORDESTE       ;2026;10;VAREJO                                                      ;9,0
+FEIJAO                   ;COMUM CORES         ;8778;BA        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,27
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;10;VAREJO                                                      ;6,57
+FEIJAO                   ;COMUM CORES         ;8778;CE        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;8,5
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;CE        ;NORDESTE       ;2026;10;VAREJO                                                      ;8,76
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,88
+FEIJAO                   ;COMUM CORES         ;8778;DF        ;CENTRO-OESTE   ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,91
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;DF        ;CENTRO-OESTE   ;2026;10;VAREJO                                                      ;8,74
+FEIJAO                   ;COMUM PRETO         ;8777;ES        ;SUDESTE        ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,19
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;ES        ;SUDESTE        ;2026;10;VAREJO                                                      ;7,64
+FEIJAO                   ;COMUM CORES         ;8778;GO        ;CENTRO-OESTE   ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,12
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;10;VAREJO                                                      ;10,64
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;GO        ;CENTRO-OESTE   ;2026;10;ATACADO                                                     ;9,12
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;10;ATACADO                                                     ;9,0
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MA        ;NORDESTE       ;2026;10;VAREJO                                                      ;9,18
+FEIJAO                   ;CAUPI               ;8629;MA        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,8
+FEIJAO                   ;COMUM CORES         ;8778;MG        ;SUDESTE        ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,13
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MG        ;SUDESTE        ;2026;10;VAREJO                                                      ;9,06
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MS        ;CENTRO-OESTE   ;2026;10;VAREJO                                                      ;8,72
+FEIJAO                   ;COMUM CORES         ;8778;MS        ;CENTRO-OESTE   ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,61
+FEIJAO                   ;CAUPI               ;8629;MT        ;CENTRO-OESTE   ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,71
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MT        ;CENTRO-OESTE   ;2026;10;VAREJO                                                      ;7,96
+FEIJAO                   ;COMUM CORES         ;8778;MT        ;CENTRO-OESTE   ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,83
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PA        ;NORTE          ;2026;10;VAREJO                                                      ;8,32
+FEIJAO                   ;CAUPI               ;8629;PA        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,4
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PB        ;NORDESTE       ;2026;10;VAREJO                                                      ;10,0
+FEIJAO                   ;CAUPI               ;8629;PE        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,91
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PE        ;NORDESTE       ;2026;10;VAREJO                                                      ;9,73
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;10;VAREJO                                                      ;6,36
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,85
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PI        ;NORDESTE       ;2026;10;VAREJO                                                      ;9,45
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PR        ;SUL            ;2026;10;VAREJO                                                      ;6,63
+FEIJAO                   ;COMUM CORES         ;8778;PR        ;SUL            ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,8
+FEIJAO                   ;COMUM PRETO         ;8777;PR        ;SUL            ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,15
+FEIJAO                   ;COMUM PRETO         ;8777;RJ        ;SUDESTE        ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,17
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RJ        ;SUDESTE        ;2026;10;VAREJO                                                      ;7,19
+FEIJAO                   ;CAUPI               ;8629;RN        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,67
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RN        ;NORDESTE       ;2026;10;VAREJO                                                      ;9,7
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RO        ;NORTE          ;2026;10;VAREJO                                                      ;7,97
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RR        ;NORTE          ;2026;10;VAREJO                                                      ;9,06
+FEIJAO                   ;CAUPI               ;8629;RR        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;8,65
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RS        ;SUL            ;2026;10;VAREJO                                                      ;7,17
+FEIJAO                   ;COMUM PRETO         ;8777;RS        ;SUL            ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,45
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SC        ;SUL            ;2026;10;VAREJO                                                      ;7,59
+FEIJAO                   ;COMUM PRETO         ;8777;SC        ;SUL            ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,68
+FEIJAO                   ;COMUM CORES         ;8778;SC        ;SUL            ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,47
+FEIJAO                   ;COMUM CORES         ;8778;SE        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,5
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SE        ;NORDESTE       ;2026;10;VAREJO                                                      ;9,02
+FEIJAO                   ;COMUM CORES         ;8778;SP        ;SUDESTE        ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,72
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SP        ;SUDESTE        ;2026;10;VAREJO                                                      ;9,29
+FEIJAO                   ;CAUPI               ;8629;TO        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+FEIJAO                   ;COMUM CORES         ;8778;TO        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,08
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;TO        ;NORTE          ;2026;10;VAREJO                                                      ;10,83
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AC        ;NORTE          ;2026;11;VAREJO                                                      ;8,43
+FEIJAO                   ;COMUM CORES         ;8778;AC        ;NORTE          ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;12,35
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AL        ;NORDESTE       ;2026;11;VAREJO                                                      ;8,88
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AM        ;NORTE          ;2026;11;VAREJO                                                      ;8,88
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;AP        ;NORTE          ;2026;11;VAREJO                                                      ;9,22
+FEIJAO                   ;COMUM CORES         ;8778;BA        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,48
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;BA        ;NORDESTE       ;2026;11;VAREJO                                                      ;9,13
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;CE        ;NORDESTE       ;2026;11;VAREJO                                                      ;8,81
+FEIJAO                   ;CAUPI               ;8629;CE        ;NORDESTE       ;2026;11;VAREJO                                                      ;6,66
+FEIJAO                   ;COMUM CORES         ;8778;DF        ;CENTRO-OESTE   ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,77
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;DF        ;CENTRO-OESTE   ;2026;11;VAREJO                                                      ;8,73
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;ES        ;SUDESTE        ;2026;11;VAREJO                                                      ;7,95
+FEIJAO                   ;COMUM PRETO         ;8777;ES        ;SUDESTE        ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,12
+FEIJAO                   ;COMUM CORES         ;8778;GO        ;CENTRO-OESTE   ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,1
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;11;VAREJO                                                      ;10,44
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;GO        ;CENTRO-OESTE   ;2026;11;ATACADO                                                     ;9,08
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;GO        ;CENTRO-OESTE   ;2026;11;ATACADO                                                     ;9,83
+FEIJAO                   ;CAUPI               ;8629;MA        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,66
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MA        ;NORDESTE       ;2026;11;VAREJO                                                      ;9,06
+FEIJAO                   ;COMUM CORES         ;8778;MG        ;SUDESTE        ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,17
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MG        ;SUDESTE        ;2026;11;VAREJO                                                      ;9,15
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MS        ;CENTRO-OESTE   ;2026;11;VAREJO                                                      ;9,11
+FEIJAO                   ;COMUM CORES         ;8778;MS        ;CENTRO-OESTE   ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,67
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;MT        ;CENTRO-OESTE   ;2026;11;VAREJO                                                      ;8,05
+FEIJAO                   ;COMUM CORES         ;8778;MT        ;CENTRO-OESTE   ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,98
+FEIJAO                   ;CAUPI               ;8629;MT        ;CENTRO-OESTE   ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,03
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PA        ;NORTE          ;2026;11;VAREJO                                                      ;7,95
+FEIJAO                   ;CAUPI               ;8629;PA        ;NORTE          ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,23
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PB        ;NORDESTE       ;2026;11;VAREJO                                                      ;9,93
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PE        ;NORDESTE       ;2026;11;VAREJO                                                      ;9,75
+FEIJAO                   ;CAUPI               ;8629;PE        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,65
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;PI        ;NORDESTE       ;2026;11;VAREJO                                                      ;9,2
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,95
+FEIJAO                   ;CAUPI               ;8629;PI        ;NORDESTE       ;2026;11;VAREJO                                                      ;6,23
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;PR        ;SUL            ;2026;11;VAREJO                                                      ;7,21
+FEIJAO                   ;COMUM CORES         ;8778;PR        ;SUL            ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,83
+FEIJAO                   ;COMUM PRETO         ;8777;PR        ;SUL            ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,62
+FEIJAO                   ;COMUM PRETO         ;8777;RJ        ;SUDESTE        ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,72
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RJ        ;SUDESTE        ;2026;11;VAREJO                                                      ;7,5
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RN        ;NORDESTE       ;2026;11;VAREJO                                                      ;9,38
+FEIJAO                   ;CAUPI               ;8629;RN        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,39
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RO        ;NORTE          ;2026;11;VAREJO                                                      ;8,08
+FEIJAO                   ;CAUPI               ;8629;RR        ;NORTE          ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;8,6
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;RR        ;NORTE          ;2026;11;VAREJO                                                      ;9,15
+FEIJAO                   ;COMUM PRETO         ;8777;RS        ;SUL            ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,68
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;RS        ;SUL            ;2026;11;VAREJO                                                      ;7,77
+FEIJAO                   ;COMUM CORES         ;8778;SC        ;SUL            ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,36
+FEIJAO                   ;COMUM PRETO         ;8777;SC        ;SUL            ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,85
+FEIJAO                   ;COMUM PRETO TIPO 1  ;8781;SC        ;SUL            ;2026;11;VAREJO                                                      ;7,91
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SE        ;NORDESTE       ;2026;11;VAREJO                                                      ;9,1
+FEIJAO                   ;COMUM CORES         ;8778;SP        ;SUDESTE        ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,64
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;SP        ;SUDESTE        ;2026;11;VAREJO                                                      ;9,3
+FEIJAO                   ;COMUM CORES         ;8778;TO        ;NORTE          ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,04
+FEIJAO                   ;COMUM CORES TIPO 1  ;8779;TO        ;NORTE          ;2026;11;VAREJO                                                      ;10,67
+FEIJAO                   ;CAUPI               ;8629;TO        ;NORTE          ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+INOCULANTE PARA FEIJAO   ;FEIJÃO RHIZOBIUM TRO;12821;MT        ;CENTRO-OESTE   ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;
+MASTERFIX                ;FEIJÃO              ;10596;MG        ;SUDESTE        ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;
+RECOLHEDORA              ;FEIJÃO MIAC DOUBLE M;13783;MG        ;SUDESTE        ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;187000,0
+RECOLHEDORA              ;FEIJÃO MIAC DOUBLE M;10850;SP        ;SUDESTE        ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;250000,0
+SEMENTE DE FEIJAO        ;EMBRAPA - EMPRESA BR;13764;GO        ;CENTRO-OESTE   ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;13,0
+SEMENTE DE FEIJAO        ;CULTIVAR DAMA       ;12819;MG        ;SUDESTE        ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;13,0
+SEMENTE DE FEIJAO        ;CULTIVAR DAMA       ;12819;MT        ;CENTRO-OESTE   ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;6,95
+SEMENTE DE FEIJAO        ;CULTIVAR CARIOQUINHA;12820;MT        ;CENTRO-OESTE   ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;7,1
+SEMENTE DE FEIJAO        ;CULTIVAR PEROLA     ;12818;MT        ;CENTRO-OESTE   ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;7,0
+SEMENTE DE FEIJAO        ;SALVA               ;12868;PR        ;SUL            ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;5,0
+SEMENTE DE FEIJAO        ;PRETO (A) IPR URUTAU;15164;PR        ;SUL            ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;7,1
+SEMENTE DE FEIJAO        ;POLACO              ;14542;PR        ;SUL            ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;10,5
+SEMENTE DE FEIJAO        ;SABIÁ               ;14541;PR        ;SUL            ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;9,0
+SEMENTE DE FEIJAO        ;CERTIFICADA IPR CAMP;13678;PR        ;SUL            ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;13,5
+SEMENTE DE FEIJAO        ;CERTIFICADA IAPAR - ;11536;SP        ;SUDESTE        ;2026;3;PREÇO PAGO PELO PRODUTOR                                    ;21,36
+SEMENTE DE FEIJAO        ;CAUPI               ;8792;AL        ;NORDESTE       ;2026;9;PREÇO PAGO PELO PRODUTOR                                    ;4,17
+SEMENTE DE FEIJAO        ;EMBRAPA - EMPRESA BR;13764;GO        ;CENTRO-OESTE   ;2026;9;PREÇO PAGO PELO PRODUTOR                                    ;14,0
+SEMENTE DE FEIJAO        ;CERTIFICADA IPR CAMP;13678;PR        ;SUL            ;2026;9;PREÇO PAGO PELO PRODUTOR                                    ;13,5
+SEMENTE DE FEIJAO        ;CERTIFICADA IAPAR - ;11536;SP        ;SUDESTE        ;2026;9;PREÇO PAGO PELO PRODUTOR                                    ;25,32
+SEMENTE DE FEIJAO        ;EMBRAPA - EMPRESA BR;13764;GO        ;CENTRO-OESTE   ;2026;10;PREÇO PAGO PELO PRODUTOR                                    ;14,0

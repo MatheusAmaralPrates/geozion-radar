@@ -1,0 +1,9 @@
+{
+ "conab_erro_download-arquivos.html": "URLError",
+ "conab_erro_precos-agropecuarios.html": "URLError",
+ "conab_links_home": 0,
+ "conab_PrecosSemanalUF.txt": "110251 linhas, 3340 de feijão",
+ "conab_PrecosMensalUF.txt": "25526 linhas, 767 de feijão",
+ "conab_PrecosSemanalMunicipio.txt": "98413 linhas, 2294 de feijão",
+ "conab_PrecosMensalMunicipio.txt": "15550 linhas, 496 de feijão"
+}

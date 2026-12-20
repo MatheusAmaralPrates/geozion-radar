@@ -1,0 +1,487 @@
+{
+ "cabecalho": "produto;classificao_produto;id_produto;nom_municipio;cod_ibge;uf;regiao;ano;mes;data_inicial_final_semana;semana;dsc_nivel_comercializacao;valor_produto_kg",
+ "linhas_total": 98413,
+ "linhas_feijao": 2294,
+ "valores_frequentes": [
+  [
+   "NÃO INFORMADO       ",
+   2421
+  ],
+  [
+   "ACUCAR                   ",
+   1543
+  ],
+  [
+   "ALHO                     ",
+   1363
+  ],
+  [
+   "CRISTAL             ",
+   1273
+  ],
+  [
+   "ABOBORA                  ",
+   1248
+  ],
+  [
+   "ABACAXI                  ",
+   1101
+  ],
+  [
+   "PÉROLA              ",
+   1041
+  ],
+  [
+   "ADMINISTRADOR RURAL      ",
+   892
+  ],
+  [
+   "CABOTIÁ             ",
+   658
+  ],
+  [
+   "SEM ENCARGOS        ",
+   493
+  ],
+  [
+   "LEITE               ",
+   376
+  ],
+  [
+   "REFINADO            ",
+   270
+  ],
+  [
+   "BRASÍLIA-DF                                       ",
+   267
+  ],
+  [
+   "CAMPO GRANDE-MS                                   ",
+   246
+  ],
+  [
+   "CUIABÁ-MT                                         ",
+   246
+  ],
+  [
+   "JACAREZINHO         ",
+   214
+  ],
+  [
+   "RIO BRANCO-AC                                     ",
+   209
+  ],
+  [
+   "PORTO VELHO-RO                                    ",
+   204
+  ],
+  [
+   "MACEIÓ-AL                                         ",
+   203
+  ],
+  [
+   "ALUGUEL DE MAQUINA E IMPL",
+   203
+  ],
+  [
+   "MACAPÁ-AP                                         ",
+   202
+  ],
+  [
+   "SALVADOR-BA                                       ",
+   199
+  ],
+  [
+   "JOÃO PESSOA-PB                                    ",
+   199
+  ],
+  [
+   "RECIFE-PE                                         ",
+   199
+  ],
+  [
+   "TERESINA-PI                                       ",
+   199
+  ],
+  [
+   "NATAL-RN                                          ",
+   199
+  ],
+  [
+   "ARACAJU-SE                                        ",
+   199
+  ],
+  [
+   "MANAUS-AM                                         ",
+   199
+  ],
+  [
+   "PALMAS-TO                                         ",
+   199
+  ],
+  [
+   "BOA VISTA-RR                                      ",
+   198
+  ],
+  [
+   "ABOBRINHA                ",
+   188
+  ],
+  [
+   "FORTALEZA-CE                                      ",
+   179
+  ],
+  [
+   "BELO HORIZONTE-MG                                 ",
+   151
+  ],
+  [
+   "RIO DE JANEIRO-RJ                                 ",
+   151
+  ],
+  [
+   "SÃO PAULO-SP                                      ",
+   151
+  ],
+  [
+   "PORTO ALEGRE-RS                                   ",
+   151
+  ],
+  [
+   "CURITIBA-PR                                       ",
+   146
+  ],
+  [
+   "FLORIANÓPOLIS-SC                                  ",
+   146
+  ],
+  [
+   "ITALIANA            ",
+   141
+  ],
+  [
+   "ALUGUEL DE TRATOR        ",
+   141
+  ],
+  [
+   "SORRISO-MT                                        ",
+   129
+  ],
+  [
+   "AGRICULTURA FAMILIAR",
+   129
+  ],
+  [
+   "GUAXUPÉ-MG                                        ",
+   121
+  ],
+  [
+   "ALGODAO EM PLUMA         ",
+   100
+  ],
+  [
+   "TIPO BÁSICO - SLM 41",
+   100
+  ],
+  [
+   "ACAI                     ",
+   86
+  ],
+  [
+   "FRUTO               ",
+   86
+  ],
+  [
+   "2,4 D FERSOL 867 G/L",
+   83
+  ],
+  [
+   "PONTA GROSSA-PR                                   ",
+   65
+  ],
+  [
+   "BARREIRAS-BA                                      ",
+   64
+  ],
+  [
+   "ABACUS HC                ",
+   64
+  ],
+  [
+   "ACTARA                   ",
+   63
+  ],
+  [
+   "LONDRINA-PR                                       ",
+   61
+  ],
+  [
+   "CAMPO NOVO DO PARECIS-MT                          ",
+   60
+  ],
+  [
+   "260G/L + 160G/L PIRA",
+   60
+  ],
+  [
+   "RIO VERDE-GO                                      ",
+   59
+  ],
+  [
+   "SANTA RITA-PB                                     ",
+   59
+  ],
+  [
+   "250 WG 250 G/KG TIAM",
+   59
+  ],
+  [
+   "SÃO LUIZ GONZAGA-RS                               ",
+   58
+  ],
+  [
+   "SANTA SALETE-SP                                   ",
+   53
+  ],
+  [
+   "IMPERIAL            ",
+   52
+  ],
+  [
+   "AGRAL                    ",
+   52
+  ],
+  [
+   "200 G/L NONI POLI (E",
+   52
+  ],
+  [
+   "NACIONAL            ",
+   52
+  ],
+  [
+   "IGARAPÉ-MIRI-PA                                   ",
+   51
+  ],
+  [
+   "PASSO FUNDO-RS                                    ",
+   49
+  ],
+  [
+   "FRANCA-SP                                         ",
+   48
+  ],
+  [
+   "MENINA BRASILEIRA   ",
+   47
+  ],
+  [
+   "ADUBO ORGANICO           ",
+   46
+  ],
+  [
+   "PEDRO AFONSO-TO                                   ",
+   45
+  ],
+  [
+   "ALLY                     ",
+   44
+  ],
+  [
+   "600 G/KG METSULFUROM",
+   44
+  ],
+  [
+   "CRISTALINA-GO                                     ",
+   41
+  ],
+  [
+   "CASCAVEL-PR                                       ",
+   41
+  ],
+  [
+   "IVINHEMA-MS                                       ",
+   40
+  ],
+  [
+   "SOMBRIO-SC                                        ",
+   40
+  ],
+  [
+   "ACEFATO                  ",
+   40
+  ],
+  [
+   "LAGOA DA CONFUSÃO-TO                              ",
+   39
+  ],
+  [
+   "UMUARAMA-PR                                       ",
+   37
+  ],
+  [
+   "ABAMECTIN NORTOXA        ",
+   37
+  ],
+  [
+   "18 G/L ABAMECTINA AV",
+   37
+  ],
+  [
+   "URUGUAIANA-RS                                     ",
+   36
+  ],
+  [
+   "NORTOX 750 G/L ACEFA",
+   36
+  ],
+  [
+   "BENTO GONÇALVES-RS                                ",
+   34
+  ],
+  [
+   "SÃO GOTARDO-MG                                    ",
+   33
+  ],
+  [
+   "DOURADOS-MS                                       ",
+   31
+  ],
+  [
+   "ALOJAMENTO DE ALVENARIA  ",
+   31
+  ],
+  [
+   "SÃO JOSÉ DO RIO PRETO-SP                          ",
+   30
+  ],
+  [
+   "PRUDENTÓPOLIS-PR                                  ",
+   29
+  ],
+  [
+   "ALUGUEL DE COLHEITADEIRA ",
+   29
+  ],
+  [
+   "SÃO GABRIEL-RS                                    ",
+   28
+  ],
+  [
+   "CRATEÚS-CE                                        ",
+   28
+  ],
+  [
+   "ACIDO BORICO             ",
+   28
+  ],
+  [
+   "FREI ROGÉRIO-SC                                   ",
+   27
+  ],
+  [
+   "ABAMEX                   ",
+   27
+  ],
+  [
+   "AMENDOA DE ANDIROBA      ",
+   26
+  ],
+  [
+   "CONTENDA-PR                                       ",
+   25
+  ],
+  [
+   "LIBERATO SALZANO-RS                               ",
+   25
+  ],
+  [
+   "BONITO-PE                                         ",
+   25
+  ],
+  [
+   "GOIANÉSIA-GO                                      ",
+   25
+  ],
+  [
+   "PATROCÍNIO-MG                                     ",
+   25
+  ],
+  [
+   "COLATINA-ES                                       ",
+   25
+  ],
+  [
+   "SÃO MATEUS-ES                                     ",
+   25
+  ],
+  [
+   "BARRA DO CHOÇA-BA                                 ",
+   24
+  ],
+  [
+   "ALTACOR                  ",
+   24
+  ],
+  [
+   "CACHOEIRA DO SUL-RS                               ",
+   23
+  ],
+  [
+   "BALSAS-MA                                         ",
+   23
+  ],
+  [
+   "PELOTAS-RS                                        ",
+   23
+  ],
+  [
+   "TRATOR 75 CV + IMPLE",
+   23
+  ],
+  [
+   "TRÊS CACHOEIRAS-RS                                ",
+   22
+  ],
+  [
+   "TAQUARITUBA-SP                                    ",
+   21
+  ],
+  [
+   "MOJI MIRIM-SP                                     ",
+   21
+  ],
+  [
+   "RIO BANANAL-ES                                    ",
+   21
+  ],
+  [
+   "ALUGUEL DE RETROESCAVADEI",
+   21
+  ],
+  [
+   "DOMINGOS MARTINS-ES                               ",
+   20
+  ],
+  [
+   "BUENO BRANDÃO-MG                                  ",
+   20
+  ],
+  [
+   "GRANDES RIOS-PR                                   ",
+   20
+  ],
+  [
+   "ITAPEVA-SP                                        ",
+   20
+  ],
+  [
+   "CORUPÁ-SC                                         ",
+   20
+  ],
+  [
+   "CASTELO-ES                                        ",
+   20
+  ]
+ ]
+}
