@@ -1,0 +1,977 @@
+produto;classificao_produto;id_produto;uf;regiao;ano;mes;dsc_nivel_comercializacao;valor_produto_kg
+ARROZ                    ;PARBOILIZADO LONGO F;2735;SP        ;SUDESTE        ;2025;12;ATACADO                                                     ;3,72
+BOI                      ;GORDO               ;4193;BA        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,42
+BOI                      ;GORDO               ;4193;GO        ;CENTRO-OESTE   ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;20,63
+BOI                      ;GORDO               ;4193;MG        ;SUDESTE        ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;20,61
+BOI                      ;GORDO               ;4193;MS        ;CENTRO-OESTE   ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;20,88
+BOI                      ;GORDO               ;4193;MT        ;CENTRO-OESTE   ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;19,8
+BOI                      ;GORDO               ;4193;PA        ;NORTE          ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;20,07
+BOI                      ;GORDO               ;4193;PR        ;SUL            ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,93
+BOI                      ;GORDO               ;4193;SP        ;SUDESTE        ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,29
+BOI                      ;GORDO               ;4193;TO        ;NORTE          ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;19,87
+BOI                      ;GORDO               ;4193;BA        ;NORDESTE       ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;20,84
+BOI                      ;GORDO               ;4193;GO        ;CENTRO-OESTE   ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;20,26
+BOI                      ;GORDO               ;4193;MG        ;SUDESTE        ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;20,41
+BOI                      ;GORDO               ;4193;MS        ;CENTRO-OESTE   ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;20,39
+BOI                      ;GORDO               ;4193;MT        ;CENTRO-OESTE   ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;19,48
+BOI                      ;GORDO               ;4193;PA        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;20,28
+BOI                      ;GORDO               ;4193;PR        ;SUL            ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,78
+BOI                      ;GORDO               ;4193;SP        ;SUDESTE        ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,15
+BOI                      ;GORDO               ;4193;TO        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;19,75
+BOI                      ;GORDO               ;4193;BA        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,31
+BOI                      ;GORDO               ;4193;GO        ;CENTRO-OESTE   ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;20,96
+BOI                      ;GORDO               ;4193;MG        ;SUDESTE        ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,21
+BOI                      ;GORDO               ;4193;MS        ;CENTRO-OESTE   ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,26
+BOI                      ;GORDO               ;4193;MT        ;CENTRO-OESTE   ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;20,64
+BOI                      ;GORDO               ;4193;PA        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,0
+BOI                      ;GORDO               ;4193;PR        ;SUL            ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,55
+BOI                      ;GORDO               ;4193;SP        ;SUDESTE        ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,0
+BOI                      ;GORDO               ;4193;TO        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;20,4
+BOI                      ;GORDO               ;4193;BA        ;NORDESTE       ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,28
+BOI                      ;GORDO               ;4193;GO        ;CENTRO-OESTE   ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,58
+BOI                      ;GORDO               ;4193;MG        ;SUDESTE        ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,66
+BOI                      ;GORDO               ;4193;MS        ;CENTRO-OESTE   ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,1
+BOI                      ;GORDO               ;4193;MT        ;CENTRO-OESTE   ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,15
+BOI                      ;GORDO               ;4193;PA        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,69
+BOI                      ;GORDO               ;4193;PR        ;SUL            ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,09
+BOI                      ;GORDO               ;4193;SP        ;SUDESTE        ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,16
+BOI                      ;GORDO               ;4193;TO        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,39
+BOI                      ;GORDO               ;4193;BA        ;NORDESTE       ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,57
+BOI                      ;GORDO               ;4193;GO        ;CENTRO-OESTE   ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,7
+BOI                      ;GORDO               ;4193;MG        ;SUDESTE        ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,61
+BOI                      ;GORDO               ;4193;MS        ;CENTRO-OESTE   ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,3
+BOI                      ;GORDO               ;4193;MT        ;CENTRO-OESTE   ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,16
+BOI                      ;GORDO               ;4193;PA        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,25
+BOI                      ;GORDO               ;4193;PR        ;SUL            ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,46
+BOI                      ;GORDO               ;4193;SP        ;SUDESTE        ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,85
+BOI                      ;GORDO               ;4193;TO        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,51
+BOI                      ;GORDO               ;4193;BA        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,83
+BOI                      ;GORDO               ;4193;GO        ;CENTRO-OESTE   ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,59
+BOI                      ;GORDO               ;4193;MG        ;SUDESTE        ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,83
+BOI                      ;GORDO               ;4193;MS        ;CENTRO-OESTE   ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,86
+BOI                      ;GORDO               ;4193;MT        ;CENTRO-OESTE   ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,66
+BOI                      ;GORDO               ;4193;PA        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,97
+BOI                      ;GORDO               ;4193;PR        ;SUL            ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,01
+BOI                      ;GORDO               ;4193;SP        ;SUDESTE        ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,24
+BOI                      ;GORDO               ;4193;TO        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,23
+BOI                      ;GORDO               ;4193;BA        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,6
+BOI                      ;GORDO               ;4193;GO        ;CENTRO-OESTE   ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,39
+BOI                      ;GORDO               ;4193;MG        ;SUDESTE        ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,17
+BOI                      ;GORDO               ;4193;MS        ;CENTRO-OESTE   ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,5
+BOI                      ;GORDO               ;4193;MT        ;CENTRO-OESTE   ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,15
+BOI                      ;GORDO               ;4193;PA        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,03
+BOI                      ;GORDO               ;4193;PR        ;SUL            ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,67
+BOI                      ;GORDO               ;4193;SP        ;SUDESTE        ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,98
+BOI                      ;GORDO               ;4193;TO        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,97
+BOI                      ;GORDO               ;4193;BA        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;20,95
+BOI                      ;GORDO               ;4193;GO        ;CENTRO-OESTE   ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,01
+BOI                      ;GORDO               ;4193;MG        ;SUDESTE        ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,12
+BOI                      ;GORDO               ;4193;MS        ;CENTRO-OESTE   ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,98
+BOI                      ;GORDO               ;4193;MT        ;CENTRO-OESTE   ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;20,8
+BOI                      ;GORDO               ;4193;PA        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,57
+BOI                      ;GORDO               ;4193;PR        ;SUL            ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,69
+BOI                      ;GORDO               ;4193;SP        ;SUDESTE        ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,34
+BOI                      ;GORDO               ;4193;TO        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,05
+BOI                      ;GORDO               ;4193;BA        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,88
+BOI                      ;GORDO               ;4193;GO        ;CENTRO-OESTE   ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,04
+BOI                      ;GORDO               ;4193;MG        ;SUDESTE        ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,3
+BOI                      ;GORDO               ;4193;MS        ;CENTRO-OESTE   ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,62
+BOI                      ;GORDO               ;4193;MT        ;CENTRO-OESTE   ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,38
+BOI                      ;GORDO               ;4193;PA        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,75
+BOI                      ;GORDO               ;4193;PR        ;SUL            ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,86
+BOI                      ;GORDO               ;4193;SP        ;SUDESTE        ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,79
+BOI                      ;GORDO               ;4193;TO        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,03
+BOI                      ;GORDO               ;4193;BA        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,83
+BOI                      ;GORDO               ;4193;GO        ;CENTRO-OESTE   ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,33
+BOI                      ;GORDO               ;4193;MG        ;SUDESTE        ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,88
+BOI                      ;GORDO               ;4193;MS        ;CENTRO-OESTE   ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,93
+BOI                      ;GORDO               ;4193;MT        ;CENTRO-OESTE   ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;21,56
+BOI                      ;GORDO               ;4193;PA        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,79
+BOI                      ;GORDO               ;4193;PR        ;SUL            ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,89
+BOI                      ;GORDO               ;4193;SP        ;SUDESTE        ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,08
+BOI                      ;GORDO               ;4193;TO        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,44
+BOI                      ;GORDO               ;4193;BA        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;24,29
+BOI                      ;GORDO               ;4193;GO        ;CENTRO-OESTE   ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,67
+BOI                      ;GORDO               ;4193;MG        ;SUDESTE        ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;24,05
+BOI                      ;GORDO               ;4193;MS        ;CENTRO-OESTE   ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;24,42
+BOI                      ;GORDO               ;4193;MT        ;CENTRO-OESTE   ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;22,92
+BOI                      ;GORDO               ;4193;PA        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;24,3
+BOI                      ;GORDO               ;4193;PR        ;SUL            ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;25,48
+BOI                      ;GORDO               ;4193;SP        ;SUDESTE        ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;24,29
+BOI                      ;GORDO               ;4193;TO        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;23,55
+BOI                      ;GORDO               ;4193;BA        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;26,06
+BOI                      ;GORDO               ;4193;GO        ;CENTRO-OESTE   ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;25,1
+BOI                      ;GORDO               ;4193;MG        ;SUDESTE        ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;25,02
+BOI                      ;GORDO               ;4193;MS        ;CENTRO-OESTE   ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;25,57
+BOI                      ;GORDO               ;4193;MT        ;CENTRO-OESTE   ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;24,55
+BOI                      ;GORDO               ;4193;PA        ;NORTE          ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;25,45
+BOI                      ;GORDO               ;4193;PR        ;SUL            ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;26,4
+BOI                      ;GORDO               ;4193;SP        ;SUDESTE        ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;25,89
+BOI                      ;GORDO               ;4193;TO        ;NORTE          ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;25,08
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AC        ;NORTE          ;2025;12;ATACADO                                                     ;5,66
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AC        ;NORTE          ;2025;12;VAREJO                                                      ;7,0
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AC        ;NORTE          ;2025;12;ATACADO                                                     ;38,2
+LEITE DE VACA            ;IN NATURA           ;6542;AC        ;NORTE          ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,72
+LEITE DE VACA            ;IN NATURA           ;6542;AL        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,75
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AL        ;NORDESTE       ;2025;12;ATACADO                                                     ;33,83
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AL        ;NORDESTE       ;2025;12;VAREJO                                                      ;6,25
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AM        ;NORTE          ;2025;12;ATACADO                                                     ;38,88
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AM        ;NORTE          ;2025;12;VAREJO                                                      ;6,69
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AM        ;NORTE          ;2025;12;ATACADO                                                     ;6,03
+LEITE DE VACA            ;IN NATURA           ;6542;AM        ;NORTE          ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,14
+LEITE DE VACA            ;IN NATURA           ;6542;AP        ;NORTE          ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,85
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AP        ;NORTE          ;2025;12;ATACADO                                                     ;5,17
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AP        ;NORTE          ;2025;12;VAREJO                                                      ;7,72
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AP        ;NORTE          ;2025;12;ATACADO                                                     ;33,87
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;BA        ;NORDESTE       ;2025;12;ATACADO                                                     ;34,31
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;BA        ;NORDESTE       ;2025;12;VAREJO                                                      ;6,63
+LEITE DE VACA            ;IN NATURA           ;6542;BA        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,1
+LEITE DE VACA            ;IN NATURA           ;6542;CE        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,03
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;CE        ;NORDESTE       ;2025;12;ATACADO                                                     ;16,04
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;CE        ;NORDESTE       ;2025;12;VAREJO                                                      ;6,6
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;DF        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;3,88
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;DF        ;CENTRO-OESTE   ;2025;12;VAREJO                                                      ;5,72
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;DF        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;36,75
+LEITE DE VACA            ;IN NATURA           ;6542;DF        ;CENTRO-OESTE   ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,23
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;ES        ;SUDESTE        ;2025;12;ATACADO                                                     ;40,24
+LEITE DE VACA            ;IN NATURA           ;6542;ES        ;SUDESTE        ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,09
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;ES        ;SUDESTE        ;2025;12;VAREJO                                                      ;5,54
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;ES        ;SUDESTE        ;2025;12;ATACADO                                                     ;3,98
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;GO        ;CENTRO-OESTE   ;2025;12;VAREJO                                                      ;5,99
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;GO        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;5,19
+LEITE DE VACA            ;IN NATURA           ;6542;GO        ;CENTRO-OESTE   ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,01
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;GO        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;40,3
+LEITE DE VACA            ;IN NATURA           ;6542;MA        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,8
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MA        ;NORDESTE       ;2025;12;ATACADO                                                     ;35,64
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MA        ;NORDESTE       ;2025;12;ATACADO                                                     ;4,55
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MA        ;NORDESTE       ;2025;12;VAREJO                                                      ;5,21
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MG        ;SUDESTE        ;2025;12;VAREJO                                                      ;5,57
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MG        ;SUDESTE        ;2025;12;ATACADO                                                     ;4,03
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MG        ;SUDESTE        ;2025;12;ATACADO                                                     ;39,32
+LEITE DE VACA            ;IN NATURA           ;6542;MG        ;SUDESTE        ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,27
+LEITE DE VACA            ;IN NATURA           ;6542;MS        ;CENTRO-OESTE   ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,19
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MS        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;45,6
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MS        ;CENTRO-OESTE   ;2025;12;VAREJO                                                      ;5,75
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MS        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;4,88
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MT        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;5,36
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MT        ;CENTRO-OESTE   ;2025;12;VAREJO                                                      ;5,99
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MT        ;CENTRO-OESTE   ;2025;12;ATACADO                                                     ;39,1
+LEITE DE VACA            ;IN NATURA           ;6542;MT        ;CENTRO-OESTE   ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,01
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PA        ;NORTE          ;2025;12;ATACADO                                                     ;35,1
+LEITE DE VACA            ;IN NATURA           ;6542;PA        ;NORTE          ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,83
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PA        ;NORTE          ;2025;12;ATACADO                                                     ;5,76
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PA        ;NORTE          ;2025;12;VAREJO                                                      ;7,85
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PB        ;NORDESTE       ;2025;12;VAREJO                                                      ;6,63
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PB        ;NORDESTE       ;2025;12;ATACADO                                                     ;4,89
+LEITE DE VACA            ;PASTEURIZADO TIPO C ;6548;PB        ;NORDESTE       ;2025;12;ATACADO                                                     ;4,33
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PB        ;NORDESTE       ;2025;12;ATACADO                                                     ;35,66
+LEITE DE VACA            ;IN NATURA           ;6542;PB        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,01
+LEITE DE VACA            ;IN NATURA           ;6542;PE        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,09
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PE        ;NORDESTE       ;2025;12;ATACADO                                                     ;29,95
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PE        ;NORDESTE       ;2025;12;VAREJO                                                      ;5,74
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PE        ;NORDESTE       ;2025;12;ATACADO                                                     ;4,82
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PI        ;NORDESTE       ;2025;12;VAREJO                                                      ;5,75
+LEITE DE VACA            ;IN NATURA           ;6542;PI        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,39
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PI        ;NORDESTE       ;2025;12;ATACADO                                                     ;34,31
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PR        ;SUL            ;2025;12;ATACADO                                                     ;35,96
+LEITE DE VACA            ;IN NATURA           ;6542;PR        ;SUL            ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,34
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PR        ;SUL            ;2025;12;ATACADO                                                     ;4,26
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PR        ;SUL            ;2025;12;VAREJO                                                      ;5,38
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RJ        ;SUDESTE        ;2025;12;VAREJO                                                      ;6,54
+LEITE DE VACA            ;IN NATURA           ;6542;RJ        ;SUDESTE        ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,86
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RJ        ;SUDESTE        ;2025;12;ATACADO                                                     ;38,65
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RN        ;NORDESTE       ;2025;12;ATACADO                                                     ;38,94
+LEITE DE VACA            ;IN NATURA           ;6542;RN        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,11
+LEITE DE VACA            ;TIPO C              ;4989;RN        ;NORDESTE       ;2025;12;ATACADO                                                     ;4,99
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RN        ;NORDESTE       ;2025;12;VAREJO                                                      ;6,14
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RO        ;NORTE          ;2025;12;VAREJO                                                      ;5,95
+LEITE DE VACA            ;IN NATURA           ;6542;RO        ;NORTE          ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,77
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RO        ;NORTE          ;2025;12;ATACADO                                                     ;36,68
+LEITE DE VACA            ;IN NATURA           ;6542;RR        ;NORTE          ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,79
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RR        ;NORTE          ;2025;12;ATACADO                                                     ;35,8
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RR        ;NORTE          ;2025;12;VAREJO                                                      ;7,55
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RS        ;SUL            ;2025;12;ATACADO                                                     ;3,98
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RS        ;SUL            ;2025;12;VAREJO                                                      ;4,65
+LEITE DE VACA            ;IN NATURA           ;6542;RS        ;SUL            ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,02
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RS        ;SUL            ;2025;12;ATACADO                                                     ;45,5
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;SC        ;SUL            ;2025;12;ATACADO                                                     ;39,33
+LEITE DE VACA            ;IN NATURA           ;6542;SC        ;SUL            ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,1
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SC        ;SUL            ;2025;12;VAREJO                                                      ;5,42
+LEITE DE VACA            ;UHT INTEGRAL        ;5000;SE        ;NORDESTE       ;2025;12;ATACADO                                                     ;4,86
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SE        ;NORDESTE       ;2025;12;VAREJO                                                      ;5,69
+LEITE DE VACA            ;IN NATURA           ;6542;SE        ;NORDESTE       ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,96
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;SE        ;NORDESTE       ;2025;12;ATACADO                                                     ;35,78
+LEITE DE VACA            ;IN NATURA           ;6542;SP        ;SUDESTE        ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,99
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;SP        ;SUDESTE        ;2025;12;ATACADO                                                     ;37,49
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SP        ;SUDESTE        ;2025;12;ATACADO                                                     ;4,45
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SP        ;SUDESTE        ;2025;12;VAREJO                                                      ;6,36
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;TO        ;NORTE          ;2025;12;VAREJO                                                      ;6,3
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;TO        ;NORTE          ;2025;12;ATACADO                                                     ;4,51
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;TO        ;NORTE          ;2025;12;ATACADO                                                     ;37,25
+LEITE DE VACA            ;IN NATURA           ;6542;TO        ;NORTE          ;2025;12;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,14
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AC        ;NORTE          ;2026;1;VAREJO                                                      ;6,49
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AC        ;NORTE          ;2026;1;VAREJO                                                      ;44,82
+LEITE DE VACA            ;IN NATURA           ;6542;AL        ;NORDESTE       ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,89
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AL        ;NORDESTE       ;2026;1;VAREJO                                                      ;6,11
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AL        ;NORDESTE       ;2026;1;VAREJO                                                      ;38,9
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AL        ;NORDESTE       ;2026;1;ATACADO                                                     ;33,53
+LEITE DE VACA            ;IN NATURA           ;6542;AM        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,92
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AM        ;NORTE          ;2026;1;VAREJO                                                      ;42,76
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AM        ;NORTE          ;2026;1;VAREJO                                                      ;6,53
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AP        ;NORTE          ;2026;1;VAREJO                                                      ;39,25
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AP        ;NORTE          ;2026;1;VAREJO                                                      ;7,46
+LEITE DE VACA            ;IN NATURA           ;6542;AP        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,92
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;BA        ;NORDESTE       ;2026;1;VAREJO                                                      ;6,6
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;BA        ;NORDESTE       ;2026;1;VAREJO                                                      ;43,4
+LEITE DE VACA            ;IN NATURA           ;6542;BA        ;NORDESTE       ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,11
+LEITE DE VACA            ;IN NATURA           ;6542;CE        ;NORDESTE       ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,05
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;CE        ;NORDESTE       ;2026;1;VAREJO                                                      ;104,1
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;CE        ;NORDESTE       ;2026;1;VAREJO                                                      ;6,59
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;DF        ;CENTRO-OESTE   ;2026;1;VAREJO                                                      ;5,57
+LEITE DE VACA            ;IN NATURA           ;6542;DF        ;CENTRO-OESTE   ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,23
+LEITE DE VACA            ;IN NATURA           ;6542;ES        ;SUDESTE        ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,11
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;ES        ;SUDESTE        ;2026;1;VAREJO                                                      ;5,24
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;GO        ;CENTRO-OESTE   ;2026;1;VAREJO                                                      ;5,87
+LEITE DE VACA            ;IN NATURA           ;6542;GO        ;CENTRO-OESTE   ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,78
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MA        ;NORDESTE       ;2026;1;VAREJO                                                      ;33,35
+LEITE DE VACA            ;IN NATURA           ;6542;MA        ;NORDESTE       ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,68
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MA        ;NORDESTE       ;2026;1;VAREJO                                                      ;5,2
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MG        ;SUDESTE        ;2026;1;VAREJO                                                      ;5,44
+LEITE DE VACA            ;IN NATURA           ;6542;MG        ;SUDESTE        ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,11
+LEITE DE VACA            ;IN NATURA           ;6542;MS        ;CENTRO-OESTE   ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,98
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MS        ;CENTRO-OESTE   ;2026;1;VAREJO                                                      ;5,29
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MT        ;CENTRO-OESTE   ;2026;1;VAREJO                                                      ;5,84
+LEITE DE VACA            ;IN NATURA           ;6542;MT        ;CENTRO-OESTE   ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,95
+LEITE DE VACA            ;IN NATURA           ;6542;PA        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,86
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PA        ;NORTE          ;2026;1;VAREJO                                                      ;38,1
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PA        ;NORTE          ;2026;1;VAREJO                                                      ;7,75
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PB        ;NORDESTE       ;2026;1;VAREJO                                                      ;6,44
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PB        ;NORDESTE       ;2026;1;VAREJO                                                      ;40,8
+LEITE DE VACA            ;IN NATURA           ;6542;PB        ;NORDESTE       ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,01
+LEITE DE VACA            ;IN NATURA           ;6542;PE        ;NORDESTE       ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,14
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PE        ;NORDESTE       ;2026;1;VAREJO                                                      ;37,65
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PE        ;NORDESTE       ;2026;1;VAREJO                                                      ;5,66
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PI        ;NORDESTE       ;2026;1;VAREJO                                                      ;5,63
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PI        ;NORDESTE       ;2026;1;VAREJO                                                      ;37,1
+LEITE DE VACA            ;IN NATURA           ;6542;PI        ;NORDESTE       ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,34
+LEITE DE VACA            ;IN NATURA           ;6542;PR        ;SUL            ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,28
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PR        ;SUL            ;2026;1;VAREJO                                                      ;5,26
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RJ        ;SUDESTE        ;2026;1;VAREJO                                                      ;6,34
+LEITE DE VACA            ;IN NATURA           ;6542;RJ        ;SUDESTE        ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,83
+LEITE DE VACA            ;IN NATURA           ;6542;RN        ;NORDESTE       ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,08
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RN        ;NORDESTE       ;2026;1;VAREJO                                                      ;44,1
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RN        ;NORDESTE       ;2026;1;VAREJO                                                      ;6,12
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RO        ;NORTE          ;2026;1;VAREJO                                                      ;5,56
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RO        ;NORTE          ;2026;1;VAREJO                                                      ;42,68
+LEITE DE VACA            ;IN NATURA           ;6542;RO        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,67
+LEITE DE VACA            ;IN NATURA           ;6542;RR        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,91
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RR        ;NORTE          ;2026;1;VAREJO                                                      ;42,58
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RR        ;NORTE          ;2026;1;VAREJO                                                      ;7,34
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RS        ;SUL            ;2026;1;VAREJO                                                      ;4,49
+LEITE DE VACA            ;IN NATURA           ;6542;RS        ;SUL            ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,92
+LEITE DE VACA            ;IN NATURA           ;6542;SC        ;SUL            ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,04
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SC        ;SUL            ;2026;1;VAREJO                                                      ;5,19
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SE        ;NORDESTE       ;2026;1;VAREJO                                                      ;5,62
+LEITE DE VACA            ;IN NATURA           ;6542;SE        ;NORDESTE       ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,83
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;SE        ;NORDESTE       ;2026;1;VAREJO                                                      ;42,1
+LEITE DE VACA            ;IN NATURA           ;6542;SP        ;SUDESTE        ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,95
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SP        ;SUDESTE        ;2026;1;VAREJO                                                      ;6,16
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;TO        ;NORTE          ;2026;1;VAREJO                                                      ;5,87
+LEITE DE VACA            ;IN NATURA           ;6542;TO        ;NORTE          ;2026;1;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,14
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;TO        ;NORTE          ;2026;1;VAREJO                                                      ;107,9
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AC        ;NORTE          ;2026;2;VAREJO                                                      ;6,18
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AC        ;NORTE          ;2026;2;VAREJO                                                      ;43,5
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AL        ;NORDESTE       ;2026;2;VAREJO                                                      ;5,92
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AL        ;NORDESTE       ;2026;2;VAREJO                                                      ;38,05
+LEITE DE VACA            ;IN NATURA           ;6542;AL        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,98
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AM        ;NORTE          ;2026;2;VAREJO                                                      ;41,47
+LEITE DE VACA            ;IN NATURA           ;6542;AM        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;7,43
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AM        ;NORTE          ;2026;2;VAREJO                                                      ;6,53
+LEITE DE VACA            ;IN NATURA           ;6542;AP        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,85
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AP        ;NORTE          ;2026;2;VAREJO                                                      ;7,43
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AP        ;NORTE          ;2026;2;VAREJO                                                      ;37,35
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;BA        ;NORDESTE       ;2026;2;VAREJO                                                      ;40,95
+LEITE DE VACA            ;IN NATURA           ;6542;BA        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,06
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;BA        ;NORDESTE       ;2026;2;VAREJO                                                      ;6,55
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;CE        ;NORDESTE       ;2026;2;VAREJO                                                      ;6,41
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;CE        ;NORDESTE       ;2026;2;VAREJO                                                      ;39,2
+LEITE DE VACA            ;IN NATURA           ;6542;CE        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,04
+LEITE DE VACA            ;IN NATURA           ;6542;DF        ;CENTRO-OESTE   ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,14
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;DF        ;CENTRO-OESTE   ;2026;2;VAREJO                                                      ;5,46
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;ES        ;SUDESTE        ;2026;2;VAREJO                                                      ;5,33
+LEITE DE VACA            ;IN NATURA           ;6542;ES        ;SUDESTE        ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,05
+LEITE DE VACA            ;IN NATURA           ;6542;GO        ;CENTRO-OESTE   ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,82
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;GO        ;CENTRO-OESTE   ;2026;2;VAREJO                                                      ;5,78
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MA        ;NORDESTE       ;2026;2;VAREJO                                                      ;5,2
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MA        ;NORDESTE       ;2026;2;VAREJO                                                      ;32,4
+LEITE DE VACA            ;IN NATURA           ;6542;MA        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,68
+LEITE DE VACA            ;IN NATURA           ;6542;MG        ;SUDESTE        ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,13
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MG        ;SUDESTE        ;2026;2;VAREJO                                                      ;5,51
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MS        ;CENTRO-OESTE   ;2026;2;VAREJO                                                      ;5,11
+LEITE DE VACA            ;IN NATURA           ;6542;MS        ;CENTRO-OESTE   ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,83
+LEITE DE VACA            ;IN NATURA           ;6542;MT        ;CENTRO-OESTE   ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,81
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MT        ;CENTRO-OESTE   ;2026;2;VAREJO                                                      ;5,63
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PA        ;NORTE          ;2026;2;VAREJO                                                      ;7,55
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PA        ;NORTE          ;2026;2;VAREJO                                                      ;37,25
+LEITE DE VACA            ;IN NATURA           ;6542;PA        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,82
+LEITE DE VACA            ;IN NATURA           ;6542;PB        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,01
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PB        ;NORDESTE       ;2026;2;VAREJO                                                      ;40,15
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PB        ;NORDESTE       ;2026;2;VAREJO                                                      ;6,3
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PE        ;NORDESTE       ;2026;2;VAREJO                                                      ;5,68
+LEITE DE VACA            ;IN NATURA           ;6542;PE        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,06
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PE        ;NORDESTE       ;2026;2;VAREJO                                                      ;35,2
+LEITE DE VACA            ;IN NATURA           ;6542;PI        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,34
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PI        ;NORDESTE       ;2026;2;VAREJO                                                      ;36,45
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PI        ;NORDESTE       ;2026;2;VAREJO                                                      ;5,48
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PR        ;SUL            ;2026;2;VAREJO                                                      ;5,38
+LEITE DE VACA            ;IN NATURA           ;6542;PR        ;SUL            ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,15
+LEITE DE VACA            ;IN NATURA           ;6542;RJ        ;SUDESTE        ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,86
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RJ        ;SUDESTE        ;2026;2;VAREJO                                                      ;6,46
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RN        ;NORDESTE       ;2026;2;VAREJO                                                      ;6,18
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RN        ;NORDESTE       ;2026;2;VAREJO                                                      ;44,2
+LEITE DE VACA            ;IN NATURA           ;6542;RN        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,04
+LEITE DE VACA            ;IN NATURA           ;6542;RO        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,62
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RO        ;NORTE          ;2026;2;VAREJO                                                      ;42,74
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RO        ;NORTE          ;2026;2;VAREJO                                                      ;5,58
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RR        ;NORTE          ;2026;2;VAREJO                                                      ;7,48
+LEITE DE VACA            ;IN NATURA           ;6542;RR        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,03
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RR        ;NORTE          ;2026;2;VAREJO                                                      ;42,32
+LEITE DE VACA            ;IN NATURA           ;6542;RS        ;SUL            ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,91
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RS        ;SUL            ;2026;2;VAREJO                                                      ;4,57
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SC        ;SUL            ;2026;2;VAREJO                                                      ;5,18
+LEITE DE VACA            ;IN NATURA           ;6542;SC        ;SUL            ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,0
+LEITE DE VACA            ;IN NATURA           ;6542;SE        ;NORDESTE       ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,92
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;SE        ;NORDESTE       ;2026;2;VAREJO                                                      ;41,45
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SE        ;NORDESTE       ;2026;2;VAREJO                                                      ;5,55
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SP        ;SUDESTE        ;2026;2;VAREJO                                                      ;6,19
+LEITE DE VACA            ;IN NATURA           ;6542;SP        ;SUDESTE        ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,96
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;TO        ;NORTE          ;2026;2;VAREJO                                                      ;47,8
+LEITE DE VACA            ;IN NATURA           ;6542;TO        ;NORTE          ;2026;2;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,14
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;TO        ;NORTE          ;2026;2;VAREJO                                                      ;5,82
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AC        ;NORTE          ;2026;3;VAREJO                                                      ;43,92
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AC        ;NORTE          ;2026;3;VAREJO                                                      ;6,42
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AL        ;NORDESTE       ;2026;3;VAREJO                                                      ;38,15
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AL        ;NORDESTE       ;2026;3;VAREJO                                                      ;5,86
+LEITE DE VACA            ;IN NATURA           ;6542;AL        ;NORDESTE       ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,19
+LEITE DE VACA            ;IN NATURA           ;6542;AM        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,8
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AM        ;NORTE          ;2026;3;VAREJO                                                      ;41,21
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AM        ;NORTE          ;2026;3;VAREJO                                                      ;6,59
+LEITE DE VACA            ;IN NATURA           ;6542;AP        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,04
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AP        ;NORTE          ;2026;3;VAREJO                                                      ;7,37
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AP        ;NORTE          ;2026;3;VAREJO                                                      ;37,3
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;BA        ;NORDESTE       ;2026;3;VAREJO                                                      ;41,2
+LEITE DE VACA            ;IN NATURA           ;6542;BA        ;NORDESTE       ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,01
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;BA        ;NORDESTE       ;2026;3;VAREJO                                                      ;6,55
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;CE        ;NORDESTE       ;2026;3;VAREJO                                                      ;38,35
+LEITE DE VACA            ;IN NATURA           ;6542;CE        ;NORDESTE       ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,08
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;CE        ;NORDESTE       ;2026;3;VAREJO                                                      ;6,5
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;DF        ;CENTRO-OESTE   ;2026;3;VAREJO                                                      ;5,8
+LEITE DE VACA            ;IN NATURA           ;6542;DF        ;CENTRO-OESTE   ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,17
+LEITE DE VACA            ;IN NATURA           ;6542;ES        ;SUDESTE        ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,0
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;ES        ;SUDESTE        ;2026;3;VAREJO                                                      ;5,61
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;GO        ;CENTRO-OESTE   ;2026;3;VAREJO                                                      ;6,06
+LEITE DE VACA            ;IN NATURA           ;6542;GO        ;CENTRO-OESTE   ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,02
+LEITE DE VACA            ;IN NATURA           ;6542;MA        ;NORDESTE       ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,62
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MA        ;NORDESTE       ;2026;3;VAREJO                                                      ;32,95
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MA        ;NORDESTE       ;2026;3;VAREJO                                                      ;5,22
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MG        ;SUDESTE        ;2026;3;VAREJO                                                      ;5,78
+LEITE DE VACA            ;IN NATURA           ;6542;MG        ;SUDESTE        ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,22
+LEITE DE VACA            ;IN NATURA           ;6542;MS        ;CENTRO-OESTE   ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,83
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MS        ;CENTRO-OESTE   ;2026;3;VAREJO                                                      ;5,58
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MT        ;CENTRO-OESTE   ;2026;3;VAREJO                                                      ;6,06
+LEITE DE VACA            ;IN NATURA           ;6542;MT        ;CENTRO-OESTE   ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,75
+LEITE DE VACA            ;IN NATURA           ;6542;PA        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,77
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PA        ;NORTE          ;2026;3;VAREJO                                                      ;36,95
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PA        ;NORTE          ;2026;3;VAREJO                                                      ;7,6
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PB        ;NORDESTE       ;2026;3;VAREJO                                                      ;6,26
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PB        ;NORDESTE       ;2026;3;VAREJO                                                      ;40,8
+LEITE DE VACA            ;IN NATURA           ;6542;PB        ;NORDESTE       ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,17
+LEITE DE VACA            ;IN NATURA           ;6542;PE        ;NORDESTE       ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,09
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PE        ;NORDESTE       ;2026;3;VAREJO                                                      ;35,15
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PE        ;NORDESTE       ;2026;3;VAREJO                                                      ;5,75
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PI        ;NORDESTE       ;2026;3;VAREJO                                                      ;5,67
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PI        ;NORDESTE       ;2026;3;VAREJO                                                      ;36,8
+LEITE DE VACA            ;IN NATURA           ;6542;PI        ;NORDESTE       ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,34
+LEITE DE VACA            ;IN NATURA           ;6542;PR        ;SUL            ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,16
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PR        ;SUL            ;2026;3;VAREJO                                                      ;5,6
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RJ        ;SUDESTE        ;2026;3;VAREJO                                                      ;6,73
+LEITE DE VACA            ;IN NATURA           ;6542;RJ        ;SUDESTE        ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,98
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RN        ;NORDESTE       ;2026;3;VAREJO                                                      ;43,4
+LEITE DE VACA            ;IN NATURA           ;6542;RN        ;NORDESTE       ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,04
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RN        ;NORDESTE       ;2026;3;VAREJO                                                      ;6,28
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RO        ;NORTE          ;2026;3;VAREJO                                                      ;5,81
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RO        ;NORTE          ;2026;3;VAREJO                                                      ;43,34
+LEITE DE VACA            ;IN NATURA           ;6542;RO        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,43
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RR        ;NORTE          ;2026;3;VAREJO                                                      ;42,42
+LEITE DE VACA            ;IN NATURA           ;6542;RR        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;4,98
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RR        ;NORTE          ;2026;3;VAREJO                                                      ;7,46
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RS        ;SUL            ;2026;3;VAREJO                                                      ;4,84
+LEITE DE VACA            ;IN NATURA           ;6542;RS        ;SUL            ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,94
+LEITE DE VACA            ;IN NATURA           ;6542;SC        ;SUL            ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,06
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SC        ;SUL            ;2026;3;VAREJO                                                      ;5,53
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SE        ;NORDESTE       ;2026;3;VAREJO                                                      ;5,5
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;SE        ;NORDESTE       ;2026;3;VAREJO                                                      ;41,0
+LEITE DE VACA            ;IN NATURA           ;6542;SE        ;NORDESTE       ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,92
+LEITE DE VACA            ;IN NATURA           ;6542;SP        ;SUDESTE        ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,04
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SP        ;SUDESTE        ;2026;3;VAREJO                                                      ;6,49
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;TO        ;NORTE          ;2026;3;VAREJO                                                      ;5,82
+LEITE DE VACA            ;IN NATURA           ;6542;TO        ;NORTE          ;2026;3;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,14
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;TO        ;NORTE          ;2026;3;VAREJO                                                      ;48,45
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AC        ;NORTE          ;2026;4;VAREJO                                                      ;44,47
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AC        ;NORTE          ;2026;4;VAREJO                                                      ;6,95
+LEITE DE VACA            ;IN NATURA           ;6542;AL        ;NORDESTE       ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,35
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AL        ;NORDESTE       ;2026;4;VAREJO                                                      ;6,22
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AL        ;NORDESTE       ;2026;4;VAREJO                                                      ;38,0
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AM        ;NORTE          ;2026;4;VAREJO                                                      ;7,34
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AM        ;NORTE          ;2026;4;VAREJO                                                      ;41,74
+LEITE DE VACA            ;IN NATURA           ;6542;AM        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,6
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AP        ;NORTE          ;2026;4;VAREJO                                                      ;38,05
+LEITE DE VACA            ;IN NATURA           ;6542;AP        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,19
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AP        ;NORTE          ;2026;4;VAREJO                                                      ;7,49
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;BA        ;NORDESTE       ;2026;4;VAREJO                                                      ;7,06
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;BA        ;NORDESTE       ;2026;4;VAREJO                                                      ;41,4
+LEITE DE VACA            ;IN NATURA           ;6542;BA        ;NORDESTE       ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,06
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;CE        ;NORDESTE       ;2026;4;VAREJO                                                      ;38,25
+LEITE DE VACA            ;IN NATURA           ;6542;CE        ;NORDESTE       ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,16
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;CE        ;NORDESTE       ;2026;4;VAREJO                                                      ;6,62
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;DF        ;CENTRO-OESTE   ;2026;4;VAREJO                                                      ;6,23
+LEITE DE VACA            ;IN NATURA           ;6542;DF        ;CENTRO-OESTE   ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,51
+LEITE DE VACA            ;IN NATURA           ;6542;ES        ;SUDESTE        ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,02
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;ES        ;SUDESTE        ;2026;4;VAREJO                                                      ;6,35
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;GO        ;CENTRO-OESTE   ;2026;4;VAREJO                                                      ;6,71
+LEITE DE VACA            ;IN NATURA           ;6542;GO        ;CENTRO-OESTE   ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,39
+LEITE DE VACA            ;IN NATURA           ;6542;MA        ;NORDESTE       ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,77
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MA        ;NORDESTE       ;2026;4;VAREJO                                                      ;33,05
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MA        ;NORDESTE       ;2026;4;VAREJO                                                      ;5,36
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MG        ;SUDESTE        ;2026;4;VAREJO                                                      ;6,3
+LEITE DE VACA            ;IN NATURA           ;6542;MG        ;SUDESTE        ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+LEITE DE VACA            ;IN NATURA           ;6542;MS        ;CENTRO-OESTE   ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,0
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MS        ;CENTRO-OESTE   ;2026;4;VAREJO                                                      ;6,07
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MT        ;CENTRO-OESTE   ;2026;4;VAREJO                                                      ;6,67
+LEITE DE VACA            ;IN NATURA           ;6542;MT        ;CENTRO-OESTE   ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,9
+LEITE DE VACA            ;IN NATURA           ;6542;PA        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,72
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PA        ;NORTE          ;2026;4;VAREJO                                                      ;37,65
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PA        ;NORTE          ;2026;4;VAREJO                                                      ;7,87
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PB        ;NORDESTE       ;2026;4;VAREJO                                                      ;6,55
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PB        ;NORDESTE       ;2026;4;VAREJO                                                      ;41,2
+LEITE DE VACA            ;IN NATURA           ;6542;PB        ;NORDESTE       ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,3
+LEITE DE VACA            ;IN NATURA           ;6542;PE        ;NORDESTE       ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,19
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PE        ;NORDESTE       ;2026;4;VAREJO                                                      ;35,75
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PE        ;NORDESTE       ;2026;4;VAREJO                                                      ;5,93
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PI        ;NORDESTE       ;2026;4;VAREJO                                                      ;6,56
+LEITE DE VACA            ;IN NATURA           ;6542;PI        ;NORDESTE       ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,37
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PI        ;NORDESTE       ;2026;4;VAREJO                                                      ;37,15
+LEITE DE VACA            ;IN NATURA           ;6542;PR        ;SUL            ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,17
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PR        ;SUL            ;2026;4;VAREJO                                                      ;6,3
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RJ        ;SUDESTE        ;2026;4;VAREJO                                                      ;7,62
+LEITE DE VACA            ;IN NATURA           ;6542;RJ        ;SUDESTE        ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,19
+LEITE DE VACA            ;IN NATURA           ;6542;RN        ;NORDESTE       ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,05
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RN        ;NORDESTE       ;2026;4;VAREJO                                                      ;43,95
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RN        ;NORDESTE       ;2026;4;VAREJO                                                      ;6,51
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RO        ;NORTE          ;2026;4;VAREJO                                                      ;6,49
+LEITE DE VACA            ;IN NATURA           ;6542;RO        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,43
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RO        ;NORTE          ;2026;4;VAREJO                                                      ;43,53
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RR        ;NORTE          ;2026;4;VAREJO                                                      ;43,05
+LEITE DE VACA            ;IN NATURA           ;6542;RR        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,46
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RR        ;NORTE          ;2026;4;VAREJO                                                      ;7,84
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RS        ;SUL            ;2026;4;VAREJO                                                      ;5,44
+LEITE DE VACA            ;IN NATURA           ;6542;RS        ;SUL            ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,08
+LEITE DE VACA            ;IN NATURA           ;6542;SC        ;SUL            ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,24
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SC        ;SUL            ;2026;4;VAREJO                                                      ;6,05
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SE        ;NORDESTE       ;2026;4;VAREJO                                                      ;5,95
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;SE        ;NORDESTE       ;2026;4;VAREJO                                                      ;41,75
+LEITE DE VACA            ;IN NATURA           ;6542;SE        ;NORDESTE       ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,19
+LEITE DE VACA            ;IN NATURA           ;6542;SP        ;SUDESTE        ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,22
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SP        ;SUDESTE        ;2026;4;VAREJO                                                      ;7,1
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;TO        ;NORTE          ;2026;4;VAREJO                                                      ;6,46
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;TO        ;NORTE          ;2026;4;VAREJO                                                      ;48,15
+LEITE DE VACA            ;IN NATURA           ;6542;TO        ;NORTE          ;2026;4;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,1
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AC        ;NORTE          ;2026;5;VAREJO                                                      ;44,66
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AC        ;NORTE          ;2026;5;VAREJO                                                      ;7,34
+LEITE DE VACA            ;IN NATURA           ;6542;AC        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,07
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AL        ;NORDESTE       ;2026;5;VAREJO                                                      ;6,55
+LEITE DE VACA            ;IN NATURA           ;6542;AL        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,3
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AL        ;NORDESTE       ;2026;5;VAREJO                                                      ;38,4
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AM        ;NORTE          ;2026;5;VAREJO                                                      ;7,62
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AM        ;NORTE          ;2026;5;VAREJO                                                      ;41,24
+LEITE DE VACA            ;IN NATURA           ;6542;AM        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,5
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AP        ;NORTE          ;2026;5;VAREJO                                                      ;8,22
+LEITE DE VACA            ;IN NATURA           ;6542;AP        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,67
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AP        ;NORTE          ;2026;5;VAREJO                                                      ;36,65
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;BA        ;NORDESTE       ;2026;5;VAREJO                                                      ;7,4
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;BA        ;NORDESTE       ;2026;5;VAREJO                                                      ;41,75
+LEITE DE VACA            ;IN NATURA           ;6542;BA        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,13
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;CE        ;NORDESTE       ;2026;5;VAREJO                                                      ;38,45
+LEITE DE VACA            ;IN NATURA           ;6542;CE        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,19
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;CE        ;NORDESTE       ;2026;5;VAREJO                                                      ;6,72
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;DF        ;CENTRO-OESTE   ;2026;5;VAREJO                                                      ;6,39
+LEITE DE VACA            ;IN NATURA           ;6542;DF        ;CENTRO-OESTE   ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,52
+LEITE DE VACA            ;IN NATURA           ;6542;ES        ;SUDESTE        ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,15
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;ES        ;SUDESTE        ;2026;5;VAREJO                                                      ;6,41
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;GO        ;CENTRO-OESTE   ;2026;5;VAREJO                                                      ;6,75
+LEITE DE VACA            ;IN NATURA           ;6542;GO        ;CENTRO-OESTE   ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,67
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MA        ;NORDESTE       ;2026;5;VAREJO                                                      ;33,2
+LEITE DE VACA            ;IN NATURA           ;6542;MA        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,9
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MA        ;NORDESTE       ;2026;5;VAREJO                                                      ;5,75
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MG        ;SUDESTE        ;2026;5;VAREJO                                                      ;6,33
+LEITE DE VACA            ;IN NATURA           ;6542;MG        ;SUDESTE        ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,74
+LEITE DE VACA            ;IN NATURA           ;6542;MS        ;CENTRO-OESTE   ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,14
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MS        ;CENTRO-OESTE   ;2026;5;VAREJO                                                      ;5,99
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MT        ;CENTRO-OESTE   ;2026;5;VAREJO                                                      ;6,81
+LEITE DE VACA            ;IN NATURA           ;6542;MT        ;CENTRO-OESTE   ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,01
+LEITE DE VACA            ;IN NATURA           ;6542;PA        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,89
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PA        ;NORTE          ;2026;5;VAREJO                                                      ;38,1
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PA        ;NORTE          ;2026;5;VAREJO                                                      ;7,96
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PB        ;NORDESTE       ;2026;5;VAREJO                                                      ;6,95
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PB        ;NORDESTE       ;2026;5;VAREJO                                                      ;40,8
+LEITE DE VACA            ;IN NATURA           ;6542;PB        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,3
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PE        ;NORDESTE       ;2026;5;VAREJO                                                      ;36,55
+LEITE DE VACA            ;IN NATURA           ;6542;PE        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,23
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PE        ;NORDESTE       ;2026;5;VAREJO                                                      ;6,2
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PI        ;NORDESTE       ;2026;5;VAREJO                                                      ;6,78
+LEITE DE VACA            ;IN NATURA           ;6542;PI        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,39
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PI        ;NORDESTE       ;2026;5;VAREJO                                                      ;36,45
+LEITE DE VACA            ;IN NATURA           ;6542;PR        ;SUL            ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,52
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PR        ;SUL            ;2026;5;VAREJO                                                      ;6,33
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RJ        ;SUDESTE        ;2026;5;VAREJO                                                      ;7,37
+LEITE DE VACA            ;IN NATURA           ;6542;RJ        ;SUDESTE        ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,47
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RN        ;NORDESTE       ;2026;5;VAREJO                                                      ;43,95
+LEITE DE VACA            ;IN NATURA           ;6542;RN        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,02
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RN        ;NORDESTE       ;2026;5;VAREJO                                                      ;6,85
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RO        ;NORTE          ;2026;5;VAREJO                                                      ;6,71
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RO        ;NORTE          ;2026;5;VAREJO                                                      ;44,13
+LEITE DE VACA            ;IN NATURA           ;6542;RO        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,59
+LEITE DE VACA            ;IN NATURA           ;6542;RR        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,44
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RR        ;NORTE          ;2026;5;VAREJO                                                      ;43,47
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RR        ;NORTE          ;2026;5;VAREJO                                                      ;7,73
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RS        ;SUL            ;2026;5;VAREJO                                                      ;5,63
+LEITE DE VACA            ;IN NATURA           ;6542;RS        ;SUL            ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,22
+LEITE DE VACA            ;IN NATURA           ;6542;SC        ;SUL            ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,19
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SC        ;SUL            ;2026;5;VAREJO                                                      ;6,24
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SE        ;NORDESTE       ;2026;5;VAREJO                                                      ;6,26
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;SE        ;NORDESTE       ;2026;5;VAREJO                                                      ;42,05
+LEITE DE VACA            ;IN NATURA           ;6542;SE        ;NORDESTE       ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,34
+LEITE DE VACA            ;IN NATURA           ;6542;SP        ;SUDESTE        ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,41
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SP        ;SUDESTE        ;2026;5;VAREJO                                                      ;7,1
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;TO        ;NORTE          ;2026;5;VAREJO                                                      ;6,49
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;TO        ;NORTE          ;2026;5;VAREJO                                                      ;48,7
+LEITE DE VACA            ;IN NATURA           ;6542;TO        ;NORTE          ;2026;5;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,94
+LEITE DE VACA            ;IN NATURA           ;6542;AC        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,06
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AC        ;NORTE          ;2026;6;VAREJO                                                      ;7,46
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AC        ;NORTE          ;2026;6;VAREJO                                                      ;44,29
+LEITE DE VACA            ;IN NATURA           ;6542;AL        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,32
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AL        ;NORDESTE       ;2026;6;VAREJO                                                      ;38,9
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AL        ;NORDESTE       ;2026;6;VAREJO                                                      ;6,83
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AM        ;NORTE          ;2026;6;VAREJO                                                      ;7,58
+LEITE DE VACA            ;IN NATURA           ;6542;AM        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,02
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AM        ;NORTE          ;2026;6;VAREJO                                                      ;40,26
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AP        ;NORTE          ;2026;6;VAREJO                                                      ;38,1
+LEITE DE VACA            ;IN NATURA           ;6542;AP        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,83
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AP        ;NORTE          ;2026;6;VAREJO                                                      ;8,09
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;BA        ;NORDESTE       ;2026;6;VAREJO                                                      ;42,0
+LEITE DE VACA            ;IN NATURA           ;6542;BA        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,17
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;BA        ;NORDESTE       ;2026;6;VAREJO                                                      ;6,95
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;CE        ;NORDESTE       ;2026;6;VAREJO                                                      ;39,0
+LEITE DE VACA            ;IN NATURA           ;6542;CE        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,2
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;CE        ;NORDESTE       ;2026;6;VAREJO                                                      ;6,22
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;DF        ;CENTRO-OESTE   ;2026;6;VAREJO                                                      ;5,49
+LEITE DE VACA            ;IN NATURA           ;6542;DF        ;CENTRO-OESTE   ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,57
+LEITE DE VACA            ;IN NATURA           ;6542;ES        ;SUDESTE        ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,34
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;ES        ;SUDESTE        ;2026;6;VAREJO                                                      ;5,45
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;GO        ;CENTRO-OESTE   ;2026;6;VAREJO                                                      ;5,92
+LEITE DE VACA            ;IN NATURA           ;6542;GO        ;CENTRO-OESTE   ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,68
+LEITE DE VACA            ;IN NATURA           ;6542;MA        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,09
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MA        ;NORDESTE       ;2026;6;VAREJO                                                      ;33,5
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MA        ;NORDESTE       ;2026;6;VAREJO                                                      ;6,06
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MG        ;SUDESTE        ;2026;6;VAREJO                                                      ;5,34
+LEITE DE VACA            ;IN NATURA           ;6542;MG        ;SUDESTE        ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,76
+LEITE DE VACA            ;IN NATURA           ;6542;MS        ;CENTRO-OESTE   ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,16
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MS        ;CENTRO-OESTE   ;2026;6;VAREJO                                                      ;5,68
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MT        ;CENTRO-OESTE   ;2026;6;VAREJO                                                      ;6,77
+LEITE DE VACA            ;IN NATURA           ;6542;MT        ;CENTRO-OESTE   ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,16
+LEITE DE VACA            ;IN NATURA           ;6542;PA        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,07
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PA        ;NORTE          ;2026;6;VAREJO                                                      ;38,85
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PA        ;NORTE          ;2026;6;VAREJO                                                      ;7,12
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PB        ;NORDESTE       ;2026;6;VAREJO                                                      ;6,49
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PB        ;NORDESTE       ;2026;6;VAREJO                                                      ;39,75
+LEITE DE VACA            ;IN NATURA           ;6542;PB        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,3
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PE        ;NORDESTE       ;2026;6;VAREJO                                                      ;36,35
+LEITE DE VACA            ;IN NATURA           ;6542;PE        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,41
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PE        ;NORDESTE       ;2026;6;VAREJO                                                      ;6,37
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PI        ;NORDESTE       ;2026;6;VAREJO                                                      ;6,8
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PI        ;NORDESTE       ;2026;6;VAREJO                                                      ;36,35
+LEITE DE VACA            ;IN NATURA           ;6542;PI        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,45
+LEITE DE VACA            ;IN NATURA           ;6542;PR        ;SUL            ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,6
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PR        ;SUL            ;2026;6;VAREJO                                                      ;5,35
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RJ        ;SUDESTE        ;2026;6;VAREJO                                                      ;6,02
+LEITE DE VACA            ;IN NATURA           ;6542;RJ        ;SUDESTE        ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,51
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RN        ;NORDESTE       ;2026;6;VAREJO                                                      ;44,5
+LEITE DE VACA            ;IN NATURA           ;6542;RN        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,03
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RN        ;NORDESTE       ;2026;6;VAREJO                                                      ;6,67
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RO        ;NORTE          ;2026;6;VAREJO                                                      ;6,59
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RO        ;NORTE          ;2026;6;VAREJO                                                      ;43,5
+LEITE DE VACA            ;IN NATURA           ;6542;RO        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,92
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RR        ;NORTE          ;2026;6;VAREJO                                                      ;43,05
+LEITE DE VACA            ;IN NATURA           ;6542;RR        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,64
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RR        ;NORTE          ;2026;6;VAREJO                                                      ;8,13
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RS        ;SUL            ;2026;6;VAREJO                                                      ;5,15
+LEITE DE VACA            ;IN NATURA           ;6542;RS        ;SUL            ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,26
+LEITE DE VACA            ;IN NATURA           ;6542;SC        ;SUL            ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,35
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SC        ;SUL            ;2026;6;VAREJO                                                      ;5,57
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SE        ;NORDESTE       ;2026;6;VAREJO                                                      ;5,79
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;SE        ;NORDESTE       ;2026;6;VAREJO                                                      ;41,5
+LEITE DE VACA            ;IN NATURA           ;6542;SE        ;NORDESTE       ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,29
+LEITE DE VACA            ;IN NATURA           ;6542;SP        ;SUDESTE        ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,41
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SP        ;SUDESTE        ;2026;6;VAREJO                                                      ;5,78
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;TO        ;NORTE          ;2026;6;VAREJO                                                      ;6,47
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;TO        ;NORTE          ;2026;6;VAREJO                                                      ;47,5
+LEITE DE VACA            ;IN NATURA           ;6542;TO        ;NORTE          ;2026;6;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,91
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AC        ;NORTE          ;2026;7;VAREJO                                                      ;7,56
+LEITE DE VACA            ;IN NATURA           ;6542;AC        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,04
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AC        ;NORTE          ;2026;7;VAREJO                                                      ;43,5
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AL        ;NORDESTE       ;2026;7;VAREJO                                                      ;38,65
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AL        ;NORDESTE       ;2026;7;VAREJO                                                      ;6,79
+LEITE DE VACA            ;IN NATURA           ;6542;AL        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,37
+LEITE DE VACA            ;IN NATURA           ;6542;AM        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,36
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AM        ;NORTE          ;2026;7;VAREJO                                                      ;40,45
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AM        ;NORTE          ;2026;7;VAREJO                                                      ;7,51
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AP        ;NORTE          ;2026;7;VAREJO                                                      ;8,17
+LEITE DE VACA            ;IN NATURA           ;6542;AP        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,83
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AP        ;NORTE          ;2026;7;VAREJO                                                      ;38,4
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;BA        ;NORDESTE       ;2026;7;VAREJO                                                      ;7,24
+LEITE DE VACA            ;IN NATURA           ;6542;BA        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,23
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;BA        ;NORDESTE       ;2026;7;VAREJO                                                      ;41,0
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;CE        ;NORDESTE       ;2026;7;VAREJO                                                      ;38,9
+LEITE DE VACA            ;IN NATURA           ;6542;CE        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,26
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;CE        ;NORDESTE       ;2026;7;VAREJO                                                      ;6,39
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;DF        ;CENTRO-OESTE   ;2026;7;VAREJO                                                      ;5,79
+LEITE DE VACA            ;IN NATURA           ;6542;DF        ;CENTRO-OESTE   ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,59
+LEITE DE VACA            ;IN NATURA           ;6542;ES        ;SUDESTE        ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,44
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;ES        ;SUDESTE        ;2026;7;VAREJO                                                      ;5,87
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;GO        ;CENTRO-OESTE   ;2026;7;VAREJO                                                      ;6,12
+LEITE DE VACA            ;IN NATURA           ;6542;GO        ;CENTRO-OESTE   ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,69
+LEITE DE VACA            ;IN NATURA           ;6542;MA        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,2
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MA        ;NORDESTE       ;2026;7;VAREJO                                                      ;33,75
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MA        ;NORDESTE       ;2026;7;VAREJO                                                      ;6,02
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MG        ;SUDESTE        ;2026;7;VAREJO                                                      ;5,54
+LEITE DE VACA            ;IN NATURA           ;6542;MG        ;SUDESTE        ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,91
+LEITE DE VACA            ;IN NATURA           ;6542;MS        ;CENTRO-OESTE   ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,22
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MS        ;CENTRO-OESTE   ;2026;7;VAREJO                                                      ;5,57
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MT        ;CENTRO-OESTE   ;2026;7;VAREJO                                                      ;7,14
+LEITE DE VACA            ;IN NATURA           ;6542;MT        ;CENTRO-OESTE   ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,23
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PA        ;NORTE          ;2026;7;VAREJO                                                      ;38,15
+LEITE DE VACA            ;IN NATURA           ;6542;PA        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,12
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PA        ;NORTE          ;2026;7;VAREJO                                                      ;7,15
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PB        ;NORDESTE       ;2026;7;VAREJO                                                      ;6,82
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PB        ;NORDESTE       ;2026;7;VAREJO                                                      ;40,2
+LEITE DE VACA            ;IN NATURA           ;6542;PB        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,3
+LEITE DE VACA            ;IN NATURA           ;6542;PE        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,36
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PE        ;NORDESTE       ;2026;7;VAREJO                                                      ;36,55
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PE        ;NORDESTE       ;2026;7;VAREJO                                                      ;6,75
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PI        ;NORDESTE       ;2026;7;VAREJO                                                      ;6,79
+LEITE DE VACA            ;IN NATURA           ;6542;PI        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,42
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PI        ;NORDESTE       ;2026;7;VAREJO                                                      ;36,4
+LEITE DE VACA            ;IN NATURA           ;6542;PR        ;SUL            ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,6
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PR        ;SUL            ;2026;7;VAREJO                                                      ;5,52
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RJ        ;SUDESTE        ;2026;7;VAREJO                                                      ;6,14
+LEITE DE VACA            ;IN NATURA           ;6542;RJ        ;SUDESTE        ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,51
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RN        ;NORDESTE       ;2026;7;VAREJO                                                      ;43,0
+LEITE DE VACA            ;IN NATURA           ;6542;RN        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,04
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RN        ;NORDESTE       ;2026;7;VAREJO                                                      ;6,94
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RO        ;NORTE          ;2026;7;VAREJO                                                      ;6,71
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RO        ;NORTE          ;2026;7;VAREJO                                                      ;42,61
+LEITE DE VACA            ;IN NATURA           ;6542;RO        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,92
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RR        ;NORTE          ;2026;7;VAREJO                                                      ;42,58
+LEITE DE VACA            ;IN NATURA           ;6542;RR        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,58
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RR        ;NORTE          ;2026;7;VAREJO                                                      ;8,64
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RS        ;SUL            ;2026;7;VAREJO                                                      ;5,28
+LEITE DE VACA            ;IN NATURA           ;6542;RS        ;SUL            ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,33
+LEITE DE VACA            ;IN NATURA           ;6542;SC        ;SUL            ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,42
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SC        ;SUL            ;2026;7;VAREJO                                                      ;5,56
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SE        ;NORDESTE       ;2026;7;VAREJO                                                      ;6,05
+LEITE DE VACA            ;IN NATURA           ;6542;SE        ;NORDESTE       ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,3
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;SE        ;NORDESTE       ;2026;7;VAREJO                                                      ;41,25
+LEITE DE VACA            ;IN NATURA           ;6542;SP        ;SUDESTE        ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,41
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SP        ;SUDESTE        ;2026;7;VAREJO                                                      ;5,94
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;TO        ;NORTE          ;2026;7;VAREJO                                                      ;6,55
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;TO        ;NORTE          ;2026;7;VAREJO                                                      ;47,7
+LEITE DE VACA            ;IN NATURA           ;6542;TO        ;NORTE          ;2026;7;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,91
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AC        ;NORTE          ;2026;8;VAREJO                                                      ;7,62
+LEITE DE VACA            ;IN NATURA           ;6542;AC        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,08
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AC        ;NORTE          ;2026;8;VAREJO                                                      ;45,08
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AL        ;NORDESTE       ;2026;8;VAREJO                                                      ;6,84
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AL        ;NORDESTE       ;2026;8;VAREJO                                                      ;39,15
+LEITE DE VACA            ;IN NATURA           ;6542;AL        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,49
+LEITE DE VACA            ;IN NATURA           ;6542;AM        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,66
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AM        ;NORTE          ;2026;8;VAREJO                                                      ;40,5
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AM        ;NORTE          ;2026;8;VAREJO                                                      ;7,6
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AP        ;NORTE          ;2026;8;VAREJO                                                      ;7,85
+LEITE DE VACA            ;IN NATURA           ;6542;AP        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,89
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AP        ;NORTE          ;2026;8;VAREJO                                                      ;36,15
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;BA        ;NORDESTE       ;2026;8;VAREJO                                                      ;42,25
+LEITE DE VACA            ;IN NATURA           ;6542;BA        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,41
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;BA        ;NORDESTE       ;2026;8;VAREJO                                                      ;7,73
+LEITE DE VACA            ;IN NATURA           ;6542;CE        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,3
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;CE        ;NORDESTE       ;2026;8;VAREJO                                                      ;39,35
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;CE        ;NORDESTE       ;2026;8;VAREJO                                                      ;6,77
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;DF        ;CENTRO-OESTE   ;2026;8;VAREJO                                                      ;5,93
+LEITE DE VACA            ;IN NATURA           ;6542;DF        ;CENTRO-OESTE   ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,65
+LEITE DE VACA            ;IN NATURA           ;6542;ES        ;SUDESTE        ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;ES        ;SUDESTE        ;2026;8;VAREJO                                                      ;5,94
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;GO        ;CENTRO-OESTE   ;2026;8;VAREJO                                                      ;6,26
+LEITE DE VACA            ;IN NATURA           ;6542;GO        ;CENTRO-OESTE   ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,78
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MA        ;NORDESTE       ;2026;8;VAREJO                                                      ;33,9
+LEITE DE VACA            ;IN NATURA           ;6542;MA        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,21
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MA        ;NORDESTE       ;2026;8;VAREJO                                                      ;6,26
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MG        ;SUDESTE        ;2026;8;VAREJO                                                      ;5,78
+LEITE DE VACA            ;IN NATURA           ;6542;MG        ;SUDESTE        ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,02
+LEITE DE VACA            ;IN NATURA           ;6542;MS        ;CENTRO-OESTE   ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,2
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MS        ;CENTRO-OESTE   ;2026;8;VAREJO                                                      ;6,01
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MT        ;CENTRO-OESTE   ;2026;8;VAREJO                                                      ;7,04
+LEITE DE VACA            ;IN NATURA           ;6542;MT        ;CENTRO-OESTE   ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,13
+LEITE DE VACA            ;IN NATURA           ;6542;PA        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,14
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PA        ;NORTE          ;2026;8;VAREJO                                                      ;38,0
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PA        ;NORTE          ;2026;8;VAREJO                                                      ;7,2
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PB        ;NORDESTE       ;2026;8;VAREJO                                                      ;7,41
+LEITE DE VACA            ;IN NATURA           ;6542;PB        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,3
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PB        ;NORDESTE       ;2026;8;VAREJO                                                      ;40,65
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PE        ;NORDESTE       ;2026;8;VAREJO                                                      ;36,2
+LEITE DE VACA            ;IN NATURA           ;6542;PE        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,34
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PE        ;NORDESTE       ;2026;8;VAREJO                                                      ;6,88
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PI        ;NORDESTE       ;2026;8;VAREJO                                                      ;7,31
+LEITE DE VACA            ;IN NATURA           ;6542;PI        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,41
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PI        ;NORDESTE       ;2026;8;VAREJO                                                      ;37,1
+LEITE DE VACA            ;IN NATURA           ;6542;PR        ;SUL            ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,76
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PR        ;SUL            ;2026;8;VAREJO                                                      ;5,67
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RJ        ;SUDESTE        ;2026;8;VAREJO                                                      ;6,32
+LEITE DE VACA            ;IN NATURA           ;6542;RJ        ;SUDESTE        ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,7
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RN        ;NORDESTE       ;2026;8;VAREJO                                                      ;43,8
+LEITE DE VACA            ;IN NATURA           ;6542;RN        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,14
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RN        ;NORDESTE       ;2026;8;VAREJO                                                      ;7,21
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RO        ;NORTE          ;2026;8;VAREJO                                                      ;6,71
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RO        ;NORTE          ;2026;8;VAREJO                                                      ;44,66
+LEITE DE VACA            ;IN NATURA           ;6542;RO        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,9
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RR        ;NORTE          ;2026;8;VAREJO                                                      ;41,61
+LEITE DE VACA            ;IN NATURA           ;6542;RR        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,66
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RR        ;NORTE          ;2026;8;VAREJO                                                      ;8,33
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RS        ;SUL            ;2026;8;VAREJO                                                      ;5,33
+LEITE DE VACA            ;IN NATURA           ;6542;RS        ;SUL            ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,4
+LEITE DE VACA            ;IN NATURA           ;6542;SC        ;SUL            ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,53
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SC        ;SUL            ;2026;8;VAREJO                                                      ;5,65
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SE        ;NORDESTE       ;2026;8;VAREJO                                                      ;6,35
+LEITE DE VACA            ;IN NATURA           ;6542;SE        ;NORDESTE       ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,41
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;SE        ;NORDESTE       ;2026;8;VAREJO                                                      ;40,5
+LEITE DE VACA            ;IN NATURA           ;6542;SP        ;SUDESTE        ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,45
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SP        ;SUDESTE        ;2026;8;VAREJO                                                      ;6,01
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;TO        ;NORTE          ;2026;8;VAREJO                                                      ;6,89
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;TO        ;NORTE          ;2026;8;VAREJO                                                      ;49,05
+LEITE DE VACA            ;IN NATURA           ;6542;TO        ;NORTE          ;2026;8;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,29
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AC        ;NORTE          ;2026;9;VAREJO                                                      ;44,84
+LEITE DE VACA            ;IN NATURA           ;6542;AC        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,03
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AC        ;NORTE          ;2026;9;VAREJO                                                      ;7,83
+LEITE DE VACA            ;IN NATURA           ;6542;AL        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,65
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AL        ;NORDESTE       ;2026;9;VAREJO                                                      ;7,23
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AL        ;NORDESTE       ;2026;9;VAREJO                                                      ;39,1
+LEITE DE VACA            ;IN NATURA           ;6542;AM        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,04
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AM        ;NORTE          ;2026;9;VAREJO                                                      ;7,72
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AM        ;NORTE          ;2026;9;VAREJO                                                      ;40,66
+LEITE DE VACA            ;IN NATURA           ;6542;AP        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,83
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AP        ;NORTE          ;2026;9;VAREJO                                                      ;37,85
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AP        ;NORTE          ;2026;9;VAREJO                                                      ;8,8
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;BA        ;NORDESTE       ;2026;9;VAREJO                                                      ;41,45
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;BA        ;NORDESTE       ;2026;9;VAREJO                                                      ;7,64
+LEITE DE VACA            ;IN NATURA           ;6542;BA        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,62
+LEITE DE VACA            ;IN NATURA           ;6542;CE        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,34
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;CE        ;NORDESTE       ;2026;9;VAREJO                                                      ;39,1
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;CE        ;NORDESTE       ;2026;9;VAREJO                                                      ;7,07
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;DF        ;CENTRO-OESTE   ;2026;9;VAREJO                                                      ;5,91
+LEITE DE VACA            ;IN NATURA           ;6542;DF        ;CENTRO-OESTE   ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,68
+LEITE DE VACA            ;IN NATURA           ;6542;ES        ;SUDESTE        ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;ES        ;SUDESTE        ;2026;9;VAREJO                                                      ;5,72
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;GO        ;CENTRO-OESTE   ;2026;9;VAREJO                                                      ;6,24
+LEITE DE VACA            ;IN NATURA           ;6542;GO        ;CENTRO-OESTE   ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,8
+LEITE DE VACA            ;IN NATURA           ;6542;MA        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,3
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MA        ;NORDESTE       ;2026;9;VAREJO                                                      ;35,15
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MA        ;NORDESTE       ;2026;9;VAREJO                                                      ;6,78
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MG        ;SUDESTE        ;2026;9;VAREJO                                                      ;5,71
+LEITE DE VACA            ;IN NATURA           ;6542;MG        ;SUDESTE        ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,04
+LEITE DE VACA            ;IN NATURA           ;6542;MS        ;CENTRO-OESTE   ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,29
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MS        ;CENTRO-OESTE   ;2026;9;VAREJO                                                      ;5,83
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MT        ;CENTRO-OESTE   ;2026;9;VAREJO                                                      ;7,07
+LEITE DE VACA            ;IN NATURA           ;6542;MT        ;CENTRO-OESTE   ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,24
+LEITE DE VACA            ;IN NATURA           ;6542;PA        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,34
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PA        ;NORTE          ;2026;9;VAREJO                                                      ;38,4
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PA        ;NORTE          ;2026;9;VAREJO                                                      ;7,28
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PB        ;NORDESTE       ;2026;9;VAREJO                                                      ;7,42
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PB        ;NORDESTE       ;2026;9;VAREJO                                                      ;41,2
+LEITE DE VACA            ;IN NATURA           ;6542;PB        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,3
+LEITE DE VACA            ;IN NATURA           ;6542;PE        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,58
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PE        ;NORDESTE       ;2026;9;VAREJO                                                      ;36,65
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PE        ;NORDESTE       ;2026;9;VAREJO                                                      ;7,35
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PI        ;NORDESTE       ;2026;9;VAREJO                                                      ;7,3
+LEITE DE VACA            ;IN NATURA           ;6542;PI        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,45
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PI        ;NORDESTE       ;2026;9;VAREJO                                                      ;37,65
+LEITE DE VACA            ;IN NATURA           ;6542;PR        ;SUL            ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,81
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PR        ;SUL            ;2026;9;VAREJO                                                      ;5,47
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RJ        ;SUDESTE        ;2026;9;VAREJO                                                      ;6,1
+LEITE DE VACA            ;IN NATURA           ;6542;RJ        ;SUDESTE        ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,93
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RN        ;NORDESTE       ;2026;9;VAREJO                                                      ;44,1
+LEITE DE VACA            ;IN NATURA           ;6542;RN        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,45
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RN        ;NORDESTE       ;2026;9;VAREJO                                                      ;7,27
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RO        ;NORTE          ;2026;9;VAREJO                                                      ;6,78
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RO        ;NORTE          ;2026;9;VAREJO                                                      ;44,95
+LEITE DE VACA            ;IN NATURA           ;6542;RO        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,96
+LEITE DE VACA            ;IN NATURA           ;6542;RR        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,36
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RR        ;NORTE          ;2026;9;VAREJO                                                      ;42,53
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RR        ;NORTE          ;2026;9;VAREJO                                                      ;8,28
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RS        ;SUL            ;2026;9;VAREJO                                                      ;5,28
+LEITE DE VACA            ;IN NATURA           ;6542;RS        ;SUL            ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,41
+LEITE DE VACA            ;IN NATURA           ;6542;SC        ;SUL            ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SC        ;SUL            ;2026;9;VAREJO                                                      ;5,58
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SE        ;NORDESTE       ;2026;9;VAREJO                                                      ;6,35
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;SE        ;NORDESTE       ;2026;9;VAREJO                                                      ;41,3
+LEITE DE VACA            ;IN NATURA           ;6542;SE        ;NORDESTE       ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,68
+LEITE DE VACA            ;IN NATURA           ;6542;SP        ;SUDESTE        ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,6
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SP        ;SUDESTE        ;2026;9;VAREJO                                                      ;6,07
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;TO        ;NORTE          ;2026;9;VAREJO                                                      ;6,97
+LEITE DE VACA            ;IN NATURA           ;6542;TO        ;NORTE          ;2026;9;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,31
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;TO        ;NORTE          ;2026;9;VAREJO                                                      ;49,3
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AC        ;NORTE          ;2026;10;VAREJO                                                      ;45,0
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AC        ;NORTE          ;2026;10;VAREJO                                                      ;7,64
+LEITE DE VACA            ;IN NATURA           ;6542;AC        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,02
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AL        ;NORDESTE       ;2026;10;VAREJO                                                      ;38,45
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AL        ;NORDESTE       ;2026;10;VAREJO                                                      ;7,04
+LEITE DE VACA            ;IN NATURA           ;6542;AL        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,59
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AM        ;NORTE          ;2026;10;VAREJO                                                      ;7,94
+LEITE DE VACA            ;IN NATURA           ;6542;AM        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,17
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AM        ;NORTE          ;2026;10;VAREJO                                                      ;41,34
+LEITE DE VACA            ;IN NATURA           ;6542;AP        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,83
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AP        ;NORTE          ;2026;10;VAREJO                                                      ;38,6
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AP        ;NORTE          ;2026;10;VAREJO                                                      ;8,87
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;BA        ;NORDESTE       ;2026;10;VAREJO                                                      ;41,6
+LEITE DE VACA            ;IN NATURA           ;6542;BA        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,48
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;BA        ;NORDESTE       ;2026;10;VAREJO                                                      ;7,73
+LEITE DE VACA            ;IN NATURA           ;6542;CE        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,36
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;CE        ;NORDESTE       ;2026;10;VAREJO                                                      ;39,85
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;CE        ;NORDESTE       ;2026;10;VAREJO                                                      ;7,02
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;DF        ;CENTRO-OESTE   ;2026;10;VAREJO                                                      ;5,76
+LEITE DE VACA            ;IN NATURA           ;6542;DF        ;CENTRO-OESTE   ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,56
+LEITE DE VACA            ;IN NATURA           ;6542;ES        ;SUDESTE        ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,48
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;ES        ;SUDESTE        ;2026;10;VAREJO                                                      ;5,47
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;GO        ;CENTRO-OESTE   ;2026;10;VAREJO                                                      ;6,14
+LEITE DE VACA            ;IN NATURA           ;6542;GO        ;CENTRO-OESTE   ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,7
+LEITE DE VACA            ;IN NATURA           ;6542;MA        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,37
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MA        ;NORDESTE       ;2026;10;VAREJO                                                      ;35,95
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MA        ;NORDESTE       ;2026;10;VAREJO                                                      ;6,78
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MG        ;SUDESTE        ;2026;10;VAREJO                                                      ;5,4
+LEITE DE VACA            ;IN NATURA           ;6542;MG        ;SUDESTE        ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,92
+LEITE DE VACA            ;IN NATURA           ;6542;MS        ;CENTRO-OESTE   ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,31
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MS        ;CENTRO-OESTE   ;2026;10;VAREJO                                                      ;5,94
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MT        ;CENTRO-OESTE   ;2026;10;VAREJO                                                      ;7,0
+LEITE DE VACA            ;IN NATURA           ;6542;MT        ;CENTRO-OESTE   ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,22
+LEITE DE VACA            ;IN NATURA           ;6542;PA        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,36
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PA        ;NORTE          ;2026;10;VAREJO                                                      ;38,1
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PA        ;NORTE          ;2026;10;VAREJO                                                      ;7,33
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PB        ;NORDESTE       ;2026;10;VAREJO                                                      ;7,64
+LEITE DE VACA            ;IN NATURA           ;6542;PB        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,44
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PB        ;NORDESTE       ;2026;10;VAREJO                                                      ;40,9
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PE        ;NORDESTE       ;2026;10;VAREJO                                                      ;36,5
+LEITE DE VACA            ;IN NATURA           ;6542;PE        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,51
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PE        ;NORDESTE       ;2026;10;VAREJO                                                      ;7,32
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PI        ;NORDESTE       ;2026;10;VAREJO                                                      ;7,26
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PI        ;NORDESTE       ;2026;10;VAREJO                                                      ;37,35
+LEITE DE VACA            ;IN NATURA           ;6542;PI        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,47
+LEITE DE VACA            ;IN NATURA           ;6542;PR        ;SUL            ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,8
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PR        ;SUL            ;2026;10;VAREJO                                                      ;5,39
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RJ        ;SUDESTE        ;2026;10;VAREJO                                                      ;5,88
+LEITE DE VACA            ;IN NATURA           ;6542;RJ        ;SUDESTE        ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,67
+LEITE DE VACA            ;IN NATURA           ;6542;RN        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,74
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RN        ;NORDESTE       ;2026;10;VAREJO                                                      ;43,95
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RN        ;NORDESTE       ;2026;10;VAREJO                                                      ;7,2
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RO        ;NORTE          ;2026;10;VAREJO                                                      ;6,85
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RO        ;NORTE          ;2026;10;VAREJO                                                      ;44,79
+LEITE DE VACA            ;IN NATURA           ;6542;RO        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,98
+LEITE DE VACA            ;IN NATURA           ;6542;RR        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,2
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RR        ;NORTE          ;2026;10;VAREJO                                                      ;42,26
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RR        ;NORTE          ;2026;10;VAREJO                                                      ;8,59
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RS        ;SUL            ;2026;10;VAREJO                                                      ;5,17
+LEITE DE VACA            ;IN NATURA           ;6542;RS        ;SUL            ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,38
+LEITE DE VACA            ;IN NATURA           ;6542;SC        ;SUL            ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SC        ;SUL            ;2026;10;VAREJO                                                      ;5,47
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SE        ;NORDESTE       ;2026;10;VAREJO                                                      ;6,29
+LEITE DE VACA            ;IN NATURA           ;6542;SE        ;NORDESTE       ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,56
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;SE        ;NORDESTE       ;2026;10;VAREJO                                                      ;41,6
+LEITE DE VACA            ;IN NATURA           ;6542;SP        ;SUDESTE        ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,3
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SP        ;SUDESTE        ;2026;10;VAREJO                                                      ;6,03
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;TO        ;NORTE          ;2026;10;VAREJO                                                      ;6,99
+LEITE DE VACA            ;IN NATURA           ;6542;TO        ;NORTE          ;2026;10;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,42
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;TO        ;NORTE          ;2026;10;VAREJO                                                      ;49,8
+LEITE DE VACA            ;IN NATURA           ;6542;AC        ;NORTE          ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;1,99
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AC        ;NORTE          ;2026;11;VAREJO                                                      ;44,55
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AC        ;NORTE          ;2026;11;VAREJO                                                      ;7,61
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AL        ;NORDESTE       ;2026;11;VAREJO                                                      ;7,0
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AL        ;NORDESTE       ;2026;11;VAREJO                                                      ;38,65
+LEITE DE VACA            ;IN NATURA           ;6542;AL        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,42
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AM        ;NORTE          ;2026;11;VAREJO                                                      ;41,68
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AM        ;NORTE          ;2026;11;VAREJO                                                      ;8,09
+LEITE DE VACA            ;IN NATURA           ;6542;AM        ;NORTE          ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;6,24
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;AP        ;NORTE          ;2026;11;VAREJO                                                      ;9,01
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;AP        ;NORTE          ;2026;11;VAREJO                                                      ;39,0
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;BA        ;NORDESTE       ;2026;11;VAREJO                                                      ;7,7
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;BA        ;NORDESTE       ;2026;11;VAREJO                                                      ;42,1
+LEITE DE VACA            ;IN NATURA           ;6542;BA        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,47
+LEITE DE VACA            ;IN NATURA           ;6542;CE        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,37
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;CE        ;NORDESTE       ;2026;11;VAREJO                                                      ;39,0
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;CE        ;NORDESTE       ;2026;11;VAREJO                                                      ;7,01
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;DF        ;CENTRO-OESTE   ;2026;11;VAREJO                                                      ;5,6
+LEITE DE VACA            ;IN NATURA           ;6542;DF        ;CENTRO-OESTE   ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,53
+LEITE DE VACA            ;IN NATURA           ;6542;ES        ;SUDESTE        ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,17
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;ES        ;SUDESTE        ;2026;11;VAREJO                                                      ;5,32
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;GO        ;CENTRO-OESTE   ;2026;11;VAREJO                                                      ;6,02
+LEITE DE VACA            ;IN NATURA           ;6542;GO        ;CENTRO-OESTE   ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,6
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;MA        ;NORDESTE       ;2026;11;VAREJO                                                      ;36,1
+LEITE DE VACA            ;IN NATURA           ;6542;MA        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,3
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MA        ;NORDESTE       ;2026;11;VAREJO                                                      ;6,78
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MG        ;SUDESTE        ;2026;11;VAREJO                                                      ;5,25
+LEITE DE VACA            ;IN NATURA           ;6542;MG        ;SUDESTE        ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,79
+LEITE DE VACA            ;IN NATURA           ;6542;MS        ;CENTRO-OESTE   ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,26
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MS        ;CENTRO-OESTE   ;2026;11;VAREJO                                                      ;5,88
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;MT        ;CENTRO-OESTE   ;2026;11;VAREJO                                                      ;6,92
+LEITE DE VACA            ;IN NATURA           ;6542;MT        ;CENTRO-OESTE   ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,18
+LEITE DE VACA            ;IN NATURA           ;6542;PA        ;NORTE          ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,35
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PA        ;NORTE          ;2026;11;VAREJO                                                      ;37,8
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PA        ;NORTE          ;2026;11;VAREJO                                                      ;7,32
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PB        ;NORDESTE       ;2026;11;VAREJO                                                      ;7,39
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PB        ;NORDESTE       ;2026;11;VAREJO                                                      ;41,25
+LEITE DE VACA            ;IN NATURA           ;6542;PB        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;3,59
+LEITE DE VACA            ;IN NATURA           ;6542;PE        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,82
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PE        ;NORDESTE       ;2026;11;VAREJO                                                      ;36,35
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PE        ;NORDESTE       ;2026;11;VAREJO                                                      ;7,13
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PI        ;NORDESTE       ;2026;11;VAREJO                                                      ;7,1
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;PI        ;NORDESTE       ;2026;11;VAREJO                                                      ;37,05
+LEITE DE VACA            ;IN NATURA           ;6542;PI        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,5
+LEITE DE VACA            ;IN NATURA           ;6542;PR        ;SUL            ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,67
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;PR        ;SUL            ;2026;11;VAREJO                                                      ;5,36
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RJ        ;SUDESTE        ;2026;11;VAREJO                                                      ;5,42
+LEITE DE VACA            ;IN NATURA           ;6542;RJ        ;SUDESTE        ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,48
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RN        ;NORDESTE       ;2026;11;VAREJO                                                      ;44,75
+LEITE DE VACA            ;IN NATURA           ;6542;RN        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,41
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RN        ;NORDESTE       ;2026;11;VAREJO                                                      ;7,05
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RO        ;NORTE          ;2026;11;VAREJO                                                      ;6,72
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RO        ;NORTE          ;2026;11;VAREJO                                                      ;45,11
+LEITE DE VACA            ;IN NATURA           ;6542;RO        ;NORTE          ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,12
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;RR        ;NORTE          ;2026;11;VAREJO                                                      ;42,84
+LEITE DE VACA            ;IN NATURA           ;6542;RR        ;NORTE          ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;5,94
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RR        ;NORTE          ;2026;11;VAREJO                                                      ;8,57
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;RS        ;SUL            ;2026;11;VAREJO                                                      ;5,05
+LEITE DE VACA            ;IN NATURA           ;6542;RS        ;SUL            ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,33
+LEITE DE VACA            ;IN NATURA           ;6542;SC        ;SUL            ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,57
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SC        ;SUL            ;2026;11;VAREJO                                                      ;5,13
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SE        ;NORDESTE       ;2026;11;VAREJO                                                      ;6,17
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;SE        ;NORDESTE       ;2026;11;VAREJO                                                      ;40,95
+LEITE DE VACA            ;IN NATURA           ;6542;SE        ;NORDESTE       ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,52
+LEITE DE VACA            ;IN NATURA           ;6542;SP        ;SUDESTE        ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,35
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;SP        ;SUDESTE        ;2026;11;VAREJO                                                      ;5,84
+LEITE DE VACA            ;LONGA VIDA INTEGRAL ;4998;TO        ;NORTE          ;2026;11;VAREJO                                                      ;6,86
+LEITE DE VACA            ;EM PÓ INTEGRAL      ;4990;TO        ;NORTE          ;2026;11;VAREJO                                                      ;49,8
+LEITE DE VACA            ;IN NATURA           ;6542;TO        ;NORTE          ;2026;11;PREÇO RECEBIDO P/ PRODUTOR                                  ;2,32

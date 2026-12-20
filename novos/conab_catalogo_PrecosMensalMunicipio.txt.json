@@ -1,0 +1,1138 @@
+{
+ "cabecalho": "produto;classificao_produto;id_produto;nom_municipio;cod_ibge;uf;regiao;ano;mes;dsc_nivel_comercializacao;valor_produto_kg",
+ "linhas": 15550,
+ "produtos": [
+  [
+   "ABACAXI | HAVAÍ | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "ABACAXI | IMPERIAL | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "ABACAXI | IMPERIAL | VAREJO",
+   11
+  ],
+  [
+   "ABACAXI | PÉROLA | PREÇO RECEBIDO P/ PRODUTOR",
+   27
+  ],
+  [
+   "ABACAXI | PÉROLA | VAREJO",
+   209
+  ],
+  [
+   "ABACAXI | TERRA DE AREIA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "ABOBORA | CABOTIÁ | VAREJO",
+   154
+  ],
+  [
+   "ABOBORA | JACAREZINHO | VAREJO",
+   50
+  ],
+  [
+   "ABOBORA | LEITE | VAREJO",
+   88
+  ],
+  [
+   "ABOBRINHA | ITALIANA | VAREJO",
+   33
+  ],
+  [
+   "ABOBRINHA | MENINA BRASILEIRA | VAREJO",
+   11
+  ],
+  [
+   "ACAI | FRUTO | PREÇO RECEBIDO P/ PRODUTOR",
+   18
+  ],
+  [
+   "ACUCAR | CRISTAL | ATACADO",
+   26
+  ],
+  [
+   "ACUCAR | CRISTAL | VAREJO",
+   264
+  ],
+  [
+   "ACUCAR | REFINADO | ATACADO",
+   2
+  ],
+  [
+   "ACUCAR | REFINADO | VAREJO",
+   60
+  ],
+  [
+   "ALGODAO EM PLUMA | TIPO BÁSICO - SLM 41 | PREÇO RECEBIDO P/ PRODUTOR",
+   20
+  ],
+  [
+   "ALHO | COMUM | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "ALHO | NACIONAL | ATACADO",
+   12
+  ],
+  [
+   "ALHO | NOBRE 4 EXTRA ROXO | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "ALHO | NOBRE 5 EXTRA ROXO | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "ALHO | NOBRE 6 EXTRA ROXO | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "ALHO | NOBRE 7 COMERCIAL RO | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "ALHO | NOBRE | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "ALHO | NÃO INFORMADO | VAREJO",
+   297
+  ],
+  [
+   "AMENDOA DE ANDIROBA | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   6
+  ],
+  [
+   "AMENDOA DE BARU | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   6
+  ],
+  [
+   "AMENDOIM | DESCASCADO | ATACADO",
+   1
+  ],
+  [
+   "AMENDOIM | EM CASCA | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "ARROZ | LONGO FINO EM CASCA | PREÇO RECEBIDO P/ PRODUTOR",
+   35
+  ],
+  [
+   "ARROZ | LONGO FINO ORGÂNICO( | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "ARROZ | LONGO FINO TIPO 1 58 | PREÇO RECEBIDO P/ PRODUTOR",
+   12
+  ],
+  [
+   "ARROZ | LONGO FINO TIPO 1 BE | ATACADO",
+   38
+  ],
+  [
+   "ARROZ | LONGO FINO TIPO 1 BE | VAREJO",
+   324
+  ],
+  [
+   "ARROZ | LONGO FINO TIPO 1 PA | ATACADO",
+   1
+  ],
+  [
+   "ARROZ | PARBOILIZADO LONGO F | ATACADO",
+   1
+  ],
+  [
+   "ARROZ | VERMELHO EM CASCA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "AZEITE DE BABACU | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   5
+  ],
+  [
+   "AZEITE DE MACAUBA | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "BANANA | DA TERRA | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "BANANA | EXTRA PACOVAN | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "BANANA | NANICA | PREÇO RECEBIDO P/ PRODUTOR",
+   5
+  ],
+  [
+   "BANANA | NANICA | VAREJO",
+   509
+  ],
+  [
+   "BANANA | PACOVAN | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "BANANA | PRATA | PREÇO RECEBIDO P/ PRODUTOR",
+   37
+  ],
+  [
+   "BANANA | PRATA | VAREJO",
+   513
+  ],
+  [
+   "BARU | FRUTO | PREÇO RECEBIDO P/ PRODUTOR",
+   5
+  ],
+  [
+   "BATATA | INGLESA BRANCA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "BATATA | INGLESA | PREÇO RECEBIDO P/ PRODUTOR",
+   7
+  ],
+  [
+   "BATATA | NÃO INFORMADO | VAREJO",
+   244
+  ],
+  [
+   "BATATA-DOCE | AMARELA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "BATATA-DOCE | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   21
+  ],
+  [
+   "BETERRABA | NÃO INFORMADO | VAREJO",
+   33
+  ],
+  [
+   "BISCOITO | CREAM CRACKER | VAREJO",
+   297
+  ],
+  [
+   "BISCOITO | MAISENA | VAREJO",
+   297
+  ],
+  [
+   "BOI | GORDO | PREÇO RECEBIDO P/ PRODUTOR",
+   27
+  ],
+  [
+   "BORRACHA NATURAL | DRC 53% | PREÇO RECEBIDO P/ PRODUTOR",
+   15
+  ],
+  [
+   "BORRACHA NATURAL | DRC 60% | PREÇO RECEBIDO P/ PRODUTOR",
+   6
+  ],
+  [
+   "BORRACHA NATURAL | DRC 64% | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "BORRACHA | CERNAMBI VIRGEM PREN | PREÇO RECEBIDO P/ PRODUTOR",
+   20
+  ],
+  [
+   "BURITI | FIBRA | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "BURITI | FRUTO | PREÇO RECEBIDO P/ PRODUTOR",
+   5
+  ],
+  [
+   "CACAU CULTIVADO | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   5
+  ],
+  [
+   "CACAU EXTRATIVO | AMÊNDOA | PREÇO RECEBIDO P/ PRODUTOR",
+   6
+  ],
+  [
+   "CAFE | ARÁBICA TIPO 6, BEBI | PREÇO RECEBIDO P/ PRODUTOR",
+   24
+  ],
+  [
+   "CAFE | ARÁBICA TIPO 7 | ATACADO",
+   12
+  ],
+  [
+   "CAFE | ARÁBICA TIPO 7 | PREÇO RECEBIDO P/ PRODUTOR",
+   4
+  ],
+  [
+   "CAFE | CONILLON BICA CORRID | PREÇO RECEBIDO P/ PRODUTOR",
+   6
+  ],
+  [
+   "CAFE | CONILLON TIPO 7 | ATACADO",
+   12
+  ],
+  [
+   "CAFE | CONILLON TIPO 7 | PREÇO RECEBIDO P/ PRODUTOR",
+   7
+  ],
+  [
+   "CAFE | CONILLON TIPO 7/8 - | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "CAFE | CONILLON | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "CAFE | MOÍDO E TORRADO | ATACADO",
+   25
+  ],
+  [
+   "CAFE | MOÍDO E TORRADO | VAREJO",
+   324
+  ],
+  [
+   "CANA DE ACUCAR | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   14
+  ],
+  [
+   "CANOLA | EM GRÃOS | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "CARA | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "CARA | SÃO TOMÉ | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "CARNE BOVINA | ACÉM | VAREJO",
+   120
+  ],
+  [
+   "CARNE BOVINA | CONTRAFILÉ S/OSSO | VAREJO",
+   260
+  ],
+  [
+   "CARNE BOVINA | COSTELA | VAREJO",
+   297
+  ],
+  [
+   "CARNE BOVINA | COXÃO DURO S/OSSO | VAREJO",
+   162
+  ],
+  [
+   "CARNE BOVINA | COXÃO MOLE S/OSSO | VAREJO",
+   216
+  ],
+  [
+   "CARNE BOVINA | DIANTEIRO COM OSSO | ATACADO",
+   17
+  ],
+  [
+   "CARNE BOVINA | JERKED BEEF | VAREJO",
+   175
+  ],
+  [
+   "CARNE BOVINA | PATINHO S/OSSO | VAREJO",
+   162
+  ],
+  [
+   "CARNE BOVINA | PONTA DE AGULHA | ATACADO",
+   14
+  ],
+  [
+   "CARNE BOVINA | TRASEIRO COM OSSO | ATACADO",
+   1
+  ],
+  [
+   "CARNE BOVINA | TRASEIRO SEM OSSO | ATACADO",
+   1
+  ],
+  [
+   "CARNE CAPRINA | CARCAÇA | PREÇO RECEBIDO P/ PRODUTOR",
+   17
+  ],
+  [
+   "CARNE CAPRINA | DIANTEIRA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "CARNE CAPRINA | TRASEIRA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "CARNE DE FRANGO | CONGELADO | ATACADO",
+   5
+  ],
+  [
+   "CARNE DE FRANGO | COXA E SOBRECOXA | VAREJO",
+   77
+  ],
+  [
+   "CARNE DE FRANGO | FILÉ DE PEITO | VAREJO",
+   218
+  ],
+  [
+   "CARNE DE FRANGO | INTEIRO DE GRANJA | VAREJO",
+   297
+  ],
+  [
+   "CARNE DE FRANGO | SEM MIÚDOS CONGELADA | ATACADO",
+   1
+  ],
+  [
+   "CARNE OVINA | CARCAÇA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "CARNE SUINA | BISTECA | VAREJO",
+   110
+  ],
+  [
+   "CARNE SUINA | CARCAÇA CONGELADA | ATACADO",
+   4
+  ],
+  [
+   "CARNE SUINA | COSTELA | VAREJO",
+   99
+  ],
+  [
+   "CARNE SUINA | LINGÜIÇA TOSCANA | VAREJO",
+   54
+  ],
+  [
+   "CARNE SUINA | LOMBO | VAREJO",
+   11
+  ],
+  [
+   "CARNE SUINA | PERNIL COM OSSO CONG | ATACADO",
+   2
+  ],
+  [
+   "CAROCO DE ALGODAO | NÃO INFORMADO | ATACADO",
+   12
+  ],
+  [
+   "CAROCO DE ALGODAO | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   8
+  ],
+  [
+   "CASTANHA DE BABACU | AMÊNDOA | PREÇO RECEBIDO P/ PRODUTOR",
+   19
+  ],
+  [
+   "CASTANHA DE CAJU | BENEFICIADA | ATACADO",
+   11
+  ],
+  [
+   "CASTANHA DE CAJU | BENEFICIADA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "CASTANHA DE CAJU | COMUM | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "CASTANHA DE CAJU | EM CASCA | PREÇO RECEBIDO P/ PRODUTOR",
+   12
+  ],
+  [
+   "CASTANHA DE CAJU | PRECOCE | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "CASTANHA DO BRASIL | BENEFICIADA | ATACADO",
+   11
+  ],
+  [
+   "CASTANHA DO BRASIL | EM CASCA | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "CEBOLA | AMARELA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "CEBOLA | AMARELA | VAREJO",
+   297
+  ],
+  [
+   "CEBOLA | CLASSE 2, EXTRA AMAR | PREÇO RECEBIDO P/ PRODUTOR",
+   4
+  ],
+  [
+   "CEBOLA | CLASSE 3, EXTRA AMAR | PREÇO RECEBIDO P/ PRODUTOR",
+   6
+  ],
+  [
+   "CEBOLA | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   4
+  ],
+  [
+   "CENOURA | NÃO INFORMADO | VAREJO",
+   297
+  ],
+  [
+   "CHUCHU | NÃO INFORMADO | VAREJO",
+   44
+  ],
+  [
+   "COCO DE BABACU | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   6
+  ],
+  [
+   "COENTRO | NÃO INFORMADO | VAREJO",
+   99
+  ],
+  [
+   "COUVE | MANTEIGA | VAREJO",
+   154
+  ],
+  [
+   "ERVA MATE | IN NATURA | PREÇO RECEBIDO P/ PRODUTOR",
+   6
+  ],
+  [
+   "FARELO DE SOJA | NÃO INFORMADO | ATACADO",
+   12
+  ],
+  [
+   "FARINHA DE MANDIOCA | CRUA BRANCA | VAREJO",
+   161
+  ],
+  [
+   "FARINHA DE MANDIOCA | CRUA FINA TIPO 1 | ATACADO",
+   1
+  ],
+  [
+   "FARINHA DE MANDIOCA | CRUA FINA | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "FARINHA DE MANDIOCA | D'ÁGUA AMARELA | VAREJO",
+   36
+  ],
+  [
+   "FARINHA DE MANDIOCA | FINA SECA BRANCA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "FARINHA DE MANDIOCA | FINA SECA | PREÇO RECEBIDO P/ PRODUTOR",
+   11
+  ],
+  [
+   "FARINHA DE MANDIOCA | FINA TIPO 1 SECA BEN | ATACADO",
+   1
+  ],
+  [
+   "FARINHA DE MANDIOCA | FINA TIPO 1 SECA BRA | ATACADO",
+   3
+  ],
+  [
+   "FARINHA DE MANDIOCA | FINA TIPO 1 SECA | ATACADO",
+   6
+  ],
+  [
+   "FARINHA DE MANDIOCA | GROSSA AMARELO (A) 1 | ATACADO",
+   1
+  ],
+  [
+   "FARINHA DE MANDIOCA | GROSSA(O) D'ÁGUA | ATACADO",
+   1
+  ],
+  [
+   "FARINHA DE MANDIOCA | GROSSA(O) D'ÁGUA | PREÇO RECEBIDO P/ PRODUTOR",
+   7
+  ],
+  [
+   "FARINHA DE MANDIOCA | GROSSA(O) SECA BRANC | PREÇO RECEBIDO P/ PRODUTOR",
+   4
+  ],
+  [
+   "FARINHA DE MANDIOCA | GROSSA(O) TIPO 1 D'Á | ATACADO",
+   2
+  ],
+  [
+   "FARINHA DE MANDIOCA | MÉDIA AMARELO (A) 1 | ATACADO",
+   2
+  ],
+  [
+   "FARINHA DE MANDIOCA | MÉDIA BRANCO (A) 1 S | ATACADO",
+   1
+  ],
+  [
+   "FARINHA DE MANDIOCA | MÉDIA D'ÁGUA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "FARINHA DE MANDIOCA | MÉDIA SECA BRANCA | PREÇO RECEBIDO P/ PRODUTOR",
+   5
+  ],
+  [
+   "FARINHA DE MANDIOCA | MÉDIA SECA | PREÇO RECEBIDO P/ PRODUTOR",
+   7
+  ],
+  [
+   "FARINHA DE MANDIOCA | MÉDIA TIPO 1 D'ÁGUA | ATACADO",
+   1
+  ],
+  [
+   "FARINHA DE MANDIOCA | MÉDIA TIPO 1 SECA | ATACADO",
+   14
+  ],
+  [
+   "FARINHA DE MANDIOCA | MÉDIA TIPO 2 SECA | ATACADO",
+   2
+  ],
+  [
+   "FARINHA DE MANDIOCA | SECA AMARELA | VAREJO",
+   36
+  ],
+  [
+   "FARINHA DE MANDIOCA | TIPO 1 BRANCA | ATACADO",
+   1
+  ],
+  [
+   "FARINHA DE MANDIOCA | TORRADA BRANCA | VAREJO",
+   80
+  ],
+  [
+   "FARINHA DE MANDIOCA | TORRADA | ATACADO",
+   1
+  ],
+  [
+   "FARINHA DE MANDIOCA | TORRADA | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "FARINHA DE TRIGO | NÃO INFORMADO | VAREJO",
+   244
+  ],
+  [
+   "FARINHA DE TRIGO | SEM FERMENTO | ATACADO",
+   29
+  ],
+  [
+   "FECULA DE MANDIOCA | TIPO 1 | ATACADO",
+   1
+  ],
+  [
+   "FEIJAO | CAUPI TIPO 1 | ATACADO",
+   14
+  ],
+  [
+   "FEIJAO | CAUPI | PREÇO RECEBIDO P/ PRODUTOR",
+   17
+  ],
+  [
+   "FEIJAO | CAUPI | VAREJO",
+   22
+  ],
+  [
+   "FEIJAO | COMUM CORES TIPO 1 | ATACADO",
+   39
+  ],
+  [
+   "FEIJAO | COMUM CORES TIPO 1 | VAREJO",
+   264
+  ],
+  [
+   "FEIJAO | COMUM CORES | PREÇO RECEBIDO P/ PRODUTOR",
+   30
+  ],
+  [
+   "FEIJAO | COMUM PRETO TIPO 1 | ATACADO",
+   33
+  ],
+  [
+   "FEIJAO | COMUM PRETO TIPO 1 | VAREJO",
+   60
+  ],
+  [
+   "FEIJAO | COMUM PRETO | PREÇO RECEBIDO P/ PRODUTOR",
+   16
+  ],
+  [
+   "FLOCOS DE MILHO | FLOCÃO | ATACADO",
+   6
+  ],
+  [
+   "FLOCOS DE MILHO | FLOCÃO | VAREJO",
+   209
+  ],
+  [
+   "FLOCOS DE MILHO | PRE-COZIDO | ATACADO",
+   24
+  ],
+  [
+   "FRANGO | VIVO | PREÇO RECEBIDO P/ PRODUTOR",
+   5
+  ],
+  [
+   "FUBA DE MILHO | COMUM AMARELO | ATACADO",
+   20
+  ],
+  [
+   "FUBA DE MILHO | COMUM AMARELO | VAREJO",
+   77
+  ],
+  [
+   "FUBA DE MILHO | COMUM MIMOSO | ATACADO",
+   5
+  ],
+  [
+   "INHAME | DA COSTA | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "INHAME | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   21
+  ],
+  [
+   "JUCARA | FRUTO | PREÇO RECEBIDO P/ PRODUTOR",
+   4
+  ],
+  [
+   "JUTA | EMBONECADA TIPO 3 | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "LARANJA | DE MESA LIMA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "LARANJA | DE MESA PERA | PREÇO RECEBIDO P/ PRODUTOR",
+   4
+  ],
+  [
+   "LARANJA | INDÚSTRIA PERA | PREÇO RECEBIDO P/ PRODUTOR",
+   10
+  ],
+  [
+   "LARANJA | INDÚSTRIA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "LARANJA | PERA | VAREJO",
+   297
+  ],
+  [
+   "LATEX | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "LEITE DE CABRA | IN NATURA | PREÇO RECEBIDO P/ PRODUTOR",
+   6
+  ],
+  [
+   "LEITE DE CABRA | TIPO C | ATACADO",
+   1
+  ],
+  [
+   "LEITE DE VACA | EM PÓ INTEGRAL | ATACADO",
+   28
+  ],
+  [
+   "LEITE DE VACA | EM PÓ INTEGRAL | VAREJO",
+   176
+  ],
+  [
+   "LEITE DE VACA | IN NATURA | PREÇO RECEBIDO P/ PRODUTOR",
+   90
+  ],
+  [
+   "LEITE DE VACA | LONGA VIDA INTEGRAL | ATACADO",
+   17
+  ],
+  [
+   "LEITE DE VACA | LONGA VIDA INTEGRAL | VAREJO",
+   324
+  ],
+  [
+   "LEITE DE VACA | PASTEURIZADO TIPO C | ATACADO",
+   2
+  ],
+  [
+   "LEITE DE VACA | TIPO C | ATACADO",
+   1
+  ],
+  [
+   "LEITE DE VACA | UHT INTEGRAL | ATACADO",
+   1
+  ],
+  [
+   "MACA | GALA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "MACA | NÃO INFORMADO | VAREJO",
+   77
+  ],
+  [
+   "MACARRAO | ESPAGUETE SÊMOLA COM | ATACADO",
+   24
+  ],
+  [
+   "MACARRAO | ESPAGUETE SÊMOLA SEM | ATACADO",
+   5
+  ],
+  [
+   "MACARRAO | ESPAGUETE SÊMOLA | VAREJO",
+   297
+  ],
+  [
+   "MACAUBA | FRUTO | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "MAMAO | FORMOSA | VAREJO",
+   86
+  ],
+  [
+   "MAMONA EM BAGA | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "MANGA | NÃO INFORMADO | VAREJO",
+   143
+  ],
+  [
+   "MANGA | PALMER | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "MANGA | TOMMY ATKINS | PREÇO RECEBIDO P/ PRODUTOR",
+   5
+  ],
+  [
+   "MANGABA | FRUTO | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "MANTEIGA | NÃO INFORMADO | VAREJO",
+   162
+  ],
+  [
+   "MARACUJA | AZEDO | PREÇO RECEBIDO P/ PRODUTOR",
+   7
+  ],
+  [
+   "MARACUJA | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   7
+  ],
+  [
+   "MARGARINA | NÃO INFORMADO | VAREJO",
+   297
+  ],
+  [
+   "MEL DE ABELHA | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   29
+  ],
+  [
+   "MELANCIA | NÃO INFORMADO | VAREJO",
+   296
+  ],
+  [
+   "MILHO | DE PIPOCA | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "MILHO | EM GRÃOS | ATACADO",
+   755
+  ],
+  [
+   "MILHO | EM GRÃOS | PREÇO RECEBIDO P/ PRODUTOR",
+   105
+  ],
+  [
+   "MURUMURU | FRUTO | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "OLEO DE BABACU | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "OLEO DE MURUMURU | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "OLEO DE PEQUI | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "OLEO DE SOJA | REFINADO | ATACADO",
+   28
+  ],
+  [
+   "OLEO DE SOJA | REFINADO | VAREJO",
+   324
+  ],
+  [
+   "OVOS DE GALINHA | BRANCO (A) | ATACADO",
+   3
+  ],
+  [
+   "OVOS DE GALINHA | BRANCO EXTRA | ATACADO",
+   1
+  ],
+  [
+   "OVOS DE GALINHA | GRANDE BRANCO | ATACADO",
+   17
+  ],
+  [
+   "OVOS DE GALINHA | GRANDE BRANCO | PREÇO RECEBIDO P/ PRODUTOR",
+   19
+  ],
+  [
+   "OVOS DE GALINHA | GRANDE BRANCO | VAREJO",
+   297
+  ],
+  [
+   "OVOS DE GALINHA | TIPO A BRANCO | ATACADO",
+   1
+  ],
+  [
+   "OVOS DE GALINHA | VERMELHO EXTRA | ATACADO",
+   1
+  ],
+  [
+   "OVOS DE GALINHA | VERMELHO TIPO GRANDE | ATACADO",
+   1
+  ],
+  [
+   "PAO | FRANCÊS | VAREJO",
+   324
+  ],
+  [
+   "PEQUI | COM CASCA | PREÇO RECEBIDO P/ PRODUTOR",
+   5
+  ],
+  [
+   "PIACAVA | BENEFICIADA | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "PIACAVA | NÃO BENEFICIADA | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "PIMENTA DO REINO | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   8
+  ],
+  [
+   "PIMENTAO | VERDE | VAREJO",
+   99
+  ],
+  [
+   "PIRARUCU | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   4
+  ],
+  [
+   "POLPA DE ACAI | NÃO INFORMADO | VAREJO",
+   22
+  ],
+  [
+   "POLPA DE BURITI | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "POLVILHO | AZEDO | ATACADO",
+   1
+  ],
+  [
+   "POLVILHO | DOCE | ATACADO",
+   16
+  ],
+  [
+   "POLVILHO | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "QUEIJO | MUSSARELA FATIADO | VAREJO",
+   121
+  ],
+  [
+   "RAIZ DE MANDIOCA | DE MESA | PREÇO RECEBIDO P/ PRODUTOR",
+   13
+  ],
+  [
+   "RAIZ DE MANDIOCA | DESCASCADA A VÁCUO | VAREJO",
+   70
+  ],
+  [
+   "RAIZ DE MANDIOCA | IN NATURA | VAREJO",
+   219
+  ],
+  [
+   "RAIZ DE MANDIOCA | INDÚSTRIA | PREÇO RECEBIDO P/ PRODUTOR",
+   12
+  ],
+  [
+   "RAIZ DE MANDIOCA | PARA FARINHA | PREÇO RECEBIDO P/ PRODUTOR",
+   37
+  ],
+  [
+   "REFRIGERANTE | TIPO COLA | VAREJO",
+   297
+  ],
+  [
+   "REPOLHO | VERDE | VAREJO",
+   121
+  ],
+  [
+   "SAL | NÃO INFORMADO | VAREJO",
+   219
+  ],
+  [
+   "SISAL | EM BRUTO TIPO 1 | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "SISAL | EM BRUTO TIPO 2 | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "SISAL | EM BRUTO TIPO 3 | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "SOJA | EM GRÃOS | ATACADO",
+   144
+  ],
+  [
+   "SOJA | EM GRÃOS | PREÇO RECEBIDO P/ PRODUTOR",
+   72
+  ],
+  [
+   "SORGO GRANIFERO | EM GRÃOS | ATACADO",
+   12
+  ],
+  [
+   "SORGO GRANIFERO | EM GRÃOS | PREÇO RECEBIDO P/ PRODUTOR",
+   25
+  ],
+  [
+   "SUCO | DE UVA INTEGRAL | ATACADO",
+   1
+  ],
+  [
+   "SUINO | SISTEMA INDEPENDENTE | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "SUINO | SISTEMA INTEGRADO VI | PREÇO RECEBIDO P/ PRODUTOR",
+   5
+  ],
+  [
+   "SUINO | VIVO | PREÇO RECEBIDO P/ PRODUTOR",
+   9
+  ],
+  [
+   "TAMBAQUI | INTEIRO OU POSTA | VAREJO",
+   28
+  ],
+  [
+   "TANGERINA | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "TILAPIA | FILÉ | VAREJO",
+   54
+  ],
+  [
+   "TOMATE | ITALIANO | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "TOMATE | LONGA VIDA | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "TOMATE | NÃO INFORMADO | PREÇO RECEBIDO P/ PRODUTOR",
+   16
+  ],
+  [
+   "TOMATE | NÃO INFORMADO | VAREJO",
+   324
+  ],
+  [
+   "TRIGO | MELHORADOR, PH 78, T | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "TRIGO | PÃO, PH 75, TIPO 2 | PREÇO RECEBIDO P/ PRODUTOR",
+   5
+  ],
+  [
+   "TRIGO | PÃO, PH 78, TIPO 1 | ATACADO",
+   108
+  ],
+  [
+   "TRIGO | PÃO, PH 78, TIPO 1 | PREÇO RECEBIDO P/ PRODUTOR",
+   22
+  ],
+  [
+   "TRIGO | PÃO, PH 80, TIPO 1 | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "UMBU | FRUTO | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "UVA | DE MESA ISABEL | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "UVA | DE MESA ITÁLIA | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "UVA | DE MESA NIÁGARA | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "UVA | INDÚSTRIA BORDÔ | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "UVA | INDÚSTRIA CABERNET S | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "UVA | INDÚSTRIA CHARDONNAY | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "UVA | INDÚSTRIA GAMAY SAIN | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "UVA | INDÚSTRIA ISABEL | PREÇO RECEBIDO P/ PRODUTOR",
+   2
+  ],
+  [
+   "UVA | INDÚSTRIA MOSCATO | PREÇO RECEBIDO P/ PRODUTOR",
+   1
+  ],
+  [
+   "UVA | INDÚSTRIA NIÁGARA | PREÇO RECEBIDO P/ PRODUTOR",
+   3
+  ],
+  [
+   "UVA | ROXA | VAREJO",
+   24
+  ]
+ ]
+}
