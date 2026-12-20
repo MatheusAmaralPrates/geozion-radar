@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-11",
- "gerado": "2026-12-20T11:56Z",
+ "gerado": "2026-12-20T12:08Z",
  "imp_pais_ncm_mensal": [
   {
    "coNcm": "10019900",
@@ -16939,6 +16939,1401 @@
    "ncm": "Farinha de trigo",
    "metricFOB": "316",
    "metricKG": "500"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "123380759",
+   "metricKG": "575488762"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "12584092",
+   "metricKG": "59900300"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "10033300",
+   "metricKG": "47350000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "6169368",
+   "metricKG": "18254080"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Estados Unidos",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "3799859",
+   "metricKG": "16001429"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "904976",
+   "metricKG": "1005151"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "228907",
+   "metricKG": "552380"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "224439",
+   "metricKG": "239212"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "114366",
+   "metricKG": "269350"
+  },
+  {
+   "coNcm": "11010020",
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de mistura de trigo com centeio (méteil)",
+   "metricFOB": "15638",
+   "metricKG": "3200"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Líbano",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "464",
+   "metricKG": "907"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Alemanha",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "316",
+   "metricKG": "200"
+  },
+  {
+   "coNcm": "10011900",
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Estados Unidos",
+   "ncm": "Trigo duro, exceto para semeadura",
+   "metricFOB": "53",
+   "metricKG": "11"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "93912638",
+   "metricKG": "408144848"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "16801112",
+   "metricKG": "71723006"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "8369989",
+   "metricKG": "36693000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "7922534",
+   "metricKG": "21983346"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Rússia",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "1113750",
+   "metricKG": "5000000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "375045",
+   "metricKG": "464134"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "251902",
+   "metricKG": "718220"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "237923",
+   "metricKG": "539100"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "187215",
+   "metricKG": "247550"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Países Baixos (Holanda)",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "57866",
+   "metricKG": "50000"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Líbano",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "7268",
+   "metricKG": "11186"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Líbano",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "1431",
+   "metricKG": "2721"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Alemanha",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "279",
+   "metricKG": "200"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "79581994",
+   "metricKG": "308817970"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "10658493",
+   "metricKG": "42560093"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "7775580",
+   "metricKG": "19623970"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "6691545",
+   "metricKG": "28752000"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Rússia",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "3679607",
+   "metricKG": "15745000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "771038",
+   "metricKG": "833658"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "665167",
+   "metricKG": "1637100"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "171560",
+   "metricKG": "323200"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "91986",
+   "metricKG": "97800"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Países Baixos (Holanda)",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "67136",
+   "metricKG": "50000"
+  },
+  {
+   "coNcm": "11010020",
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de mistura de trigo com centeio (méteil)",
+   "metricFOB": "24448",
+   "metricKG": "6000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Alemanha",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "908",
+   "metricKG": "850"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "94826173",
+   "metricKG": "264610590"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Rússia",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "70091882",
+   "metricKG": "217415495"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "10393346",
+   "metricKG": "18826738"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "5421999",
+   "metricKG": "16605000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "830473",
+   "metricKG": "1571250"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "462634",
+   "metricKG": "858000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "459674",
+   "metricKG": "546563"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "102853",
+   "metricKG": "127250"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Grécia",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "17267",
+   "metricKG": "23000"
+  },
+  {
+   "coNcm": "11010020",
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de mistura de trigo com centeio (méteil)",
+   "metricFOB": "17117",
+   "metricKG": "4800"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Líbano",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "1064",
+   "metricKG": "1088"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Alemanha",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "430",
+   "metricKG": "400"
+  },
+  {
+   "coNcm": "11010020",
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Farinha de mistura de trigo com centeio (méteil)",
+   "metricFOB": "280",
+   "metricKG": "100"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "117211753",
+   "metricKG": "410602609"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "9158879",
+   "metricKG": "32838060"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "8005130",
+   "metricKG": "23241880"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "361831",
+   "metricKG": "977400"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "220381",
+   "metricKG": "309330"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "174351",
+   "metricKG": "447000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "95707",
+   "metricKG": "138600"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "Países Baixos (Holanda)",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "41958",
+   "metricKG": "50000"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "39088",
+   "metricKG": "55351"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "Estados Unidos",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "24879",
+   "metricKG": "45359"
+  },
+  {
+   "coNcm": "11010020",
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de mistura de trigo com centeio (méteil)",
+   "metricFOB": "21726",
+   "metricKG": "6000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "Grécia",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "12217",
+   "metricKG": "23000"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "Líbano",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "2299",
+   "metricKG": "2177"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "52745804",
+   "metricKG": "221444995"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "9567341",
+   "metricKG": "43209250"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "5923134",
+   "metricKG": "18465610"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "4546590",
+   "metricKG": "18795287"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "462917",
+   "metricKG": "677007"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "265010",
+   "metricKG": "772350"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "235118",
+   "metricKG": "637100"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "146209",
+   "metricKG": "159700"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Estados Unidos",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "56181",
+   "metricKG": "115542"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "35573",
+   "metricKG": "60380"
+  },
+  {
+   "coNcm": "11010020",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de mistura de trigo com centeio (méteil)",
+   "metricFOB": "31148",
+   "metricKG": "8000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Países Baixos (Holanda)",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "21203",
+   "metricKG": "25000"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Líbano",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "7193",
+   "metricKG": "5538"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Bélgica",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "6692",
+   "metricKG": "10000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Alemanha",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "282",
+   "metricKG": "300"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "113177636",
+   "metricKG": "589692743"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "7958664",
+   "metricKG": "25429790"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Estados Unidos",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "6888182",
+   "metricKG": "32394278"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "3586370",
+   "metricKG": "17669920"
+  },
+  {
+   "coNcm": "10011900",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Estados Unidos",
+   "ncm": "Trigo duro, exceto para semeadura",
+   "metricFOB": "2390711",
+   "metricKG": "10500000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "377992",
+   "metricKG": "1137500"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "303539",
+   "metricKG": "902000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "253535",
+   "metricKG": "376773"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "115017",
+   "metricKG": "177300"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Estados Unidos",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "32248",
+   "metricKG": "77118"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Grécia",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "23688",
+   "metricKG": "46000"
+  },
+  {
+   "coNcm": "11010020",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de mistura de trigo com centeio (méteil)",
+   "metricFOB": "7103",
+   "metricKG": "2000"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Líbano",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "6726",
+   "metricKG": "5769"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Reino Unido",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "5547",
+   "metricKG": "9950"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Portugal",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "856",
+   "metricKG": "2000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Alemanha",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "710",
+   "metricKG": "400"
+  },
+  {
+   "coNcm": "11010020",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Farinha de mistura de trigo com centeio (méteil)",
+   "metricFOB": "532",
+   "metricKG": "500"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Áustria",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "177",
+   "metricKG": "150"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "115540500",
+   "metricKG": "520151683"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "13175375",
+   "metricKG": "62859230"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Estados Unidos",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "13142480",
+   "metricKG": "54833609"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "7541032",
+   "metricKG": "22745740"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "393522",
+   "metricKG": "1242100"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "349609",
+   "metricKG": "999000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "128710",
+   "metricKG": "195982"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "56214",
+   "metricKG": "91500"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Estados Unidos",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "19909",
+   "metricKG": "38556"
+  },
+  {
+   "coNcm": "11010020",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de mistura de trigo com centeio (méteil)",
+   "metricFOB": "14203",
+   "metricKG": "4000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Grécia",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "11963",
+   "metricKG": "23000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Países Baixos (Holanda)",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "6780",
+   "metricKG": "9825"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Reino Unido",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "1089",
+   "metricKG": "2000"
+  },
+  {
+   "coNcm": "11010020",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Farinha de mistura de trigo com centeio (méteil)",
+   "metricFOB": "641",
+   "metricKG": "500"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Alemanha",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "234",
+   "metricKG": "300"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2017",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "67586328",
+   "metricKG": "363411380"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2017",
+   "monthNumber": "12",
+   "country": "Canadá",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "11542746",
+   "metricKG": "48508071"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2017",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "7275299",
+   "metricKG": "28584070"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2017",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "1006600",
+   "metricKG": "5200000"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2017",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "900810",
+   "metricKG": "3703540"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2017",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "831841",
+   "metricKG": "2631550"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2017",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "136144",
+   "metricKG": "424916"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2017",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "119682",
+   "metricKG": "176630"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2017",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "44918",
+   "metricKG": "68500"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2017",
+   "monthNumber": "12",
+   "country": "Grécia",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "24910",
+   "metricKG": "46000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2017",
+   "monthNumber": "12",
+   "country": "Canadá",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "19680",
+   "metricKG": "36900"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2017",
+   "monthNumber": "12",
+   "country": "Estados Unidos",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "110",
+   "metricKG": "0"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "79054741",
+   "metricKG": "436691273"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Estados Unidos",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "26001994",
+   "metricKG": "132907915"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "15729667",
+   "metricKG": "94252110"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Canadá",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "9390064",
+   "metricKG": "39580615"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "8827024",
+   "metricKG": "31858450"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "2124017",
+   "metricKG": "10286000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "451906",
+   "metricKG": "1501500"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "208646",
+   "metricKG": "811676"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "59311",
+   "metricKG": "99500"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "38271",
+   "metricKG": "63589"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "China",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "19924",
+   "metricKG": "32320"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Canadá",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "19680",
+   "metricKG": "36900"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Estados Unidos",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "18001",
+   "metricKG": "38555"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Bélgica",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "17190",
+   "metricKG": "50000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Grécia",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "12770",
+   "metricKG": "23000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Portugal",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "10235",
+   "metricKG": "32800"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Turquia",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "7378",
+   "metricKG": "24500"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2016",
+   "monthNumber": "12",
+   "country": "Alemanha",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "219",
+   "metricKG": "300"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "45902866",
+   "metricKG": "205498877"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "27838431",
+   "metricKG": "161532521"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "11587742",
+   "metricKG": "56867503"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Estados Unidos",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "8597706",
+   "metricKG": "40500000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Argentina",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "5869626",
+   "metricKG": "19981200"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Paraguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "822604",
+   "metricKG": "2906110"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "53315",
+   "metricKG": "93850"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Uruguai",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "43176",
+   "metricKG": "168000"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "França",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "12268",
+   "metricKG": "21500"
+  },
+  {
+   "coNcm": "11010010",
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Estados Unidos",
+   "ncm": "Farinha de trigo",
+   "metricFOB": "10500",
+   "metricKG": "19278"
+  },
+  {
+   "coNcm": "10019900",
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Líbano",
+   "ncm": "Outros trigos e misturas de trigo com centeio, exceto para semeadura",
+   "metricFOB": "4142",
+   "metricKG": "5272"
+  },
+  {
+   "coNcm": "10011900",
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Itália",
+   "ncm": "Trigo duro, exceto para semeadura",
+   "metricFOB": "416",
+   "metricKG": "250"
+  },
+  {
+   "coNcm": "10011900",
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Taiwan (Formosa)",
+   "ncm": "Trigo duro, exceto para semeadura",
+   "metricFOB": "331",
+   "metricKG": "108"
   }
  ],
  "imp_uf_mensal": [
@@ -31095,6 +32490,1154 @@
    "state": "Santa Catarina",
    "metricFOB": "36855",
    "metricKG": "189000"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "São Paulo",
+   "metricFOB": "24646378",
+   "metricKG": "112868281"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Bahia",
+   "metricFOB": "22448751",
+   "metricKG": "104415429"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Ceará",
+   "metricFOB": "22425546",
+   "metricKG": "105221706"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Paraná",
+   "metricFOB": "18394919",
+   "metricKG": "87212260"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Rio de Janeiro",
+   "metricFOB": "12940885",
+   "metricKG": "60015910"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Pernambuco",
+   "metricFOB": "11327579",
+   "metricKG": "52059090"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Rio Grande do Sul",
+   "metricFOB": "10929421",
+   "metricKG": "52153385"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Espírito Santo",
+   "metricFOB": "7010643",
+   "metricKG": "33000000"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Maranhão",
+   "metricFOB": "4200000",
+   "metricKG": "20000000"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Pará",
+   "metricFOB": "3787600",
+   "metricKG": "17200000"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Piauí",
+   "metricFOB": "3426478",
+   "metricKG": "15741790"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Rio Grande do Norte",
+   "metricFOB": "3180683",
+   "metricKG": "15003221"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Paraíba",
+   "metricFOB": "2939880",
+   "metricKG": "13999430"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Mato Grosso do Sul",
+   "metricFOB": "1156300",
+   "metricKG": "5350000"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Santa Catarina",
+   "metricFOB": "639500",
+   "metricKG": "3000000"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "state": "Amazonas",
+   "metricFOB": "343500",
+   "metricKG": "1500000"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "São Paulo",
+   "metricFOB": "21664544",
+   "metricKG": "93393657"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "Rio de Janeiro",
+   "metricFOB": "15876602",
+   "metricKG": "68032575"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "Paraná",
+   "metricFOB": "15491687",
+   "metricKG": "67862689"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "Rio Grande do Sul",
+   "metricFOB": "13713589",
+   "metricKG": "61088693"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "Bahia",
+   "metricFOB": "13409368",
+   "metricKG": "56390903"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "Ceará",
+   "metricFOB": "12454050",
+   "metricKG": "52897211"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "Pernambuco",
+   "metricFOB": "9765800",
+   "metricKG": "42372869"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "Rio Grande do Norte",
+   "metricFOB": "4274572",
+   "metricKG": "20048648"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "Pará",
+   "metricFOB": "3503750",
+   "metricKG": "15000000"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "Paraíba",
+   "metricFOB": "3289770",
+   "metricKG": "15429715"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "Amazonas",
+   "metricFOB": "2390000",
+   "metricKG": "10000000"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "Maranhão",
+   "metricFOB": "1379400",
+   "metricKG": "6050000"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "Minas Gerais",
+   "metricFOB": "1220000",
+   "metricKG": "5500000"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "Piauí",
+   "metricFOB": "1062625",
+   "metricKG": "4505080"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "state": "Mato Grosso do Sul",
+   "metricFOB": "709000",
+   "metricKG": "3000000"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "state": "Rio Grande do Sul",
+   "metricFOB": "15545906",
+   "metricKG": "64217410"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "state": "Ceará",
+   "metricFOB": "14614068",
+   "metricKG": "61988875"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "state": "São Paulo",
+   "metricFOB": "14219199",
+   "metricKG": "50010066"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "state": "Rio de Janeiro",
+   "metricFOB": "12367442",
+   "metricKG": "42635673"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "state": "Bahia",
+   "metricFOB": "11368355",
+   "metricKG": "46751221"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "state": "Pernambuco",
+   "metricFOB": "10526602",
+   "metricKG": "43004791"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "state": "Espírito Santo",
+   "metricFOB": "7197945",
+   "metricKG": "27379970"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "state": "Pará",
+   "metricFOB": "3997459",
+   "metricKG": "15158700"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "state": "Paraíba",
+   "metricFOB": "3735512",
+   "metricKG": "15002057"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "state": "Paraná",
+   "metricFOB": "3151055",
+   "metricKG": "13902000"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "state": "Santa Catarina",
+   "metricFOB": "2045230",
+   "metricKG": "8528000"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "state": "Mato Grosso do Sul",
+   "metricFOB": "810700",
+   "metricKG": "3350000"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "state": "Minas Gerais",
+   "metricFOB": "720000",
+   "metricKG": "3000000"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "state": "Piauí",
+   "metricFOB": "312166",
+   "metricKG": "946300"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "state": "Rio de Janeiro",
+   "metricFOB": "33543621",
+   "metricKG": "95124863"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "state": "Ceará",
+   "metricFOB": "28228230",
+   "metricKG": "85393078"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "state": "Pernambuco",
+   "metricFOB": "25918301",
+   "metricKG": "77055293"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "state": "Bahia",
+   "metricFOB": "24924803",
+   "metricKG": "74820039"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "state": "São Paulo",
+   "metricFOB": "16774386",
+   "metricKG": "48088088"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "state": "Paraná",
+   "metricFOB": "14388199",
+   "metricKG": "42055000"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "state": "Espírito Santo",
+   "metricFOB": "10631229",
+   "metricKG": "26801100"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "state": "Paraíba",
+   "metricFOB": "5889637",
+   "metricKG": "18541765"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "state": "Pará",
+   "metricFOB": "4972350",
+   "metricKG": "15000000"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "state": "Rio Grande do Norte",
+   "metricFOB": "2722327",
+   "metricKG": "8489047"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "state": "Mato Grosso do Sul",
+   "metricFOB": "1989300",
+   "metricKG": "6450000"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "state": "Piauí",
+   "metricFOB": "358735",
+   "metricKG": "813900"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "state": "São Paulo",
+   "metricFOB": "37000068",
+   "metricKG": "125569917"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "state": "Rio de Janeiro",
+   "metricFOB": "20041800",
+   "metricKG": "69888000"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "state": "Ceará",
+   "metricFOB": "17413603",
+   "metricKG": "64547720"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "state": "Bahia",
+   "metricFOB": "14754868",
+   "metricKG": "53490443"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "state": "Pernambuco",
+   "metricFOB": "12491773",
+   "metricKG": "41192870"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "state": "Rio Grande do Norte",
+   "metricFOB": "6644028",
+   "metricKG": "24723106"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "state": "Paraná",
+   "metricFOB": "5580509",
+   "metricKG": "20172060"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "state": "Pará",
+   "metricFOB": "3817910",
+   "metricKG": "13820000"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "state": "Paraíba",
+   "metricFOB": "3781581",
+   "metricKG": "13626000"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "state": "Mato Grosso do Sul",
+   "metricFOB": "3047650",
+   "metricKG": "10750000"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "state": "Minas Gerais",
+   "metricFOB": "1569845",
+   "metricKG": "5000000"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "state": "Piauí",
+   "metricFOB": "229296",
+   "metricKG": "662730"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "state": "Espírito Santo",
+   "metricFOB": "39088",
+   "metricKG": "55351"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "state": "São Paulo",
+   "metricFOB": "10514909",
+   "metricKG": "43652988"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "state": "Ceará",
+   "metricFOB": "9934696",
+   "metricKG": "44239855"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "state": "Pernambuco",
+   "metricFOB": "9377212",
+   "metricKG": "39500000"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "state": "Rio Grande do Sul",
+   "metricFOB": "8826865",
+   "metricKG": "34958560"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "state": "Rio de Janeiro",
+   "metricFOB": "6931682",
+   "metricKG": "27500000"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "state": "Bahia",
+   "metricFOB": "6655240",
+   "metricKG": "27302787"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "state": "Paraná",
+   "metricFOB": "5877675",
+   "metricKG": "26419550"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "state": "Rio Grande do Norte",
+   "metricFOB": "3573745",
+   "metricKG": "16154000"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "state": "Mato Grosso do Sul",
+   "metricFOB": "1880800",
+   "metricKG": "8600000"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "state": "Santa Catarina",
+   "metricFOB": "1832946",
+   "metricKG": "8245700"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "state": "Maranhão",
+   "metricFOB": "1264266",
+   "metricKG": "6250000"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "state": "Piauí",
+   "metricFOB": "196892",
+   "metricKG": "631630"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "state": "Espírito Santo",
+   "metricFOB": "35573",
+   "metricKG": "60380"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Ceará",
+   "metricFOB": "22338830",
+   "metricKG": "119119005"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "São Paulo",
+   "metricFOB": "17904243",
+   "metricKG": "87130534"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Rio Grande do Sul",
+   "metricFOB": "17340968",
+   "metricKG": "89303000"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Bahia",
+   "metricFOB": "16900316",
+   "metricKG": "88371021"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Rio de Janeiro",
+   "metricFOB": "13196570",
+   "metricKG": "68000000"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Pernambuco",
+   "metricFOB": "7325082",
+   "metricKG": "38080000"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Rio Grande do Norte",
+   "metricFOB": "5287203",
+   "metricKG": "26767010"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Pará",
+   "metricFOB": "5005411",
+   "metricKG": "25530000"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Minas Gerais",
+   "metricFOB": "4752894",
+   "metricKG": "25277905"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Maranhão",
+   "metricFOB": "2974598",
+   "metricKG": "15800000"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Espírito Santo",
+   "metricFOB": "2838849",
+   "metricKG": "15277905"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Paraíba",
+   "metricFOB": "2800488",
+   "metricKG": "16100000"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Amazonas",
+   "metricFOB": "2390711",
+   "metricKG": "10500000"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Paraná",
+   "metricFOB": "2150350",
+   "metricKG": "10453920"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Piauí",
+   "metricFOB": "1373492",
+   "metricKG": "7252410"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Mato Grosso do Sul",
+   "metricFOB": "1163870",
+   "metricKG": "5800000"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "state": "Santa Catarina",
+   "metricFOB": "305750",
+   "metricKG": "1500000"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Bahia",
+   "metricFOB": "22821496",
+   "metricKG": "107043395"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Ceará",
+   "metricFOB": "22152670",
+   "metricKG": "103783325"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "São Paulo",
+   "metricFOB": "21461141",
+   "metricKG": "89221910"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Pernambuco",
+   "metricFOB": "14540637",
+   "metricKG": "65400000"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Rio Grande do Sul",
+   "metricFOB": "13703047",
+   "metricKG": "59969000"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Paraná",
+   "metricFOB": "8947300",
+   "metricKG": "42472790"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Santa Catarina",
+   "metricFOB": "7119416",
+   "metricKG": "30624000"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Rio de Janeiro",
+   "metricFOB": "5548621",
+   "metricKG": "24785000"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Paraíba",
+   "metricFOB": "5074832",
+   "metricKG": "23144173"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Minas Gerais",
+   "metricFOB": "4784120",
+   "metricKG": "20728500"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Rio Grande do Norte",
+   "metricFOB": "4682698",
+   "metricKG": "22032929"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Pará",
+   "metricFOB": "3300383",
+   "metricKG": "14425000"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Mato Grosso do Sul",
+   "metricFOB": "3298704",
+   "metricKG": "16047400"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Sergipe",
+   "metricFOB": "2933413",
+   "metricKG": "12000000"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Maranhão",
+   "metricFOB": "1091609",
+   "metricKG": "4700000"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "state": "Piauí",
+   "metricFOB": "398268",
+   "metricKG": "1467100"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "São Paulo",
+   "metricFOB": "16162484",
+   "metricKG": "82724615"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Ceará",
+   "metricFOB": "11294751",
+   "metricKG": "63028831"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Rio Grande do Sul",
+   "metricFOB": "10565947",
+   "metricKG": "60790000"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Piauí",
+   "metricFOB": "6617339",
+   "metricKG": "24107040"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Bahia",
+   "metricFOB": "5259388",
+   "metricKG": "29209446"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Santa Catarina",
+   "metricFOB": "5118680",
+   "metricKG": "27500000"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Pará",
+   "metricFOB": "4850588",
+   "metricKG": "23750000"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Rio Grande do Norte",
+   "metricFOB": "4089484",
+   "metricKG": "21059519"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Rio de Janeiro",
+   "metricFOB": "4051303",
+   "metricKG": "21000000"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Paraíba",
+   "metricFOB": "3760879",
+   "metricKG": "21000000"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Pernambuco",
+   "metricFOB": "3115369",
+   "metricKG": "15500000"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Amazonas",
+   "metricFOB": "2842815",
+   "metricKG": "14750000"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Espírito Santo",
+   "metricFOB": "1400157",
+   "metricKG": "7500000"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Amapá",
+   "metricFOB": "900810",
+   "metricKG": "3703540"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Mato Grosso do Sul",
+   "metricFOB": "617000",
+   "metricKG": "3000000"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "state": "Paraná",
+   "metricFOB": "389600",
+   "metricKG": "2200000"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Rio Grande do Sul",
+   "metricFOB": "23992742",
+   "metricKG": "133895375"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Paraná",
+   "metricFOB": "22894292",
+   "metricKG": "126513640"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Ceará",
+   "metricFOB": "19276592",
+   "metricKG": "104771550"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "São Paulo",
+   "metricFOB": "16756862",
+   "metricKG": "83464000"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Bahia",
+   "metricFOB": "9414409",
+   "metricKG": "50858217"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Rio de Janeiro",
+   "metricFOB": "6573983",
+   "metricKG": "32100000"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Pernambuco",
+   "metricFOB": "6355778",
+   "metricKG": "32407075"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Rio Grande do Norte",
+   "metricFOB": "5475887",
+   "metricKG": "30177126"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Sergipe",
+   "metricFOB": "5109660",
+   "metricKG": "27500000"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Paraíba",
+   "metricFOB": "4427340",
+   "metricKG": "24000000"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Pará",
+   "metricFOB": "3455587",
+   "metricKG": "20490000"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Mato Grosso do Sul",
+   "metricFOB": "2883949",
+   "metricKG": "16418470"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Minas Gerais",
+   "metricFOB": "1707143",
+   "metricKG": "8000000"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Amazonas",
+   "metricFOB": "1608695",
+   "metricKG": "10000000"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Maranhão",
+   "metricFOB": "1212893",
+   "metricKG": "7000000"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Santa Catarina",
+   "metricFOB": "613500",
+   "metricKG": "3500000"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Distrito Federal",
+   "metricFOB": "426701",
+   "metricKG": "2000000"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Goiás",
+   "metricFOB": "88500",
+   "metricKG": "500000"
+  },
+  {
+   "year": "2016",
+   "monthNumber": "12",
+   "state": "Piauí",
+   "metricFOB": "25970",
+   "metricKG": "122460"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "state": "Ceará",
+   "metricFOB": "15789386",
+   "metricKG": "76586706"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "state": "Paraná",
+   "metricFOB": "11793545",
+   "metricKG": "73472884"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "state": "São Paulo",
+   "metricFOB": "11486523",
+   "metricKG": "52033434"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "state": "Pará",
+   "metricFOB": "8986455",
+   "metricKG": "39787000"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "state": "Pernambuco",
+   "metricFOB": "8759505",
+   "metricKG": "39882030"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "state": "Bahia",
+   "metricFOB": "8368385",
+   "metricKG": "41726858"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "state": "Rio de Janeiro",
+   "metricFOB": "8198885",
+   "metricKG": "35949560"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "state": "Rio Grande do Sul",
+   "metricFOB": "5481839",
+   "metricKG": "30303840"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "state": "Paraíba",
+   "metricFOB": "5243307",
+   "metricKG": "24650771"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "state": "Rio Grande do Norte",
+   "metricFOB": "4645252",
+   "metricKG": "20521448"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "state": "Mato Grosso do Sul",
+   "metricFOB": "2328530",
+   "metricKG": "14640000"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "state": "Maranhão",
+   "metricFOB": "1634522",
+   "metricKG": "7350000"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "state": "Santa Catarina",
+   "metricFOB": "1215500",
+   "metricKG": "7500000"
   }
  ],
  "imp_urf_anual": [
@@ -34836,6 +37379,370 @@
    "country": "Argentina",
    "metricFOB": "7",
    "metricKG": "7"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Bangladesh",
+   "metricFOB": "63482841",
+   "metricKG": "282904965"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Vietnã",
+   "metricFOB": "41631139",
+   "metricKG": "186489655"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Quênia",
+   "metricFOB": "14531503",
+   "metricKG": "64174020"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Equador",
+   "metricFOB": "12064800",
+   "metricKG": "52800000"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "África do Sul",
+   "metricFOB": "8553216",
+   "metricKG": "37934930"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Mauritânia",
+   "metricFOB": "3249400",
+   "metricKG": "15400000"
+  },
+  {
+   "year": "2025",
+   "monthNumber": "12",
+   "country": "Panamá",
+   "metricFOB": "33",
+   "metricKG": "5"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Vietnã",
+   "metricFOB": "50911707",
+   "metricKG": "229582049"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Equador",
+   "metricFOB": "19663927",
+   "metricKG": "89937505"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Indonésia",
+   "metricFOB": "5486050",
+   "metricKG": "24725000"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Reino Unido",
+   "metricFOB": "125",
+   "metricKG": "20"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Libéria",
+   "metricFOB": "102",
+   "metricKG": "12"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Marshall, Ilhas",
+   "metricFOB": "76",
+   "metricKG": "10"
+  },
+  {
+   "year": "2024",
+   "monthNumber": "12",
+   "country": "Filipinas",
+   "metricFOB": "45",
+   "metricKG": "5"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Filipinas",
+   "metricFOB": "39842273",
+   "metricKG": "187300000"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Vietnã",
+   "metricFOB": "14029314",
+   "metricKG": "64219765"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Equador",
+   "metricFOB": "6196762",
+   "metricKG": "29000000"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Venezuela",
+   "metricFOB": "3164331",
+   "metricKG": "14783030"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Coreia do Sul",
+   "metricFOB": "16046",
+   "metricKG": "18000"
+  },
+  {
+   "year": "2023",
+   "monthNumber": "12",
+   "country": "Turquia",
+   "metricFOB": "56",
+   "metricKG": "10"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Indonésia",
+   "metricFOB": "55804758",
+   "metricKG": "163036941"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Arábia Saudita",
+   "metricFOB": "47345973",
+   "metricKG": "134979992"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Vietnã",
+   "metricFOB": "36097862",
+   "metricKG": "110236997"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "África do Sul",
+   "metricFOB": "29708097",
+   "metricKG": "84250960"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Venezuela",
+   "metricFOB": "10174048",
+   "metricKG": "30590081"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "República Centro-Africana",
+   "metricFOB": "2548002",
+   "metricKG": "6999993"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Libéria",
+   "metricFOB": "113",
+   "metricKG": "10"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Chipre",
+   "metricFOB": "29",
+   "metricKG": "4"
+  },
+  {
+   "year": "2022",
+   "monthNumber": "12",
+   "country": "Noruega",
+   "metricFOB": "11",
+   "metricKG": "1"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "Indonésia",
+   "metricFOB": "67420127",
+   "metricKG": "233765094"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "Arábia Saudita",
+   "metricFOB": "51884551",
+   "metricKG": "177415052"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "Vietnã",
+   "metricFOB": "20800850",
+   "metricKG": "70335013"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "Paquistão",
+   "metricFOB": "17287004",
+   "metricKG": "58999991"
+  },
+  {
+   "year": "2021",
+   "monthNumber": "12",
+   "country": "França",
+   "metricFOB": "2",
+   "metricKG": "0"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Vietnã",
+   "metricFOB": "15160810",
+   "metricKG": "69630995"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Paquistão",
+   "metricFOB": "12545440",
+   "metricKG": "65682992"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Indonésia",
+   "metricFOB": "12539987",
+   "metricKG": "66000001"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Israel",
+   "metricFOB": "10367225",
+   "metricKG": "53999993"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Panamá",
+   "metricFOB": "89",
+   "metricKG": "46"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Singapura",
+   "metricFOB": "20",
+   "metricKG": "12"
+  },
+  {
+   "year": "2020",
+   "monthNumber": "12",
+   "country": "Marshall, Ilhas",
+   "metricFOB": "14",
+   "metricKG": "8"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Vietnã",
+   "metricFOB": "6963000",
+   "metricKG": "36698004"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Libéria",
+   "metricFOB": "50",
+   "metricKG": "25"
+  },
+  {
+   "year": "2019",
+   "monthNumber": "12",
+   "country": "Canadá",
+   "metricFOB": "1",
+   "metricKG": "0"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Filipinas",
+   "metricFOB": "11375292",
+   "metricKG": "55927000"
+  },
+  {
+   "year": "2018",
+   "monthNumber": "12",
+   "country": "Marshall, Ilhas",
+   "metricFOB": "250",
+   "metricKG": "150"
+  },
+  {
+   "year": "2017",
+   "monthNumber": "12",
+   "country": "Vietnã",
+   "metricFOB": "7083941",
+   "metricKG": "40800000"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Vietnã",
+   "metricFOB": "20475243",
+   "metricKG": "120526565"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Tailândia",
+   "metricFOB": "18371482",
+   "metricKG": "110254020"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Filipinas",
+   "metricFOB": "10182425",
+   "metricKG": "73250000"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Colômbia",
+   "metricFOB": "5573233",
+   "metricKG": "33000000"
+  },
+  {
+   "year": "2015",
+   "monthNumber": "12",
+   "country": "Indonésia",
+   "metricFOB": "33936",
+   "metricKG": "209480"
   }
  ]
 }

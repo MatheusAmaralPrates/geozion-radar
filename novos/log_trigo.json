@@ -3,5 +3,8 @@
  "imp_pais_ncm_mensal": 1882,
  "imp_uf_mensal": 2022,
  "imp_urf_anual": 88,
- "exp_pais_mensal": 471
+ "exp_pais_mensal": 471,
+ "imp_pais_ncm_mensal_meses_restantes": 155,
+ "imp_uf_mensal_meses_restantes": 164,
+ "exp_pais_mensal_meses_restantes": 52
 }
