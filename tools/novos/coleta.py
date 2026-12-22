@@ -7,10 +7,11 @@ Partes (tools/novos/partes.txt):
   trigo   importações e exportações de trigo e farinha de trigo (Comex Stat/MDIC), por país, NCM, estado e ano
   anp     preço semanal nos postos (ANP, Levantamento de Preços de Combustíveis): resumos das últimas semanas e série por estado desde 2013
   cidades indicadores municipais abertos para o ranking de municípios (IBGE: estimativas, Censo, PIB, CEMPRE; INEP: IDEB; MTE: Novo CAGED; IPEA: Atlas da Violência)
+  fao9    maiores produtores mundiais (FAOSTAT, produção das lavouras) de alho, amendoim, batata-doce, fumo, mamão, manga e tangerina
 
 Grava tudo em novos/ (a workflow leva para a branch dados-brutos). O repositório é público:
 nada de dado pessoal; o log mostra só contagens, nomes de arquivo e erros.
-Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades|cidades2|cidades3
+Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades|cidades2|cidades3|fao9
 """
 import datetime as dt, html as H, io, json, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
 
@@ -841,9 +842,77 @@ def cidades3():
     tenta('ideb', ideb)
 
 
+def fao9():
+    # FAOSTAT, domínio QCL (produção das lavouras), arquivo em massa normalizado: só a linha "Production" das culturas abaixo.
+    # Saída: novos/fao9.json com o total mundial, os 15 maiores países, Brasil e EUA no último ano publicado (e no anterior).
+    import zipfile, csv
+    ITENS = {'alho': r'garlic', 'amendoim': r'^groundnuts', 'batatadoce': r'^sweet potatoes', 'fumo': r'^unmanufactured tobacco',
+             'mamao': r'^papayas', 'manga': r'^mangoes', 'tangerina': r'^tangerines'}
+    urls = ['https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip',
+            'https://fenixservices.fao.org/faostat/static/bulkdownloads/Production_Crops_Livestock_E_All_Data_(Normalized).zip']
+    z = None
+    for u in urls:
+        try:
+            b = baixa(u, 900)
+            z = zipfile.ZipFile(io.BytesIO(b))
+            log('fao9_fonte', f'{u} ({len(b) // 1_000_000} MB)')
+            break
+        except Exception as e:
+            log('fao9_erro_' + u.split('/')[2], f'{type(e).__name__}: {str(e)[:150]}')
+    if not z:
+        return
+    nomes = [n for n in z.namelist() if n.lower().endswith('.csv') and 'all_data' in n.lower()]
+    log('fao9_arquivos', z.namelist())
+    f = z.open(nomes[0])   # lido em fluxo (o CSV tem centenas de MB); nomes de países em inglês, latin-1 basta
+    R = csv.reader(io.TextIOWrapper(f, encoding='latin-1', newline=''))
+    H_ = [h.strip().strip('\ufeff').strip('ï»¿') for h in next(R)]
+    log('fao9_colunas', H_)
+    ix = {k: H_.index(k) for k in ['Area Code', 'Area Code (M49)', 'Area', 'Item Code', 'Item', 'Element', 'Year', 'Unit', 'Value'] if k in H_}
+    if len(ix) < 9:
+        log('fao9_erro_colunas', sorted(set(['Area Code', 'Area Code (M49)', 'Area', 'Item Code', 'Item', 'Element', 'Year', 'Unit', 'Value']) - set(ix)))
+        return
+    dados, itens_achados = {}, {}
+    for r in R:
+        if r[ix['Element']] != 'Production':
+            continue
+        item = r[ix['Item']]
+        k = next((k for k, rx in ITENS.items() if re.search(rx, item, re.I)), None)
+        if not k:
+            continue
+        try:
+            y, v = int(r[ix['Year']]), float(r[ix['Value']])
+        except ValueError:
+            continue
+        if y < 2018:
+            continue
+        itens_achados.setdefault(k, {})[item] = r[ix['Item Code']] + ' · ' + r[ix['Unit']]
+        dados.setdefault((k, item), []).append((int(r[ix['Area Code']]), r[ix['Area Code (M49)']].strip("'"), r[ix['Area']], y, v))
+    log('fao9_itens', itens_achados)
+    out = {'fonte': 'FAOSTAT, Crops and livestock products (QCL), arquivo em massa normalizado', 'gerado': dt.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ'), 'culturas': {}}
+    for (k, item), L in dados.items():
+        anos = sorted({x[3] for x in L if x[0] < 5000 and x[4] > 0})
+        if not anos:
+            continue
+        Y = anos[-1]
+        def ano(y):
+            P = [x for x in L if x[3] == y and x[0] < 5000 and x[0] != 351 and x[4] > 0]   # 351 = China (agregado); fica China continental (41)
+            P.sort(key=lambda x: -x[4])
+            return P
+        P, P0 = ano(Y), ano(Y - 1)
+        mundo = next((x[4] for x in L if x[3] == Y and x[0] == 5000), None)
+        ant = {x[0]: x[4] for x in P0}
+        rk = lambda nome: next(({'pos': i + 1, 't': x[4], 'm49': x[1]} for i, x in enumerate(P) if x[2] == nome), None)
+        out['culturas'].setdefault(k, []).append({'item': item, 'ano': Y, 'mundo_t': mundo, 'n_paises': len(P),
+            'top': [{'pos': i + 1, 'area': x[2], 'm49': x[1], 't': x[4], 't_ano_anterior': ant.get(x[0])} for i, x in enumerate(P[:15])],
+            'brasil': rk('Brazil'), 'eua': rk('United States of America'),
+            'mundo_ano_anterior': next((x[4] for x in L if x[3] == Y - 1 and x[0] == 5000), None)})
+        log(f'fao9_{k}', f'{item} {Y}: mundo {mundo}; 1º {P[0][2]} {P[0][4]:.0f} t; Brasil {rk("Brazil")}')
+    grava('fao9.json', out)
+
+
 if __name__ == '__main__':
     parte = sys.argv[sys.argv.index('--parte') + 1]
     try:
-        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades, 'cidades2': cidades2, 'cidades3': cidades3}[parte]()
+        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades, 'cidades2': cidades2, 'cidades3': cidades3, 'fao9': fao9}[parte]()
     finally:
         grava(f'log_{parte}.json', LOG)
