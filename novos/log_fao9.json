@@ -1,0 +1,56 @@
+{
+ "fao9_fonte": "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip (33 MB)",
+ "fao9_arquivos": [
+  "Production_Crops_Livestock_E_All_Data_(Normalized).csv",
+  "Production_Crops_Livestock_E_AreaCodes.csv",
+  "Production_Crops_Livestock_E_Elements.csv",
+  "Production_Crops_Livestock_E_Flags.csv",
+  "Production_Crops_Livestock_E_ItemCodes.csv"
+ ],
+ "fao9_colunas": [
+  "Area Code",
+  "Area Code (M49)",
+  "Area",
+  "Item Code",
+  "Item Code (CPC)",
+  "Item",
+  "Element Code",
+  "Element",
+  "Year Code",
+  "Year",
+  "Unit",
+  "Value",
+  "Flag",
+  "Note"
+ ],
+ "fao9_itens": {
+  "alho": {
+   "Green garlic": "406 · t"
+  },
+  "tangerina": {
+   "Tangerines, mandarins, clementines": "495 · t"
+  },
+  "fumo": {
+   "Unmanufactured tobacco": "826 · t"
+  },
+  "amendoim": {
+   "Groundnuts, excluding shelled": "242 · t"
+  },
+  "manga": {
+   "Mangoes, guavas and mangosteens": "571 · t"
+  },
+  "batatadoce": {
+   "Sweet potatoes": "122 · t"
+  },
+  "mamao": {
+   "Papayas": "600 · t"
+  }
+ },
+ "fao9_alho": "Green garlic 2024: mundo 29690764.0; 1º China, mainland 21645771 t; Brasil {'pos': 12, 't': 172832.0, 'm49': '076'}",
+ "fao9_tangerina": "Tangerines, mandarins, clementines 2024: mundo 51917893.39; 1º China, mainland 27000000 t; Brasil {'pos': 7, 't': 1016575.0, 'm49': '076'}",
+ "fao9_fumo": "Unmanufactured tobacco 2024: mundo 6048229.88; 1º China, mainland 2256400 t; Brasil {'pos': 3, 't': 637749.0, 'm49': '076'}",
+ "fao9_amendoim": "Groundnuts, excluding shelled 2024: mundo 57563380.51; 1º China, mainland 19613100 t; Brasil {'pos': 10, 't': 806064.0, 'm49': '076'}",
+ "fao9_manga": "Mangoes, guavas and mangosteens 2024: mundo 62211834.5; 1º India 27766261 t; Brasil {'pos': 5, 't': 2395931.0, 'm49': '076'}",
+ "fao9_batatadoce": "Sweet potatoes 2024: mundo 90930337.83; 1º China, mainland 51354274 t; Brasil {'pos': 14, 't': 970050.0, 'm49': '076'}",
+ "fao9_mamao": "Papayas 2024: mundo 14654817.67; 1º India 5292173 t; Brasil {'pos': 4, 't': 1149300.0, 'm49': '076'}"
+}

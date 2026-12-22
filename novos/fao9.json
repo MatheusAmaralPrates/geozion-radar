@@ -1,0 +1,888 @@
+{
+ "fonte": "FAOSTAT, Crops and livestock products (QCL), arquivo em massa normalizado",
+ "gerado": "2026-12-22T18:31Z",
+ "culturas": {
+  "alho": [
+   {
+    "item": "Green garlic",
+    "ano": 2024,
+    "mundo_t": 29690764.0,
+    "n_paises": 103,
+    "top": [
+     {
+      "pos": 1,
+      "area": "China, mainland",
+      "m49": "156",
+      "t": 21645770.92,
+      "t_ano_anterior": 21570526.46
+     },
+     {
+      "pos": 2,
+      "area": "India",
+      "m49": "356",
+      "t": 3239000.0,
+      "t_ano_anterior": 3316000.0
+     },
+     {
+      "pos": 3,
+      "area": "Egypt",
+      "m49": "818",
+      "t": 558228.44,
+      "t_ano_anterior": 589397.0
+     },
+     {
+      "pos": 4,
+      "area": "Bangladesh",
+      "m49": "050",
+      "t": 527665.0,
+      "t_ano_anterior": 548907.0
+     },
+     {
+      "pos": 5,
+      "area": "Republic of Korea",
+      "m49": "410",
+      "t": 284936.0,
+      "t_ano_anterior": 318220.0
+     },
+     {
+      "pos": 6,
+      "area": "Spain",
+      "m49": "724",
+      "t": 245700.0,
+      "t_ano_anterior": 194340.0
+     },
+     {
+      "pos": 7,
+      "area": "Uzbekistan",
+      "m49": "860",
+      "t": 238265.72,
+      "t_ano_anterior": 225951.8
+     },
+     {
+      "pos": 8,
+      "area": "Algeria",
+      "m49": "012",
+      "t": 237374.54,
+      "t_ano_anterior": 218048.69
+     },
+     {
+      "pos": 9,
+      "area": "Ethiopia",
+      "m49": "231",
+      "t": 215517.4,
+      "t_ano_anterior": 221483.05
+     },
+     {
+      "pos": 10,
+      "area": "Myanmar",
+      "m49": "104",
+      "t": 208833.62,
+      "t_ano_anterior": 207447.21
+     },
+     {
+      "pos": 11,
+      "area": "Ukraine",
+      "m49": "804",
+      "t": 187700.0,
+      "t_ano_anterior": 186350.0
+     },
+     {
+      "pos": 12,
+      "area": "Brazil",
+      "m49": "076",
+      "t": 172832.0,
+      "t_ano_anterior": 184844.0
+     },
+     {
+      "pos": 13,
+      "area": "United States of America",
+      "m49": "840",
+      "t": 165743.0,
+      "t_ano_anterior": 174951.0
+     },
+     {
+      "pos": 14,
+      "area": "Argentina",
+      "m49": "032",
+      "t": 156790.68,
+      "t_ano_anterior": 157090.3
+     },
+     {
+      "pos": 15,
+      "area": "Russian Federation",
+      "m49": "643",
+      "t": 134330.92,
+      "t_ano_anterior": 146661.9
+     }
+    ],
+    "brasil": {
+     "pos": 12,
+     "t": 172832.0,
+     "m49": "076"
+    },
+    "eua": {
+     "pos": 13,
+     "t": 165743.0,
+     "m49": "840"
+    },
+    "mundo_ano_anterior": 29738921.26
+   }
+  ],
+  "tangerina": [
+   {
+    "item": "Tangerines, mandarins, clementines",
+    "ano": 2024,
+    "mundo_t": 51917893.39,
+    "n_paises": 72,
+    "top": [
+     {
+      "pos": 1,
+      "area": "China, mainland",
+      "m49": "156",
+      "t": 27000000.0,
+      "t_ano_anterior": 26900000.0
+     },
+     {
+      "pos": 2,
+      "area": "India",
+      "m49": "356",
+      "t": 6075893.0,
+      "t_ano_anterior": 6178000.0
+     },
+     {
+      "pos": 3,
+      "area": "Pakistan",
+      "m49": "586",
+      "t": 2044613.0,
+      "t_ano_anterior": 1961910.0
+     },
+     {
+      "pos": 4,
+      "area": "TÃ¼rkiye",
+      "m49": "792",
+      "t": 1988000.0,
+      "t_ano_anterior": 2952775.0
+     },
+     {
+      "pos": 5,
+      "area": "Spain",
+      "m49": "724",
+      "t": 1815520.0,
+      "t_ano_anterior": 1862300.0
+     },
+     {
+      "pos": 6,
+      "area": "Egypt",
+      "m49": "818",
+      "t": 1265813.33,
+      "t_ano_anterior": 1269682.0
+     },
+     {
+      "pos": 7,
+      "area": "Brazil",
+      "m49": "076",
+      "t": 1016575.0,
+      "t_ano_anterior": 1052241.0
+     },
+     {
+      "pos": 8,
+      "area": "United States of America",
+      "m49": "840",
+      "t": 1013330.0,
+      "t_ano_anterior": 873620.0
+     },
+     {
+      "pos": 9,
+      "area": "Morocco",
+      "m49": "504",
+      "t": 851034.27,
+      "t_ano_anterior": 871476.25
+     },
+     {
+      "pos": 10,
+      "area": "Italy",
+      "m49": "380",
+      "t": 825600.0,
+      "t_ano_anterior": 836990.0
+     },
+     {
+      "pos": 11,
+      "area": "South Africa",
+      "m49": "710",
+      "t": 770000.0,
+      "t_ano_anterior": 723000.0
+     },
+     {
+      "pos": 12,
+      "area": "Peru",
+      "m49": "604",
+      "t": 651352.52,
+      "t_ano_anterior": 656125.1
+     },
+     {
+      "pos": 13,
+      "area": "Republic of Korea",
+      "m49": "410",
+      "t": 640229.34,
+      "t_ano_anterior": 607766.0
+     },
+     {
+      "pos": 14,
+      "area": "Japan",
+      "m49": "392",
+      "t": 632979.51,
+      "t_ano_anterior": 681600.0
+     },
+     {
+      "pos": 15,
+      "area": "Iran (Islamic Republic of)",
+      "m49": "364",
+      "t": 618942.55,
+      "t_ano_anterior": 743052.48
+     }
+    ],
+    "brasil": {
+     "pos": 7,
+     "t": 1016575.0,
+     "m49": "076"
+    },
+    "eua": {
+     "pos": 8,
+     "t": 1013330.0,
+     "m49": "840"
+    },
+    "mundo_ano_anterior": 52833869.75
+   }
+  ],
+  "fumo": [
+   {
+    "item": "Unmanufactured tobacco",
+    "ano": 2024,
+    "mundo_t": 6048229.88,
+    "n_paises": 118,
+    "top": [
+     {
+      "pos": 1,
+      "area": "China, mainland",
+      "m49": "156",
+      "t": 2256400.0,
+      "t_ano_anterior": 2296700.0
+     },
+     {
+      "pos": 2,
+      "area": "India",
+      "m49": "356",
+      "t": 727202.88,
+      "t_ano_anterior": 727360.54
+     },
+     {
+      "pos": 3,
+      "area": "Brazil",
+      "m49": "076",
+      "t": 637749.0,
+      "t_ano_anterior": 681399.0
+     },
+     {
+      "pos": 4,
+      "area": "Indonesia",
+      "m49": "360",
+      "t": 353386.0,
+      "t_ano_anterior": 286510.0
+     },
+     {
+      "pos": 5,
+      "area": "Zimbabwe",
+      "m49": "716",
+      "t": 236815.0,
+      "t_ano_anterior": 194828.2
+     },
+     {
+      "pos": 6,
+      "area": "Pakistan",
+      "m49": "586",
+      "t": 184982.0,
+      "t_ano_anterior": 151865.0
+     },
+     {
+      "pos": 7,
+      "area": "United States of America",
+      "m49": "840",
+      "t": 147520.0,
+      "t_ano_anterior": 194480.0
+     },
+     {
+      "pos": 8,
+      "area": "Malawi",
+      "m49": "454",
+      "t": 119957.29,
+      "t_ano_anterior": 120056.0
+     },
+     {
+      "pos": 9,
+      "area": "United Republic of Tanzania",
+      "m49": "834",
+      "t": 117464.0,
+      "t_ano_anterior": 122859.0
+     },
+     {
+      "pos": 10,
+      "area": "TÃ¼rkiye",
+      "m49": "792",
+      "t": 108000.0,
+      "t_ano_anterior": 85510.0
+     },
+     {
+      "pos": 11,
+      "area": "Bangladesh",
+      "m49": "050",
+      "t": 97814.0,
+      "t_ano_anterior": 86583.0
+     },
+     {
+      "pos": 12,
+      "area": "Mozambique",
+      "m49": "508",
+      "t": 92343.0,
+      "t_ano_anterior": 65800.0
+     },
+     {
+      "pos": 13,
+      "area": "Democratic People's Republic of Korea",
+      "m49": "408",
+      "t": 88035.75,
+      "t_ano_anterior": 87715.72
+     },
+     {
+      "pos": 14,
+      "area": "Argentina",
+      "m49": "032",
+      "t": 80786.0,
+      "t_ano_anterior": 87410.0
+     },
+     {
+      "pos": 15,
+      "area": "Thailand",
+      "m49": "764",
+      "t": 66285.29,
+      "t_ano_anterior": 66437.8
+     }
+    ],
+    "brasil": {
+     "pos": 3,
+     "t": 637749.0,
+     "m49": "076"
+    },
+    "eua": {
+     "pos": 7,
+     "t": 147520.0,
+     "m49": "840"
+    },
+    "mundo_ano_anterior": 5993406.8
+   }
+  ],
+  "amendoim": [
+   {
+    "item": "Groundnuts, excluding shelled",
+    "ano": 2024,
+    "mundo_t": 57563380.51,
+    "n_paises": 108,
+    "top": [
+     {
+      "pos": 1,
+      "area": "China, mainland",
+      "m49": "156",
+      "t": 19613100.0,
+      "t_ano_anterior": 19230700.0
+     },
+     {
+      "pos": 2,
+      "area": "India",
+      "m49": "356",
+      "t": 11945539.43,
+      "t_ano_anterior": 10395061.13
+     },
+     {
+      "pos": 3,
+      "area": "Nigeria",
+      "m49": "566",
+      "t": 4300000.0,
+      "t_ano_anterior": 4300000.0
+     },
+     {
+      "pos": 4,
+      "area": "United States of America",
+      "m49": "840",
+      "t": 2924770.0,
+      "t_ano_anterior": 2666020.0
+     },
+     {
+      "pos": 5,
+      "area": "Myanmar",
+      "m49": "104",
+      "t": 1721626.24,
+      "t_ano_anterior": 1784925.48
+     },
+     {
+      "pos": 6,
+      "area": "Sudan",
+      "m49": "729",
+      "t": 1683800.0,
+      "t_ano_anterior": 1385800.0
+     },
+     {
+      "pos": 7,
+      "area": "Senegal",
+      "m49": "686",
+      "t": 1681953.41,
+      "t_ano_anterior": 1675329.0
+     },
+     {
+      "pos": 8,
+      "area": "Argentina",
+      "m49": "032",
+      "t": 1482827.0,
+      "t_ano_anterior": 962674.0
+     },
+     {
+      "pos": 9,
+      "area": "Guinea",
+      "m49": "324",
+      "t": 1000000.0,
+      "t_ano_anterior": 1000000.0
+     },
+     {
+      "pos": 10,
+      "area": "Brazil",
+      "m49": "076",
+      "t": 806064.0,
+      "t_ano_anterior": 875205.0
+     },
+     {
+      "pos": 11,
+      "area": "United Republic of Tanzania",
+      "m49": "834",
+      "t": 760000.0,
+      "t_ano_anterior": 586216.0
+     },
+     {
+      "pos": 12,
+      "area": "Chad",
+      "m49": "148",
+      "t": 692960.0,
+      "t_ano_anterior": 782177.0
+     },
+     {
+      "pos": 13,
+      "area": "Niger",
+      "m49": "562",
+      "t": 676651.32,
+      "t_ano_anterior": 560412.77
+     },
+     {
+      "pos": 14,
+      "area": "Ghana",
+      "m49": "288",
+      "t": 625000.0,
+      "t_ano_anterior": 636000.0
+     },
+     {
+      "pos": 15,
+      "area": "Burkina Faso",
+      "m49": "854",
+      "t": 611270.54,
+      "t_ano_anterior": 683183.07
+     }
+    ],
+    "brasil": {
+     "pos": 10,
+     "t": 806064.0,
+     "m49": "076"
+    },
+    "eua": {
+     "pos": 4,
+     "t": 2924770.0,
+     "m49": "840"
+    },
+    "mundo_ano_anterior": 54922028.18
+   }
+  ],
+  "manga": [
+   {
+    "item": "Mangoes, guavas and mangosteens",
+    "ano": 2024,
+    "mundo_t": 62211834.5,
+    "n_paises": 101,
+    "top": [
+     {
+      "pos": 1,
+      "area": "India",
+      "m49": "356",
+      "t": 27766261.0,
+      "t_ano_anterior": 26236000.0
+     },
+     {
+      "pos": 2,
+      "area": "Indonesia",
+      "m49": "360",
+      "t": 4136617.06,
+      "t_ano_anterior": 4104448.7
+     },
+     {
+      "pos": 3,
+      "area": "China, mainland",
+      "m49": "156",
+      "t": 4075417.86,
+      "t_ano_anterior": 3854344.74
+     },
+     {
+      "pos": 4,
+      "area": "Mexico",
+      "m49": "484",
+      "t": 2650033.78,
+      "t_ano_anterior": 2706107.45
+     },
+     {
+      "pos": 5,
+      "area": "Brazil",
+      "m49": "076",
+      "t": 2395931.0,
+      "t_ano_anterior": 2344121.0
+     },
+     {
+      "pos": 6,
+      "area": "Pakistan",
+      "m49": "586",
+      "t": 2146168.0,
+      "t_ano_anterior": 2902140.0
+     },
+     {
+      "pos": 7,
+      "area": "Bangladesh",
+      "m49": "050",
+      "t": 2100639.0,
+      "t_ano_anterior": 1508547.0
+     },
+     {
+      "pos": 8,
+      "area": "Egypt",
+      "m49": "818",
+      "t": 1863396.0,
+      "t_ano_anterior": 1793308.0
+     },
+     {
+      "pos": 9,
+      "area": "Viet Nam",
+      "m49": "704",
+      "t": 1552907.0,
+      "t_ano_anterior": 1498205.69
+     },
+     {
+      "pos": 10,
+      "area": "Thailand",
+      "m49": "764",
+      "t": 1486723.0,
+      "t_ano_anterior": 1618789.0
+     },
+     {
+      "pos": 11,
+      "area": "Malawi",
+      "m49": "454",
+      "t": 1384976.44,
+      "t_ano_anterior": 1357653.0
+     },
+     {
+      "pos": 12,
+      "area": "Nigeria",
+      "m49": "566",
+      "t": 960530.46,
+      "t_ano_anterior": 960454.75
+     },
+     {
+      "pos": 13,
+      "area": "Kenya",
+      "m49": "404",
+      "t": 782953.0,
+      "t_ano_anterior": 788237.0
+     },
+     {
+      "pos": 14,
+      "area": "Philippines",
+      "m49": "608",
+      "t": 778037.89,
+      "t_ano_anterior": 799247.49
+     },
+     {
+      "pos": 15,
+      "area": "Sudan",
+      "m49": "729",
+      "t": 727199.71,
+      "t_ano_anterior": 724564.61
+     }
+    ],
+    "brasil": {
+     "pos": 5,
+     "t": 2395931.0,
+     "m49": "076"
+    },
+    "eua": {
+     "pos": 82,
+     "t": 1180.15,
+     "m49": "840"
+    },
+    "mundo_ano_anterior": 60560867.97
+   }
+  ],
+  "batatadoce": [
+   {
+    "item": "Sweet potatoes",
+    "ano": 2024,
+    "mundo_t": 90930337.83,
+    "n_paises": 112,
+    "top": [
+     {
+      "pos": 1,
+      "area": "China, mainland",
+      "m49": "156",
+      "t": 51354274.35,
+      "t_ano_anterior": 51400818.08
+     },
+     {
+      "pos": 2,
+      "area": "Malawi",
+      "m49": "454",
+      "t": 7980472.78,
+      "t_ano_anterior": 7609426.0
+     },
+     {
+      "pos": 3,
+      "area": "Nigeria",
+      "m49": "566",
+      "t": 4091239.04,
+      "t_ano_anterior": 4084517.8
+     },
+     {
+      "pos": 4,
+      "area": "United Republic of Tanzania",
+      "m49": "834",
+      "t": 2227515.07,
+      "t_ano_anterior": 1798000.0
+     },
+     {
+      "pos": 5,
+      "area": "Angola",
+      "m49": "024",
+      "t": 2123503.0,
+      "t_ano_anterior": 1997930.0
+     },
+     {
+      "pos": 6,
+      "area": "Indonesia",
+      "m49": "360",
+      "t": 1479470.0,
+      "t_ano_anterior": 1559181.12
+     },
+     {
+      "pos": 7,
+      "area": "Rwanda",
+      "m49": "646",
+      "t": 1398268.09,
+      "t_ano_anterior": 1312377.62
+     },
+     {
+      "pos": 8,
+      "area": "India",
+      "m49": "356",
+      "t": 1305997.0,
+      "t_ano_anterior": 1289000.0
+     },
+     {
+      "pos": 9,
+      "area": "Madagascar",
+      "m49": "450",
+      "t": 1298146.95,
+      "t_ano_anterior": 1301244.0
+     },
+     {
+      "pos": 10,
+      "area": "Ethiopia",
+      "m49": "231",
+      "t": 1185147.99,
+      "t_ano_anterior": 1330535.87
+     },
+     {
+      "pos": 11,
+      "area": "United States of America",
+      "m49": "840",
+      "t": 1119285.0,
+      "t_ano_anterior": 1137882.0
+     },
+     {
+      "pos": 12,
+      "area": "Uganda",
+      "m49": "800",
+      "t": 1026776.85,
+      "t_ano_anterior": 1194000.0
+     },
+     {
+      "pos": 13,
+      "area": "Viet Nam",
+      "m49": "704",
+      "t": 972890.0,
+      "t_ano_anterior": 914712.62
+     },
+     {
+      "pos": 14,
+      "area": "Brazil",
+      "m49": "076",
+      "t": 970050.0,
+      "t_ano_anterior": 925084.0
+     },
+     {
+      "pos": 15,
+      "area": "Burundi",
+      "m49": "108",
+      "t": 944229.32,
+      "t_ano_anterior": 960000.0
+     }
+    ],
+    "brasil": {
+     "pos": 14,
+     "t": 970050.0,
+     "m49": "076"
+    },
+    "eua": {
+     "pos": 11,
+     "t": 1119285.0,
+     "m49": "840"
+    },
+    "mundo_ano_anterior": 89943292.66
+   }
+  ],
+  "mamao": [
+   {
+    "item": "Papayas",
+    "ano": 2024,
+    "mundo_t": 14654817.67,
+    "n_paises": 72,
+    "top": [
+     {
+      "pos": 1,
+      "area": "India",
+      "m49": "356",
+      "t": 5292173.0,
+      "t_ano_anterior": 5240000.0
+     },
+     {
+      "pos": 2,
+      "area": "Dominican Republic",
+      "m49": "214",
+      "t": 1942660.17,
+      "t_ano_anterior": 1586784.27
+     },
+     {
+      "pos": 3,
+      "area": "Indonesia",
+      "m49": "360",
+      "t": 1206915.97,
+      "t_ano_anterior": 1238692.13
+     },
+     {
+      "pos": 4,
+      "area": "Brazil",
+      "m49": "076",
+      "t": 1149300.0,
+      "t_ano_anterior": 1139711.0
+     },
+     {
+      "pos": 5,
+      "area": "Mexico",
+      "m49": "484",
+      "t": 1142854.52,
+      "t_ano_anterior": 1148545.61
+     },
+     {
+      "pos": 6,
+      "area": "Nigeria",
+      "m49": "566",
+      "t": 886528.62,
+      "t_ano_anterior": 880551.67
+     },
+     {
+      "pos": 7,
+      "area": "China, mainland",
+      "m49": "156",
+      "t": 587829.09,
+      "t_ano_anterior": 560959.71
+     },
+     {
+      "pos": 8,
+      "area": "Democratic Republic of the Congo",
+      "m49": "180",
+      "t": 207573.18,
+      "t_ano_anterior": 208177.73
+     },
+     {
+      "pos": 9,
+      "area": "Peru",
+      "m49": "604",
+      "t": 167728.83,
+      "t_ano_anterior": 171510.4
+     },
+     {
+      "pos": 10,
+      "area": "Venezuela (Bolivarian Republic of)",
+      "m49": "862",
+      "t": 167340.36,
+      "t_ano_anterior": 165783.0
+     },
+     {
+      "pos": 11,
+      "area": "Colombia",
+      "m49": "170",
+      "t": 166530.7,
+      "t_ano_anterior": 178470.72
+     },
+     {
+      "pos": 12,
+      "area": "Thailand",
+      "m49": "764",
+      "t": 161768.6,
+      "t_ano_anterior": 162075.32
+     },
+     {
+      "pos": 13,
+      "area": "Philippines",
+      "m49": "608",
+      "t": 149214.22,
+      "t_ano_anterior": 156520.71
+     },
+     {
+      "pos": 14,
+      "area": "Bangladesh",
+      "m49": "050",
+      "t": 146157.0,
+      "t_ano_anterior": 145316.0
+     },
+     {
+      "pos": 15,
+      "area": "Viet Nam",
+      "m49": "704",
+      "t": 134967.0,
+      "t_ano_anterior": 132440.91
+     }
+    ],
+    "brasil": {
+     "pos": 4,
+     "t": 1149300.0,
+     "m49": "076"
+    },
+    "eua": {
+     "pos": 44,
+     "t": 4990.0,
+     "m49": "840"
+    },
+    "mundo_ano_anterior": 14258268.62
+   }
+  ]
+ }
+}
