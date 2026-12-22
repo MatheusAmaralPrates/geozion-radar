@@ -1,0 +1,2101 @@
+{
+ "6579": {
+  "id": "6579",
+  "nome": "População residente estimada",
+  "pesquisa": "Estimativas de População",
+  "assunto": "Geral",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    9324,
+    "População residente estimada",
+    "Pessoas"
+   ]
+  ],
+  "classificacoes": [],
+  "periodos": [
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2024",
+   "2025",
+   "2026"
+  ]
+ },
+ "4709": {
+  "id": "4709",
+  "nome": "População residente, Variação absoluta de população residente e Taxa de crescimento geométrico",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Pessoas",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    93,
+    "População residente",
+    "Pessoas"
+   ],
+   [
+    5936,
+    "Variação absoluta da população residente 2010 compatibilizada",
+    "Pessoas"
+   ],
+   [
+    10605,
+    "Taxa de crescimento geométrico",
+    "%"
+   ]
+  ],
+  "classificacoes": [],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "9514": {
+  "id": "9514",
+  "nome": "População residente, por sexo, idade e forma de declaração da idade",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Pessoas",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    93,
+    "População residente",
+    "Pessoas"
+   ],
+   [
+    1000093,
+    "População residente - percentual do total geral",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    287,
+    "Idade",
+    134
+   ],
+   [
+    286,
+    "Forma de declaração da idade",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "5938": {
+  "id": "5938",
+  "nome": "Produto interno bruto a preços correntes, impostos, líquidos de subsídios, sobre produtos a preços correntes e valor adicionado bruto a preços correntes total e por atividade econômica, e respectivas participações - Referência 2010",
+  "pesquisa": "Produto Interno Bruto dos Municípios",
+  "assunto": "Contas Nacionais e Regionais",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N8",
+    "N9",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    37,
+    "Produto Interno Bruto a preços correntes",
+    "Mil Reais"
+   ],
+   [
+    553,
+    "Participação do produto interno bruto a preços correntes no produto interno bruto a preços correntes da microrregião geográfica",
+    "%"
+   ],
+   [
+    552,
+    "Participação do produto interno bruto a preços correntes no produto interno bruto a preços correntes da mesorregião geográfica",
+    "%"
+   ],
+   [
+    497,
+    "Participação do produto interno bruto a preços correntes no produto interno bruto a preços correntes da unidade da federação",
+    "%"
+   ],
+   [
+    530,
+    "Participação do produto interno bruto a preços correntes no produto interno bruto a preços correntes da grande região",
+    "%"
+   ],
+   [
+    496,
+    "Participação do produto interno bruto a preços correntes no produto interno bruto a preços correntes do Brasil",
+    "%"
+   ],
+   [
+    543,
+    "Impostos, líquidos de subsídios, sobre produtos a preços correntes",
+    "Mil Reais"
+   ],
+   [
+    571,
+    "Participação dos impostos, líquidos de subsídios, sobre produtos a preços correntes nos impostos, líquidos de subsídios, sobre produtos a preços correntes da microrregião geográfica",
+    "%"
+   ],
+   [
+    570,
+    "Participação dos impostos, líquidos de subsídios, sobre produtos a preços correntes nos impostos, líquidos de subsídios, sobre produtos a preços correntes da mesorregião geográfica",
+    "%"
+   ],
+   [
+    545,
+    "Participação dos impostos, líquidos de subsídios, sobre produtos a preços correntes nos impostos, líquidos de subsídios, sobre produtos a preços correntes da unidade da federação",
+    "%"
+   ],
+   [
+    551,
+    "Participação dos impostos, líquidos de subsídios, sobre produtos a preços correntes nos impostos, líquidos de subsídios, sobre produtos a preços correntes da grande região",
+    "%"
+   ],
+   [
+    544,
+    "Participação dos impostos, líquidos de subsídios, sobre produtos a preços correntes nos impostos, líquidos de subsídios, sobre produtos a preços correntes do Brasil",
+    "%"
+   ],
+   [
+    498,
+    "Valor adicionado bruto a preços correntes total",
+    "Mil Reais"
+   ],
+   [
+    555,
+    "Participação do valor adicionado bruto a preços correntes total no valor adicionado bruto a preços correntes total da microrregião geográfica",
+    "%"
+   ],
+   [
+    554,
+    "Participação do valor adicionado bruto a preços correntes total no valor adicionado bruto a preços correntes total da mesorregião geográfica",
+    "%"
+   ],
+   [
+    500,
+    "Participação do valor adicionado bruto a preços correntes total no valor adicionado bruto a preços correntes total da unidade da federação",
+    "%"
+   ],
+   [
+    546,
+    "Participação do valor adicionado bruto a preços correntes total no valor adicionado bruto a preços correntes total da grande região",
+    "%"
+   ],
+   [
+    499,
+    "Participação do valor adicionado bruto a preços correntes total no valor adicionado bruto a preços correntes total do Brasil",
+    "%"
+   ],
+   [
+    513,
+    "Valor adicionado bruto a preços correntes da agropecuária",
+    "Mil Reais"
+   ],
+   [
+    516,
+    "Participação do valor adicionado bruto a preços correntes da agropecuária no valor adicionado bruto a preços correntes total",
+    "%"
+   ],
+   [
+    557,
+    "Participação do valor adicionado bruto a preços correntes da agropecuária no valor adicionado bruto a preços correntes da agropecuária da microrregião geográfica",
+    "%"
+   ],
+   [
+    556,
+    "Participação do valor adicionado bruto a preços correntes da agropecuária no valor adicionado bruto a preços correntes da agropecuária da mesorregião geográfica",
+    "%"
+   ],
+   [
+    515,
+    "Participação do valor adicionado bruto a preços correntes da agropecuária no valor adicionado bruto a preços correntes da agropecuária da unidade da federação",
+    "%"
+   ],
+   [
+    547,
+    "Participação do valor adicionado bruto a preços correntes da agropecuária no valor adicionado bruto a preços correntes da agropecuária da grande região",
+    "%"
+   ],
+   [
+    514,
+    "Participação do valor adicionado bruto a preços correntes da agropecuária no valor adicionado bruto a preços correntes da agropecuária do Brasil",
+    "%"
+   ],
+   [
+    517,
+    "Valor adicionado bruto a preços correntes da indústria",
+    "Mil Reais"
+   ],
+   [
+    520,
+    "Participação do valor adicionado bruto a preços correntes da indústria no valor adicionado bruto a preços correntes total",
+    "%"
+   ],
+   [
+    559,
+    "Participação do valor adicionado bruto a preços correntes da indústria no valor adicionado bruto a preços correntes da indústria da microrregião geográfica",
+    "%"
+   ],
+   [
+    558,
+    "Participação do valor adicionado bruto a preços correntes da indústria no valor adicionado bruto a preços correntes da indústria da mesorregião geográfica",
+    "%"
+   ],
+   [
+    519,
+    "Participação do valor adicionado bruto a preços correntes da indústria no valor adicionado bruto a preços correntes da indústria da unidade da federação",
+    "%"
+   ],
+   [
+    548,
+    "Participação do valor adicionado bruto a preços correntes da indústria no valor adicionado bruto a preços correntes da indústria da grande região",
+    "%"
+   ],
+   [
+    518,
+    "Participação do valor adicionado bruto a preços correntes da indústria no valor adicionado bruto a preços correntes da indústria do Brasil",
+    "%"
+   ],
+   [
+    6575,
+    "Valor adicionado bruto a preços correntes dos serviços, exclusive administração, defesa, educação e saúde públicas e seguridade social",
+    "Mil Reais"
+   ],
+   [
+    6574,
+    "Participação do valor adicionado bruto a preços correntes dos serviços, exclusive administração, defesa, educação e saúde públicas e seguridade social, no valor adicionado bruto a preços correntes total",
+    "%"
+   ],
+   [
+    6571,
+    "Participação do valor adicionado bruto a preços correntes dos serviços, exclusive administração, defesa, educação e saúde públicas e seguridade social, no valor adicionado bruto a preços correntes dos serviços, exclusive administração, defesa, educação e saúde públicas e seguridade social, da microrregião geográfica",
+    "%"
+   ],
+   [
+    6570,
+    "Participação do valor adicionado bruto a preços correntes dos serviços, exclusive administração, defesa, educação e saúde públicas e seguridade social, no valor adicionado bruto a preços correntes dos serviços, exclusive administração, defesa, educação e saúde públicas e seguridade social, da mesorregião geográfica",
+    "%"
+   ],
+   [
+    6572,
+    "Participação do valor adicionado bruto a preços correntes dos serviços, exclusive administração, defesa, educação e saúde públicas e seguridade social, no valor adicionado bruto a preços correntes dos serviços, exclusive administração, defesa, educação e saúde públicas e seguridade social, da unidade da federação",
+    "%"
+   ],
+   [
+    6569,
+    "Participação do valor adicionado bruto a preços correntes dos serviços, exclusive administração, defesa, educação e saúde públicas e seguridade social, no valor adicionado bruto a preços correntes dos serviços, exclusive administração, defesa, educação e saúde públicas e seguridade social, da grande região",
+    "%"
+   ],
+   [
+    6573,
+    "Participação do valor adicionado bruto a preços correntes dos serviços, exclusive administração, defesa, educação e saúde públicas e seguridade social, no valor adicionado bruto a preços correntes dos serviços, exclusive administração, defesa, educação e saúde públicas e seguridade social, do Brasil",
+    "%"
+   ],
+   [
+    525,
+    "Valor adicionado bruto a preços correntes da administração, defesa, educação e saúde públicas e seguridade social",
+    "Mil Reais"
+   ],
+   [
+    528,
+    "Participação do valor adicionado bruto a preços correntes da administração, defesa, educação e saúde públicas e seguridade social no valor adicionado bruto a preços correntes total",
+    "%"
+   ],
+   [
+    563,
+    "Participação do valor adicionado bruto a preços correntes da administração, defesa, educação e saúde públicas e seguridade social no valor adicionado bruto a preços correntes da administração, defesa, educação e saúde públicas e seguridade social da microrregião geográfic",
+    "%"
+   ],
+   [
+    562,
+    "Participação do valor adicionado bruto a preços correntes da administração, defesa, educação e saúde públicas e seguridade social no valor adicionado bruto a preços correntes da administração, defesa, educação e saúde públicas e seguridade social da mesorregião geográfica",
+    "%"
+   ],
+   [
+    527,
+    "Participação do valor adicionado bruto a preços correntes da administração, defesa, educação e saúde públicas e seguridade social no valor adicionado bruto a preços correntes da administração, defesa, educação e saúde públicas e seguridade social da unidade da federação",
+    "%"
+   ],
+   [
+    550,
+    "Participação do valor adicionado bruto a preços correntes da administração, defesa, educação e saúde públicas e seguridade social no valor adicionado bruto a preços correntes da administração, defesa, educação e saúde públicas e seguridade social da grande região",
+    "%"
+   ],
+   [
+    526,
+    "Participação do valor adicionado bruto a preços correntes da administração, defesa, educação e saúde públicas e seguridade social no valor adicionado bruto a preços correntes da administração, defesa, educação e saúde públicas e seguridade social do Brasil",
+    "%"
+   ]
+  ],
+  "classificacoes": [],
+  "periodos": [
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023"
+  ]
+ },
+ "6449": {
+  "id": "6449",
+  "nome": "Empresas e outras organizações, pessoal ocupado total, pessoal ocupado assalariado, salários e outras remunerações, por seção, divisão, grupo e classe da classificação de atividades (CNAE 2.0) – série encerrada em 2021",
+  "pesquisa": "Cadastro Central de Empresas",
+  "assunto": "Empresas e outras organizações",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    2585,
+    "Número de empresas e outras organizações",
+    "Unidades"
+   ],
+   [
+    1002585,
+    "Número de empresas e outras organizações - percentual do total geral",
+    "%"
+   ],
+   [
+    707,
+    "Pessoal ocupado total",
+    "Pessoas"
+   ],
+   [
+    1000707,
+    "Pessoal ocupado total - percentual do total geral",
+    "%"
+   ],
+   [
+    708,
+    "Pessoal ocupado assalariado",
+    "Pessoas"
+   ],
+   [
+    1000708,
+    "Pessoal ocupado assalariado - percentual do total geral",
+    "%"
+   ],
+   [
+    662,
+    "Salários e outras remunerações",
+    "Mil Reais"
+   ],
+   [
+    1000662,
+    "Salários e outras remunerações - percentual do total geral",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    12762,
+    "Classificação Nacional de Atividades Econômicas (CNAE 2.0)",
+    1067
+   ]
+  ],
+  "periodos": [
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021"
+  ]
+ },
+ "1685": {
+  "id": "1685",
+  "nome": "Unidades locais, empresas e outras organizações atuantes, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio mensal – série encerrada em 2021",
+  "pesquisa": "Cadastro Central de Empresas",
+  "assunto": "Unidades locais",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    706,
+    "Número de unidades locais",
+    "Unidades"
+   ],
+   [
+    367,
+    "Número de empresas e outras organizações atuantes",
+    "Unidades"
+   ],
+   [
+    707,
+    "Pessoal ocupado total",
+    "Pessoas"
+   ],
+   [
+    708,
+    "Pessoal ocupado assalariado",
+    "Pessoas"
+   ],
+   [
+    5944,
+    "Pessoal assalariado médio",
+    "Pessoas"
+   ],
+   [
+    662,
+    "Salários e outras remunerações",
+    "Mil Reais"
+   ],
+   [
+    1606,
+    "Salário médio mensal",
+    "Salários mínimos"
+   ],
+   [
+    10143,
+    "Salário médio mensal em reais",
+    "Reais"
+   ]
+  ],
+  "classificacoes": [],
+  "periodos": [
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021"
+  ]
+ },
+ "6450": {
+  "id": "6450",
+  "nome": "Unidades locais, pessoal ocupado total e assalariado, salários e outras remunerações, por seção, divisão, grupo e classe da classificação de atividades (CNAE 2.0) – série encerrada em 2021",
+  "pesquisa": "Cadastro Central de Empresas",
+  "assunto": "Unidades locais",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    706,
+    "Número de unidades locais",
+    "Unidades"
+   ],
+   [
+    1000706,
+    "Número de unidades locais - percentual do total geral",
+    "%"
+   ],
+   [
+    707,
+    "Pessoal ocupado total",
+    "Pessoas"
+   ],
+   [
+    1000707,
+    "Pessoal ocupado total - percentual do total geral",
+    "%"
+   ],
+   [
+    708,
+    "Pessoal ocupado assalariado",
+    "Pessoas"
+   ],
+   [
+    1000708,
+    "Pessoal ocupado assalariado - percentual do total geral",
+    "%"
+   ],
+   [
+    662,
+    "Salários e outras remunerações",
+    "Mil Reais"
+   ],
+   [
+    1000662,
+    "Salários e outras remunerações - percentual do total geral",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    12762,
+    "Classificação Nacional de Atividades Econômicas (CNAE 2.0)",
+    1067
+   ]
+  ],
+  "periodos": [
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021"
+  ]
+ },
+ "9605": {
+  "id": "9605",
+  "nome": "População residente, por cor ou raça, nos Censos Demográficos",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Cor ou raça",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [
+    "N134",
+    "N131"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    93,
+    "População residente",
+    "Pessoas"
+   ],
+   [
+    1000093,
+    "População residente - percentual do total geral",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    86,
+    "Cor ou raça",
+    6
+   ]
+  ],
+  "periodos": [
+   "2010",
+   "2022"
+  ]
+ },
+ "9606": {
+  "id": "9606",
+  "nome": "População residente, por cor ou raça, segundo o sexo e a idade",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Cor ou raça",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [
+    "N134",
+    "N131"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    93,
+    "População residente",
+    "Pessoas"
+   ],
+   [
+    1000093,
+    "População residente - percentual do total geral",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    86,
+    "Cor ou raça",
+    6
+   ],
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    287,
+    "Idade",
+    134
+   ]
+  ],
+  "periodos": [
+   "2010",
+   "2022"
+  ]
+ },
+ "9608": {
+  "id": "9608",
+  "nome": "População indígena, por grupos de idade e sexo",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "População indígena",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [
+    "N134",
+    "N131"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    350,
+    "Pessoas indígenas",
+    "Pessoas"
+   ],
+   [
+    1000350,
+    "Pessoas indígenas - percentual do total geral",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    58,
+    "Grupo de idade",
+    22
+   ],
+   [
+    2,
+    "Sexo",
+    3
+   ]
+  ],
+  "periodos": [
+   "2010",
+   "2022"
+  ]
+ },
+ "9609": {
+  "id": "9609",
+  "nome": "Pessoas de 14 anos ou mais de idade ocupadas na semana de referência, por sexo e realização de teletrabalho no período de referência de 30 dias - Estatísticas experimentais",
+  "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+  "assunto": "Teletrabalho",
+  "nivel": {
+   "Administrativo": [
+    "N1"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    4090,
+    "Pessoas de 14 anos ou mais de idade ocupadas na semana de referência",
+    "Mil pessoas"
+   ],
+   [
+    4091,
+    "Coeficiente de variação - Pessoas de 14 anos ou mais de idade ocupadas na semana de referência",
+    "%"
+   ],
+   [
+    4108,
+    "Distribuição percentual das pessoas de 14 anos ou mais de idade ocupadas na semana de referência",
+    "%"
+   ],
+   [
+    4109,
+    "Coeficiente de variação - Distribuição percentual das pessoas de 14 anos ou mais de idade ocupadas na semana de referência",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    1676,
+    "Realização de teletrabalho",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "9612": {
+  "id": "9612",
+  "nome": "Pessoas de 14 anos ou mais de idade ocupadas na semana de referência, por grupo de idade e realização de teletrabalho no período de referência de 30 dias - Estatísticas experimentais",
+  "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+  "assunto": "Teletrabalho",
+  "nivel": {
+   "Administrativo": [
+    "N1"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    4090,
+    "Pessoas de 14 anos ou mais de idade ocupadas na semana de referência",
+    "Mil pessoas"
+   ],
+   [
+    4091,
+    "Coeficiente de variação - Pessoas de 14 anos ou mais de idade ocupadas na semana de referência",
+    "%"
+   ],
+   [
+    4108,
+    "Distribuição percentual das pessoas de 14 anos ou mais de idade ocupadas na semana de referência",
+    "%"
+   ],
+   [
+    4109,
+    "Coeficiente de variação - Distribuição percentual das pessoas de 14 anos ou mais de idade ocupadas na semana de referência",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    58,
+    "Grupo de idade",
+    6
+   ],
+   [
+    1676,
+    "Realização de teletrabalho",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "9613": {
+  "id": "9613",
+  "nome": "Pessoas de 14 anos ou mais de idade ocupadas na semana de referência, por cor ou raça e realização de teletrabalho no período de referência de 30 dias - Estatísticas experimentais",
+  "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua anual",
+  "assunto": "Teletrabalho",
+  "nivel": {
+   "Administrativo": [
+    "N1"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    4090,
+    "Pessoas de 14 anos ou mais de idade ocupadas na semana de referência",
+    "Mil pessoas"
+   ],
+   [
+    4091,
+    "Coeficiente de variação - Pessoas de 14 anos ou mais de idade ocupadas na semana de referência",
+    "%"
+   ],
+   [
+    4108,
+    "Distribuição percentual das pessoas de 14 anos ou mais de idade ocupadas na semana de referência",
+    "%"
+   ],
+   [
+    4109,
+    "Coeficiente de variação - Distribuição percentual das pessoas de 14 anos ou mais de idade ocupadas na semana de referência",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    86,
+    "Cor ou raça",
+    4
+   ],
+   [
+    1676,
+    "Realização de teletrabalho",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "2074": {
+  "id": "2074",
+  "nome": "Domicílios particulares permanentes ocupados somente por uma família por existência de banheiro ou sanitário e tipo de esgotamento sanitário, segundo a forma de abastecimento de água e tipo de canalização",
+  "pesquisa": "Censo Comum do Mercosul, Bolívia e Chile",
+  "assunto": "Domicílios",
+  "nivel": {
+   "Administrativo": [],
+   "Especial": [
+    "N101",
+    "N111"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    932,
+    "Domicílios particulares permanentes ocupados somente por uma família",
+    "Unidades"
+   ],
+   [
+    1000932,
+    "Domicílios particulares permanentes ocupados somente por uma família - percentual do total geral",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    11861,
+    "Existência de banheiro ou sanitário e tipo de esgotamento sanitário",
+    5
+   ],
+   [
+    12104,
+    "Forma de abastecimento de água e tipo de canalização",
+    10
+   ]
+  ],
+  "periodos": [
+   "2000"
+  ]
+ },
+ "10091": {
+  "id": "10091",
+  "nome": "Taxa de alfabetização da população, total e quilombola, de 15 anos ou mais de idade, por sexo, grupos de idade, localização e situação do domicílio",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "População quilombola",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [
+    "N134",
+    "N131"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    2513,
+    "Taxa de alfabetização das pessoas de 15 anos ou mais de idade",
+    "%"
+   ],
+   [
+    9444,
+    "Taxa de alfabetização das pessoas quilombolas de 15 anos ou mais de idade",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    10
+   ],
+   [
+    2661,
+    "Localização do domicílio",
+    3
+   ],
+   [
+    1,
+    "Situação do domicílio",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10092": {
+  "id": "10092",
+  "nome": "Pessoas de 15 anos ou mais de idade, total e quilombola, por alfabetização, sexo, grupos de idade, localização e situação do domicílio",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "População quilombola",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [
+    "N134",
+    "N131"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    950,
+    "Pessoas de 15 anos ou mais de idade",
+    "Pessoas"
+   ],
+   [
+    9443,
+    "Pessoas quilombolas de 15 anos ou mais de idade",
+    "Pessoas"
+   ]
+  ],
+  "classificacoes": [
+   [
+    59,
+    "Alfabetização",
+    3
+   ],
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    10
+   ],
+   [
+    2661,
+    "Localização do domicílio",
+    3
+   ],
+   [
+    1,
+    "Situação do domicílio",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10093": {
+  "id": "10093",
+  "nome": "Taxa de alfabetização da população, total e quilombola, de 15 anos ou mais de idade residente em Territórios Quilombolas, por sexo, grupos de idade, segundo os Territórios Quilombolas e situação do domicílio",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Territórios quilombolas",
+  "nivel": {
+   "Administrativo": [],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    9466,
+    "Taxa de alfabetização das pessoas de 15 anos ou mais de idade residentes em territórios quilombolas",
+    "%"
+   ],
+   [
+    9468,
+    "Taxa de alfabetização das pessoas quilombolas de 15 anos ou mais de idade residentes em territórios quilombolas",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    10
+   ],
+   [
+    1,
+    "Situação do domicílio",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10094": {
+  "id": "10094",
+  "nome": "Pessoas de 15 anos ou mais residentes em Territórios Quilombolas, total e quilombolas, por alfabetização, sexo, grupos de idade, segundo os Territórios Quilombolas e situação do domicílio",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Territórios quilombolas",
+  "nivel": {
+   "Administrativo": [],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    9464,
+    "Pessoas de 15 anos ou mais de idade residentes em territórios quilombolas",
+    "Pessoas"
+   ],
+   [
+    9465,
+    "Pessoas quilombolas de 15 anos ou mais de idade residentes em territórios quilombolas",
+    "Pessoas"
+   ]
+  ],
+  "classificacoes": [
+   [
+    59,
+    "Alfabetização",
+    3
+   ],
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    10
+   ],
+   [
+    1,
+    "Situação do domicílio",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10135": {
+  "id": "10135",
+  "nome": "Taxa de analfabetismo das pessoas de 15 anos ou mais de idade por grupo de idade, cor ou raça, sexo e existência de deficiência",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Educação",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    10267,
+    "Taxa de analfabetismo das pessoas de 15 anos ou mais de idade",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    58,
+    "Grupo de idade",
+    11
+   ],
+   [
+    86,
+    "Cor ou raça",
+    6
+   ],
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    839,
+    "Existência de deficiência",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10164": {
+  "id": "10164",
+  "nome": "Taxa de analfabetismo das pessoas indígenas de 15 anos ou mais de idade por grupo de idade, sexo e existência de deficiência",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Educação",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [
+    "N134",
+    "N131"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    13390,
+    "Taxa de analfabetismo das pessoas indígenas de 15 anos ou mais de idade",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    58,
+    "Grupo de idade",
+    11
+   ],
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    839,
+    "Existência de deficiência",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10198": {
+  "id": "10198",
+  "nome": "Pessoas de 15 anos ou mais de idade por religião, segundo os grupos de idade e alfabetização",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Geral",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    950,
+    "Pessoas de 15 anos ou mais de idade",
+    "Pessoas"
+   ],
+   [
+    1000950,
+    "Pessoas de 15 anos ou mais de idade - percentual do total geral",
+    "%"
+   ],
+   [
+    13515,
+    "Percentual da população residente de 15 anos ou mais de idade, distribuído por religião",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    133,
+    "Religião",
+    10
+   ],
+   [
+    58,
+    "Grupo de idade",
+    10
+   ],
+   [
+    59,
+    "Alfabetização",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10201": {
+  "id": "10201",
+  "nome": "Moradores com 10 anos ou mais de idade em domicílios particulares permanentes ocupados, por existência de conexão domiciliar à Internet e segundo a religião",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Religião",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    13436,
+    "Moradores com 10 anos ou mais de idade em domicílios particulares permanentes ocupados",
+    "Pessoas"
+   ],
+   [
+    1013436,
+    "Moradores com 10 anos ou mais de idade em domicílios particulares permanentes ocupados - percentual do total geral",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    2072,
+    "Existência de conexão domiciliar à Internet",
+    3
+   ],
+   [
+    133,
+    "Religião",
+    10
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10218": {
+  "id": "10218",
+  "nome": "Taxa de alfabetização da população de 15 anos ou mais de idade residente em Unidades de Conservação, por sexo e grupos de idade, segundo grupos de Unidades de Conservação",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Geral",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "Especial": [
+    "N134",
+    "N131"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    13463,
+    "Taxa de alfabetização das pessoas de 15 anos ou mais de idade residentes em Unidades de Conservação",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    10
+   ],
+   [
+    2098,
+    "Grupos da Unidade de Conservação",
+    4
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10219": {
+  "id": "10219",
+  "nome": "Pessoas de 15 anos ou mais de idade residentes em Unidades de Conservação, por alfabetização, sexo e grupos de idade, segundo grupos de Unidades de Conservação",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Geral",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "Especial": [
+    "N134",
+    "N131"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    13464,
+    "Pessoas de 15 anos ou mais de idade residentes em Unidades de Conservação",
+    "Pessoas"
+   ]
+  ],
+  "classificacoes": [
+   [
+    59,
+    "Alfabetização",
+    3
+   ],
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    10
+   ],
+   [
+    2098,
+    "Grupos da Unidade de Conservação",
+    4
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10220": {
+  "id": "10220",
+  "nome": "Taxa de alfabetização da população de 15 anos ou mais de idade residente em Unidades de Conservação, por sexo, grupos de idade e cor ou raça, segundo as Unidades de Conservação e situação do domicílio",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Geral",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "Especial": [
+    "N134",
+    "N131",
+    "N126"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    13463,
+    "Taxa de alfabetização das pessoas de 15 anos ou mais de idade residentes em Unidades de Conservação",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    10
+   ],
+   [
+    86,
+    "Cor ou raça",
+    6
+   ],
+   [
+    1,
+    "Situação do domicílio",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10221": {
+  "id": "10221",
+  "nome": "Taxa de alfabetização da população indígena de 15 anos ou mais de idade residente em Unidades de Conservação, por sexo e grupos de idade, segundo as Unidades de Conservação e situação do domicílio",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "População indígena",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "Especial": [
+    "N134",
+    "N131",
+    "N126"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    13466,
+    "Taxa de alfabetização das pessoas indígenas de 15 anos ou mais de idade residentes em Unidades de Conservação",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    10
+   ],
+   [
+    1,
+    "Situação do domicílio",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10222": {
+  "id": "10222",
+  "nome": "Taxa de alfabetização da população quilombola de 15 anos ou mais de idade residente em Unidades de Conservação, por sexo e grupos de idade, segundo as Unidades de Conservação e situação do domicílio",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "População quilombola",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "Especial": [
+    "N134",
+    "N131",
+    "N126"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    13469,
+    "Taxa de alfabetização das pessoas quilombolas de 15 anos ou mais de idade residentes em Unidades de Conservação",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    10
+   ],
+   [
+    1,
+    "Situação do domicílio",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10223": {
+  "id": "10223",
+  "nome": "Pessoas de 15 anos ou mais residentes em Unidades de Conservação, por alfabetização, sexo, grupos de idade e cor ou raça, segundo as Unidades de Conservação e situação do domicílio",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Geral",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "Especial": [
+    "N134",
+    "N131",
+    "N126"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    13464,
+    "Pessoas de 15 anos ou mais de idade residentes em Unidades de Conservação",
+    "Pessoas"
+   ]
+  ],
+  "classificacoes": [
+   [
+    59,
+    "Alfabetização",
+    3
+   ],
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    10
+   ],
+   [
+    86,
+    "Cor ou raça",
+    6
+   ],
+   [
+    1,
+    "Situação do domicílio",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10224": {
+  "id": "10224",
+  "nome": "Pessoas indígenas de 15 anos ou mais residentes em Unidades de Conservação, por alfabetização, sexo e grupos de idade, segundo as Unidades de Conservação e situação do domicílio",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "População indígena",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "Especial": [
+    "N134",
+    "N131",
+    "N126"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    13467,
+    "Pessoas indígenas de 15 anos ou mais de idade residentes em Unidades de Conservação",
+    "Pessoas"
+   ]
+  ],
+  "classificacoes": [
+   [
+    59,
+    "Alfabetização",
+    3
+   ],
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    10
+   ],
+   [
+    1,
+    "Situação do domicílio",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10225": {
+  "id": "10225",
+  "nome": "Pessoas quilombolas de 15 anos ou mais residentes em Unidades de Conservação, por alfabetização, sexo e grupos de idade, segundo as Unidades de Conservação e situação do domicílio",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "População quilombola",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "Especial": [
+    "N134",
+    "N131",
+    "N126"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    13470,
+    "Pessoas quilombolas de 15 anos ou mais de idade residentes em Unidades de Conservação",
+    "Pessoas"
+   ]
+  ],
+  "classificacoes": [
+   [
+    59,
+    "Alfabetização",
+    3
+   ],
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    10
+   ],
+   [
+    1,
+    "Situação do domicílio",
+    3
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10290": {
+  "id": "10290",
+  "nome": "Valor do rendimento nominal médio mensal de todos os trabalhos das pessoas de 14 anos ou mais de idade, ocupadas na semana de referência, com rendimento de trabalho, por posição na ocupação e categoria do emprego no trabalho principal, segundo a seção de atividade econômica do trabalho principal",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Geral",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    13536,
+    "Valor do rendimento nominal médio mensal de todos os trabalhos das pessoas de 14 anos ou mais de idade, ocupadas na semana de referência, com rendimento de trabalho",
+    "Reais"
+   ]
+  ],
+  "classificacoes": [
+   [
+    11913,
+    "Posição na ocupação e categoria do emprego no trabalho principal",
+    22
+   ],
+   [
+    11805,
+    "Seção de atividade do trabalho principal",
+    23
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10404": {
+  "id": "10404",
+  "nome": "Pessoas indígenas de 15 anos ou mais de idade, total e alfabetizadas, taxa de alfabetização de pessoas indígenas de 15 anos ou mais de idade, por etnias, povos ou grupos indígenas a que pertencem, tronco, família linguística e língua indígena falada ou utilizada no domicílio, segundo condição de falar português no domicílio, localização e situação do domicílio",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "População indígena",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    9429,
+    "Taxa de alfabetização das pessoas indígenas de 15 anos ou mais de idade",
+    "%"
+   ],
+   [
+    9430,
+    "Pessoas indígenas de 15 anos ou mais de idade alfabetizadas",
+    "Pessoas"
+   ],
+   [
+    9428,
+    "Pessoas indígenas de 15 anos ou mais de idade",
+    "Pessoas"
+   ]
+  ],
+  "classificacoes": [
+   [
+    1840,
+    "Etnia",
+    408
+   ],
+   [
+    2105,
+    "Tronco, família linguística e língua indígena falada ou utilizada",
+    361
+   ],
+   [
+    1336,
+    "Fala português ou utiliza LIBRAS no domicílio",
+    4
+   ],
+   [
+    1440,
+    "Localização e situação do domicílio",
+    4
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10405": {
+  "id": "10405",
+  "nome": "Taxa de alfabetização de pessoas indígenas de 15 anos ou mais de idade, por etnias, povos ou grupos indígenas a que pertencem, condição de falar ou utilizar língua indígena e condição de falar português no domicílio, segundo sexo e grupos de idade",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "População indígena",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    9429,
+    "Taxa de alfabetização das pessoas indígenas de 15 anos ou mais de idade",
+    "%"
+   ],
+   [
+    9430,
+    "Pessoas indígenas de 15 anos ou mais de idade alfabetizadas",
+    "Pessoas"
+   ],
+   [
+    9428,
+    "Pessoas indígenas de 15 anos ou mais de idade",
+    "Pessoas"
+   ]
+  ],
+  "classificacoes": [
+   [
+    1840,
+    "Etnia",
+    408
+   ],
+   [
+    1168,
+    "Status de declaração de língua",
+    8
+   ],
+   [
+    1336,
+    "Fala português ou utiliza LIBRAS no domicílio",
+    4
+   ],
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    11
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10406": {
+  "id": "10406",
+  "nome": "Pessoas indígenas de 15 anos ou mais de idade, total e alfabetizadas, taxa de alfabetização de pessoas indígenas de 15 anos ou mais de idade residentes em Terras Indígenas, por etnias, povos ou grupos indígenas a que pertencem, condição de falar ou utilizar língua indígena e condição de falar português no domicílio, segundo sexo e grupos de idade e Coordenação Regional da FUNAI",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "População indígena",
+  "nivel": {
+   "Administrativo": [],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    9890,
+    "Taxa de alfabetização das pessoas indígenas de 15 anos ou mais de idade residentes em terras indígenas",
+    "%"
+   ],
+   [
+    9891,
+    "Pessoas indígenas de 15 anos ou mais de idade alfabetizadas, residentes em terras indígenas",
+    "Pessoas"
+   ],
+   [
+    8834,
+    "Pessoas indígenas de 15 anos ou mais de idade residentes em terras indígenas",
+    "Pessoas"
+   ]
+  ],
+  "classificacoes": [
+   [
+    1840,
+    "Etnia",
+    408
+   ],
+   [
+    1168,
+    "Status de declaração de língua",
+    8
+   ],
+   [
+    1336,
+    "Fala português ou utiliza LIBRAS no domicílio",
+    4
+   ],
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    4
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10407": {
+  "id": "10407",
+  "nome": "Taxa de alfabetização de pessoas indígenas de 15 anos ou mais de idade residentes em Terras Indígenas, por etnias, povos ou grupos indígenas a que pertencem, condição de falar ou utilizar língua indígena, status de declaração da língua e condição de falar português no domicílio, segundo a Coordenação Regional da FUNAI, Terras Indígenas e Terras Indígenas por Unidade da Federação",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "População indígena",
+  "nivel": {
+   "Administrativo": [],
+   "Especial": [
+    "N125"
+   ],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    9890,
+    "Taxa de alfabetização das pessoas indígenas de 15 anos ou mais de idade residentes em terras indígenas",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    1840,
+    "Etnia",
+    408
+   ],
+   [
+    1168,
+    "Status de declaração de língua",
+    8
+   ],
+   [
+    1336,
+    "Fala português ou utiliza LIBRAS no domicílio",
+    4
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10408": {
+  "id": "10408",
+  "nome": "Taxa de alfabetização de pessoas indígenas de 15 anos ou mais de idade, por sexo, grupos de idade, condição de falar português no domicílio, tronco, família linguística e língua indígena falada ou utilizada e status de declaração de língua, segundo as Grandes Regiões e Unidades da Federação",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "População indígena",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    9429,
+    "Taxa de alfabetização das pessoas indígenas de 15 anos ou mais de idade",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    2105,
+    "Tronco, família linguística e língua indígena falada ou utilizada",
+    361
+   ],
+   [
+    1168,
+    "Status de declaração de língua",
+    8
+   ],
+   [
+    1336,
+    "Fala português ou utiliza LIBRAS no domicílio",
+    4
+   ],
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    11
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "10409": {
+  "id": "10409",
+  "nome": "Taxa de alfabetização das pessoas indígenas de 15 anos ou mais de idade residentes em Terras Indígenas, por sexo, grupos de idade, condição de falar ou utilizar língua indígena, condição de falar português no domicílio, tronco, família linguística e língua indígena e status de declaração de língua, segundo a Coordenação Regional da FUNAI",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "População indígena",
+  "nivel": {
+   "Administrativo": [],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    9890,
+    "Taxa de alfabetização das pessoas indígenas de 15 anos ou mais de idade residentes em terras indígenas",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    2105,
+    "Tronco, família linguística e língua indígena falada ou utilizada",
+    361
+   ],
+   [
+    1168,
+    "Status de declaração de língua",
+    8
+   ],
+   [
+    1336,
+    "Fala português ou utiliza LIBRAS no domicílio",
+    4
+   ],
+   [
+    2,
+    "Sexo",
+    3
+   ],
+   [
+    58,
+    "Grupo de idade",
+    11
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ }
+}

@@ -1,0 +1,3627 @@
+[
+ [
+  "1685",
+  "Cadastro Central de Empresas",
+  "Unidades locais, empresas e outras organizações atuantes, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remun"
+ ],
+ [
+  "3421",
+  "Cadastro Central de Empresas",
+  "Unidades locais, empresas e outras organizações atuantes, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remun"
+ ],
+ [
+  "6449",
+  "Cadastro Central de Empresas",
+  "Empresas e outras organizações, pessoal ocupado total, pessoal ocupado assalariado, salários e outras remunerações, por seção, divisão, grupo e classe da classi"
+ ],
+ [
+  "6703",
+  "Cadastro Central de Empresas",
+  "Unidades locais, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio mensal, por seção"
+ ],
+ [
+  "7528",
+  "Cadastro Central de Empresas",
+  "Empresas e outras organizações, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio me"
+ ],
+ [
+  "9418",
+  "Cadastro Central de Empresas",
+  "Empresas e outras organizações, pessoal ocupado total, pessoal ocupado assalariado, salários e outras remunerações, por seção, divisão, grupo e classe da classi"
+ ],
+ [
+  "9509",
+  "Cadastro Central de Empresas",
+  "Unidades locais, empresas e outras organizações atuantes, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remun"
+ ],
+ [
+  "9510",
+  "Cadastro Central de Empresas",
+  "Unidades locais, empresas e outras organizações atuantes, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remun"
+ ],
+ [
+  "9529",
+  "Cadastro Central de Empresas",
+  "Unidades locais, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio mensal, por seção"
+ ],
+ [
+  "992",
+  "Cadastro Central de Empresas",
+  "Empresas e outras organizações, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio me"
+ ],
+ [
+  "6962",
+  "Censo Agropecuário",
+  "Número de estabelecimentos agropecuários e Área dos estabelecimentos agropecuários, por produtor possui DAP (Declaração de Aptidão ao PRONAF), uso de calcário e"
+ ],
+ [
+  "2074",
+  "Censo Comum do Mercosul, Bolívia e Chile",
+  "Domicílios particulares permanentes ocupados somente por uma família por existência de banheiro ou sanitário e tipo de esgotamento sanitário, segundo a forma de"
+ ],
+ [
+  "10053",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados e Moradores em domicílios particulares permanentes ocupados em setores censitários selecionados para a Pesquisa Urb"
+ ],
+ [
+  "10054",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados e Moradores em domicílios particulares permanentes ocupados em setores censitários selecionados para a Pesquisa Urb"
+ ],
+ [
+  "10091",
+  "Censo Demográfico",
+  "Taxa de alfabetização da população, total e quilombola, de 15 anos ou mais de idade, por sexo, grupos de idade, localização e situação do domicílio"
+ ],
+ [
+  "10092",
+  "Censo Demográfico",
+  "Pessoas de 15 anos ou mais de idade, total e quilombola, por alfabetização, sexo, grupos de idade, localização e situação do domicílio"
+ ],
+ [
+  "10093",
+  "Censo Demográfico",
+  "Taxa de alfabetização da população, total e quilombola, de 15 anos ou mais de idade residente em Territórios Quilombolas, por sexo, grupos de idade, segundo os "
+ ],
+ [
+  "10094",
+  "Censo Demográfico",
+  "Pessoas de 15 anos ou mais residentes em Territórios Quilombolas, total e quilombolas, por alfabetização, sexo, grupos de idade, segundo os Territórios Quilombo"
+ ],
+ [
+  "10099",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola, e moradores, total e quilombolas, em domicílios particulares permane"
+ ],
+ [
+  "10100",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola, localizados em Territórios Quilombolas, e moradores, total e quilomb"
+ ],
+ [
+  "10103",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola, e moradores, total e quilombolas, em domicílios particulares permane"
+ ],
+ [
+  "10104",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola localizados em Territórios Quilombolas, e moradores, total e quilombo"
+ ],
+ [
+  "10105",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola, e moradores, total e quilombolas, em domicílios particulares permane"
+ ],
+ [
+  "10106",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola, localizados em Territórios Quilombolas, e moradores, total e quilomb"
+ ],
+ [
+  "10109",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola, e moradores, total e quilombolas, em domicílios particulares permane"
+ ],
+ [
+  "10110",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola, localizados em Territórios Quilombolas, e moradores, total e quilomb"
+ ],
+ [
+  "10135",
+  "Censo Demográfico",
+  "Taxa de analfabetismo das pessoas de 15 anos ou mais de idade por grupo de idade, cor ou raça, sexo e existência de deficiência"
+ ],
+ [
+  "10152",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes ocupados, total e pessoas com deficiência, e domicílios particulares permanentes ocupados, total e com pelo men"
+ ],
+ [
+  "10164",
+  "Censo Demográfico",
+  "Taxa de analfabetismo das pessoas indígenas de 15 anos ou mais de idade por grupo de idade, sexo e existência de deficiência"
+ ],
+ [
+  "10198",
+  "Censo Demográfico",
+  "Pessoas de 15 anos ou mais de idade por religião, segundo os grupos de idade e alfabetização"
+ ],
+ [
+  "10201",
+  "Censo Demográfico",
+  "Moradores com 10 anos ou mais de idade em domicílios particulares permanentes ocupados, por existência de conexão domiciliar à Internet e segundo a religião"
+ ],
+ [
+  "10218",
+  "Censo Demográfico",
+  "Taxa de alfabetização da população de 15 anos ou mais de idade residente em Unidades de Conservação, por sexo e grupos de idade, segundo grupos de Unidades de C"
+ ],
+ [
+  "10219",
+  "Censo Demográfico",
+  "Pessoas de 15 anos ou mais de idade residentes em Unidades de Conservação, por alfabetização, sexo e grupos de idade, segundo grupos de Unidades de Conservação"
+ ],
+ [
+  "10220",
+  "Censo Demográfico",
+  "Taxa de alfabetização da população de 15 anos ou mais de idade residente em Unidades de Conservação, por sexo, grupos de idade e cor ou raça, segundo as Unidade"
+ ],
+ [
+  "10221",
+  "Censo Demográfico",
+  "Taxa de alfabetização da população indígena de 15 anos ou mais de idade residente em Unidades de Conservação, por sexo e grupos de idade, segundo as Unidades de"
+ ],
+ [
+  "10222",
+  "Censo Demográfico",
+  "Taxa de alfabetização da população quilombola de 15 anos ou mais de idade residente em Unidades de Conservação, por sexo e grupos de idade, segundo as Unidades "
+ ],
+ [
+  "10223",
+  "Censo Demográfico",
+  "Pessoas de 15 anos ou mais residentes em Unidades de Conservação, por alfabetização, sexo, grupos de idade e cor ou raça, segundo as Unidades de Conservação e s"
+ ],
+ [
+  "10224",
+  "Censo Demográfico",
+  "Pessoas indígenas de 15 anos ou mais residentes em Unidades de Conservação, por alfabetização, sexo e grupos de idade, segundo as Unidades de Conservação e situ"
+ ],
+ [
+  "10225",
+  "Censo Demográfico",
+  "Pessoas quilombolas de 15 anos ou mais residentes em Unidades de Conservação, por alfabetização, sexo e grupos de idade, segundo as Unidades de Conservação e si"
+ ],
+ [
+  "10230",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, localizados em Unidades de Conservação, e moradores em domicílios particulares permanentes ocupados localizados em"
+ ],
+ [
+  "10231",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, localizados em Unidades de Conservação, e moradores em domicílios particulares permanentes ocupados localizados em"
+ ],
+ [
+  "10235",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, localizados em Unidades de Conservação, e moradores em domicílios particulares permanentes ocupados localizados em"
+ ],
+ [
+  "10236",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados localizados em Unidades de Conservação e moradores em domicílios particulares permanentes ocupados localizados em U"
+ ],
+ [
+  "10237",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, localizados em Unidades de Conservação, e moradores em domicílios particulares permanentes ocupados localizados em"
+ ],
+ [
+  "10238",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, localizados em Unidades de Conservação e moradores em domicílios particulares permanentes ocupados localizados em "
+ ],
+ [
+  "10241",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, localizados em Unidades de Conservação, e moradores em domicílios particulares permanentes ocupados localizados em"
+ ],
+ [
+  "10242",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, localizados em Unidades de Conservação, e moradores em domicílios particulares permanentes ocupados localizados em"
+ ],
+ [
+  "10290",
+  "Censo Demográfico",
+  "Valor do rendimento nominal médio mensal de todos os trabalhos das pessoas de 14 anos ou mais de idade, ocupadas na semana de referência, com rendimento de trab"
+ ],
+ [
+  "10341",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados e moradores em domicílios particulares permanentes ocupados em setores censitários selecionados para a Pesquisa Urb"
+ ],
+ [
+  "10342",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados e moradores em domicílios particulares permanentes ocupados em setores censitários selecionados para a Pesquisa Urb"
+ ],
+ [
+  "10344",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados e moradores em domicílios particulares permanentes ocupados em setores censitários selecionados para a Pesquisa Urb"
+ ],
+ [
+  "10345",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados e moradores em domicílios particulares permanentes ocupados em setores censitários selecionados para a Pesquisa Urb"
+ ],
+ [
+  "10404",
+  "Censo Demográfico",
+  "Pessoas indígenas de 15 anos ou mais de idade, total e alfabetizadas, taxa de alfabetização de pessoas indígenas de 15 anos ou mais de idade, por etnias, povos "
+ ],
+ [
+  "10405",
+  "Censo Demográfico",
+  "Taxa de alfabetização de pessoas indígenas de 15 anos ou mais de idade, por etnias, povos ou grupos indígenas a que pertencem, condição de falar ou utilizar lín"
+ ],
+ [
+  "10406",
+  "Censo Demográfico",
+  "Pessoas indígenas de 15 anos ou mais de idade, total e alfabetizadas, taxa de alfabetização de pessoas indígenas de 15 anos ou mais de idade residentes em Terra"
+ ],
+ [
+  "10407",
+  "Censo Demográfico",
+  "Taxa de alfabetização de pessoas indígenas de 15 anos ou mais de idade residentes em Terras Indígenas, por etnias, povos ou grupos indígenas a que pertencem, co"
+ ],
+ [
+  "10408",
+  "Censo Demográfico",
+  "Taxa de alfabetização de pessoas indígenas de 15 anos ou mais de idade, por sexo, grupos de idade, condição de falar português no domicílio, tronco, família lin"
+ ],
+ [
+  "10409",
+  "Censo Demográfico",
+  "Taxa de alfabetização das pessoas indígenas de 15 anos ou mais de idade residentes em Terras Indígenas, por sexo, grupos de idade, condição de falar ou utilizar"
+ ],
+ [
+  "10410",
+  "Censo Demográfico",
+  "Taxa de alfabetização das pessoas indígenas de 15 anos ou mais de idade residentes em Terras Indígenas, por condição de falar ou utilizar língua indígena, condi"
+ ],
+ [
+  "10411",
+  "Censo Demográfico",
+  "Moradores indígenas em domicílios particulares permanentes ocupados, por tipo de domicílio, principal forma de abastecimento de água, existência de canalização "
+ ],
+ [
+  "1379",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade, total e as alfabetizadas, por cor ou raça, segundo a situação do domicílio e a idade"
+ ],
+ [
+  "1381",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, total e com rendimento, Valor do rendimento nominal médio mensal e mediano mensal, das pessoas de 10 anos ou mais de idade,"
+ ],
+ [
+  "1382",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, total e com rendimento, Valor do rendimento nominal médio mensal e mediano mensal, das pessoas de 10 anos ou mais de idade,"
+ ],
+ [
+  "1383",
+  "Censo Demográfico",
+  "Taxa de alfabetização das pessoas de 10 anos ou mais de idade por sexo"
+ ],
+ [
+  "1390",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, por situação do domicílio e sexo, segundo a condição de alfabetização e as classes de rendimento nominal mensal"
+ ],
+ [
+  "1391",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, total e com rendimento, Valor do rendimento nominal médio mensal e mediano mensal, das pessoas de 10 anos ou mais de idade,"
+ ],
+ [
+  "1393",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, residentes em domicílios particulares, cuja condição no domicílio não era pensionista, nem empregado(a) doméstico(a) ou seu"
+ ],
+ [
+  "1394",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por situação do domicílio e existência de banheiro ou sanitário e número de banheiros de uso exclusivo do domicílio, segund"
+ ],
+ [
+  "1395",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por situação do domicílio e existência de banheiro ou sanitário e número de banheiros de uso exclusivo do domicílio, segund"
+ ],
+ [
+  "1397",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em domicílios particulares permanentes, cuja condição no domicílio não era pensionista, nem empregado(a) domésti"
+ ],
+ [
+  "1398",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em domicílios particulares permanentes, cuja condição no domicílio não era pensionista, nem empregado(a) domésti"
+ ],
+ [
+  "141",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais por grupos de idade, cor ou raça, alfabetização e sexo"
+ ],
+ [
+  "1424",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade, alfabetizadas, residentes em domicílios particulares ocupados, por grupos de idade, segundo o tipo de setor e a situação do "
+ ],
+ [
+  "1436",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em Domicílios particulares permanentes por situação e abastecimento de água"
+ ],
+ [
+  "1437",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em Domicílios particulares permanentes por situação e tipo do esgotamento sanitário"
+ ],
+ [
+  "1439",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em Domicílios particulares permanentes por situação e destino do lixo"
+ ],
+ [
+  "1442",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por situação, tipo do domicílio e abastecimento de água"
+ ],
+ [
+  "1444",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por situação, tipo do domicílio e tipo de esgotamento sanitário"
+ ],
+ [
+  "1447",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por situação, tipo do domicílio e destino do lixo"
+ ],
+ [
+  "1450",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por número de banheiros e abastecimento de água"
+ ],
+ [
+  "1451",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por número de banheiros e tipo de esgotamento sanitário"
+ ],
+ [
+  "1452",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por número de banheiros e destino do lixo"
+ ],
+ [
+  "1453",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por tipo de esgotamento sanitário e abastecimento de água"
+ ],
+ [
+  "1454",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por destino do lixo e abastecimento de água"
+ ],
+ [
+  "1462",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por número de moradores, situação do domicílio e abastecimento de água"
+ ],
+ [
+  "1463",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por número de moradores, situação do domicílio e tipo de esgotamento sanitário"
+ ],
+ [
+  "1465",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por número de moradores, situação do domicílio e destino do lixo"
+ ],
+ [
+  "1467",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por número de moradores e alfabetização da pessoa responsável pelo domicílio"
+ ],
+ [
+  "1471",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em Domicílios particulares permanentes por situação, sexo e alfabetização da pessoa responsável pelo domicílio"
+ ],
+ [
+  "1478",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por grupos de anos de estudo da pessoa responsável pelo domicílio e abastecimento de água"
+ ],
+ [
+  "1479",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por grupos de anos de estudo da pessoa responsável pelo domicílio e tipo de esgotamento sanitário"
+ ],
+ [
+  "1481",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por grupos de anos de estudo da pessoa responsável pelo domicílio e destino do lixo"
+ ],
+ [
+  "1485",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal mensal da pessoa responsável pelo domicílio e abastecimento de água"
+ ],
+ [
+  "1486",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal mensal da pessoa responsável pelo domicílio e tipo de esgotamento sanitário"
+ ],
+ [
+  "1488",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal mensal da pessoa responsável pelo domicílio e destino do lixo"
+ ],
+ [
+  "1519",
+  "Censo Demográfico",
+  "População residente de 5 anos ou mais de idade por situação do domicílio, alfabetização e grupos de idade"
+ ],
+ [
+  "1520",
+  "Censo Demográfico",
+  "População residente de 5 anos ou mais de idade por sexo, alfabetização e grupos de idade"
+ ],
+ [
+  "1521",
+  "Censo Demográfico",
+  "População residente de 10 anos ou mais de idade por situação do domicílio, sexo, alfabetização e relação com a pessoa responsável pelo domicílio"
+ ],
+ [
+  "1553",
+  "Censo Demográfico",
+  "População residente de 5 anos ou mais de idade por situação do domicílio, sexo, alfabetização e grupos de idade"
+ ],
+ [
+  "1630",
+  "Censo Demográfico",
+  "Rendimento nominal médio mensal das pessoas com rendimento, responsáveis pelos domicílios particulares permanentes por situação do domicílio"
+ ],
+ [
+  "1675",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em Domicílios particulares permanentes por densidade de moradores por cômodo e abastecimento de água"
+ ],
+ [
+  "1676",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em Domicílios particulares permanentes por densidade de moradores por cômodo e existência de banheiro ou sanitár"
+ ],
+ [
+  "1681",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em Domicílios particulares permanentes por densidade de moradores por dormitório e existência de banheiro ou san"
+ ],
+ [
+  "1699",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, total, alfabetizadas e Taxa de alfabetização por sexo"
+ ],
+ [
+  "170",
+  "Censo Demográfico",
+  "Valor do rendimento médio da pessoa responsável pelo domicílio por classes de rendimento nominal médio mensal da pessoa responsável pelo domicílio"
+ ],
+ [
+  "171",
+  "Censo Demográfico",
+  "Chefes de domicílios particulares permanentes por sexo, grupos de idade a partir dos 10 anos e classes de rendimento nominal médio mensal do chefe do domicílio"
+ ],
+ [
+  "172",
+  "Censo Demográfico",
+  "Pessoas moradoras em domicílios particulares permanentes por situação e destino do lixo"
+ ],
+ [
+  "175",
+  "Censo Demográfico",
+  "Pessoas moradoras em domicílios particulares permanentes por situação e abastecimento de água"
+ ],
+ [
+  "179",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por situação e abastecimento de água"
+ ],
+ [
+  "182",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por situação e destino do lixo"
+ ],
+ [
+  "190",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal médio mensal domiciliar, densidade de moradores por cômodo e situação"
+ ],
+ [
+  "1991",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das pessoas de 10 anos"
+ ],
+ [
+  "1992",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, ocupadas na semana de referência, com rendimento de trabalho, Valor do rendimento nominal médio mensal e Valor do rendiment"
+ ],
+ [
+  "1993",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, total e com rendimento domiciliar, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal do"
+ ],
+ [
+  "1994",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das pessoas de 10 anos ou mais "
+ ],
+ [
+  "1995",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das pessoas de 10 anos ou mais "
+ ],
+ [
+  "2000",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particulares per"
+ ],
+ [
+  "2001",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particulares per"
+ ],
+ [
+  "201",
+  "Censo Demográfico",
+  "População residente de 5 anos ou mais por alfabetização, situação e grupos de idade"
+ ],
+ [
+  "2012",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal mensal domiciliar e forma de abastecimento de água"
+ ],
+ [
+  "2013",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal mensal domiciliar e existência de banheiro ou sanitário e esgotamento sanitário"
+ ],
+ [
+  "2017",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes por densidade de moradores por cômodo e forma de abastecimento de água"
+ ],
+ [
+  "2018",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes por densidade de moradores por cômodo e existência de banheiro ou sanitário e esgotamento sanitário"
+ ],
+ [
+  "2022",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes por densidade de moradores por dormitório e forma de abastecimento de água"
+ ],
+ [
+  "2023",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes por densidade de moradores por dormitório e existência de banheiro ou sanitário e esgotamento sanitário"
+ ],
+ [
+  "203",
+  "Censo Demográfico",
+  "População residente de 5 anos ou mais por alfabetização e situação"
+ ],
+ [
+  "2033",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das pessoas de 10 anos"
+ ],
+ [
+  "2034",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, ocupadas na semana de referência, com rendimento de trabalho, Valor do rendimento nominal médio mensal de todos os trabalho"
+ ],
+ [
+  "2035",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particulares permanent"
+ ],
+ [
+  "204",
+  "Censo Demográfico",
+  "População residente de 5 anos ou mais por alfabetização e grupos de idade"
+ ],
+ [
+  "2065",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por existência de água canalizada e forma de abastecimento de água - Resultados Gerais da Amostra"
+ ],
+ [
+  "2095",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade por cor ou raça, alfabetização e grupos de idade"
+ ],
+ [
+  "2104",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade por religião, alfabetização e grupos de idade"
+ ],
+ [
+  "2113",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade, portadoras ou não de deficiência por alfabetização, sexo e grupos de idade"
+ ],
+ [
+  "2141",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade por tipo de deficiência, alfabetização, sexo e grupos de idade"
+ ],
+ [
+  "233",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por destino do lixo, localização e situação"
+ ],
+ [
+  "236",
+  "Censo Demográfico",
+  "Famílias residentes em domicílios particulares por classes de rendimento nominal médio mensal familiar per capita, classes de rendimento nominal médio mensal fa"
+ ],
+ [
+  "240",
+  "Censo Demográfico",
+  "Famílias residentes em domicílios particulares por classes de rendimento nominal médio mensal dos chefes das famílias, Classes de rendimento nominal médio mensa"
+ ],
+ [
+  "241",
+  "Censo Demográfico",
+  "Valor do rendimento nominal médio mensal dos domicílios particulares permanentes por classes de rendimento nominal médio mensal domiciliar e situação"
+ ],
+ [
+  "2411",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particu"
+ ],
+ [
+  "2413",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particu"
+ ],
+ [
+  "2415",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particu"
+ ],
+ [
+  "242",
+  "Censo Demográfico",
+  "Valor do rendimento nominal médio mensal das famílias residentes em domicílios particulares por classes de rendimento nominal médio mensal familiar e situação"
+ ],
+ [
+  "2420",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em Domicílios particulares permanentes por situação do domicílio, densidade de moradores por dormitório e forma "
+ ],
+ [
+  "2421",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em Domicílios particulares permanentes por situação do domicílio, densidade de moradores por dormitório e existê"
+ ],
+ [
+  "2423",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particu"
+ ],
+ [
+  "2424",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particu"
+ ],
+ [
+  "2425",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particu"
+ ],
+ [
+  "2426",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, com rendimento domiciliar, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicí"
+ ],
+ [
+  "2427",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particu"
+ ],
+ [
+  "2428",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particu"
+ ],
+ [
+  "2429",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particu"
+ ],
+ [
+  "2430",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particu"
+ ],
+ [
+  "2431",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particu"
+ ],
+ [
+  "244",
+  "Censo Demográfico",
+  "Famílias residentes em domicílios particulares por classes de rendimento nominal médio mensal familiar per capita"
+ ],
+ [
+  "2451",
+  "Censo Demográfico",
+  "Famílias residentes em domicílios particulares e Valor do rendimento nominal médio mensal familiar por situação do domicílio e tipo de composição familiar"
+ ],
+ [
+  "256",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por instalação sanitária, abastecimento de água, localização, tipo de cobertura, tipo de parede e situação"
+ ],
+ [
+  "266",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal médio mensal domiciliar, densidade de moradores por dormitório e situação"
+ ],
+ [
+  "275",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal médio mensal domiciliar, condição de ocupação, localização, tipo de cobertura, tipo de par"
+ ],
+ [
+  "276",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por condição de ocupação, abastecimento de água e situação"
+ ],
+ [
+  "277",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por abastecimento de água, combustível usado para cozinhar e situação"
+ ],
+ [
+  "288",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por número de cômodos, abastecimento de água e situação"
+ ],
+ [
+  "2904",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das pessoas de 10 anos ou mais "
+ ],
+ [
+  "2905",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das pessoas de 10 anos ou mais "
+ ],
+ [
+  "2908",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, economicamente ativas na semana de referência, com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimen"
+ ],
+ [
+  "2909",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das pessoas de 10 anos ou mais "
+ ],
+ [
+  "2910",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das pessoas de 10 anos ou mais "
+ ],
+ [
+  "2912",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal de todos os trabalhos, Valor do rendimento nominal médio mensal de todos os trabalhos e Valor do rendimento nominal me"
+ ],
+ [
+  "2913",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal de todos os trabalhos, Valor do rendimento nominal médio mensal de todos os trabalhos e Valor do rendimento nominal me"
+ ],
+ [
+  "2915",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, ocupadas na semana de referência, com rendimento do trabalho principal, Valor do rendimento nominal médio mensal e Valor do"
+ ],
+ [
+  "2927",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, ocupadas na semana de referência, com rendimento do trabalho principal, Valor do rendimento nominal médio mensal e Valor do"
+ ],
+ [
+  "2928",
+  "Censo Demográfico",
+  "Famílias residentes em domicílios particulares, total e com rendimento familiar, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano "
+ ],
+ [
+  "2929",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, ocupadas na semana de referência, com rendimento do trabalho principal, Valor do rendimento nominal médio mensal e Valor do"
+ ],
+ [
+  "293",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por abastecimento de água, número de banheiros e situação"
+ ],
+ [
+  "2930",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das famílias residentes em domi"
+ ],
+ [
+  "2931",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das famílias residentes em domi"
+ ],
+ [
+  "2972",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade por cor e raça, sexo, alfabetização e grupos de idade"
+ ],
+ [
+  "2973",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade por cor e raça, situação do domicílio, alfabetização e grupos de idade"
+ ],
+ [
+  "2975",
+  "Censo Demográfico",
+  "Pessoas residentes em domicílios particulares por grupos de idade, frequência à creche ou escola e classes de rendimento nominal médio mensal familiar per capit"
+ ],
+ [
+  "2987",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, total, alfabetizadas e taxa de alfabetização por grupos de idade"
+ ],
+ [
+  "3149",
+  "Censo Demográfico",
+  "Pessoas de 10 e de 15 anos ou mais de idade, total e as alfabetizadas, por situação do domicílio - Resultados Preliminares do Universo"
+ ],
+ [
+  "3150",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade, total e as alfabetizadas, por grupos de idade - Resultados Preliminares do Universo"
+ ],
+ [
+  "3154",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por existência de banheiro ou sanitário e tipo de esgotamento sanitário - Resultados Preliminares do Universo"
+ ],
+ [
+  "3157",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por condição de ocupação do domicílio, da existência de energia elétrica, da forma de abastecimento de água e do destino do"
+ ],
+ [
+  "3168",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, total e com rendimento domiciliar, e valor do rendimento nominal médio e mediano mensal dos domicílios particulares permane"
+ ],
+ [
+  "3170",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das pessoas de 10 ano"
+ ],
+ [
+  "3176",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade, por sexo e cor ou raça, segundo a condição de alfabetização e a idade"
+ ],
+ [
+  "3213",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade alfabetizadas e Taxa de alfabetização das pessoas de 5 anos ou mais de idade, por idade"
+ ],
+ [
+  "3214",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade, residentes em domicílios particulares, cuja condição no domicílio não era pensionista, nem empregado(a) doméstico(a) ou seu "
+ ],
+ [
+  "3215",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, por alfabetização e sexo, segundo a situação do domicílio e a condição no domicílio"
+ ],
+ [
+  "3216",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em domicílios particulares permanentes, por situação do domicílio, segundo o tipo do domicílio, a condição de oc"
+ ],
+ [
+  "3217",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em domicílios particulares permanentes, por situação do domicílio, segundo a forma de abastecimento de água, o d"
+ ],
+ [
+  "3218",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por forma de abastecimento de água, segundo a existência de banheiro ou sanitário e esgotamento sanitário, o destino do lix"
+ ],
+ [
+  "3219",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por número de moradores, segundo a situação do domicílio, o tipo de domicílio, a condição de ocupação e a existência de ban"
+ ],
+ [
+  "3220",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por número de moradores, segundo a situação do domicílio, a existência e número de banheiros de uso exclusivo do domicílio,"
+ ],
+ [
+  "3221",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por existência de compartilhamento da responsabilidade pelo domicílio e o sexo da pessoa responsável pelo domicílio, segund"
+ ],
+ [
+  "3263",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, total e com rendimento domiciliar, e valor do rendimento nominal médio e mediano mensal dos domicílios particulares permane"
+ ],
+ [
+  "3279",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, Valor do rendimento nominal médio mensal, e mediano mensal, das pessoas de 10 anos ou mais de idade, por sexo, segundo a si"
+ ],
+ [
+  "3282",
+  "Censo Demográfico",
+  "Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das pessoas de 10 anos ou mais de idade, com rendimento por cor ou raça e "
+ ],
+ [
+  "3283",
+  "Censo Demográfico",
+  "Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das pessoas de 10 anos ou mais de idade, com rendimento por cor ou raça e "
+ ],
+ [
+  "3324",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade, por situação do domicílio, condição de alfabetização e sexo, segundo a idade"
+ ],
+ [
+  "3341",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, total e com rendimento domiciliar, e valor do rendimento nominal médio e mediano mensal dos domicílios particulares permane"
+ ],
+ [
+  "3345",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, total e com rendimento domiciliar, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal do"
+ ],
+ [
+  "3357",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em domicílios particulares permanentes, em áreas urbanas com ordenamento regular, por forma de abastecimento de "
+ ],
+ [
+  "3360",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em domicílios particulares permanentes, em áreas urbanas com ordenamento regular, por existência de banheiro ou "
+ ],
+ [
+  "3361",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em domicílios particulares permanentes, em áreas urbanas com ordenamento regular, por destino do lixo e existênc"
+ ],
+ [
+  "3382",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes em aglomerados subnormais, por forma de abastecimento de água"
+ ],
+ [
+  "3383",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes em aglomerados subnormais, por tipo de esgotamento sanitário"
+ ],
+ [
+  "3384",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes em aglomerados subnormais, por destino do lixo"
+ ],
+ [
+  "3391",
+  "Censo Demográfico",
+  "Domicílios particulares permamentes, por existência de água canalizada e forma de abastecimento de água"
+ ],
+ [
+  "3427",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade, por existência ou não de pelo menos uma das deficiências investigadas e alfabetização, segundo o sexo e os grupos de idade -"
+ ],
+ [
+  "3433",
+  "Censo Demográfico",
+  "Pessoas de 5 anos ou mais de idade, por tipo deficiência e alfabetização, segundo o sexo e os grupos de idade - Amostra - Características Gerais da População"
+ ],
+ [
+  "3454",
+  "Censo Demográfico",
+  "Pessoas indígenas de 5 anos ou mais de idade, por sexo e localização do domicílio, segundo a alfabetização e os grupos de idade"
+ ],
+ [
+  "3455",
+  "Censo Demográfico",
+  "Pessoas indígenas de 10 anos ou mais de idade, por alfabetização e localização do domicílio, segundo o sexo e as classes de rendimento nominal mensal"
+ ],
+ [
+  "3469",
+  "Censo Demográfico",
+  "Pessoas indígenas de 10 anos ou mais de idade, por condição de falar português no domicílio e localização do domicílio, segundo os grupos de idade, a condição d"
+ ],
+ [
+  "3472",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com pelo menos um morador indígena e Moradores em domicílios particulares permanentes com pelo menos um morador indígena, to"
+ ],
+ [
+  "3474",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com pelo menos um morador indígena, por localização do domicílio, tipo de domicílio, existência de banheiro ou sanitário e e"
+ ],
+ [
+  "3475",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com pelo menos um morador indígena, por localização do domicílio, tipo de domicílio, forma de abastecimento de água e destin"
+ ],
+ [
+  "3478",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade. residentes em terras indígenas, total e indígenas, por alfabetização e as classes de rendimento nominal mensal, segundo as "
+ ],
+ [
+  "3481",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes localizados em terras indígenas, por existência de energia elétrica, condição de ocupação do domicílio, existência de banhei"
+ ],
+ [
+  "3482",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com pelo menos um morador indígena e Moradores em domicílios particulares permanentes com pelo menos um morador indígena, to"
+ ],
+ [
+  "3483",
+  "Censo Demográfico",
+  "Pessoas indígenas de 10 anos ou mais de idade, por alfabetização e localização do domicílio, segundo a condição de falar língua indígena no domicílio, tronco e "
+ ],
+ [
+  "3497",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, moradores em domicílios particulares permanentes e valor do rendimento nominal médio e mediano mensal dos domicílios partic"
+ ],
+ [
+  "3498",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por classes de rendimento nominal mensal domiciliar, segundo o tipo de material das paredes externas, o número de cômodos, "
+ ],
+ [
+  "3499",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes e Moradores em Domicílios particulares permanentes, por classes de rendimento nominal mensal domiciliar per capita, segundo "
+ ],
+ [
+  "3502",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por tipo de material das paredes externas, segundo o tipo de domicílio, a condição de ocupação do domicílio, o número de cô"
+ ],
+ [
+  "3503",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por tipo de material das paredes externas, segundo o número de cômodos, a existência de água canalizada e forma de abasteci"
+ ],
+ [
+  "3504",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por densidade de moradores por cômodo, segundo o tipo de domicílio, a condição de ocupação do domicílio, o tipo de material"
+ ],
+ [
+  "3505",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por densidade de moradores por cômodo, segundo o tipo de domicílio, a condição de ocupação do domicílio, a existência de ba"
+ ],
+ [
+  "3506",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por número de dormitórios, segundo a condição de ocupação do domicílio, a existência de banheiro ou sanitário e esgotamento"
+ ],
+ [
+  "3507",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por densidade de moradores por dormitório, segundo o tipo de domicílio, a condição de ocupação do domicílio, o tipo de mate"
+ ],
+ [
+  "3508",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por densidade de moradores por dormitório, segundo o tipo de domicílio, a condição de ocupação do domicílio, a existência d"
+ ],
+ [
+  "3514",
+  "Censo Demográfico",
+  "Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particulares permanentes, por adequação da moradia, tipo de"
+ ],
+ [
+  "3524",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes alugados, por classes de aluguel nominal mensal, segundo a existência de banheiro ou sanitário e esgotamento sanitário, a ex"
+ ],
+ [
+  "3525",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes com rendimento domiciliar, moradores em domicílios particulares permanentes com rendimento domiciliar e valor do rendimento "
+ ],
+ [
+  "3527",
+  "Censo Demográfico",
+  "Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicílios particulares permanentes, por adequação da moradia, tipo de"
+ ],
+ [
+  "3548",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, Valor do rendimento nominal médio mensal, e mediano mensal, das pessoas de 10 anos ou mais de idade, por condição de ativid"
+ ],
+ [
+  "3549",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade com rendimento, Valor do rendimento nominal médio mensal e mediano mensal, das pessoas de 10 anos ou mais de idade, com rend"
+ ],
+ [
+  "3550",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das pessoas de 10 anos ou mais "
+ ],
+ [
+  "3551",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das pessoas de 10 anos ou mais "
+ ],
+ [
+  "3552",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, ocupadas na semana de referência, Valor do rendimento nominal médio mensal, e mediano mensal, de todos os trabalhos, das pe"
+ ],
+ [
+  "3553",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, ocupadas na semana de referência com rendimento de trabalho e Valor do rendimento nominal médio mensal e mediano mensal de "
+ ],
+ [
+  "3554",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal de todos os trabalhos, Valor do rendimento nominal médio mensal de todos os trabalhos e Valor do rendimento nominal me"
+ ],
+ [
+  "3555",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal de todos os trabalhos, Valor do rendimento nominal médio mensal de todos os trabalhos e Valor do rendimento nominal me"
+ ],
+ [
+  "3557",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, ocupadas na semana de referência, com rendimento do trabalho principal, Valor do rendimento nominal médio mensal e Valor do"
+ ],
+ [
+  "3559",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, ocupadas na semana de referência, com rendimento do trabalho principal, Valor do rendimento nominal médio mensal e Valor do"
+ ],
+ [
+  "3561",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, ocupadas na semana de referência, com rendimento do trabalho principal, Valor do rendimento nominal médio mensal e Valor do"
+ ],
+ [
+  "3562",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, Valor do rendimento nominal médio mensal e mediano mensal dos domicílios particulares permanentes, segundo a situação do do"
+ ],
+ [
+  "3563",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, Valor do rendimento nominal médio mensal per capita e mediano mensal per capita dos domicílios particulares permanentes, se"
+ ],
+ [
+  "3564",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal dos domicílios particulares permanentes, com rendimento domiciliar, Valor do rendimento nominal médio mensal dos domic"
+ ],
+ [
+  "3565",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal dos domicílios particulares permanentes, com rendimento domiciliar, Valor do rendimento nominal médio mensal dos domic"
+ ],
+ [
+  "3566",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal per capita dos domicílios particulares permanentes, com rendimento domiciliar per capita, Valor do rendimento nominal "
+ ],
+ [
+  "3567",
+  "Censo Demográfico",
+  "Distribuição do rendimento nominal mensal per capita dos domicílios particulares permanentes, com rendimento domiciliar per capita, Valor do rendimento nominal "
+ ],
+ [
+  "3575",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes, exceto os moradores cuja condição no domicílio era pensionista, empregado(a) doméstico(a) ou parente do(a) emp"
+ ],
+ [
+  "3576",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, Valor do rendimento nominal médio mensal e mediano mensal, das pessoas de 10 anos ou mais de idade, segundo a situação do d"
+ ],
+ [
+  "3577",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, ocupadas na semana de referência, Valor do rendimento nominal médio mensal e mediano mensal de todos os trabalhos, das pess"
+ ],
+ [
+  "3578",
+  "Censo Demográfico",
+  "Pessoas moradoras em domicílios particulares permanentes, exceto os moradores cuja condição no domicílio era pensionista, empregada(o) doméstica(o) ou parente d"
+ ],
+ [
+  "3597",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade com rendimento, Valor do rendimento nominal médio mensal e mediano mensal, das pessoas de 10 anos ou mais de idade, com rend"
+ ],
+ [
+  "3598",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade com rendimento, Valor do rendimento nominal médio mensal e mediano mensal, das pessoas de 10 anos ou mais de idade, com rend"
+ ],
+ [
+  "3600",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, Valor do rendimento nominal médio mensal e mediano mensal, das pessoas de 10 anos ou mais de idade, segundo a situação do d"
+ ],
+ [
+  "3601",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, Valor do rendimento nominal médio mensal e mediano mensal, das pessoas de 10 anos ou mais de idade, segundo a situação do d"
+ ],
+ [
+  "374",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por destino do lixo, abastecimento de água e situação"
+ ],
+ [
+  "3741",
+  "Censo Demográfico",
+  "Taxa de analfabetismo das pessoas de 10 a 17 anos de idade e Percentual de pessoas que não frequentavam escola na população de 10 a 17 anos de idade, por grupos"
+ ],
+ [
+  "3747",
+  "Censo Demográfico",
+  "Taxa de analfabetismo das pessoas de 14 a 17 anos de idade, ocupadas na semana de referência, e Percentual de pessoas que não frequentavam escola na população d"
+ ],
+ [
+  "375",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por número de dormitórios, abastecimento de água e situação"
+ ],
+ [
+  "3907",
+  "Censo Demográfico",
+  "Pessoas de 10 a 17 anos de idade, total, ocupadas e não ocupadas na semana de referência, por grupos de idade e condição de alfabetização"
+ ],
+ [
+  "3911",
+  "Censo Demográfico",
+  "Pessoas de 14 a 17 anos de idade, ocupadas na semana de referência, grupos de idade, situação de ocupação na semana de referência e condição de alfabetização"
+ ],
+ [
+  "3953",
+  "Censo Demográfico",
+  "Nível da ocupação, na semana de referência, das pessoas de 10 a 17 anos de idade, por grupos de idade e condição de alfabetização"
+ ],
+ [
+  "3968",
+  "Censo Demográfico",
+  "Valor do rendimento nominal médio mensal do trabalho principal das pessoas de 10 anos ou mais de idade, ocupadas na semana de referência, com rendimento do trab"
+ ],
+ [
+  "3969",
+  "Censo Demográfico",
+  "Valor do rendimento nominal médio mensal do trabalho principal das pessoas de 14 a 17 anos de idade, ocupadas na semana de referência, com rendimento do trabalh"
+ ],
+ [
+  "3970",
+  "Censo Demográfico",
+  "Valor do rendimento nominal médio mensal do trabalho principal das pessoas de 10 a 17 anos de idade, ocupadas na semana de referência, com rendimento do trabalh"
+ ],
+ [
+  "3971",
+  "Censo Demográfico",
+  "Valor do rendimento nominal médio mensal do trabalho principal das pessoas de 14 a 17 anos de idade, ocupadas na semana de referência, com rendimento do trabalh"
+ ],
+ [
+  "3974",
+  "Censo Demográfico",
+  "Valor do rendimento nominal médio mensal domiciliar per capita das pessoas de 10 anos ou mais de idade, com rendimento mensal domiciliar per capita, residentes "
+ ],
+ [
+  "3975",
+  "Censo Demográfico",
+  "Valor do rendimento nominal médio mensal domiciliar per capita das pessoas de 14 a 17 anos de idade, com rendimento mensal domiciliar per capita, residentes em "
+ ],
+ [
+  "4004",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade com rendimento, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal das pessoas de 10 anos"
+ ],
+ [
+  "4005",
+  "Censo Demográfico",
+  "Pessoas de 10 anos ou mais de idade, ocupadas na semana de referência, com rendimento de trabalho, Valor do rendimento nominal médio mensal de todos os trabalho"
+ ],
+ [
+  "4006",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, por existência de água canalizada, forma de abastecimento de água e tipo do setor - Resultados Gerais da Amostra"
+ ],
+ [
+  "4009",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes, com rendimento domiciliar, Valor do rendimento nominal médio mensal e Valor do rendimento nominal mediano mensal dos domicí"
+ ],
+ [
+  "404",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por utilidades existentes, abastecimento de água e situação"
+ ],
+ [
+  "438",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de aluguel nominal mensal domiciliar, abastecimento de água e situação"
+ ],
+ [
+  "446",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por instalação sanitária, destino do lixo e situação"
+ ],
+ [
+  "452",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por destino do lixo, condição de ocupação e situação"
+ ],
+ [
+  "455",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por número de moradores, abastecimento de água e situação"
+ ],
+ [
+  "462",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por número de moradores, destino do lixo e situação"
+ ],
+ [
+  "466",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por número de cômodos, destino do lixo e situação"
+ ],
+ [
+  "468",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal médio mensal domiciliar, abastecimento de água e situação"
+ ],
+ [
+  "469",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por instalação sanitária, classes de rendimento nominal médio mensal domiciliar e situação"
+ ],
+ [
+  "470",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal médio mensal domiciliar, classes de aluguel nominal mensal domiciliar e situação"
+ ],
+ [
+  "4709",
+  "Censo Demográfico",
+  "População residente, Variação absoluta de população residente e Taxa de crescimento geométrico"
+ ],
+ [
+  "471",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal médio mensal domiciliar, combustível usado para cozinhar e situação"
+ ],
+ [
+  "474",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal médio mensal domiciliar, número de cômodos e situação"
+ ],
+ [
+  "554",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal médio mensal domiciliar, número de dormitórios e situação"
+ ],
+ [
+  "555",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal médio mensal domiciliar, número de banheiros e situação"
+ ],
+ [
+  "556",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por classes de rendimento nominal médio mensal domiciliar, destino do lixo e situação"
+ ],
+ [
+  "557",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes por utilidades existentes, classes de rendimento nominal médio mensal domiciliar e situação"
+ ],
+ [
+  "6751",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados e moradores em domicílios particulares permanentes ocupados, em setores censitários selecionados para a Pesquisa Ur"
+ ],
+ [
+  "6803",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, por existência de ligação à rede geral de distribuição de água e principal forma de abastecimento de água"
+ ],
+ [
+  "6804",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, por existência de canalização de água e principal forma de abastecimento de água"
+ ],
+ [
+  "6805",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, por tipo de esgotamento sanitário"
+ ],
+ [
+  "6806",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, por existência de banheiro ou sanitário e número de banheiros de uso exclusivo do domicílio e por tipo de esgotame"
+ ],
+ [
+  "6892",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, por destino do lixo"
+ ],
+ [
+  "6894",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes ocupados, por existência de ligação à rede geral de distribuição de água e principal forma de abastecimento de "
+ ],
+ [
+  "6909",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes ocupados, por existência de canalização de água e a principal forma de abastecimento de água, segundo grupos de"
+ ],
+ [
+  "7240",
+  "Censo Demográfico",
+  "População, total e indígena, de 15 anos ou mais de idade, por alfabetização, sexo, idade, quesito de declaração e localização do domicílio"
+ ],
+ [
+  "7523",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados e moradores em domicílios particulares permanentes ocupados, em setores censitários selecionados para a Pesquisa Ur"
+ ],
+ [
+  "7555",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes ocupados, por tipo de esgotamento sanitário, segundo grupos de idade e cor ou raça"
+ ],
+ [
+  "8180",
+  "Censo Demográfico",
+  "Pessoas indígenas de 15 anos ou mais de idade, total e as alfabetizadas, por sexo e grupos de idade"
+ ],
+ [
+  "8181",
+  "Censo Demográfico",
+  "Taxa de alfabetização das pessoas indígenas de 15 anos ou mais de idade por sexo e grupos de idade"
+ ],
+ [
+  "9397",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes ocupados, por existência de banheiro ou sanitário e número de banheiros de uso exclusivo do domicílio e por tip"
+ ],
+ [
+  "9425",
+  "Censo Demográfico",
+  "População, total e indígena, de 15 anos ou mais de idade residente em Terras Indígenas, por alfabetização, sexo, idade e quesito de declaração, segundo as Terra"
+ ],
+ [
+  "9541",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes ocupados, por destino do lixo, segundo grupos de idade e cor ou raça"
+ ],
+ [
+  "9542",
+  "Censo Demográfico",
+  "Pessoas de 15 anos ou mais de idade, total e as alfabetizadas, por sexo, cor ou raça e grupos de idade"
+ ],
+ [
+  "9543",
+  "Censo Demográfico",
+  "Taxa de alfabetização das pessoas de 15 anos ou mais de idade por sexo, cor ou raça e grupos de idade"
+ ],
+ [
+  "9792",
+  "Censo Demográfico",
+  "População total e quilombola de 15 anos ou mais de idade, por alfabetização, sexo, idade e localização do domicílio"
+ ],
+ [
+  "9793",
+  "Censo Demográfico",
+  "Taxa de alfabetização da população total e quilombola de 15 anos ou mais de idade, por sexo, idade e localização do domicílio"
+ ],
+ [
+  "9794",
+  "Censo Demográfico",
+  "População de 15 anos ou mais de idade residente em territórios quilombolas, total e quilombola, por alfabetização, sexo e idade, segundo os Territórios Quilombo"
+ ],
+ [
+  "9795",
+  "Censo Demográfico",
+  "Taxa de alfabetização da população de 15 anos ou mais de idade residente em territórios quilombolas, total e quilombola, por sexo e idade, segundo os Território"
+ ],
+ [
+  "9804",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola, por existência de ligação à rede geral de distribuição de água e pri"
+ ],
+ [
+  "9806",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados localizados em Territórios Quilombolas, total e com pelo menos um morador quilombola, por existência de ligação à r"
+ ],
+ [
+  "9807",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola, por existência de canalização de água e principal forma de abastecim"
+ ],
+ [
+  "9812",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola, por existência de banheiro ou sanitário e número de banheiros de uso"
+ ],
+ [
+  "9813",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados localizados em Territórios Quilombolas, total e com pelo menos um morador quilombola, por existência de banheiro ou"
+ ],
+ [
+  "9814",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola, por destino do lixo e localização do domicílio"
+ ],
+ [
+  "9815",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados localizados em Territórios Quilombolas, total e com pelo menos um morador quilombola, por destino do lixo e segundo"
+ ],
+ [
+  "9820",
+  "Censo Demográfico",
+  "Moradores, total e quilombolas, em domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola, por existência de canalização de "
+ ],
+ [
+  "9821",
+  "Censo Demográfico",
+  "Moradores, total e quilombolas, em domicílios particulares permanentes ocupados localizados em Territórios Quilombolas, por existência de canalização de água e "
+ ],
+ [
+  "9822",
+  "Censo Demográfico",
+  "Moradores, total e quilombolas, em domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola, por existência de banheiro ou san"
+ ],
+ [
+  "9823",
+  "Censo Demográfico",
+  "Moradores, total e quilombolas, em domicílios particulares permanentes ocupados localizados em Territórios Quilombolas, por existência de banheiro ou sanitário "
+ ],
+ [
+  "9824",
+  "Censo Demográfico",
+  "Moradores, total e quilombolas, em domicílios particulares permanentes ocupados localizados em Territórios Quilombolas, por destino do lixo, segundo os grupos d"
+ ],
+ [
+  "9825",
+  "Censo Demográfico",
+  "Moradores, total e quilombolas, em domicílios particulares permanentes ocupados, total e com pelo menos um morador quilombola, por destino do lixo, segundo os g"
+ ],
+ [
+  "9839",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados e moradores em domicílios particulares permanentes ocupados, em setores censitários selecionados para a Pesquisa Ur"
+ ],
+ [
+  "9841",
+  "Censo Demográfico",
+  "Taxa de alfabetização da população, total e indígena, de 15 anos ou mais de idade, por sexo, idade, quesito de declaração e localização do domicílio"
+ ],
+ [
+  "9842",
+  "Censo Demográfico",
+  "Taxa de alfabetização da população, total e indígena, de 15 anos ou mais de idade residente em Terras Indígenas, por sexo, idade e quesito de declaração, segund"
+ ],
+ [
+  "9848",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador indígena, e moradores, total e indígenas, em domicílios particulares permanentes"
+ ],
+ [
+  "9849",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador indígena, localizados em terras indígenas, e moradores, total e indígenas, em do"
+ ],
+ [
+  "9850",
+  "Censo Demográfico",
+  "Moradores, total e indígenas, em domicílios particulares permanentes ocupados, por tipo de domicílio, existência de ligação à rede geral de distribuição de água"
+ ],
+ [
+  "9851",
+  "Censo Demográfico",
+  "Moradores, total e indígenas, em domicílios particulares permanentes ocupados localizados em terras indígenas, por tipo de domicílio, existência de ligação à re"
+ ],
+ [
+  "9852",
+  "Censo Demográfico",
+  "Moradores, total e indígenas, em domicílios particulares permanentes ocupados, por tipo de domicílio, existência de ligação à rede geral de distribuição de água"
+ ],
+ [
+  "9853",
+  "Censo Demográfico",
+  "Moradores, total e indígenas, em domicílios particulares permanentes ocupados localizados em terras indígenas, por tipo de domicílio, existência de ligação à re"
+ ],
+ [
+  "9854",
+  "Censo Demográfico",
+  "Moradores, total e indígenas, em domicílios particulares permanentes ocupados, por tipo de domicílio, destino do lixo, grupos de idade e localização do domicíli"
+ ],
+ [
+  "9855",
+  "Censo Demográfico",
+  "Moradores, total e indígenas, em domicílios particulares permanentes ocupados localizados em terras indígenas, por tipo de domicílio, destino do lixo e grupos d"
+ ],
+ [
+  "9858",
+  "Censo Demográfico",
+  "Moradores, total e indígenas, de 15 anos ou mais, total e alfabetizados, e taxa de alfabetização de moradores de 15 anos ou mais, total e indígenas, por tipo de"
+ ],
+ [
+  "9859",
+  "Censo Demográfico",
+  "Moradores, total e indígenas, de 15 anos ou mais, total e alfabetizados, em domicílios particulares permanentes ocupados localizados em terras indígenas, e taxa"
+ ],
+ [
+  "9860",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador indígena, e moradores, total e indígenas, em domicílios particulares permanentes"
+ ],
+ [
+  "9861",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador indígena, localizados em terras indígenas, e moradores, total e indígenas, em do"
+ ],
+ [
+  "9868",
+  "Censo Demográfico",
+  "Taxa de alfabetização das pessoas de 15 anos ou mais de idade, residentes em domicílios particulares improvisados, por tipo de domicílio, grupo de idade e sexo"
+ ],
+ [
+  "9870",
+  "Censo Demográfico",
+  "Taxa de alfabetização das pessoas de 15 anos ou mais de idade, residentes em domicílios coletivos, por tipo de domicílio, grupo de idade e sexo"
+ ],
+ [
+  "9886",
+  "Censo Demográfico",
+  "Pessoas de 15 anos ou mais de idade residentes em favelas e comunidades urbanas, por alfabetização, cor ou raça, sexo e grupos de idade, segundo as Favelas e Co"
+ ],
+ [
+  "9891",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados em favelas e comunidades urbanas, por existência de canalização de água e principal forma de abastecimento de água,"
+ ],
+ [
+  "9892",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados em favelas e comunidades urbanas, por existência de banheiro ou sanitário e número de banheiros de uso exclusivo do"
+ ],
+ [
+  "9893",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados em favelas e comunidades urbanas, por destino do lixo, segundo as Favelas e Comunidades Urbanas"
+ ],
+ [
+  "9894",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados em favelas e comunidades urbanas, por existência de ligação à rede geral de distribuição de água e principal forma "
+ ],
+ [
+  "9896",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes ocupados em favelas e comunidades urbanas, por existência de ligação à rede geral de distribuição de água e pri"
+ ],
+ [
+  "9897",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes ocupados em favelas e comunidades urbanas, por existência de canalização de água e a principal forma de abastec"
+ ],
+ [
+  "9898",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes ocupados em favelas e comunidades urbanas, por existência de banheiro ou sanitário e número de banheiros de uso"
+ ],
+ [
+  "9899",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes ocupados em favelas e comunidades urbanas, por destino do lixo, cor ou raça, sexo e grupos de idade, segundo as"
+ ],
+ [
+  "9936",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, por existência de conexão domiciliar à Internet, condição de ocupação do domicílio e tipo do domicílio"
+ ],
+ [
+  "9942",
+  "Censo Demográfico",
+  "Moradores em domicílios particulares permanentes ocupados, por existência de conexão domiciliar à Internet, segundo a cor ou raça e os grupos de idade"
+ ],
+ [
+  "9948",
+  "Censo Demográfico",
+  "Moradores indígenas em domicílios particulares permanentes ocupados, por existência de conexão domiciliar à Internet e os grupos de idade"
+ ],
+ [
+  "9951",
+  "Censo Demográfico",
+  "Taxa de alfabetização da população, total e indígena, de 15 anos ou mais de idade, por sexo, grupos de idade, localização e situação do domicílio"
+ ],
+ [
+  "9952",
+  "Censo Demográfico",
+  "População, total e indígena, de 15 anos ou mais de idade, por alfabetização, sexo, grupos de idade, localização e situação do domicílio"
+ ],
+ [
+  "9956",
+  "Censo Demográfico",
+  "Domicílios particulares permanentes ocupados, total e com pelo menos um morador indígena, e moradores, total e indígenas, em domicílios particulares permanentes"
+ ],
+ [
+  "9957",
+  "Censo Demográfico",
+  "Moradores, total e indígenas, em domicílios particulares permanentes ocupados, por tipo de domicílio, tipo de esgotamento sanitário, localização e situação do d"
+ ],
+ [
+  "9959",
+  "Censo Demográfico",
+  "Moradores, total e indígenas, em domicílios particulares permanentes ocupados, por tipo de domicílio, destino do lixo, localização e situação do domicílio"
+ ],
+ [
+  "1936",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de empresas, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações, média de idade das empresas, "
+ ],
+ [
+  "2718",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de empresas, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações, salário médio mensal, por sex"
+ ],
+ [
+  "2719",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de empresas de alto crescimento, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações, média de "
+ ],
+ [
+  "2720",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de empresas de gazelas (com até 8 anos de idade), pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remune"
+ ],
+ [
+  "2722",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de unidades locais e pessoal ocupado assalariado, segundo as seções da classificação de atividades"
+ ],
+ [
+  "3274",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de unidades locais, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio mensal, segundo as seções da c"
+ ],
+ [
+  "3275",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de unidades locais de empresas de alto crescimento, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações, salário médio"
+ ],
+ [
+  "3276",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de unidades locais de empresas gazelas (com até 8 anos de idade), pessoal ocupado assalariado, pessoal assalariado médio, salário e outras remunerações, "
+ ],
+ [
+  "6817",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de empresas de gazelas, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações, média de idade das"
+ ],
+ [
+  "6818",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de unidades locais de empresas gazelas, pessoal ocupado assalariado, pessoal assalariado médio, salário e outras remunerações, salário médio mensal e dem"
+ ],
+ [
+  "9915",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número total de empresas (empregadoras e não empregadoras), pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras rem"
+ ],
+ [
+  "9916",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de empresas de alto crescimento, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações, média de "
+ ],
+ [
+  "9917",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de empresas gazelas, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações, média de idade das em"
+ ],
+ [
+  "9918",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número total de unidades locais (empregadoras e não empregadoras) e pessoal ocupado assalariado, segundo as seções da classificação de atividades"
+ ],
+ [
+  "9919",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de unidades locais de empresas de alto crescimento, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações, salário médio"
+ ],
+ [
+  "9920",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de unidades locais de empresas gazelas, pessoal ocupado assalariado e médio, salário e outras remunerações, salário médio mensal e demais variáveis de un"
+ ],
+ [
+  "9924",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de empresas empregadoras, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações, salário médio me"
+ ],
+ [
+  "9925",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de unidades locais empregadoras, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio mensal, segundo a"
+ ],
+ [
+  "9949",
+  "Demografia das Empresas e Estatísticas de Empreend",
+  "Número de nascimentos de empresas empregadoras e taxas de sobrevivência, segundo as seções da classificação de atividade e faixas de pessoal ocupado assalariado"
+ ],
+ [
+  "9600",
+  "Estatísticas dos Cadastros de Microempreendedores ",
+  "Número de microempreendedores individuais (MEIs) filiados no ano de referência com vínculo prévio, por natureza jurídica e faixas de pessoal ocupado assalariado"
+ ],
+ [
+  "10415",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Número de unidades locais, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio mensal das fundações privadas "
+ ],
+ [
+  "10417",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Número de unidades locais, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio mensal das entidades sem fins "
+ ],
+ [
+  "3500",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, salários e outras remunerações e salário médio mensal das fundações privadas e associações sem fins lucra"
+ ],
+ [
+  "3501",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, salários e outras remunerações e salário médio mensal das entidades sem fins lucrativos, por classificaçã"
+ ],
+ [
+  "3509",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, total, do sexo masculino, do sexo feminino e do nível superior, salários e outras remunerações, total, do"
+ ],
+ [
+  "3510",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, total, do sexo masculino, do sexo feminino e do nível superior, salários e outras remunerações, total, do"
+ ],
+ [
+  "3512",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, total, do sexo masculino, do sexo feminino e do nível superior, salários e outras remunerações, total, do"
+ ],
+ [
+  "3606",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, total, do sexo masculino, do sexo feminino e do nível superior, salários e outras remunerações, total, do"
+ ],
+ [
+  "3607",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, total, do sexo masculino, do sexo feminino e do nível superior, salários e outras remunerações, total, do"
+ ],
+ [
+  "3608",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, total, do sexo masculino, do sexo feminino e do nível superior, salários e outras remunerações, total, do"
+ ],
+ [
+  "3609",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, salários e outras remunerações e salário médio mensal das fundações privadas e associações sem fins lucra"
+ ],
+ [
+  "3610",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, salários e outras remunerações e salário médio mensal das fundações privadas e associações sem fins lucra"
+ ],
+ [
+  "3611",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, salários e outras remunerações e salário médio mensal das entidades sem fins lucrativos, por grupos da cl"
+ ],
+ [
+  "3612",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, salários e outras remunerações e salário médio mensal das entidades sem fins lucrativos (metodologia de 2"
+ ],
+ [
+  "6914",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Número de unidades locais, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio mensal das fundações privadas "
+ ],
+ [
+  "6915",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Número de unidades locais, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio mensal das entidades sem fins "
+ ],
+ [
+  "6916",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Número de unidades locais, pessoal ocupado assalariado e salários e outras remunerações das fundações privadas e associações sem fins lucrativos, por sexo e nív"
+ ],
+ [
+  "6917",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Número de unidades locais, pessoal ocupado assalariado e salários e outras remunerações das entidades sem fins lucrativos, por sexo e nível de escolaridade, seg"
+ ],
+ [
+  "874",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, salários e outras remunerações e salário médio mensal das entidades sem fins lucrativos, por tipo de enti"
+ ],
+ [
+  "875",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, salários e outras remunerações e salário médio mensal das fundações privadas e associações sem fins lucra"
+ ],
+ [
+  "876",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, salários e outras remunerações e salário médio mensal das entidades sem fins lucrativos"
+ ],
+ [
+  "877",
+  "Fundações Privadas e Associações Sem Fins Lucrativ",
+  "Unidades locais, pessoal ocupado assalariado em 31.12, salários e outras remunerações e salário médio mensal das fundações privadas e associações sem fins lucra"
+ ],
+ [
+  "1157",
+  "Indicadores de Desenvolvimento Sustentável",
+  "Distribuição percentual de moradores em domicílios particulares permanentes por tipo de destino do lixo e situação do domicílio"
+ ],
+ [
+  "1159",
+  "Indicadores de Desenvolvimento Sustentável",
+  "Distribuição percentual de moradores em domicílios particulares permanentes por tipo de abastecimento de água e situação do domicílio"
+ ],
+ [
+  "1160",
+  "Indicadores de Desenvolvimento Sustentável",
+  "Distribuição percentual de moradores em domicílios particulares permanentes pelo tipo de esgotamento sanitário, segundo a situação do domicílio"
+ ],
+ [
+  "1187",
+  "Indicadores de Desenvolvimento Sustentável",
+  "Taxa de alfabetização das pessoas de 15 anos ou mais de idade por sexo"
+ ],
+ [
+  "1188",
+  "Indicadores de Desenvolvimento Sustentável",
+  "Taxa de alfabetização das pessoas de 15 anos ou mais de idade, por cor ou raça"
+ ],
+ [
+  "1219",
+  "Indicadores de Desenvolvimento Sustentável",
+  "Estabelecimentos de ensino fundamental e médio com acesso à Internet"
+ ],
+ [
+  "1220",
+  "Indicadores de Desenvolvimento Sustentável",
+  "Domicílios particulares permanentes com acesso à Internet"
+ ],
+ [
+  "5456",
+  "Indicadores de Desenvolvimento Sustentável",
+  "População residente estimada e pessoas de 10 anos ou mais de idade usuárias da Internet, total e por 1.000 habitantes"
+ ],
+ [
+  "10436",
+  "Objetivos de Desenvolvimento Sustentável",
+  "Indicador 4.6.1 - Taxa de alfabetização das pessoas de 15 anos ou mais de idade, por grupo de idade"
+ ],
+ [
+  "10437",
+  "Objetivos de Desenvolvimento Sustentável",
+  "Indicador 4.6.1 - Taxa de alfabetização das pessoas de 15 anos ou mais de idade, por sexo"
+ ],
+ [
+  "10438",
+  "Objetivos de Desenvolvimento Sustentável",
+  "Indicador 4.6.1 - Taxa de alfabetização das pessoas de 15 anos ou mais de idade, por cor ou raça"
+ ],
+ [
+  "10439",
+  "Objetivos de Desenvolvimento Sustentável",
+  "Indicador 4.6.1 - Taxa de alfabetização das pessoas de 15 anos ou mais de idade, por situação do domicílio"
+ ],
+ [
+  "4752",
+  "Objetivos de Desenvolvimento Sustentável",
+  "Indicador 17.8.1 - Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por situação do domicílio e sexo"
+ ],
+ [
+  "6601",
+  "Objetivos de Desenvolvimento Sustentável",
+  "Indicador 8.1.1 - Taxa de crescimento real do PIB per capita"
+ ],
+ [
+  "6602",
+  "Objetivos de Desenvolvimento Sustentável",
+  "Indicador 8.2.1 - Taxa de crescimento real do PIB por pessoa empregada"
+ ],
+ [
+  "6816",
+  "Objetivos de Desenvolvimento Sustentável",
+  "Indicador 17.6.1 - Subscrições de Internet por banda larga de rede fixa por 100 habitantes, por velocidade de ligação."
+ ],
+ [
+  "160",
+  "Pesquisa de Orçamentos Familiares",
+  "Domicílios por condição de ocupação, abastecimento de água, tipo de domicílio, instalação sanitária e número de famílias"
+ ],
+ [
+  "177",
+  "Pesquisa de Orçamentos Familiares",
+  "Domicílios por classes de recebimento mensal domiciliar, abastecimento de água, tipo de domicílio, instalação sanitária e número de famílias"
+ ],
+ [
+  "300",
+  "Pesquisa de Orçamentos Familiares",
+  "Pessoas moradoras por condição de ocupação, abastecimento de água, tipo de domicílio, instalação sanitária e número de famílias"
+ ],
+ [
+  "1023",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os que possuem instrumento legal regulador do serviço de esgotamento sanitário, por tipo de instrumento legal regulador"
+ ],
+ [
+  "1024",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os com serviço de esgotamento sanitário, por existência de legislação municipal que exige aprovação e implantação de sistema de es"
+ ],
+ [
+  "1026",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os que possuem órgão municipal gestor do serviço de esgotamento sanitário, por característica do órgão municipal gestor"
+ ],
+ [
+  "1239",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e sem rede geral de abastecimento de água, por principal solução alternativa para o abastecimento de água"
+ ],
+ [
+  "1240",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e sem rede coletora de esgoto, por principal solução alternativa para o esgotamento sanitário"
+ ],
+ [
+  "1358",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os com coleta de esgoto sanitário, por parte do sistema de esgotamento sanitário onde estão sendo feitas ampliações ou melhorias"
+ ],
+ [
+  "1361",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os com coleta de esgoto sanitário, por tipo de constituição jurídica das entidades prestadoras de serviço de esgotamento sanitário"
+ ],
+ [
+  "1362",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os com coleta de esgoto sanitário, por esfera administrativa das entidades prestadoras de serviço de esgotamento sanitário"
+ ],
+ [
+  "1364",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os com serviço de abastecimento de água, por tipo de tratamento da água"
+ ],
+ [
+  "1366",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os com serviço de abastecimento de água, por cobrança pelo serviço de abastecimento de água"
+ ],
+ [
+  "1429",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios com serviço de coleta de lixo seletiva por tipo de material recuperado"
+ ],
+ [
+  "1708",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios com rede coletora de esgoto, por existência e forma de cobrança do serviço de esgotamento sanitário"
+ ],
+ [
+  "1752",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os com serviço de abastecimento de água, por tipo de captação"
+ ],
+ [
+  "1756",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos, total e os com serviço de abastecimento de água, por tipo de captação"
+ ],
+ [
+  "1759",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios e de distritos, total e os sem rede geral de abastecimento de água, por principal solução alternativa"
+ ],
+ [
+  "1765",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os com serviço de abastecimento de água por rede geral de distribuição, por natureza jurídica das entidades prestadoras de serviço"
+ ],
+ [
+  "1766",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos, total e os com serviço de abastecimento de água, por tipo de constituição jurídica das entidades prestadoras de serviço"
+ ],
+ [
+  "1767",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os com serviço de abastecimento de água por esfera administrativa das entidades prestadoras de serviço"
+ ],
+ [
+  "1768",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos, total e os com serviço de abastecimento de água, por esfera administrativa das entidades prestadoras de serviço"
+ ],
+ [
+  "1782",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos, total e os com serviço de abastecimento de água, por existência e motivo do racionamento"
+ ],
+ [
+  "1787",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos abastecidos, por cobrança pelo serviço de abastecimento de água"
+ ],
+ [
+  "1788",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos cujas entidades prestadoras de serviço de abastecimento de água estabelecem tarifa mínima para consumo, por faixa de volume de consumo"
+ ],
+ [
+  "1789",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos cujas entidades prestadoras de serviço de abastecimento de água realizam programa de controle de perdas de água, por tipo de controle"
+ ],
+ [
+  "1790",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos cujas entidades prestadoras de serviço de abastecimento de água realizam programa de controle de perdas de faturamento, por percentual de pe"
+ ],
+ [
+  "1793",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos abastecidos cujas entidades prestadoras de serviço de abastecimento de água adicionam fluor na água, por tipo de composto utilizado"
+ ],
+ [
+  "1794",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos abastecidos cujas entidades prestadoras de serviço de abastecimento de água adicionam fluor na água, por tempo de existência de fluoretação"
+ ],
+ [
+  "1795",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos abastecidos cujas entidades prestadoras de serviço de abastecimento de água adicionam fluor na água, total e os que sofreram interrupção da "
+ ],
+ [
+  "1797",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos abastecidos com água fluoretada cujas entidades prestadoras de serviço de abastecimento de água realizam controle ou monitoramento da fluore"
+ ],
+ [
+  "1798",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos abastecidos com água fluoretada cujas entidades prestadoras de serviço de abastecimento de água realizam controle ou monitoramento da fluore"
+ ],
+ [
+  "1801",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos com serviço de abastecimento de água, por existência de serviço de atendimento ao público"
+ ],
+ [
+  "1806",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos com coleta de esgoto sanitário, por tipo de constituição jurídica das entidades prestadoras de serviço de esgotamento sanitário"
+ ],
+ [
+  "1808",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos com coleta de esgoto sanitário, por esfera administrativa das entidades prestadoras de serviço de esgotamento sanitário"
+ ],
+ [
+  "1833",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos com cobrança do serviço de esgotamento sanitário proporcional ao valor da conta de água, por percentual da tarifa cobrada"
+ ],
+ [
+  "1834",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios e distritos com coleta de esgoto sanitário, por parte do sistema de esgotamento sanitário onde estão sendo feitas ampliações ou melhorias"
+ ],
+ [
+  "1835",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Pessoal ocupado no serviço de esgotamento sanitário"
+ ],
+ [
+  "1836",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Pessoal ocupado exclusivamente no serviço de abastecimento de água ou nos serviços de abastecimento de água e esgotamento sanitário, por alocação do pessoal"
+ ],
+ [
+  "2283",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios com serviços de manejo de resíduos sólidos, por percentual do orçamento destinado aos serviços de limpeza urbana e/ou coleta de lixo"
+ ],
+ [
+  "2306",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de distritos-sede com serviços de coleta de lixo, por tipo de serviço de coleta e frequência da coleta"
+ ],
+ [
+  "2346",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios com serviço de coleta de lixo, por existência de área no município para a disposição final dos resíduos"
+ ],
+ [
+  "2347",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios com serviço de coleta de lixo, que possuem áreas para disposição final dos resíduos, por propriedade das áreas utilizadas"
+ ],
+ [
+  "2348",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios com serviço de coleta de lixo, que possuem áreas para disposição final dos resíduos, por localização do destino do lixo"
+ ],
+ [
+  "2349",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios com serviço de coleta de lixo, que possuem áreas para disposição final dos resíduos e Quantidade de lixo recebido de outro município"
+ ],
+ [
+  "2350",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios com serviço de coleta de lixo, que possuem áreas para disposição final dos resíduos, por existência de recebimento de lixo de outro municíp"
+ ],
+ [
+  "2358",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios com serviço de coleta de lixo seletiva interrompida, por motivo da interrupção"
+ ],
+ [
+  "2359",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de entidades, total e as que participaram de algum projeto de coleta de lixo seletiva no município, por tipo de participação no projeto"
+ ],
+ [
+  "2361",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios com serviço de coleta de lixo seletiva, por tipo de material recuperado"
+ ],
+ [
+  "2362",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios com serviço de coleta de lixo seletiva, por destinação do material coletado"
+ ],
+ [
+  "2363",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios com serviço de coleta de lixo seletiva, por principal receptor da coleta seletiva"
+ ],
+ [
+  "2365",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios com serviço de coleta de lixo seletiva, Número estimado de residências e Quantidade de lixo coletado"
+ ],
+ [
+  "396",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e com serviço de abastecimento de água, por forma de execução do serviço"
+ ],
+ [
+  "7460",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição, por condição de funcionamento do serviço"
+ ],
+ [
+  "7461",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora, por condição de funcionamento do serviço"
+ ],
+ [
+  "7462",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento, por esfera administrativa e natureza jurídica das entidades pre"
+ ],
+ [
+  "7463",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento, por existência e tipo de instrumento de delegação e órgão regulador"
+ ],
+ [
+  "7464",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento com captação de água e volume de água captada por dia, por tipo "
+ ],
+ [
+  "7465",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento com captação de água doce, número de pontos de captação de água "
+ ],
+ [
+  "7466",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento com ETAs ou UTSs em operação e volume de água tratada por dia, p"
+ ],
+ [
+  "7467",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento com ETAs ou UTSs em operação, por tipo e etapas de tratamento e "
+ ],
+ [
+  "7468",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento com captação de água doce em ponto superficial, em poço raso ou "
+ ],
+ [
+  "7469",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento e com geração de lodo no processo de tratamento de água, por des"
+ ],
+ [
+  "7470",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento, por esfera administrativa e natureza jurídica das entidades prestadoras de s"
+ ],
+ [
+  "7471",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento, por existência e tipo de cobrança"
+ ],
+ [
+  "7472",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento, por existência e tipo de cobrança"
+ ],
+ [
+  "7473",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e com cobrança de tarifa pelo serviço, por forma de cálculo da tarifa"
+ ],
+ [
+  "7474",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento, com cobrança de tarifa mínima mensal para a categoria residenci"
+ ],
+ [
+  "7475",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento e com reservatório(s) em operação, por manutenção do(s) reservat"
+ ],
+ [
+  "7478",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e com ETEs e número de ETEs, por condição de funcionamento da unidade de trat"
+ ],
+ [
+  "7479",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e com ETEs em operação e volume de esgoto tratado por dia, por tipo de tratam"
+ ],
+ [
+  "7480",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento e com flúor na água distribuída, por existência de interrupção d"
+ ],
+ [
+  "7481",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento e com entidade executora que recebe água bruta ou tratada de out"
+ ],
+ [
+  "7482",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento com ETAs ou UTSs e número de ETAs ou UTSs, por condição de funci"
+ ],
+ [
+  "7483",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e extensão da rede coletora de esgoto, por tipo de rede"
+ ],
+ [
+  "7484",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento e com ocorrência de interrupção de todos os sistemas de distribu"
+ ],
+ [
+  "7485",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e que fazem análise do efluente das ETEs e número de amostras analisadas, tot"
+ ],
+ [
+  "7486",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e com geração de lodo no processo de tratamento de esgoto, por existência e e"
+ ],
+ [
+  "7487",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento e com ocorrência de racionamento de água distribuída, por duraçã"
+ ],
+ [
+  "7488",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento, por existência de racionamento da água distribuída no triênio d"
+ ],
+ [
+  "7489",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento, por existência e tipo de projeto de educação ambiental"
+ ],
+ [
+  "7490",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e com entidade executora que envia esgoto ou efluente para outras entidades o"
+ ],
+ [
+  "7491",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e com disposição final de esgoto ou efluente, por tipo de corpos receptores"
+ ],
+ [
+  "7492",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e com disposição final de esgoto ou efluente em rio, por existência e tipo de"
+ ],
+ [
+  "7493",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e com disposição de esgoto ou efluente por emissário oceânico, número de emis"
+ ],
+ [
+  "7494",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento, com cobrança ou contribuição pelo serviço e com subsídios aos usuários do se"
+ ],
+ [
+  "7496",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e com cobrança de tarifa de esgoto proporcional à água, por existência e tipo"
+ ],
+ [
+  "7497",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento e volume de água distribuída por dia, por existência e tipo de t"
+ ],
+ [
+  "7500",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento e extensão da rede distribuidora de água."
+ ],
+ [
+  "7501",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento, com subsídios aos usuários do serviço, por tipo de subsídios, f"
+ ],
+ [
+  "7502",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e com ETEs em operação, por tipos e processos de tratamento de esgoto"
+ ],
+ [
+  "7503",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e com ETEs em operação, por tipo de tratamento, geração de lodo e destino dos"
+ ],
+ [
+  "7504",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição paralisado durante todo o ano de referência, por motivo da paralisação, existênci"
+ ],
+ [
+  "7505",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento e com controle de perdas físicas, por tipos de programas e ações"
+ ],
+ [
+  "7506",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento e com macromedidor(es), por localização do(s) macromedidor(es)"
+ ],
+ [
+  "7507",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento e com perdas de faturamento da água distribuída, por motivos e e"
+ ],
+ [
+  "7508",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento, com faturamento sobre o volume de água consumido e com consumo "
+ ],
+ [
+  "7509",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e com extravasamento de esgoto na rede, por motivo(s) do extravasamento e des"
+ ],
+ [
+  "7512",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de esgotamento sanitário por rede coletora em funcionamento e com medição ou estimação do volume coletado, por forma de medição ou estima"
+ ],
+ [
+  "7513",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento, por existência e tipo de instrumento de delegação e órgão regul"
+ ],
+ [
+  "7514",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento e com ocorrência de racionamento da água distribuída, por existê"
+ ],
+ [
+  "7515",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Municípios com serviço de abastecimento de água por rede geral de distribuição em funcionamento e com ocorrência de interrupção de todos os sistemas de distribu"
+ ],
+ [
+  "938",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os que possuem imstrumento legal regulador do serviço de abastecimento de água, por tipo de instrumento legal regulador"
+ ],
+ [
+  "976",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os com serviço de abastecimento de água, por existência de legislação municipal sobre proteção de mananciais"
+ ],
+ [
+  "977",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os com serviço de abastecimento de água por rede geral de distribuição, por existência de legislação municipal que exige a aprovaç"
+ ],
+ [
+  "978",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os que possuem órgão municipal gestor do serviço de abastecimento de água, por característica do órgão municipal gestor"
+ ],
+ [
+  "982",
+  "Pesquisa Nacional de Saneamento Básico",
+  "Número de municípios, total e os com serviço de esgotamento sanitário, por forma de execução do serviço"
+ ],
+ [
+  "4964",
+  "Pesquisa Nacional de Saúde",
+  "Domicílios com existência de banheiro ou sanitário e esgotamento sanitário por rede geral de esgoto ou pluvial, por situação do domicílio"
+ ],
+ [
+  "7556",
+  "Pesquisa Nacional de Saúde",
+  "Domicílios com existência de banheiro de uso exclusivo e esgotamento sanitário por rede geral de esgoto ou fossa sépitica ligada à rede geral, por situação do d"
+ ],
+ [
+  "7628",
+  "Pesquisa Nacional de Saúde",
+  "Pessoas de 18 anos ou mais de idade que utilizaram algum serviço da Atenção Primária de Saúde, nos últimos seis meses antes da data da entrevista, e Escore Gera"
+ ],
+ [
+  "7629",
+  "Pesquisa Nacional de Saúde",
+  "Pessoas de 18 anos ou mais de idade que utilizaram algum serviço da Atenção Primária de Saúde, nos últimos seis meses antes da data da entrevista, e Escore Gera"
+ ],
+ [
+  "7630",
+  "Pesquisa Nacional de Saúde",
+  "Pessoas de 18 anos ou mais de idade que utilizaram algum serviço da Atenção Primária de Saúde, nos últimos seis meses antes da data da entrevista, e Escore Gera"
+ ],
+ [
+  "7753",
+  "Pesquisa Nacional de Saúde",
+  "Pessoas de 18 anos ou mais de idade expostas à mídia antitabaco nos jornais, nas revistas, na televisão, no rádio ou na internet, por sexo e situação do domicíl"
+ ],
+ [
+  "7754",
+  "Pesquisa Nacional de Saúde",
+  "Pessoas de 18 anos ou mais de idade expostas à mídia antitabaco nos jornais, nas revistas, na televisão, no rádio ou na internet, por grupo de idade e situação "
+ ],
+ [
+  "7755",
+  "Pesquisa Nacional de Saúde",
+  "Pessoas de 18 anos ou mais de idade expostas à mídia antitabaco nos jornais, nas revistas, na televisão, no rádio ou na internet, por nível de instrução e situa"
+ ],
+ [
+  "7756",
+  "Pesquisa Nacional de Saúde",
+  "Pessoas de 18 anos ou mais de idade expostas à mídia antitabaco nos jornais, nas revistas, na televisão, no rádio ou na internet, por cor ou raça e situação do "
+ ],
+ [
+  "7757",
+  "Pesquisa Nacional de Saúde",
+  "Pessoas de 18 anos ou mais de idade expostas à mídia antitabaco nos jornais, nas revistas, na televisão, no rádio ou na internet, por condição em relação à forç"
+ ],
+ [
+  "7758",
+  "Pesquisa Nacional de Saúde",
+  "Pessoas de 18 anos ou mais de idade expostas à mídia antitabaco nos jornais, nas revistas, na televisão, no rádio ou na internet, por faixas de rendimento mensa"
+ ],
+ [
+  "5952",
+  "Pesquisa Nacional de Saúde do Escolar",
+  "Escolares frequentando o 9º ano do ensino fundamental, total e percentual, em escolas em que os alunos têm acesso à internet através de equipamentos da escola, "
+ ],
+ [
+  "6281",
+  "Pesquisa Nacional de Saúde do Escolar",
+  "Percentual de escolares frequentando o 9º ano do ensino fundamental que possuem acesso à internet no domicílio, por dependência administrativa da escola"
+ ],
+ [
+  "6293",
+  "Pesquisa Nacional de Saúde do Escolar",
+  "Percentual de escolares com idade de 13 a 17 anos que possuem acesso à internet no domicílio, por dependência administrativa da escola e grupo de idade do escol"
+ ],
+ [
+  "1955",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes e Moradores em domicílios particulares permanentes, por classes de rendimento mensal domiciliar, situação do domicílio e aba"
+ ],
+ [
+  "1956",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes e Moradores em domicílios particulares permanentes, por classes de rendimento mensal domiciliar, situação do domicílio e esg"
+ ],
+ [
+  "1958",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes e Moradores em domicílios particulares permanentes, por classes de rendimento mensal domiciliar, situação do domicílio e des"
+ ],
+ [
+  "2387",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes e Moradores em domicílios particulares permanentes, por classes de rendimento mensal domiciliar e existência de microcomputa"
+ ],
+ [
+  "271",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 5 anos ou mais de idade, por situação, sexo, alfabetização e grupos de idade"
+ ],
+ [
+  "2858",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 5 anos ou mais de idade, por situação, sexo e alfabetização"
+ ],
+ [
+  "4818",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, total, percentual, rendimentos médio e mediano domi"
+ ],
+ [
+  "4820",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet, no período de referência dos últimos três meses, total, distribuição e percentuais, por sexo e gr"
+ ],
+ [
+  "4821",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade, total e distribuição, por utilização da Internet no período de referência dos últimos três meses, e classes de rendimento m"
+ ],
+ [
+  "4822",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade, total e distribuição, por situação do domicílio, o sexo e a utilização da Internet, no período de referência dos últimos tr"
+ ],
+ [
+  "4824",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet, no período de referência dos últimos três meses, total, distribuição e percentual, por sexo e gru"
+ ],
+ [
+  "4825",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade ocupadas na semana de referência, total e distribuição, por utilização da Internet, no período de referência dos últimos trê"
+ ],
+ [
+  "4826",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram a Internet no período de referência dos últimos três meses, total e distribuição, por sexo e grupos de id"
+ ],
+ [
+  "4827",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet, no período de referência dos últimos três meses, total, distribuição e percentual, por sexo e o n"
+ ],
+ [
+  "4828",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Percentual de pessoas de 10 anos ou mais de idade ocupadas na semana de referência que utilizaram Internet no período de referência dos últimos três meses, por "
+ ],
+ [
+  "4829",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Percentual de pessoas de 10 anos ou mais de idade ocupadas na semana de referência que utilizaram Internet no período de referência dos últimos três meses, por "
+ ],
+ [
+  "4830",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Percentual de pessoas de 10 anos ou mais de idade ocupadas na semana de referência que utilizaram Internet no período de referência dos últimos três meses, por "
+ ],
+ [
+  "4832",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram a Internet no período de referência dos últimos três meses, total e distribuição, por sexo e nível de ins"
+ ],
+ [
+  "4834",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade, total e distribuição, por sexo, condição de estudante, rede de ensino que frequentavam e utilização da Internet no período "
+ ],
+ [
+  "4835",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade, total e distribuição, por sexo, condição de atividade na semana de referência e a utilização da Internet no período de refe"
+ ],
+ [
+  "4836",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade, total e distribuição, por sexo, situação de ocupação na semana de referência e a utilização da Internet no período de refer"
+ ],
+ [
+  "4837",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, total e distribuição, por sexo e os grupos de a"
+ ],
+ [
+  "4838",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade ocupadas na semana de referência, total e distibuição, por utilização da Internet no período de referência dos últimos três "
+ ],
+ [
+  "4839",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Estudantes de 10 anos ou mais de idade, total e distribuição, por sexo, a situação de ocupação na semana de referência e a utilização da Internet, no período de"
+ ],
+ [
+  "4840",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade, total e distribuição, por utilização da Internet no período de referência dos últimos três meses e classes de rendimento me"
+ ],
+ [
+  "4841",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Percentual de pessoas de 10 anos ou mais de idade que utilizaram a Internet, no período de referência dos últimos três meses, por classes de rendimento mensal"
+ ],
+ [
+  "4842",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Percentual de pessoas de 10 anos ou mais de idade que utilizaram a Internet, no período de referência dos últimos três meses, por classes de rendimento mensal d"
+ ],
+ [
+  "4844",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Rendimento médio e mediano mensal domiciliar per capita das pessoas de 10 anos ou mais de idade, por Utilização da Internet, no período de referência dos último"
+ ],
+ [
+  "4845",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Rendimento médio e mediano mensal domiciliar per capita das pessoas de 10 anos ou mais de idade, por Utilização da Internet, no período de referência dos último"
+ ],
+ [
+  "4859",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade, total e distribuição, por sexo e utilização da Internet no período de referência dos últimos três meses"
+ ],
+ [
+  "4860",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet, no período de referência dos últimos três meses, total, distribuição e percentual, por grupos de "
+ ],
+ [
+  "4861",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade ocupadas na semana de referência, total e distibuição, por utilização da Internet, no período de referência dos últimos três"
+ ],
+ [
+  "4862",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet, no período de referência dos últimos três meses, total, percentual e distribuição, por situação d"
+ ],
+ [
+  "4864",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet, no período de referência dos últimos três meses, total, distribuição e percentual, por grupos de "
+ ],
+ [
+  "4866",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet, no período de referência dos últimos três meses, total, distribuição e percentual, por nível de i"
+ ],
+ [
+  "4867",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade, total e distribuição, por condição de estudante e utilização da Internet no período de referência dos últimos três meses"
+ ],
+ [
+  "4869",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade, total e distribuição, por condição de atividade na semana de referência e utilização da Internet no período de referência d"
+ ],
+ [
+  "4871",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade, total e distribuição, por situação de ocupação na semana de referência e utilização da Internet no período de referência do"
+ ],
+ [
+  "4875",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet, no período de referência dos últimos três meses, total, distribuição e percentual, por classes de"
+ ],
+ [
+  "4882",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet, no período de referência dos últimos três meses, total, distribuição e percentual, por classes de"
+ ],
+ [
+  "4884",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Rendimento médio e mediano mensal domiciliar per capita das pessoas de 10 anos ou mais de idade, por utilização da Internet, no período de referência dos último"
+ ],
+ [
+  "4896",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Não estudantes de 10 anos ou mais de idade, total e distribuição, por sexo, a situação de ocupação na semana de referência e a utilização da Internet, no períod"
+ ],
+ [
+  "5144",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes, total e percentual, por existência de utilização da Internet no domicílio"
+ ],
+ [
+  "5153",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Moradores em domicílios particulares permanentes, total e percentual, por existência de utilização da Internet no domicílio"
+ ],
+ [
+  "5164",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes, total e distribuição, por existência de utilização da Internet no domicílio e classes de rendimento mensal domiciliar per c"
+ ],
+ [
+  "5166",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Moradores em domicílios particulares permanentes, total e distribuição, por existência de utilização da Internet no domicílio e classes de rendimento mensal dom"
+ ],
+ [
+  "5167",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Percentual de moradores em domicílios com utilização da Internet no total de domicílios particulares permanentes, por classes de rendimento mensal domiciliar pe"
+ ],
+ [
+  "5170",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes e moradores em domicílios particulares permanentes, total e distribuição, por existência de utilização da Internet no domicí"
+ ],
+ [
+  "5171",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Rendimento, médio e mediano, mensal per capita dos domicílios particulares permanentes, por existência de utilização da Internet no domicílio"
+ ],
+ [
+  "5173",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes com utilização da Internet, total e distribuição, por equipamento utilizado para acessar a Internet no domicílio"
+ ],
+ [
+  "5175",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Rendimento, médio e mediano, mensal per capita dos domicílios particulares permanentes, por equipamento utilizado para acessar a Internet no domicílio"
+ ],
+ [
+  "5176",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Moradores em domicílios particulares permanentes com utilização da Internet, total e distribuição, por equipamento utilizado para acessar a Internet no domicíli"
+ ],
+ [
+  "5177",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes com utilização da Internet e moradores em domicílios particulares permanentes com utilização da Internet, total e distribuiç"
+ ],
+ [
+  "5190",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes com utilização da Internet, total e distribuição, por microcomputador"
+ ],
+ [
+  "5191",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Moradores em domicílios particulares permanentes com utilização da Internet, total e distribuição, por microcomputador"
+ ],
+ [
+  "5192",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes com utilização da Internet, total e distribuição, por telefone móvel celular"
+ ],
+ [
+  "5197",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Moradores em domicílios particulares permanentes com utilização da Internet, total e distribuição, por telefone móvel celular"
+ ],
+ [
+  "5199",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes com utilização da Internet, total e distribuição, por tablet"
+ ],
+ [
+  "5200",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Moradores em domicílios particulares permanentes com utilização da Internet, total e distribuição, por tablet"
+ ],
+ [
+  "5201",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes com utilização da Internet, total e distribuição, por microcomputador ou tablet"
+ ],
+ [
+  "5202",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Moradores em domicílios particulares permanentes com utilização da Internet, total e distribuição, por microcomputador ou tablet"
+ ],
+ [
+  "5203",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes com utilização da Internet, total e distribuição, por telefone móvel celular ou tablet"
+ ],
+ [
+  "5204",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Moradores em domicílios particulares permanentes com utilização da Internet, total e distribuição, por telefone móvel celular ou tablet"
+ ],
+ [
+  "5233",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes com utilização da Internet, total e distribuição, por situação do domicílio e a existência de conexão à Internet por banda l"
+ ],
+ [
+  "5234",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Moradores em domicílios particulares permanentes com utilização da Internet, total e distribuição, por situação do domicílio e existência de conexão à Internet "
+ ],
+ [
+  "5235",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes com utilização da Internet, total e percentual, por tipo de conexão à Internet no domicílio"
+ ],
+ [
+  "5236",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Moradores em domicílios particulares permanentes com utilização da Internet, total e percentual, por tipo de conexão à Internet no domicílio"
+ ],
+ [
+  "5237",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Rendimento, médio e mediano, mensal per capita dos domicílios particulares permanentes, por tipo de conexão à Internet no domicílio"
+ ],
+ [
+  "5238",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes com utilização da Internet, total e distribuição, por banda larga"
+ ],
+ [
+  "5239",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Moradores em domicílios particulares permanentes com utilização da Internet, total e distribuição, por tipo banda larga"
+ ],
+ [
+  "5240",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes com utilização da Internet, total e distribuição, por banda larga fixa"
+ ],
+ [
+  "5241",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Moradores em domicílios particulares permanentes com utilização da Internet, total e distribuição, por tipo banda larga fixa"
+ ],
+ [
+  "5242",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes com utilização da Internet, total e distribuição, por banda larga móvel"
+ ],
+ [
+  "5243",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Moradores em domicílios particulares permanentes com utilização da Internet, total e distribuição, por tipo banda larga móvel"
+ ],
+ [
+  "5244",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Domicílios particulares permanentes com utilização da Internet, total e distribuição, por banda larga fixa e móvel"
+ ],
+ [
+  "5245",
+  "Pesquisa Nacional por Amostra de Domicílios",
+  "Moradores em domicílios particulares permanentes com utilização da Internet, total e distribuição, por tipo banda larga fixa e móvel"
+ ],
+ [
+  "6447",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por situação do domicílio e frequência de utiliza"
+ ],
+ [
+  "6731",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores, por situação do domicílio e principal fonte de abastecimento de água"
+ ],
+ [
+  "6735",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores com banheiro, sanitário ou buraco para dejeções, por situação do domicílio e tipo de esgotamento sanitário (de 2016 até 2018)"
+ ],
+ [
+  "6736",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores, por situação do domicílio e destino do lixo"
+ ],
+ [
+  "6793",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade, por situação do domicílio, sexo e utilização da Internet no período de referência dos últimos três meses"
+ ],
+ [
+  "7113",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Taxa de analfabetismo das pessoas de 15 anos ou mais de idade, por sexo e grupo de idade"
+ ],
+ [
+  "7125",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Taxa de analfabetismo das pessoas de 15 anos ou mais de idade, por cor ou raça e grupo de idade"
+ ],
+ [
+  "7190",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores com ligação à rede geral de distribuição de água, mas que possuem outra forma de abastecimento de água como principal, por disponibilidad"
+ ],
+ [
+  "7192",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores com banheiro, sanitário ou buraco para dejeções, por situação do domicílio e tipo de esgotamento sanitário (a partir de 2019)"
+ ],
+ [
+  "7261",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por motivo de não terem utilizado a internet (i"
+ ],
+ [
+  "7307",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores, por situação do domicílio e existência de utilização da internet no domicílio"
+ ],
+ [
+  "7309",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores em que não havia utilização da internet, por situação do domicílio e motivo de não haver utilização da internet (até 2021)"
+ ],
+ [
+  "7311",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores em que havia utilização da internet, por situação do domicílio e equipamento utilizado para acessar a Internet"
+ ],
+ [
+  "7313",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores em que havia utilização da internet, por tipo de conexão à Internet no domicílio"
+ ],
+ [
+  "7314",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores em que havia utilização da internet por banda larga, por situação do domicílio e tipo de conexão à Internet no domicílio"
+ ],
+ [
+  "7315",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores, por situação do domicílio e funcionamento de serviço de rede móvel celular para telefonia ou Internet no domicílio"
+ ],
+ [
+  "7316",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores, por funcionamento de serviço de rede móvel celular para telefonia ou Internet no domicílio"
+ ],
+ [
+  "7317",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por sexo e grupo de idade"
+ ],
+ [
+  "7318",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por sexo e grupo de idade"
+ ],
+ [
+  "7321",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por sexo, condição de estudante e rede de ensino e "
+ ],
+ [
+  "7323",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por sexo e nível de instrução"
+ ],
+ [
+  "7324",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por sexo e nível de instrução"
+ ],
+ [
+  "7325",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade, por sexo e utilização da Internet no período de referência dos últimos três meses"
+ ],
+ [
+  "7327",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por grupo de idade"
+ ],
+ [
+  "7328",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade, por condição de estudante e utilização da Internet no período de referência dos últimos três meses"
+ ],
+ [
+  "7330",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por nível de instrução"
+ ],
+ [
+  "7331",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Percentual de pessoas que utilizaram a Internet no período de referência dos últimos três meses na população de 10 anos ou mais de idade, por sexo e grupo de id"
+ ],
+ [
+  "7332",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Percentual de pessoas que utilizaram a Internet no período de referência dos últimos três meses na população de 10 anos ou mais de idade, por sexo e condição de"
+ ],
+ [
+  "7333",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Percentual de pessoas que utilizaram a Internet no período de referência dos últimos três meses na população de 10 anos ou mais de idade, por sexo e nível de in"
+ ],
+ [
+  "7334",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Percentual de pessoas que utilizaram a Internet no período de referência dos últimos três meses na população de 10 anos ou mais de idade, por grupo de idade"
+ ],
+ [
+  "7336",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Percentual de pessoas que utilizaram a Internet no período de referência dos últimos três meses na população de 10 anos ou mais de idade, por nível de instrução"
+ ],
+ [
+  "7337",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por equipamento utilizado para acessar a Internet"
+ ],
+ [
+  "7342",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores em que havia utilização da internet, por tipo de conexão à Internet no domicílio (inclui UF, RM e RD)"
+ ],
+ [
+  "7343",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por situação do domicílio e equipamento utilizado p"
+ ],
+ [
+  "7344",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por sexo e equipamento utilizado para acessar a Int"
+ ],
+ [
+  "7345",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por condição de estudante, rede de ensino e curso f"
+ ],
+ [
+  "7346",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por tipo de conexão utilizada para acessar a intern"
+ ],
+ [
+  "7347",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por situação do domicílio e utilização de conexão à"
+ ],
+ [
+  "7348",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por sexo e tipo de conexão utilizada para acessar a"
+ ],
+ [
+  "7349",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por tipo de conexão utilizada para acessar a intern"
+ ],
+ [
+  "7350",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por situação do domicílio e motivo de não terem"
+ ],
+ [
+  "7351",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por sexo e motivo de não terem utilizado a inte"
+ ],
+ [
+  "7352",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por condição de estudante e rede de ensino e mo"
+ ],
+ [
+  "7353",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por grupo de idade e motivo de não terem utiliz"
+ ],
+ [
+  "7354",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por nível de instrução e motivo de não terem ut"
+ ],
+ [
+  "7355",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por motivo de não terem utilizado a internet (a"
+ ],
+ [
+  "7357",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que tinham telefone móvel celular para uso pessoal, por situação do domicílio, sexo e acesso à Internet por telefone móvel c"
+ ],
+ [
+  "7368",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que tinham telefone móvel celular para uso pessoal com acesso à Internet, por sexo, condição de estudante, rede de ensino e "
+ ],
+ [
+  "7369",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Percentual de pessoas que tinham telefone móvel celular para uso pessoal com acesso à Internet na população de 10 anos ou mais de idade que tinha telefone celul"
+ ],
+ [
+  "7374",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que tinham telefone móvel celular para uso pessoal, por sexo e acesso à Internet por telefone móvel celular para uso pessoal"
+ ],
+ [
+  "7378",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que tinham telefone móvel celular para uso pessoal, por condição de estudante e acesso à Internet por telefone móvel celular"
+ ],
+ [
+  "7387",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por equipamento utilizado para acessar a Internet ("
+ ],
+ [
+  "7388",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por situação do domicílio e finalidade do acesso à "
+ ],
+ [
+  "7389",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por sexo e finalidade do acesso à internet"
+ ],
+ [
+  "7390",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por condição de estudante, rede de ensino e curso f"
+ ],
+ [
+  "7391",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por finalidade do acesso à internet"
+ ],
+ [
+  "7414",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Rendimento médio mensal real domiciliar per capita, por situação do domicílio e existência de utilização da Internet no domicílio"
+ ],
+ [
+  "7415",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Rendimento médio mensal real domiciliar per capita em domicílios que não havia utilização da Internet, por motivo de não haver utilização da Internet no domicíl"
+ ],
+ [
+  "7416",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Rendimento médio mensal real domiciliar per capita em domicílios que havia utilização da Internet"
+ ],
+ [
+  "7417",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Rendimento médio mensal real domiciliar per capita em domicílios que não havia utilização da Internet"
+ ],
+ [
+  "7418",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Rendimento médio mensal real domiciliar per capita em domicílios que havia utilização da Internet, por equipamento utilizado para acessar a Internet"
+ ],
+ [
+  "7419",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Rendimento médio mensal real domiciliar per capita em domicílios que havia utilização da Internet, por equipamento utilizado para acessar a Internet (inclui UF,"
+ ],
+ [
+  "7420",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Rendimento médio mensal real domiciliar per capita em domicílios que havia utilização da Internet por banda larga, por tipo de conexão à Internet no domicílio"
+ ],
+ [
+  "7421",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Rendimento médio mensal real domiciliar per capita em domicílios que havia utilização da Internet por banda larga, por situação do domicílio e tipo de conexão à"
+ ],
+ [
+  "7422",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Rendimento médio mensal real domiciliar per capita em domicílios que havia utilização da Internet por banda larga, por tipo de conexão à Internet no domicílio ("
+ ],
+ [
+  "7424",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Rendimento médio mensal real domiciliar per capita, por situação do domicílio e funcionamento de serviço de rede móvel celular para telefonia ou Internet no dom"
+ ],
+ [
+  "9321",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Taxa de analfabetismo das pessoas de 15 anos ou mais de idade, por grupo de idade e existência de deficiência"
+ ],
+ [
+  "9334",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Taxa de analfabetismo das pessoas de 15 anos ou mais de idade com deficiência, por grupo de idade e tipos de dificuldades funcionais"
+ ],
+ [
+  "9468",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores com rede geral de distribuição de água como principal forma de abastecimento de água"
+ ],
+ [
+  "9520",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por sexo e cor ou raça"
+ ],
+ [
+  "9521",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Percentual de pessoas que utilizaram a Internet no período de referência dos últimos três meses na população de 10 anos ou mais de idade, por sexo e cor ou raça"
+ ],
+ [
+  "9522",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por sexo e cor ou raça"
+ ],
+ [
+  "9579",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 14 anos ou mais de idade ocupadas na semana de referência, por existência de computador e acesso à Internet no domicílio e realização de teletrabalho"
+ ],
+ [
+  "9648",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores em que não havia utilização da internet, por situação do domicílio e motivo de não haver utilização da internet (a partir de 2022)"
+ ],
+ [
+  "9649",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Domicílios e Moradores em que havia utilização da internet, por situação do domicílio e existência de dispositivo inteligente no domicílio"
+ ],
+ [
+  "9656",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por situação do domicílio e motivo de não terem"
+ ],
+ [
+  "9657",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por sexo e motivo de não terem utilizado a inte"
+ ],
+ [
+  "9658",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por condição de estudante, rede de ensino e mot"
+ ],
+ [
+  "9659",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por grupo de idade e motivo de não terem utiliz"
+ ],
+ [
+  "9660",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por nível de instrução e motivo de não terem ut"
+ ],
+ [
+  "9661",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por motivo de não terem utilizado a internet (i"
+ ],
+ [
+  "9668",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por sexo e frequência de utilização da internet"
+ ],
+ [
+  "9669",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por grupo de idade e frequência de utilização da "
+ ],
+ [
+  "9670",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por nível de instrução e frequência de utilização"
+ ],
+ [
+  "9671",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por condição de estudante, rede de ensino e curso"
+ ],
+ [
+  "9672",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por frequência de utilização da internet"
+ ],
+ [
+  "9673",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por situação do domicílio e acesso gratuito à int"
+ ],
+ [
+  "9674",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por sexo e acesso gratuito à internet em locais p"
+ ],
+ [
+  "9675",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por grupo de idade e acesso gratuito à internet e"
+ ],
+ [
+  "9676",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por nível de instrução e acesso gratuito à intern"
+ ],
+ [
+  "9677",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por condição de estudante, rede de ensino e curso"
+ ],
+ [
+  "9678",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por acesso gratuito à internet em locais públicos"
+ ],
+ [
+  "9679",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade, por utilização da Internet (indicador ampliado) no período de referência dos últimos três meses e situação do domicílio"
+ ],
+ [
+  "9680",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade, por utilização da Internet (indicador ampliado) no período de referência dos últimos três meses e sexo"
+ ],
+ [
+  "9681",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade, por utilização da Internet (indicador ampliado) no período de referência dos últimos três meses e grupo de idade"
+ ],
+ [
+  "9682",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade, por utilização da Internet (indicador ampliado) no período de referência dos últimos três meses e nível de instrução"
+ ],
+ [
+  "9683",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade, por utilização da Internet (indicador ampliado) no período de referência dos últimos três meses"
+ ],
+ [
+  "9708",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Rendimento médio mensal real domiciliar per capita em domicílios que não havia utilização da Internet, por situação do domicílio e motivo de não haver utilizaçã"
+ ],
+ [
+  "9775",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade, por cor ou raça e utilização da Internet no período de referência dos últimos três meses"
+ ],
+ [
+  "9776",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por cor ou raça e equipamento utilizado para acessa"
+ ],
+ [
+  "9777",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram Internet no período de referência dos últimos três meses, por cor ou raça e finalidade do acesso à internet"
+ ],
+ [
+  "9778",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que não utilizaram Internet no período de referência dos últimos três meses, por cor ou raça e motivo de não terem utilizado"
+ ],
+ [
+  "9779",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por cor ou raça e frequência de utilização da int"
+ ],
+ [
+  "9780",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que utilizaram a Internet no período de referência dos últimos três meses, por cor ou raça e acesso gratuito à internet em l"
+ ],
+ [
+  "9781",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade, por utilização da Internet (indicador ampliado) no período de referência dos últimos três meses e cor ou raça"
+ ],
+ [
+  "9783",
+  "Pesquisa Nacional por Amostra de Domicílios Contín",
+  "Pessoas de 10 anos ou mais de idade que tinham telefone móvel celular para uso pessoal, por cor ou raça e acesso à Internet por telefone móvel celular para uso "
+ ]
+]
