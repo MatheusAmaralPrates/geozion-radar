@@ -6,10 +6,11 @@ Partes (tools/novos/partes.txt):
   feijao  preços agropecuários da Conab (arquivos do Portal de Informações), só as linhas de feijão
   trigo   importações e exportações de trigo e farinha de trigo (Comex Stat/MDIC), por país, NCM, estado e ano
   anp     preço semanal nos postos (ANP, Levantamento de Preços de Combustíveis): resumos das últimas semanas e série por estado desde 2013
+  cidades indicadores municipais abertos para o ranking de municípios (IBGE: estimativas, Censo, PIB, CEMPRE; INEP: IDEB; MTE: Novo CAGED; IPEA: Atlas da Violência)
 
 Grava tudo em novos/ (a workflow leva para a branch dados-brutos). O repositório é público:
 nada de dado pessoal; o log mostra só contagens, nomes de arquivo e erros.
-Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp
+Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades
 """
 import datetime as dt, html as H, io, json, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
 
@@ -506,10 +507,155 @@ def anp():
         except Exception as e:
             log('anp_erro_' + arq, f'{type(e).__name__}: {str(e)[:160]}')
 
+# ------------------------------------------------------------------ CIDADES (indicadores municipais para o ranking de municípios)
+AGR = 'https://servicodados.ibge.gov.br/api/v3/agregados'
+CHAVES_CAT = re.compile(r'esgotamento|abastecimento de [áa]gua|destino do lixo|coleta de lixo|alfabeti|Cadastro Central de Empresas|pessoal ocupado assalariado|'
+                        r'Produto Interno Bruto dos Munic|Estimativas? (da|de) popula|taxa de crescimento|rendimento nominal m[ée]dio mensal|internet', re.I)
+
+
+def sidra_tab(caminho):
+    """Consulta /values e devolve {variável: {período: {município: valor}}} usando o cabeçalho para achar as dimensões."""
+    R = sidra(SIDRA + caminho)
+    if not R:
+        return {}, {}
+    cab = R[0]
+    dim = {cab[k]: k[:-1] for k in cab if re.fullmatch(r'D\dN', k)}      # 'Município' -> 'D1'
+    km = next((v for n, v in dim.items() if n.startswith('Munic')), None)
+    kv = next((v for n, v in dim.items() if n.startswith('Vari')), None)
+    kp = next((v for n, v in dim.items() if n in ('Ano', 'Mês', 'Trimestre') or n.startswith('Ano')), None)
+    kc = [v for v in dim.values() if v not in (km, kv, kp)]          # classificações (ex.: tipo de esgotamento) entram na chave
+    out, nomes = {}, {}
+    for r in R[1:]:
+        x = num(r.get('V'))
+        if x is None or not km:
+            continue
+        v = (r.get(kv + 'C') if kv else '?') + ''.join('|' + r.get(k + 'C', '') for k in kc)
+        p_ = r.get(kp + 'C') if kp else '?'
+        nomes[v] = ((r.get(kv + 'N') if kv else '?') or '') + ''.join(' | ' + r.get(k + 'N', '') for k in kc)
+        out.setdefault(v, {}).setdefault(p_, {})[r[km + 'C']] = x
+    return out, nomes
+
+
+def metadados(t):
+    try:
+        m = json.loads(baixa(f'{AGR}/{t}/metadados', 90))
+        per = json.loads(baixa(f'{AGR}/{t}/periodos', 90))
+        res = {'id': t, 'nome': m.get('nome'), 'pesquisa': m.get('pesquisa'), 'assunto': m.get('assunto'),
+               'nivel': m.get('nivelTerritorial', {}), 'variaveis': [(v['id'], v['nome'], v.get('unidade')) for v in m.get('variaveis', [])],
+               'classificacoes': [(c['id'], c['nome'], len(c.get('categorias', []))) for c in m.get('classificacoes', [])],
+               'periodos': [p_['id'] for p_ in per][-12:]}
+        log(f'cid_meta_{t}', f"{res['nome'][:90]} | vars {[(a, b[:40]) for a, b, c in res['variaveis']][:10]} | per {res['periodos'][-4:]} | n6 {'N6' in (res['nivel'].get('Administrativo') or [])}")
+        return res
+    except Exception as e:
+        log(f'cid_meta_{t}', f'ERRO {type(e).__name__}: {str(e)[:120]}')
+        return None
+
+
+def tenta(nome, f):
+    try:
+        f()
+    except Exception as e:
+        log('cid_erro_' + nome, f'{type(e).__name__}: {str(e)[:200]}')
+
+
+def cidades():
+    # 1) catálogo do SIDRA: tabelas com nomes que interessam (saneamento do Censo 2022, CEMPRE municipal, PIB, estimativas)
+    def catalogo():
+        cat = json.loads(baixa(AGR, 180))
+        achados = []
+        for pq in cat:
+            for a in pq.get('agregados', []):
+                if CHAVES_CAT.search(a.get('nome', '')):
+                    achados.append((a['id'], pq.get('nome', '')[:50], a['nome'][:160]))
+        grava('cid_catalogo.json', achados)
+        log('cid_catalogo', f'{len(achados)} tabelas candidatas')
+    tenta('catalogo', catalogo)
+    meta = {}
+    cand = ['6579', '4709', '9514', '5938', '6449', '1685', '6450', '9605', '9606', '9607', '9608', '9609', '9610', '9611', '9612', '9613']
+    try:
+        for a in json.load(open(os.path.join(OUT, 'cid_catalogo.json'), encoding='utf-8')):
+            t = str(a[0])
+            if re.search(r'2022|Censo', a[1] + a[2]) and re.search(r'esgot|abastec|lixo|alfabeti|internet|rendimento', a[2], re.I) and t not in cand:
+                cand.append(t)
+    except Exception:
+        pass
+    for t in cand[:40]:
+        r = metadados(t)
+        if r:
+            meta[t] = r
+        time.sleep(1)
+    grava('cid_metadados.json', meta)
+    # 2) dados municipais principais
+    def pega(nome, caminho):
+        d, nomes = sidra_tab(caminho)
+        grava(f'cid_{nome}.json', {'caminho': caminho, 'variaveis': nomes, 'dados': d})
+        log(f'cid_{nome}', f"{len(nomes)} variáveis, períodos {sorted({p_ for v in d.values() for p_ in v})}, {max((len(m) for v in d.values() for m in v.values()), default=0)} municípios")
+        time.sleep(3)
+    tenta('estimativas', lambda: pega('estimativas', '/t/6579/n6/all/v/9324/p/2021,2024,2025'))
+    tenta('censo_pop', lambda: pega('censo_pop', '/t/4709/n6/all/v/all/p/all'))
+    def pib():
+        anos = [p_ for p_ in (meta.get('5938') or {}).get('periodos', []) if p_.isdigit()] or ['2021', '2022', '2023']
+        ult = max(int(a) for a in anos)
+        for y in sorted({ult, ult - 1, ult - 5, ult - 10, 2013}):
+            pega(f'pib_{y}', f'/t/5938/n6/all/v/all/p/{y}')
+    tenta('pib', pib)
+    def cempre():
+        for t in ('6449', '1685'):
+            m = meta.get(t)
+            if not m or 'N6' not in (m['nivel'].get('Administrativo') or []):
+                continue
+            anos = [p_ for p_ in m['periodos'] if p_.isdigit()]
+            ult = max(int(a) for a in anos)
+            for y in sorted({ult, ult - 5}):
+                pega(f'cempre_{t}_{y}', f'/t/{t}/n6/all/v/all/p/{y}')
+            break
+    tenta('cempre', cempre)
+    # saneamento e alfabetização do Censo 2022: as três primeiras tabelas municipais achadas, com a classificação inteira
+    def censo22():
+        feitos = 0
+        for t, m in meta.items():
+            if t in cand[:16] or 'N6' not in (m['nivel'].get('Administrativo') or []) or '2022' not in m['periodos']:
+                continue
+            if feitos >= 4:
+                break
+            cl = ''.join(f"/c{c[0]}/allxt" for c in m['classificacoes'][:1])
+            pega(f'censo22_{t}', f"/t/{t}/n6/all/v/{m['variaveis'][0][0]}/p/2022{cl}")
+            feitos += 1
+    tenta('censo22', censo22)
+    # 3) outras fontes, só para conhecer o formato
+    def ideb():
+        for nome in ('divulgacao_anos_iniciais_municipios_2023.zip', 'divulgacao_anos_finais_municipios_2023.zip'):
+            u = 'https://download.inep.gov.br/ideb/resultados/' + nome
+            try:
+                b = baixa(u, 180)
+                grava('cid_' + nome, b)
+                log('cid_ideb_' + nome, f'{len(b)} bytes')
+            except Exception as e:
+                log('cid_ideb_' + nome, f'ERRO {type(e).__name__}: {str(e)[:120]}')
+    tenta('ideb', ideb)
+    def caged():
+        for u in ('ftp://ftp.mtps.gov.br/pdet/microdados/NOVO%20CAGED/', 'ftp://ftp.mtps.gov.br/pdet/microdados/NOVO%20CAGED/2026/'):
+            try:
+                t = baixa(u, 120).decode('latin-1', 'replace')
+                grava('cid_caged_lista_' + str(len(u)) + '.txt', t)
+                log('cid_caged_' + u.rsplit('/', 2)[-2], t.strip().splitlines()[-6:])
+            except Exception as e:
+                log('cid_caged_' + u.rsplit('/', 2)[-2], f'ERRO {type(e).__name__}: {str(e)[:120]}')
+    tenta('caged', caged)
+    def atlas():
+        b = baixa('https://www.ipea.gov.br/atlasviolencia/api/v1/series/', 90)
+        grava('cid_atlas_series.json', b)
+        try:
+            S = json.loads(b)
+            log('cid_atlas', [(x.get('id'), (x.get('titulo') or x.get('nome') or '')[:60]) for x in (S if isinstance(S, list) else S.get('data', []))][:30])
+        except Exception:
+            log('cid_atlas', b[:300].decode('utf-8', 'replace'))
+    tenta('atlas', atlas)
+
 
 if __name__ == '__main__':
     parte = sys.argv[sys.argv.index('--parte') + 1]
     try:
-        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp}[parte]()
+        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades}[parte]()
     finally:
         grava(f'log_{parte}.json', LOG)
