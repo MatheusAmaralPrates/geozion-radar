@@ -8,10 +8,11 @@ Partes (tools/novos/partes.txt):
   anp     preço semanal nos postos (ANP, Levantamento de Preços de Combustíveis): resumos das últimas semanas e série por estado desde 2013
   cidades indicadores municipais abertos para o ranking de municípios (IBGE: estimativas, Censo, PIB, CEMPRE; INEP: IDEB; MTE: Novo CAGED; IPEA: Atlas da Violência)
   fao9    maiores produtores mundiais (FAOSTAT, produção das lavouras) de alho, amendoim, batata-doce, fumo, mamão, manga e tangerina
+  pab     pato, avestruz e baunilha: Censo Agropecuário 2017 por UF e município (IBGE), FAOSTAT e Comex Stat
 
 Grava tudo em novos/ (a workflow leva para a branch dados-brutos). O repositório é público:
 nada de dado pessoal; o log mostra só contagens, nomes de arquivo e erros.
-Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades|cidades2|cidades3|fao9
+Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades|cidades2|cidades3|fao9|pab
 """
 import datetime as dt, html as H, io, json, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
 
@@ -910,9 +911,150 @@ def fao9():
     grava('fao9.json', out)
 
 
+def pab():
+    # Pato, avestruz e baunilha: nenhum dos três está na PAM/PPM. Censo Agropecuário 2017 (UF e município), FAOSTAT e Comex Stat; só agregados públicos.
+    tenta('pab_censo', pab_censo)
+    tenta('pab_fao', pab_fao)
+    tenta('pab_comex', pab_comex)
+
+
+def pab_censo():
+    import unicodedata
+    low = lambda s_: unicodedata.normalize('NFKD', s_ or '').encode('ascii', 'ignore').decode().lower()
+    ALVO = {'avestruz': r'avestruz', 'pato': r'\bpatos?\b|marreco|ganso', 'baunilha': r'baunilha'}
+    cat = json.loads(baixa(AGR, 180))
+    tabs = []
+    for p_ in cat:
+        if re.search(r'censo agropecu', low(p_.get('nome')), re.I):
+            tabs += [(int(a['id']), a['nome']) for a in p_.get('agregados', [])]
+    log('pab_censo_tabelas', f'{len(tabs)} tabelas em pesquisas do Censo Agropecuário')
+    cand = [(t, n) for t, n in tabs if re.search(r'aves|avestruz|outr[ao]s esp|efetivo|lavoura|horticult|extra[cç][aã]o|produ[cç][aã]o|produtos|venda', n, re.I)]
+    log('pab_censo_candidatas', len(cand))
+    achados = []
+    for t, n in cand:
+        try:
+            m = json.loads(baixa(f'{AGR}/{t}/metadados', 60, tentativas=2))
+        except Exception:
+            continue
+        per = m.get('periodicidade') or {}
+        if str(per.get('fim', '')) < '2017':
+            continue
+        nv = (m.get('nivelTerritorial') or {}).get('Administrativo') or []
+        vs = [[v['id'], v['nome'], v.get('unidade')] for v in m.get('variaveis', [])]
+        outras = [[c['id'], c['nome'], len(c.get('categorias', []))] for c in m.get('classificacoes', [])]
+        for c in m.get('classificacoes', []):
+            for x in c.get('categorias', []):
+                for k, rx in ALVO.items():
+                    if re.search(rx, low(x['nome'])):
+                        achados.append({'k': k, 'tabela': t, 'tabela_nome': m.get('nome'), 'classif': c['id'], 'classif_nome': c['nome'], 'cat': x['id'], 'cat_nome': x['nome'],
+                                        'variaveis': vs, 'classificacoes': outras, 'niveis': nv, 'periodos': [per.get('inicio'), per.get('fim')]})
+    for a in achados:
+        log(f"pab_achado_{a['k']}_{a['tabela']}_{a['cat']}", f"{a['tabela_nome'][:110]} | {a['classif_nome']} = {a['cat_nome']} | vars {[(v[0], v[1][:45], v[2]) for v in a['variaveis']][:8]} | classif {a['classificacoes']} | níveis {a['niveis']} | per {a['periodos']}")
+    # baixa no máximo 4 tabelas por alvo, as de menos classificações primeiro (mais simples de somar)
+    out = {'gerado': dt.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ'), 'achados': achados, 'valores': {}}
+    por = {}
+    for a in sorted(achados, key=lambda a: (len(a['classificacoes']), a['tabela'])):
+        por.setdefault(a['k'], [])
+        if len(por[a['k']]) < 4 and a['tabela'] not in [x['tabela'] for x in por[a['k']]]:
+            por[a['k']].append(a)
+    for k, L in por.items():
+        for a in L:
+            vs = '|'.join(str(v[0]) for v in a['variaveis'])
+            for nivel in ('N1', 'N3', 'N6'):
+                if nivel not in a['niveis']:
+                    continue
+                url = f"{AGR}/{a['tabela']}/periodos/2017/variaveis/{vs}?localidades={nivel}[all]&classificacao={a['classif']}[{a['cat']}]"
+                try:
+                    d = json.loads(baixa(url, 400, tentativas=2))
+                except Exception as e:
+                    log(f"pab_erro_{k}_{a['tabela']}_{nivel}", f'{type(e).__name__}: {str(e)[:120]}')
+                    continue
+                out['valores'][f"{a['tabela']}|{a['classif']}|{a['cat']}|{nivel}"] = d
+                n = sum(1 for v in d for r in v.get('resultados', []) for s_ in r.get('series', []) if (s_.get('serie', {}).get('2017') or '-') not in ('-', '...', 'X', '0'))
+                tot = [s_.get('serie', {}).get('2017') for v in d for r in v.get('resultados', []) for s_ in r.get('series', [])][:3] if nivel == 'N1' else ''
+                log(f"pab_val_{k}_{a['tabela']}_{nivel}", f'{n} valores preenchidos {tot}')
+    grava('pab_censo.json', out)
+
+
+def pab_fao():
+    # FAOSTAT QCL: patos (rebanho e carne) e baunilha; avestruz, se a FAO tiver algum item
+    import zipfile, csv
+    ITENS = {'pato_rebanho': (r'^ducks$', 'Stocks'), 'pato_carne': (r'^meat of ducks', 'Production'), 'baunilha': (r'^vanilla', 'Production'), 'avestruz': (r'ostrich', None)}
+    z = None
+    for u in ['https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip',
+              'https://fenixservices.fao.org/faostat/static/bulkdownloads/Production_Crops_Livestock_E_All_Data_(Normalized).zip']:
+        try:
+            z = zipfile.ZipFile(io.BytesIO(baixa(u, 900))); break
+        except Exception as e:
+            log('pab_fao_erro_' + u.split('/')[2], f'{type(e).__name__}: {str(e)[:150]}')
+    if not z:
+        return
+    nome = [n for n in z.namelist() if n.lower().endswith('.csv') and 'all_data' in n.lower()][0]
+    R = csv.reader(io.TextIOWrapper(z.open(nome), encoding='utf-8', errors='replace', newline=''))
+    H_ = [h.strip().strip('\ufeff') for h in next(R)]
+    ix = {k: H_.index(k) for k in ['Area Code', 'Area Code (M49)', 'Area', 'Item Code', 'Item', 'Element', 'Year', 'Unit', 'Value']}
+    dados, vistos = {}, {}
+    for r in R:
+        item, el = r[ix['Item']], r[ix['Element']]
+        k = next((k for k, (rx, e) in ITENS.items() if re.search(rx, item, re.I) and (e is None or el == e)), None)
+        if not k:
+            continue
+        vistos.setdefault(k, {})[f'{item} · {el}'] = r[ix['Item Code']] + ' · ' + r[ix['Unit']]
+        try:
+            y, v = int(r[ix['Year']]), float(r[ix['Value']])
+        except ValueError:
+            continue
+        if y >= 2014:
+            dados.setdefault((k, item, el, r[ix['Unit']]), []).append((int(r[ix['Area Code']]), r[ix['Area Code (M49)']].strip("'"), r[ix['Area']], y, v))
+    log('pab_fao_itens', vistos)
+    out = {'fonte': 'FAOSTAT, Crops and livestock products (QCL)', 'gerado': dt.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ'), 'itens': {}}
+    for (k, item, el, un), L in dados.items():
+        anos = sorted({x[3] for x in L if x[0] < 5000 and x[4] > 0})
+        if not anos:
+            continue
+        Y = anos[-1]
+        P = sorted([x for x in L if x[3] == Y and x[0] < 5000 and x[0] != 351 and x[4] > 0], key=lambda x: -x[4])
+        mundo = {y: next((x[4] for x in L if x[3] == y and x[0] == 5000), None) for y in anos[-10:]}
+        br = {x[3]: x[4] for x in L if x[2] == 'Brazil'}
+        rk = lambda nm: next(({'pos': i + 1, 'v': x[4], 'm49': x[1]} for i, x in enumerate(P) if x[2] == nm), None)
+        out['itens'].setdefault(k, []).append({'item': item, 'elemento': el, 'unidade': un, 'ano': Y, 'mundo': mundo, 'n_paises': len(P),
+            'top': [{'pos': i + 1, 'area': x[2], 'm49': x[1], 'v': x[4]} for i, x in enumerate(P[:15])], 'brasil': rk('Brazil'), 'brasil_serie': br, 'eua': rk('United States of America')})
+        log(f'pab_fao_{k}', f'{item} · {el} ({un}) {Y}: mundo {mundo.get(Y)}; 1º {P[0][2]} {P[0][4]:.0f}; Brasil {rk("Brazil")}')
+    grava('pab_fao.json', out)
+
+
+def pab_comex():
+    NCM = {'02074100': 'pato', '02074200': 'pato', '02074300': 'pato', '02074400': 'pato', '02074500': 'pato', '01051300': 'pato_vivo', '09051000': 'baunilha', '09052000': 'baunilha'}
+    def api(corpo):
+        for k in range(4):
+            try:
+                return json.loads(baixa('https://api-comexstat.mdic.gov.br/general', 300, dados=json.dumps(corpo).encode(), h={'Content-Type': 'application/json'}, tentativas=1))['data']['list']
+            except Exception as e:
+                log('pab_comex_tentativa', f'{k + 1} {type(e).__name__}'); time.sleep(15 * (k + 1))
+        return None
+    try:
+        up = json.loads(baixa('https://api-comexstat.mdic.gov.br/general/dates/updated', 60))['data']; ult = f"{up['year']}-{int(up['monthNumber']):02d}"
+    except Exception:
+        ult = '2026-11'
+    out = {'ultimo_mes': ult, 'ncm': NCM, 'anos': {}}
+    for ano in range(2019, int(ult[:4]) + 1):
+        per = {'from': f'{ano}-01', 'to': ult if ano == int(ult[:4]) else f'{ano}-12'}
+        for fluxo in ('export', 'import'):
+            L = api({'flow': fluxo, 'monthDetail': False, 'period': per, 'filters': [{'filter': 'ncm', 'values': list(NCM)}], 'details': ['ncm', 'country', 'state'], 'metrics': ['metricFOB', 'metricKG']})
+            out['anos'].setdefault(str(ano), {})[fluxo] = L
+            if L is not None:
+                soma = {}
+                for r_ in L:
+                    g = NCM.get(str(r_.get('coNcm') or r_.get('ncmCode') or r_.get('ncm') or '')[:8], '?')
+                    soma[g] = soma.get(g, 0) + float(r_.get('metricFOB') or 0)
+                log(f'pab_comex_{fluxo}_{ano}', {g: round(v) for g, v in soma.items()} | {'linhas': len(L)})
+            time.sleep(3)
+    grava('pab_comex.json', out)
+
+
 if __name__ == '__main__':
     parte = sys.argv[sys.argv.index('--parte') + 1]
     try:
-        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades, 'cidades2': cidades2, 'cidades3': cidades3, 'fao9': fao9}[parte]()
+        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades, 'cidades2': cidades2, 'cidades3': cidades3, 'fao9': fao9, 'pab': pab}[parte]()
     finally:
         grava(f'log_{parte}.json', LOG)

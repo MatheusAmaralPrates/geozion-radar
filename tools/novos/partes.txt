@@ -1,2 +1,2 @@
-# 8ª rodada: maiores produtores mundiais (FAOSTAT) das culturas que entram no Monitor (alho, amendoim, batata-doce, fumo, mamão, manga, tangerina)
-fao9
+# 9ª rodada: pato, avestruz e baunilha (Censo Agropecuário 2017 por UF e município, FAOSTAT e Comex Stat)
+pab
