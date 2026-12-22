@@ -33,7 +33,7 @@ jobs:
         with: { python-version: '3.12' }
       - name: Dependências
         run: |
-          sudo apt-get install -y -qq poppler-utils >/dev/null
+          sudo apt-get install -y -qq poppler-utils p7zip-full >/dev/null
           pip install -q pandas openpyxl lxml html5lib beautifulsoup4
           mkdir -p novos; touch /tmp/marco_inicio; sleep 1
       - name: Levantar (${{ matrix.parte }})

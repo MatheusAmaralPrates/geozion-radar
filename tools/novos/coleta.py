@@ -10,7 +10,7 @@ Partes (tools/novos/partes.txt):
 
 Grava tudo em novos/ (a workflow leva para a branch dados-brutos). O repositório é público:
 nada de dado pessoal; o log mostra só contagens, nomes de arquivo e erros.
-Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades
+Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades|cidades2
 """
 import datetime as dt, html as H, io, json, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
 
@@ -652,10 +652,132 @@ def cidades():
             log('cid_atlas', b[:300].decode('utf-8', 'replace'))
     tenta('atlas', atlas)
 
+def cidades2():
+    """2ª rodada: PIB por variável, estimativa 2026, CEMPRE mais recente e por seção (J, M), Censo 2022 (esgoto, água, lixo, internet),
+    IDEB pela API de pesquisas do IBGE, Novo CAGED (saldo de 12 meses por município) e a página de dados abertos do Sinesp."""
+    def pega(nome, caminho):
+        d, nomes = sidra_tab(caminho)
+        grava(f'cid_{nome}.json', {'caminho': caminho, 'variaveis': nomes, 'dados': d})
+        log(f'cid_{nome}', f"{len(nomes)} variáveis, períodos {sorted({p_ for v in d.values() for p_ in v})}, {max((len(m) for v in d.values() for m in v.values()), default=0)} municípios")
+        time.sleep(3)
+    for y in (2013, 2018, 2022, 2023):
+        tenta(f'pib_{y}', lambda y=y: pega(f'pib_{y}', f'/t/5938/n6/all/v/37,496,513,517,6575,525/p/{y}'))
+    tenta('pib_br', lambda: pega('pib_br', '/t/5938/n1/all/v/37/p/2013,2018,2022,2023'))
+    tenta('estimativa_2026', lambda: pega('estimativa_2026', '/t/6579/n6/all/v/9324/p/2026'))
+    # CEMPRE: tabelas mais novas e a CNAE por seção
+    meta = {}
+    for t in ('9509', '9510', '7528', '992', '3421', '6805', '6803', '6892', '9936'):
+        m = metadados(t)
+        if m:
+            meta[t] = m
+        time.sleep(1)
+    grava('cid_metadados2.json', meta)
+    def cempre_novo():
+        for t in ('9509', '9510', '7528', '992'):
+            m = meta.get(t)
+            if not m or 'N6' not in (m['nivel'].get('Administrativo') or []):
+                continue
+            anos = sorted(int(a) for a in m['periodos'] if a.isdigit())
+            if anos and anos[-1] >= 2022:
+                vs = ','.join(str(v[0]) for v in m['variaveis'] if re.search(r'^Pessoal ocupado assalariado$|^Pessoal ocupado total$|Salário médio mensal', v[1]))
+                for y in (anos[-1], anos[-1] - 5):
+                    pega(f'cempre_{t}_{y}', f'/t/{t}/n6/all/v/{vs or "all"}/p/{y}')
+                log('cid_cempre_novo', f'tabela {t}, anos {anos[-6:]}')
+                return
+        log('cid_cempre_novo', 'nenhuma tabela municipal depois de 2021')
+    tenta('cempre_novo', cempre_novo)
+    def cnae():
+        m = json.loads(baixa(f'{AGR}/6449/metadados', 90))
+        cats = next(c for c in m['classificacoes'] if c['id'] == 12762)['categorias']
+        sec = [(c['id'], c['nome']) for c in cats if c.get('nivel') == 1 or re.fullmatch(r'[A-U] .+', c['nome'] or '')]
+        grava('cid_cnae_secoes.json', sec)
+        alvo = [str(i) for i, n in sec if re.match(r'(J|M)\b', n) or re.search(r'Informação e comunicação|profissionais, científicas', n)]
+        tot = next((str(c['id']) for c in cats if c['nome'] == 'Total'), None)
+        log('cid_cnae', f'seções {len(sec)}, alvo {alvo}, total {tot}')
+        for y in (2016, 2021):
+            pega(f'cempre_secoes_{y}', f"/t/6449/n6/all/v/708/p/{y}/c12762/{','.join(alvo + ([tot] if tot else []))}")
+    tenta('cnae', cnae)
+    def censo22():
+        for t in ('6805', '6803', '6892', '9936'):
+            m = meta.get(t)
+            if not m or '2022' not in m['periodos']:
+                continue
+            cl = f"/c{m['classificacoes'][0][0]}/all" if m['classificacoes'] else ''
+            pega(f'censo22_{t}', f"/t/{t}/n6/all/v/{m['variaveis'][0][0]}/p/2022{cl}")
+    tenta('censo22', censo22)
+    # IDEB: API de pesquisas do IBGE (Cidades@)
+    def ideb():
+        P = json.loads(baixa('https://servicodados.ibge.gov.br/api/v1/pesquisas', 90))
+        cand = [(p_['id'], p_['nome']) for p_ in P if re.search(r'IDEB|Desenvolvimento da Educa|Educa', p_.get('nome', ''), re.I)]
+        log('cid_ideb_pesquisas', cand[:10])
+        for pid, nome in cand[:3]:
+            I = json.loads(baixa(f'https://servicodados.ibge.gov.br/api/v1/pesquisas/{pid}/indicadores', 90))
+            grava(f'cid_ideb_indicadores_{pid}.json', I)
+            def achata(L, out):
+                for x in L:
+                    out.append((x.get('id'), x.get('indicador') or x.get('nome'), x.get('unidade', {}).get('id') if isinstance(x.get('unidade'), dict) else x.get('unidade')))
+                    achata(x.get('children') or [], out)
+                return out
+            F = achata(I, [])
+            log(f'cid_ideb_ind_{pid}', [(a, (b or '')[:70]) for a, b, c in F][:25])
+            for iid, nm, _ in F:
+                if nm and re.search(r'IDEB', nm, re.I) and re.search(r'iniciais', nm, re.I):
+                    r = baixa(f'https://servicodados.ibge.gov.br/api/v1/pesquisas/{pid}/indicadores/{iid}/ranking?contexto=BR', 180)
+                    grava(f'cid_ideb_ranking_{iid}.json', r)
+                    log(f'cid_ideb_ranking_{iid}', f'{len(r)} bytes · {r[:200]!r}')
+                    break
+    tenta('ideb', ideb)
+    # Novo CAGED: saldo de 12 meses por município (movimentações no prazo + fora do prazo − exclusões)
+    def caged():
+        base = 'ftp://ftp.mtps.gov.br/pdet/microdados/NOVO%20CAGED/'
+        meses = []
+        for ano in (2026, 2025):
+            t = baixa(f'{base}{ano}/', 120).decode('latin-1', 'replace')
+            meses += re.findall(r'<DIR>\s+(\d{6})', t)
+        meses = sorted(set(meses))[-12:]
+        log('cid_caged_meses', meses)
+        import subprocess, shutil
+        sal = {}
+        for mm in meses:
+            lst = baixa(f'{base}{mm[:4]}/{mm}/', 120).decode('latin-1', 'replace')
+            arqs = re.findall(r'(CAGED(?:MOV|FOR|EXC)\d{6}\.7z)', lst)
+            for a in arqs:
+                tipo = a[5:8]
+                b = baixa(f'{base}{mm[:4]}/{mm}/{a}', 600)
+                os.makedirs('/tmp/caged', exist_ok=True)
+                open('/tmp/caged/x.7z', 'wb').write(b)
+                subprocess.run(['7z', 'e', '-y', '-o/tmp/caged/out', '/tmp/caged/x.7z'], check=True, capture_output=True)
+                import pandas as pd
+                for f in os.listdir('/tmp/caged/out'):
+                    fp = os.path.join('/tmp/caged/out', f)
+                    with open(fp, encoding='utf-8', errors='replace') as fh:
+                        cab = [c.strip().lstrip('\ufeff').lower() for c in fh.readline().split(';')]
+                    im = next(i for i, c in enumerate(cab) if c.startswith('munic'))
+                    isal = next(i for i, c in enumerate(cab) if c.startswith('saldomovimenta'))
+                    n = 0
+                    for ch in pd.read_csv(fp, sep=';', usecols=[im, isal], header=0, names=None, dtype=str, chunksize=1_000_000, encoding='utf-8', encoding_errors='replace'):
+                        ch.columns = ['m' if str(c).strip().lstrip('\ufeff').lower().startswith('munic') else 's' for c in ch.columns]
+                        ch['s'] = pd.to_numeric(ch['s'], errors='coerce').fillna(0).astype(int) * (-1 if tipo == 'EXC' else 1)
+                        for m_, v in ch.groupby('m')['s'].sum().items():
+                            sal.setdefault(mm, {})[m_] = sal.get(mm, {}).get(m_, 0) + int(v)
+                        n += len(ch)
+                    log(f'cid_caged_{mm}_{tipo}', f'{len(b)} bytes, {n} linhas, colunas {cab[:6]}')
+                shutil.rmtree('/tmp/caged', ignore_errors=True)
+        grava('cid_caged_saldo.json', sal)
+    tenta('caged', caged)
+    # Sinesp: página de dados abertos (só os links, para conhecer o formato)
+    def sinesp():
+        u = 'https://www.gov.br/mj/pt-br/acesso-a-informacao/dados-abertos/ocorrencias-criminais-sinesp'
+        h = baixa(u, 90).decode('utf-8', 'replace')
+        L = [(x, t) for x, t in links(h, u) if re.search(r'\.(xlsx?|csv|zip)(/@@download/file)?$|dados|ocorr', x, re.I)]
+        grava('cid_sinesp_links.json', L[:200])
+        log('cid_sinesp', [x for x, t in L if re.search(r'\.(xlsx?|csv|zip)', x, re.I)][:15])
+    tenta('sinesp', sinesp)
+
 
 if __name__ == '__main__':
     parte = sys.argv[sys.argv.index('--parte') + 1]
     try:
-        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades}[parte]()
+        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades, 'cidades2': cidades2}[parte]()
     finally:
         grava(f'log_{parte}.json', LOG)
