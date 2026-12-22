@@ -1,0 +1,147 @@
+{
+ "pab_censo_tabelas": "1407 tabelas em pesquisas do Censo Agropecuário",
+ "pab_censo_candidatas": 602,
+ "pab_achado_pato_6907_47072": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por tipologia, espécie d | Espécie da pecuária = Patos, gansos, marrecos, perdizes e faisões | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[829, 'Tipologia', 8], [12443, 'Espécie da pecuária', 15], [218, 'Condição do produtor em relação às terras', 8]] | níveis ['N1', 'N2', 'N8', 'N9', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_avestruz_6907_47074": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por tipologia, espécie d | Espécie da pecuária = Avestruzes | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[829, 'Tipologia', 8], [12443, 'Espécie da pecuária', 15], [218, 'Condição do produtor em relação às terras', 8]] | níveis ['N1', 'N2', 'N8', 'N9', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_pato_6908_47072": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por tipologia, espécie d | Espécie da pecuária = Patos, gansos, marrecos, perdizes e faisões | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[829, 'Tipologia', 8], [12443, 'Espécie da pecuária', 15], [12517, 'Grupos de atividade econômica', 10], [220, 'Grupos de área total', 20]] | níveis ['N1', 'N2', 'N8', 'N9', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_avestruz_6908_47074": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por tipologia, espécie d | Espécie da pecuária = Avestruzes | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[829, 'Tipologia', 8], [12443, 'Espécie da pecuária', 15], [12517, 'Grupos de atividade econômica', 10], [220, 'Grupos de área total', 20]] | níveis ['N1', 'N2', 'N8', 'N9', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_pato_8580_47072": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por pertencimento a Unid | Espécie da pecuária = Patos, gansos, marrecos, perdizes e faisões | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1363, 'Pertencimento a Unidade de Conservação (UC) versus Agricultura Familiar', 7], [12443, 'Espécie da pecuária', 15], [218, 'Condição do produtor em relação às terras', 8]] | níveis ['N1', 'N2', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_avestruz_8580_47074": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por pertencimento a Unid | Espécie da pecuária = Avestruzes | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1363, 'Pertencimento a Unidade de Conservação (UC) versus Agricultura Familiar', 7], [12443, 'Espécie da pecuária', 15], [218, 'Condição do produtor em relação às terras', 8]] | níveis ['N1', 'N2', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_pato_8581_47072": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por pertencimento a Unid | Espécie da pecuária = Patos, gansos, marrecos, perdizes e faisões | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1363, 'Pertencimento a Unidade de Conservação (UC) versus Agricultura Familiar', 7], [12443, 'Espécie da pecuária', 15], [12517, 'Grupos de atividade econômica', 10], [220, 'Grupos de área total', 20]] | níveis ['N1', 'N2', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_avestruz_8581_47074": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por pertencimento a Unid | Espécie da pecuária = Avestruzes | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1363, 'Pertencimento a Unidade de Conservação (UC) versus Agricultura Familiar', 7], [12443, 'Espécie da pecuária', 15], [12517, 'Grupos de atividade econômica', 10], [220, 'Grupos de área total', 20]] | níveis ['N1', 'N2', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_pato_8789_47072": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por pertencimento a Terr | Espécie da pecuária = Patos, gansos, marrecos, perdizes e faisões | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1080, 'Pertencimento a Terra de Indígena (TI) versus Agricultura Familiar', 7], [12443, 'Espécie da pecuária', 15], [218, 'Condição do produtor em relação às terras', 8]] | níveis ['N1', 'N2', 'N3'] | per [2017, 2017]",
+ "pab_achado_avestruz_8789_47074": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por pertencimento a Terr | Espécie da pecuária = Avestruzes | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1080, 'Pertencimento a Terra de Indígena (TI) versus Agricultura Familiar', 7], [12443, 'Espécie da pecuária', 15], [218, 'Condição do produtor em relação às terras', 8]] | níveis ['N1', 'N2', 'N3'] | per [2017, 2017]",
+ "pab_achado_pato_8790_47072": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por pertencimento a Terr | Espécie da pecuária = Patos, gansos, marrecos, perdizes e faisões | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1080, 'Pertencimento a Terra de Indígena (TI) versus Agricultura Familiar', 7], [12443, 'Espécie da pecuária', 15], [12517, 'Grupos de atividade econômica', 10], [220, 'Grupos de área total', 20]] | níveis ['N1', 'N2', 'N3'] | per [2017, 2017]",
+ "pab_achado_avestruz_8790_47074": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por pertencimento a Terr | Espécie da pecuária = Avestruzes | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1080, 'Pertencimento a Terra de Indígena (TI) versus Agricultura Familiar', 7], [12443, 'Espécie da pecuária', 15], [12517, 'Grupos de atividade econômica', 10], [220, 'Grupos de área total', 20]] | níveis ['N1', 'N2', 'N3'] | per [2017, 2017]",
+ "pab_achado_pato_8984_47072": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por cor ou raça do produ | Espécie da pecuária = Patos, gansos, marrecos, perdizes e faisões | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[830, 'Cor ou raça do produtor', 7], [12443, 'Espécie da pecuária', 15], [218, 'Condição do produtor em relação às terras', 8]] | níveis ['N1', 'N2', 'N3'] | per [2017, 2017]",
+ "pab_achado_avestruz_8984_47074": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por cor ou raça do produ | Espécie da pecuária = Avestruzes | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[830, 'Cor ou raça do produtor', 7], [12443, 'Espécie da pecuária', 15], [218, 'Condição do produtor em relação às terras', 8]] | níveis ['N1', 'N2', 'N3'] | per [2017, 2017]",
+ "pab_achado_pato_8985_47072": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por cor ou raça do produ | Espécie da pecuária = Patos, gansos, marrecos, perdizes e faisões | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[830, 'Cor ou raça do produtor', 7], [12443, 'Espécie da pecuária', 15], [12517, 'Grupos de atividade econômica', 10], [220, 'Grupos de área total', 20]] | níveis ['N1', 'N2', 'N3'] | per [2017, 2017]",
+ "pab_achado_avestruz_8985_47074": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por cor ou raça do produ | Espécie da pecuária = Avestruzes | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[830, 'Cor ou raça do produtor', 7], [12443, 'Espécie da pecuária', 15], [12517, 'Grupos de atividade econômica', 10], [220, 'Grupos de área total', 20]] | níveis ['N1', 'N2', 'N3'] | per [2017, 2017]",
+ "pab_achado_pato_9126_47072": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por existência de dirige | Espécie da pecuária = Patos, gansos, marrecos, perdizes e faisões | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1502, 'Existência de dirigentes de cor ou raça preta ou parda (produtor ou cônjuge) versus agricultura familiar', 8], [12443, 'Espécie da pecuária', 15], [218, 'Condição do produtor em relação às terras', 8]] | níveis ['N1', 'N2', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_avestruz_9126_47074": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por existência de dirige | Espécie da pecuária = Avestruzes | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1502, 'Existência de dirigentes de cor ou raça preta ou parda (produtor ou cônjuge) versus agricultura familiar', 8], [12443, 'Espécie da pecuária', 15], [218, 'Condição do produtor em relação às terras', 8]] | níveis ['N1', 'N2', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_pato_9127_47072": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por existência de dirige | Espécie da pecuária = Patos, gansos, marrecos, perdizes e faisões | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1502, 'Existência de dirigentes de cor ou raça preta ou parda (produtor ou cônjuge) versus agricultura familiar', 8], [12443, 'Espécie da pecuária', 15], [12517, 'Grupos de atividade econômica', 10], [220, 'Grupos de área total', 20]] | níveis ['N1', 'N2', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_avestruz_9127_47074": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por existência de dirige | Espécie da pecuária = Avestruzes | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1502, 'Existência de dirigentes de cor ou raça preta ou parda (produtor ou cônjuge) versus agricultura familiar', 8], [12443, 'Espécie da pecuária', 15], [12517, 'Grupos de atividade econômica', 10], [220, 'Grupos de área total', 20]] | níveis ['N1', 'N2', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_pato_9248_47072": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por existência de dirige | Espécie da pecuária = Patos, gansos, marrecos, perdizes e faisões | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1503, 'Existência de dirigentes de cor ou raça indígena (produtor ou cônjuge) versus agricultura familiar', 8], [12443, 'Espécie da pecuária', 15], [218, 'Condição do produtor em relação às terras', 8]] | níveis ['N1', 'N2', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_avestruz_9248_47074": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por existência de dirige | Espécie da pecuária = Avestruzes | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1503, 'Existência de dirigentes de cor ou raça indígena (produtor ou cônjuge) versus agricultura familiar', 8], [12443, 'Espécie da pecuária', 15], [218, 'Condição do produtor em relação às terras', 8]] | níveis ['N1', 'N2', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_pato_9249_47072": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por existência de dirige | Espécie da pecuária = Patos, gansos, marrecos, perdizes e faisões | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1503, 'Existência de dirigentes de cor ou raça indígena (produtor ou cônjuge) versus agricultura familiar', 8], [12443, 'Espécie da pecuária', 15], [12517, 'Grupos de atividade econômica', 10], [220, 'Grupos de área total', 20]] | níveis ['N1', 'N2', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_achado_avestruz_9249_47074": "Número de estabelecimentos agropecuários com efetivo da pecuária e Número de cabeças, por existência de dirige | Espécie da pecuária = Avestruzes | vars [(10010, 'Número de estabelecimentos agropecuários com ', 'Unidades'), (2209, 'Número de cabeças', 'Cabeças')] | classif [[1503, 'Existência de dirigentes de cor ou raça indígena (produtor ou cônjuge) versus agricultura familiar', 8], [12443, 'Espécie da pecuária', 15], [12517, 'Grupos de atividade econômica', 10], [220, 'Grupos de área total', 20]] | níveis ['N1', 'N2', 'N6', 'N3'] | per [2017, 2017]",
+ "pab_val_pato_6907_N1": "2 valores preenchidos ['250356', '3779132']",
+ "pab_val_pato_6907_N3": "54 valores preenchidos ",
+ "pab_val_pato_6907_N6": "9783 valores preenchidos ",
+ "pab_val_pato_8580_N1": "2 valores preenchidos ['250356', '3779132']",
+ "pab_val_pato_8580_N3": "54 valores preenchidos ",
+ "pab_val_pato_8580_N6": "9795 valores preenchidos ",
+ "pab_val_pato_8789_N1": "2 valores preenchidos ['250356', '3779132']",
+ "pab_val_pato_8789_N3": "54 valores preenchidos ",
+ "pab_val_pato_8984_N1": "2 valores preenchidos ['250356', '3779132']",
+ "pab_val_pato_8984_N3": "54 valores preenchidos ",
+ "pab_val_avestruz_6907_N1": "2 valores preenchidos ['1013', '13791']",
+ "pab_val_avestruz_6907_N3": "49 valores preenchidos ",
+ "pab_val_avestruz_6907_N6": "750 valores preenchidos ",
+ "pab_val_avestruz_8580_N1": "2 valores preenchidos ['1013', '13791']",
+ "pab_val_avestruz_8580_N3": "48 valores preenchidos ",
+ "pab_val_avestruz_8580_N6": "752 valores preenchidos ",
+ "pab_val_avestruz_8789_N1": "2 valores preenchidos ['1013', '13791']",
+ "pab_val_avestruz_8789_N3": "47 valores preenchidos ",
+ "pab_val_avestruz_8984_N1": "2 valores preenchidos ['1013', '13791']",
+ "pab_val_avestruz_8984_N3": "49 valores preenchidos ",
+ "pab_fao_itens": {
+  "pato_rebanho": {
+   "Ducks · Stocks": "1068 · 1000 An"
+  },
+  "pato_carne": {
+   "Meat of ducks, fresh or chilled · Production": "1069 · t"
+  },
+  "baunilha": {
+   "Vanilla, raw · Production": "692 · t"
+  }
+ },
+ "pab_fao_pato_rebanho": "Ducks · Stocks (1000 An) 2024: mundo 1274838.0; 1º China, mainland 830219; Brasil {'pos': 24, 'v': 3312.0, 'm49': '076'}",
+ "pab_fao_pato_carne": "Meat of ducks, fresh or chilled · Production (t) 2024: mundo 7334530.83; 1º China, mainland 5962500; Brasil {'pos': 29, 'v': 5721.71, 'm49': '076'}",
+ "pab_fao_baunilha": "Vanilla, raw · Production (t) 2024: mundo 7114.54; 1º Madagascar 3090; Brasil None",
+ "pab_comex_export_2019": {
+  "pato": 8177188,
+  "pato_vivo": 70,
+  "baunilha": 179,
+  "linhas": 148
+ },
+ "pab_comex_import_2019": {
+  "pato": 624301,
+  "baunilha": 314909,
+  "pato_vivo": 54922,
+  "linhas": 13
+ },
+ "pab_comex_export_2020": {
+  "pato": 9205466,
+  "baunilha": 132582,
+  "linhas": 187
+ },
+ "pab_comex_import_2020": {
+  "pato": 416935,
+  "baunilha": 228555,
+  "pato_vivo": 43484,
+  "linhas": 14
+ },
+ "pab_comex_export_2021": {
+  "pato": 10717704,
+  "baunilha": 227129,
+  "linhas": 167
+ },
+ "pab_comex_import_2021": {
+  "pato": 667513,
+  "baunilha": 140154,
+  "pato_vivo": 64664,
+  "linhas": 16
+ },
+ "pab_comex_export_2022": {
+  "pato": 11002928,
+  "baunilha": 213948,
+  "pato_vivo": 186,
+  "linhas": 169
+ },
+ "pab_comex_import_2022": {
+  "pato": 237517,
+  "baunilha": 231136,
+  "linhas": 17
+ },
+ "pab_comex_export_2023": {
+  "pato": 13514812,
+  "baunilha": 32743,
+  "linhas": 188
+ },
+ "pab_comex_import_2023": {
+  "pato": 419048,
+  "baunilha": 227392,
+  "linhas": 19
+ },
+ "pab_comex_export_2024": {
+  "pato": 11534154,
+  "baunilha": 124591,
+  "linhas": 198
+ },
+ "pab_comex_import_2024": {
+  "pato": 1120485,
+  "baunilha": 264579,
+  "linhas": 20
+ },
+ "pab_comex_export_2025": {
+  "pato": 7956923,
+  "baunilha": 6247,
+  "linhas": 233
+ },
+ "pab_comex_import_2025": {
+  "pato": 1486874,
+  "baunilha": 207118,
+  "linhas": 20
+ },
+ "pab_comex_export_2026": {
+  "pato": 10921447,
+  "baunilha": 13515,
+  "pato_vivo": 9672,
+  "linhas": 187
+ },
+ "pab_comex_import_2026": {
+  "baunilha": 364435,
+  "linhas": 16
+ }
+}
