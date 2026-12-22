@@ -10,7 +10,7 @@ Partes (tools/novos/partes.txt):
 
 Grava tudo em novos/ (a workflow leva para a branch dados-brutos). O repositório é público:
 nada de dado pessoal; o log mostra só contagens, nomes de arquivo e erros.
-Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades|cidades2
+Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades|cidades2|cidades3
 """
 import datetime as dt, html as H, io, json, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
 
@@ -774,10 +774,76 @@ def cidades2():
         log('cid_sinesp', [x for x, t in L if re.search(r'\.(xlsx?|csv|zip)', x, re.I)][:15])
     tenta('sinesp', sinesp)
 
+def cidades3():
+    """3ª rodada: CEMPRE novo (2022–2024, com salário e seções J e M), Censo 2022 (água, lixo e internet) só com as categorias certas e IDEB."""
+    def pega(nome, caminho):
+        d, nomes = sidra_tab(caminho)
+        grava(f'cid_{nome}.json', {'caminho': caminho, 'variaveis': nomes, 'dados': d})
+        log(f'cid_{nome}', f"{len(nomes)} variáveis, períodos {sorted({p_ for v in d.values() for p_ in v})}, {max((len(m) for v in d.values() for m in v.values()), default=0)} municípios")
+        time.sleep(3)
+    for y in (2022, 2023, 2024):
+        tenta(f'cempre9509_{y}', lambda y=y: pega(f'cempre_9509_{y}', f'/t/9509/n6/all/v/708,1606,10143/p/{y}'))
+    cats = {}
+    for t in ('9510', '6803', '6892', '9936'):
+        try:
+            m = json.loads(baixa(f'{AGR}/{t}/metadados', 90))
+            cats[t] = {c['id']: [(x['id'], x['nome'], x.get('nivel')) for x in c['categorias']] for c in m['classificacoes']}
+        except Exception as e:
+            log(f'cid_cats_{t}', f'ERRO {e}')
+        time.sleep(1)
+    grava('cid_categorias.json', cats)
+    for t, cl in (('6803', 1821), ('6892', 67), ('9936', 2072)):
+        C = cats.get(t, {}).get(cl) or []
+        log(f'cid_cats_{t}', [(i, n) for i, n, nv in C])
+        ids = [str(i) for i, n, nv in C if nv in (0, 1, None)] or [str(i) for i, n, nv in C]
+        if len(ids) > 12:
+            ids = [str(i) for i, n, nv in C if re.search(r'^Total$|rede geral|Coletado|Sim|Não', n, re.I)]
+        tenta(f'censo22_{t}', lambda t=t, cl=cl, ids=ids: pega(f'censo22_{t}', f"/t/{t}/n6/all/v/381/p/2022/c{cl}/{','.join(ids)}"))
+    def secoes():
+        C = cats.get('9510', {}).get(12762) or []
+        alvo = [str(i) for i, n, nv in C if re.match(r'(J|M)\s', n or '')]
+        tot = next((str(i) for i, n, nv in C if n == 'Total'), '117897')
+        log('cid_cnae_9510', f'alvo {alvo}, total {tot}')
+        for y in (2022, 2024):
+            pega(f'cempre_secoes9510_{y}', f"/t/9510/n6/all/v/708/p/{y}/c12762/{','.join(alvo + [tot])}")
+    tenta('secoes9510', secoes)
+    def ideb():
+        B = 'https://servicodados.ibge.gov.br/api/v1/pesquisas/40'
+        for nome, u in (('rk_br', f'{B}/periodos/2023/indicadores/78187/ranking?contexto=BR'), ('rk', f'{B}/periodos/2023/indicadores/78187/ranking'),
+                        ('res7', f'{B}/periodos/2023/indicadores/78187/resultados/3550308|3304557'), ('res6', f'{B}/periodos/2023/indicadores/78187/resultados/355030|330455')):
+            try:
+                r = baixa(u, 120)
+                grava(f'cid_ideb_teste_{nome}.json', r)
+                log(f'cid_ideb_{nome}', f'{len(r)} bytes · {r[:260]!r}')
+            except Exception as e:
+                log(f'cid_ideb_{nome}', f'ERRO {type(e).__name__}: {str(e)[:120]}')
+        # todos os municípios em lotes, com o formato de código que funcionou
+        cods = sorted(json.load(open(os.path.join(OUT, 'cid_estimativa_2026.json'), encoding='utf-8'))['dados']['9324']['2026']) if os.path.exists(os.path.join(OUT, 'cid_estimativa_2026.json')) else []
+        if not cods:
+            E = json.loads(baixa('https://servicodados.ibge.gov.br/api/v1/localidades/municipios', 120))
+            cods = sorted(str(x['id']) for x in E)
+        dig = 7 if os.path.exists(os.path.join(OUT, 'cid_ideb_teste_res7.json')) and b'"res"' in open(os.path.join(OUT, 'cid_ideb_teste_res7.json'), 'rb').read() else 6
+        out = {}
+        for i in range(0, len(cods), 150):
+            lote = '|'.join(c[:dig] for c in cods[i:i + 150])
+            try:
+                R = json.loads(baixa(f'{B}/periodos/2023/indicadores/78187/resultados/{lote}', 120))
+                for ind in R:
+                    for r in ind.get('res', []):
+                        v = (r.get('res') or {}).get('2023')
+                        if v not in (None, '', '-', '...'):
+                            out[str(r['localidade'])] = v
+            except Exception as e:
+                log('cid_ideb_lote_erro', f'{i}: {type(e).__name__}')
+            time.sleep(.5)
+        grava('cid_ideb.json', out)
+        log('cid_ideb', f'{len(out)} municípios com IDEB 2023 (anos iniciais, rede pública), códigos de {dig} dígitos')
+    tenta('ideb', ideb)
+
 
 if __name__ == '__main__':
     parte = sys.argv[sys.argv.index('--parte') + 1]
     try:
-        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades, 'cidades2': cidades2}[parte]()
+        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades, 'cidades2': cidades2, 'cidades3': cidades3}[parte]()
     finally:
         grava(f'log_{parte}.json', LOG)

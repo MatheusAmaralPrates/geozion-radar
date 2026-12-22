@@ -1,2 +1,2 @@
-# 6ª rodada: indicadores municipais (PIB, CEMPRE por seção, Censo 2022, IDEB, Novo CAGED, Sinesp)
-cidades2
+# 7ª rodada: CEMPRE 2022–2024, Censo 2022 (água, lixo, internet) e IDEB
+cidades3
