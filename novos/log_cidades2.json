@@ -1,0 +1,164 @@
+{
+ "cid_pib_2013": "6 variáveis, períodos ['2013'], 5570 municípios",
+ "cid_pib_2018": "6 variáveis, períodos ['2018'], 5570 municípios",
+ "cid_pib_2022": "2 variáveis, períodos ['2022'], 5570 municípios",
+ "cid_pib_2023": "2 variáveis, períodos ['2023'], 5570 municípios",
+ "cid_pib_br": "0 variáveis, períodos [], 0 municípios",
+ "cid_estimativa_2026": "1 variáveis, períodos ['2026'], 5571 municípios",
+ "cid_meta_9509": "Unidades locais, empresas e outras organizações atuantes, pessoal ocupado total, pessoal o | vars [(706, 'Número de unidades locais'), (367, 'Número de empresas e outras organizações'), (707, 'Pessoal ocupado total'), (708, 'Pessoal ocupado assalariado'), (5944, 'Pessoal assalariado médio'), (662, 'Salários e outras remunerações'), (1606, 'Salário médio mensal'), (10143, 'Salário médio mensal em reais')] | per ['2022', '2023', '2024'] | n6 True",
+ "cid_meta_9510": "Unidades locais, empresas e outras organizações atuantes, pessoal ocupado total, pessoal o | vars [(706, 'Número de unidades locais'), (1000706, 'Número de unidades locais - percentual d'), (367, 'Número de empresas e outras organizações'), (1000367, 'Número de empresas e outras organizações'), (707, 'Pessoal ocupado total'), (1000707, 'Pessoal ocupado total - percentual do to'), (708, 'Pessoal ocupado assalariado'), (1000708, 'Pessoal ocupado assalariado - percentual'), (5944, 'Pessoal assalariado médio'), (662, 'Salários e outras remunerações')] | per ['2022', '2023', '2024'] | n6 True",
+ "cid_meta_7528": "Empresas e outras organizações, pessoal ocupado total, pessoal ocupado assalariado, pessoa | vars [(2585, 'Número de empresas e outras organizações'), (1002585, 'Número de empresas e outras organizações'), (707, 'Pessoal ocupado total'), (1000707, 'Pessoal ocupado total - percentual do to'), (708, 'Pessoal ocupado assalariado'), (1000708, 'Pessoal ocupado assalariado - percentual'), (3873, 'Pessoal ocupado assalariado do sexo masc'), (1003873, 'Pessoal ocupado assalariado do sexo masc'), (3874, 'Pessoal ocupado assalariado do sexo femi'), (1003874, 'Pessoal ocupado assalariado do sexo femi')] | per ['2022', '2023', '2024'] | n6 False",
+ "cid_meta_992": "Empresas e outras organizações, pessoal ocupado total, pessoal ocupado assalariado, pessoa | vars [(2585, 'Número de empresas e outras organizações'), (1002585, 'Número de empresas e outras organizações'), (707, 'Pessoal ocupado total'), (1000707, 'Pessoal ocupado total - percentual do to'), (708, 'Pessoal ocupado assalariado'), (1000708, 'Pessoal ocupado assalariado - percentual'), (3873, 'Pessoal ocupado assalariado do sexo masc'), (1003873, 'Pessoal ocupado assalariado do sexo masc'), (3874, 'Pessoal ocupado assalariado do sexo femi'), (1003874, 'Pessoal ocupado assalariado do sexo femi')] | per ['2018', '2019', '2020', '2021'] | n6 False",
+ "cid_meta_3421": "Unidades locais, empresas e outras organizações atuantes, pessoal ocupado total, pessoal o | vars [(706, 'Número de unidades locais'), (1000706, 'Número de unidades locais - percentual d'), (367, 'Número de empresas e outras organizações'), (1000367, 'Número de empresas e outras organizações'), (707, 'Pessoal ocupado total'), (1000707, 'Pessoal ocupado total - percentual do to'), (708, 'Pessoal ocupado assalariado'), (1000708, 'Pessoal ocupado assalariado - percentual'), (5944, 'Pessoal assalariado médio'), (662, 'Salários e outras remunerações')] | per ['2018', '2019', '2020', '2021'] | n6 True",
+ "cid_meta_6805": "Domicílios particulares permanentes ocupados, por tipo de esgotamento sanitário | vars [(381, 'Domicílios particulares permanentes ocup'), (1000381, 'Domicílios particulares permanentes ocup')] | per ['2022'] | n6 True",
+ "cid_meta_6803": "Domicílios particulares permanentes ocupados, por existência de ligação à rede geral de di | vars [(381, 'Domicílios particulares permanentes ocup'), (1000381, 'Domicílios particulares permanentes ocup')] | per ['2022'] | n6 True",
+ "cid_meta_6892": "Domicílios particulares permanentes ocupados, por destino do lixo | vars [(381, 'Domicílios particulares permanentes ocup'), (1000381, 'Domicílios particulares permanentes ocup')] | per ['2022'] | n6 True",
+ "cid_meta_9936": "Domicílios particulares permanentes ocupados, por existência de conexão domiciliar à Inter | vars [(381, 'Domicílios particulares permanentes ocup'), (1000381, 'Domicílios particulares permanentes ocup')] | per ['2022'] | n6 True",
+ "cid_cempre_9509_2024": "4 variáveis, períodos ['2024'], 5570 municípios",
+ "cid_cempre_9509_2019": "0 variáveis, períodos [], 0 municípios",
+ "cid_cempre_novo": "tabela 9509, anos [2022, 2023, 2024]",
+ "cid_cnae": "seções 21, alvo ['117555', '117673'], total 117897",
+ "cid_cempre_secoes_2016": "3 variáveis, períodos ['2016'], 5570 municípios",
+ "cid_cempre_secoes_2021": "3 variáveis, períodos ['2021'], 5570 municípios",
+ "cid_censo22_6805": "10 variáveis, períodos ['2022'], 5570 municípios",
+ "cid_erro_censo22": "RuntimeError: SIDRA sem resposta",
+ "cid_ideb_pesquisas": [
+  [
+   40,
+   "Índice de Desenvolvimento da Educação Básica"
+  ]
+ ],
+ "cid_ideb_ind_40": [
+  [
+   30277,
+   "Índice de Desenvolvimento da Educação Básica"
+  ],
+  [
+   78185,
+   "Ensino fundamental"
+  ],
+  [
+   78183,
+   "Anos iniciais"
+  ],
+  [
+   78187,
+   "Pública"
+  ],
+  [
+   78188,
+   "Municipal"
+  ],
+  [
+   78189,
+   "Estadual"
+  ],
+  [
+   78190,
+   "Federal"
+  ],
+  [
+   78191,
+   "Privada"
+  ],
+  [
+   78184,
+   "Anos finais"
+  ],
+  [
+   78192,
+   "Pública"
+  ],
+  [
+   78193,
+   "Municipal"
+  ],
+  [
+   78194,
+   "Estadual"
+  ],
+  [
+   78195,
+   "Federal"
+  ],
+  [
+   78196,
+   "Privada"
+  ],
+  [
+   78186,
+   "Ensino médio"
+  ],
+  [
+   78197,
+   "Pública"
+  ],
+  [
+   78198,
+   "Municipal"
+  ],
+  [
+   78199,
+   "Estadual"
+  ],
+  [
+   78200,
+   "Federal"
+  ],
+  [
+   78201,
+   "Privada"
+  ]
+ ],
+ "cid_caged_meses": [
+  "202511",
+  "202512",
+  "202601",
+  "202602",
+  "202603",
+  "202604",
+  "202605",
+  "202606",
+  "202607",
+  "202608",
+  "202609",
+  "202610"
+ ],
+ "cid_caged_202511_EXC": "103360 bytes, 7855 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202511_FOR": "595004 bytes, 48996 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202511_MOV": "47598690 bytes, 3873940 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202512_EXC": "92412 bytes, 6874 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202512_FOR": "543024 bytes, 44825 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202512_MOV": "44879645 bytes, 3664782 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202601_EXC": "124303 bytes, 9125 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202601_FOR": "633384 bytes, 52153 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202601_MOV": "52965302 bytes, 4303726 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202602_EXC": "137469 bytes, 10170 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202602_FOR": "945794 bytes, 78822 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202602_MOV": "55543328 bytes, 4508213 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202603_EXC": "156026 bytes, 11788 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202603_FOR": "915687 bytes, 76185 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202603_MOV": "59393453 bytes, 4825112 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202604_EXC": "140967 bytes, 10633 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202604_FOR": "783837 bytes, 65105 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202604_MOV": "54955632 bytes, 4451422 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202605_EXC": "135734 bytes, 9952 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202605_FOR": "969575 bytes, 80230 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202605_MOV": "53576799 bytes, 4341646 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202606_EXC": "121056 bytes, 8719 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202606_FOR": "801670 bytes, 65573 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202606_MOV": "53059747 bytes, 4295101 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202607_EXC": "134779 bytes, 9733 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202607_FOR": "940069 bytes, 78129 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202607_MOV": "55197862 bytes, 4467208 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202608_EXC": "137454 bytes, 13056 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202608_FOR": "658739 bytes, 58024 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202608_MOV": "50894750 bytes, 4423299 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202609_EXC": "53017 bytes, 4161 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202609_FOR": "1056240 bytes, 91861 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202609_MOV": "49478375 bytes, 4307569 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202610_EXC": "20674 bytes, 1998 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202610_FOR": "1996265 bytes, 175791 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_caged_202610_MOV": "48303420 bytes, 4212133 linhas, colunas ['competênciamov', 'região', 'uf', 'município', 'seção', 'subclasse']",
+ "cid_sinesp": []
+}

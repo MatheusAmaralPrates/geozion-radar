@@ -1,0 +1,904 @@
+{
+ "9509": {
+  "id": "9509",
+  "nome": "Unidades locais, empresas e outras organizações atuantes, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio mensal",
+  "pesquisa": "Cadastro Central de Empresas",
+  "assunto": "Unidades locais",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    706,
+    "Número de unidades locais",
+    "Unidades"
+   ],
+   [
+    367,
+    "Número de empresas e outras organizações atuantes",
+    "Unidades"
+   ],
+   [
+    707,
+    "Pessoal ocupado total",
+    "Pessoas"
+   ],
+   [
+    708,
+    "Pessoal ocupado assalariado",
+    "Pessoas"
+   ],
+   [
+    5944,
+    "Pessoal assalariado médio",
+    "Pessoas"
+   ],
+   [
+    662,
+    "Salários e outras remunerações",
+    "Mil Reais"
+   ],
+   [
+    1606,
+    "Salário médio mensal",
+    "Salários mínimos"
+   ],
+   [
+    10143,
+    "Salário médio mensal em reais",
+    "Reais"
+   ]
+  ],
+  "classificacoes": [],
+  "periodos": [
+   "2022",
+   "2023",
+   "2024"
+  ]
+ },
+ "9510": {
+  "id": "9510",
+  "nome": "Unidades locais, empresas e outras organizações atuantes, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio mensal, por seção e divisão da classificação de atividades (CNAE 2.0), para os municípios com 50.000 habitantes ou mais",
+  "pesquisa": "Cadastro Central de Empresas",
+  "assunto": "Unidades locais",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    706,
+    "Número de unidades locais",
+    "Unidades"
+   ],
+   [
+    1000706,
+    "Número de unidades locais - percentual do total geral",
+    "%"
+   ],
+   [
+    367,
+    "Número de empresas e outras organizações atuantes",
+    "Unidades"
+   ],
+   [
+    1000367,
+    "Número de empresas e outras organizações atuantes - percentual do total geral",
+    "%"
+   ],
+   [
+    707,
+    "Pessoal ocupado total",
+    "Pessoas"
+   ],
+   [
+    1000707,
+    "Pessoal ocupado total - percentual do total geral",
+    "%"
+   ],
+   [
+    708,
+    "Pessoal ocupado assalariado",
+    "Pessoas"
+   ],
+   [
+    1000708,
+    "Pessoal ocupado assalariado - percentual do total geral",
+    "%"
+   ],
+   [
+    5944,
+    "Pessoal assalariado médio",
+    "Pessoas"
+   ],
+   [
+    662,
+    "Salários e outras remunerações",
+    "Mil Reais"
+   ],
+   [
+    1000662,
+    "Salários e outras remunerações - percentual do total geral",
+    "%"
+   ],
+   [
+    1606,
+    "Salário médio mensal",
+    "Salários mínimos"
+   ],
+   [
+    10143,
+    "Salário médio mensal em reais",
+    "Reais"
+   ]
+  ],
+  "classificacoes": [
+   [
+    12762,
+    "Classificação Nacional de Atividades Econômicas (CNAE 2.0)",
+    109
+   ]
+  ],
+  "periodos": [
+   "2022",
+   "2023",
+   "2024"
+  ]
+ },
+ "7528": {
+  "id": "7528",
+  "nome": "Empresas e outras organizações, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio mensal, por sexo e nível de escolaridade, segundo as seções, divisões e grupos da classificação de atividades (CNAE 2.0), as faixas de pessoal ocupado total e a natureza jurídica",
+  "pesquisa": "Cadastro Central de Empresas",
+  "assunto": "Empresas e outras organizações",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    2585,
+    "Número de empresas e outras organizações",
+    "Unidades"
+   ],
+   [
+    1002585,
+    "Número de empresas e outras organizações - percentual do total geral",
+    "%"
+   ],
+   [
+    707,
+    "Pessoal ocupado total",
+    "Pessoas"
+   ],
+   [
+    1000707,
+    "Pessoal ocupado total - percentual do total geral",
+    "%"
+   ],
+   [
+    708,
+    "Pessoal ocupado assalariado",
+    "Pessoas"
+   ],
+   [
+    1000708,
+    "Pessoal ocupado assalariado - percentual do total geral",
+    "%"
+   ],
+   [
+    3873,
+    "Pessoal ocupado assalariado do sexo masculino",
+    "Pessoas"
+   ],
+   [
+    1003873,
+    "Pessoal ocupado assalariado do sexo masculino - percentual do total geral",
+    "%"
+   ],
+   [
+    3874,
+    "Pessoal ocupado assalariado do sexo feminino",
+    "Pessoas"
+   ],
+   [
+    1003874,
+    "Pessoal ocupado assalariado do sexo feminino - percentual do total geral",
+    "%"
+   ],
+   [
+    3875,
+    "Pessoal ocupado assalariado com nível superior completo",
+    "Pessoas"
+   ],
+   [
+    1003875,
+    "Pessoal ocupado assalariado com nível superior completo - percentual do total geral",
+    "%"
+   ],
+   [
+    3876,
+    "Pessoal ocupado assalariado sem nível superior completo",
+    "Pessoas"
+   ],
+   [
+    1003876,
+    "Pessoal ocupado assalariado sem nível superior completo - percentual do total geral",
+    "%"
+   ],
+   [
+    5944,
+    "Pessoal assalariado médio",
+    "Pessoas"
+   ],
+   [
+    5945,
+    "Pessoal assalariado médio do sexo masculino",
+    "Pessoas"
+   ],
+   [
+    5946,
+    "Pessoal assalariado médio do sexo feminino",
+    "Pessoas"
+   ],
+   [
+    5947,
+    "Pessoal assalariado médio com nível superior completo",
+    "Pessoas"
+   ],
+   [
+    5948,
+    "Pessoal assalariado médio sem nível superior completo",
+    "Pessoas"
+   ],
+   [
+    662,
+    "Salários e outras remunerações",
+    "Mil Reais"
+   ],
+   [
+    1000662,
+    "Salários e outras remunerações - percentual do total geral",
+    "%"
+   ],
+   [
+    3877,
+    "Salários e outras remunerações dos empregados do sexo masculino",
+    "Mil Reais"
+   ],
+   [
+    1003877,
+    "Salários e outras remunerações dos empregados do sexo masculino - percentual do total geral",
+    "%"
+   ],
+   [
+    3878,
+    "Salários e outras remunerações dos empregados do sexo feminino",
+    "Mil Reais"
+   ],
+   [
+    1003878,
+    "Salários e outras remunerações dos empregados do sexo feminino - percentual do total geral",
+    "%"
+   ],
+   [
+    3879,
+    "Salários e outras remunerações dos empregados com nível superior completo",
+    "Mil Reais"
+   ],
+   [
+    1003879,
+    "Salários e outras remunerações dos empregados com nível superior completo - percentual do total geral",
+    "%"
+   ],
+   [
+    3880,
+    "Salários e outras remunerações dos empregados sem nível superior",
+    "Mil Reais"
+   ],
+   [
+    1003880,
+    "Salários e outras remunerações dos empregados sem nível superior - percentual do total geral",
+    "%"
+   ],
+   [
+    1606,
+    "Salário médio mensal",
+    "Salários mínimos"
+   ],
+   [
+    3881,
+    "Salário médio mensal dos empregados do sexo masculino",
+    "Salários mínimos"
+   ],
+   [
+    3882,
+    "Salário médio mensal dos empregados do sexo feminino",
+    "Salários mínimos"
+   ],
+   [
+    3883,
+    "Salário médio mensal dos empregados com nível superior",
+    "Salários mínimos"
+   ],
+   [
+    3884,
+    "Salário médio mensal dos empregados sem nível superior",
+    "Salários mínimos"
+   ],
+   [
+    10143,
+    "Salário médio mensal em reais",
+    "Reais"
+   ],
+   [
+    10144,
+    "Salário médio mensal dos empregados do sexo masculino das empresas em reais",
+    "Reais"
+   ],
+   [
+    10145,
+    "Salário médio mensal dos empregados do sexo feminino das empresas em reais",
+    "Reais"
+   ],
+   [
+    10146,
+    "Salário médio mensal dos empregados com nível superior das empresas em reais",
+    "Reais"
+   ],
+   [
+    10147,
+    "Salário médio mensal dos empregados sem nível superior das empresas em reais",
+    "Reais"
+   ]
+  ],
+  "classificacoes": [
+   [
+    12762,
+    "Classificação Nacional de Atividades Econômicas (CNAE 2.0)",
+    394
+   ],
+   [
+    319,
+    "Faixas de pessoal ocupado",
+    10
+   ],
+   [
+    2703,
+    "Natureza jurídica",
+    4
+   ]
+  ],
+  "periodos": [
+   "2022",
+   "2023",
+   "2024"
+  ]
+ },
+ "992": {
+  "id": "992",
+  "nome": "Empresas e outras organizações, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio mensal, por sexo e nível de escolaridade, segundo as seções, divisões e grupos da classificação de atividades (CNAE 2.0), as faixas de pessoal ocupado total e a natureza jurídica – série encerrada em 2021",
+  "pesquisa": "Cadastro Central de Empresas",
+  "assunto": "Empresas e outras organizações",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    2585,
+    "Número de empresas e outras organizações",
+    "Unidades"
+   ],
+   [
+    1002585,
+    "Número de empresas e outras organizações - percentual do total geral",
+    "%"
+   ],
+   [
+    707,
+    "Pessoal ocupado total",
+    "Pessoas"
+   ],
+   [
+    1000707,
+    "Pessoal ocupado total - percentual do total geral",
+    "%"
+   ],
+   [
+    708,
+    "Pessoal ocupado assalariado",
+    "Pessoas"
+   ],
+   [
+    1000708,
+    "Pessoal ocupado assalariado - percentual do total geral",
+    "%"
+   ],
+   [
+    3873,
+    "Pessoal ocupado assalariado do sexo masculino",
+    "Pessoas"
+   ],
+   [
+    1003873,
+    "Pessoal ocupado assalariado do sexo masculino - percentual do total geral",
+    "%"
+   ],
+   [
+    3874,
+    "Pessoal ocupado assalariado do sexo feminino",
+    "Pessoas"
+   ],
+   [
+    1003874,
+    "Pessoal ocupado assalariado do sexo feminino - percentual do total geral",
+    "%"
+   ],
+   [
+    3875,
+    "Pessoal ocupado assalariado com nível superior completo",
+    "Pessoas"
+   ],
+   [
+    1003875,
+    "Pessoal ocupado assalariado com nível superior completo - percentual do total geral",
+    "%"
+   ],
+   [
+    3876,
+    "Pessoal ocupado assalariado sem nível superior completo",
+    "Pessoas"
+   ],
+   [
+    1003876,
+    "Pessoal ocupado assalariado sem nível superior completo - percentual do total geral",
+    "%"
+   ],
+   [
+    5944,
+    "Pessoal assalariado médio",
+    "Pessoas"
+   ],
+   [
+    5945,
+    "Pessoal assalariado médio do sexo masculino",
+    "Pessoas"
+   ],
+   [
+    5946,
+    "Pessoal assalariado médio do sexo feminino",
+    "Pessoas"
+   ],
+   [
+    5947,
+    "Pessoal assalariado médio com nível superior completo",
+    "Pessoas"
+   ],
+   [
+    5948,
+    "Pessoal assalariado médio sem nível superior completo",
+    "Pessoas"
+   ],
+   [
+    662,
+    "Salários e outras remunerações",
+    "Mil Reais"
+   ],
+   [
+    1000662,
+    "Salários e outras remunerações - percentual do total geral",
+    "%"
+   ],
+   [
+    3877,
+    "Salários e outras remunerações dos empregados do sexo masculino",
+    "Mil Reais"
+   ],
+   [
+    1003877,
+    "Salários e outras remunerações dos empregados do sexo masculino - percentual do total geral",
+    "%"
+   ],
+   [
+    3878,
+    "Salários e outras remunerações dos empregados do sexo feminino",
+    "Mil Reais"
+   ],
+   [
+    1003878,
+    "Salários e outras remunerações dos empregados do sexo feminino - percentual do total geral",
+    "%"
+   ],
+   [
+    3879,
+    "Salários e outras remunerações dos empregados com nível superior completo",
+    "Mil Reais"
+   ],
+   [
+    1003879,
+    "Salários e outras remunerações dos empregados com nível superior completo - percentual do total geral",
+    "%"
+   ],
+   [
+    3880,
+    "Salários e outras remunerações dos empregados sem nível superior",
+    "Mil Reais"
+   ],
+   [
+    1003880,
+    "Salários e outras remunerações dos empregados sem nível superior - percentual do total geral",
+    "%"
+   ],
+   [
+    1606,
+    "Salário médio mensal",
+    "Salários mínimos"
+   ],
+   [
+    3881,
+    "Salário médio mensal dos empregados do sexo masculino",
+    "Salários mínimos"
+   ],
+   [
+    3882,
+    "Salário médio mensal dos empregados do sexo feminino",
+    "Salários mínimos"
+   ],
+   [
+    3883,
+    "Salário médio mensal dos empregados com nível superior",
+    "Salários mínimos"
+   ],
+   [
+    3884,
+    "Salário médio mensal dos empregados sem nível superior",
+    "Salários mínimos"
+   ],
+   [
+    10143,
+    "Salário médio mensal em reais",
+    "Reais"
+   ],
+   [
+    10144,
+    "Salário médio mensal dos empregados do sexo masculino das empresas em reais",
+    "Reais"
+   ],
+   [
+    10145,
+    "Salário médio mensal dos empregados do sexo feminino das empresas em reais",
+    "Reais"
+   ],
+   [
+    10146,
+    "Salário médio mensal dos empregados com nível superior das empresas em reais",
+    "Reais"
+   ],
+   [
+    10147,
+    "Salário médio mensal dos empregados sem nível superior das empresas em reais",
+    "Reais"
+   ]
+  ],
+  "classificacoes": [
+   [
+    12762,
+    "Classificação Nacional de Atividades Econômicas (CNAE 2.0)",
+    394
+   ],
+   [
+    319,
+    "Faixas de pessoal ocupado",
+    10
+   ],
+   [
+    2703,
+    "Natureza jurídica",
+    4
+   ]
+  ],
+  "periodos": [
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021"
+  ]
+ },
+ "3421": {
+  "id": "3421",
+  "nome": "Unidades locais, empresas e outras organizações atuantes, pessoal ocupado total, pessoal ocupado assalariado, pessoal assalariado médio, salários e outras remunerações e salário médio mensal, por seção e divisão da classificação de atividades (CNAE 2.0), para os municípios com 50.000 habitantes ou mais – série encerrada em 2021",
+  "pesquisa": "Cadastro Central de Empresas",
+  "assunto": "Unidades locais",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    706,
+    "Número de unidades locais",
+    "Unidades"
+   ],
+   [
+    1000706,
+    "Número de unidades locais - percentual do total geral",
+    "%"
+   ],
+   [
+    367,
+    "Número de empresas e outras organizações atuantes",
+    "Unidades"
+   ],
+   [
+    1000367,
+    "Número de empresas e outras organizações atuantes - percentual do total geral",
+    "%"
+   ],
+   [
+    707,
+    "Pessoal ocupado total",
+    "Pessoas"
+   ],
+   [
+    1000707,
+    "Pessoal ocupado total - percentual do total geral",
+    "%"
+   ],
+   [
+    708,
+    "Pessoal ocupado assalariado",
+    "Pessoas"
+   ],
+   [
+    1000708,
+    "Pessoal ocupado assalariado - percentual do total geral",
+    "%"
+   ],
+   [
+    5944,
+    "Pessoal assalariado médio",
+    "Pessoas"
+   ],
+   [
+    662,
+    "Salários e outras remunerações",
+    "Mil Reais"
+   ],
+   [
+    1000662,
+    "Salários e outras remunerações - percentual do total geral",
+    "%"
+   ],
+   [
+    1606,
+    "Salário médio mensal",
+    "Salários mínimos"
+   ],
+   [
+    10143,
+    "Salário médio mensal em reais",
+    "Reais"
+   ]
+  ],
+  "classificacoes": [
+   [
+    12762,
+    "Classificação Nacional de Atividades Econômicas (CNAE 2.0)",
+    109
+   ]
+  ],
+  "periodos": [
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021"
+  ]
+ },
+ "6805": {
+  "id": "6805",
+  "nome": "Domicílios particulares permanentes ocupados, por tipo de esgotamento sanitário",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Características do domicílio",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    381,
+    "Domicílios particulares permanentes ocupados",
+    "Unidades"
+   ],
+   [
+    1000381,
+    "Domicílios particulares permanentes ocupados - percentual do total geral",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    11558,
+    "Tipo de esgotamento sanitário",
+    10
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "6803": {
+  "id": "6803",
+  "nome": "Domicílios particulares permanentes ocupados, por existência de ligação à rede geral de distribuição de água e principal forma de abastecimento de água",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Características do domicílio",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    381,
+    "Domicílios particulares permanentes ocupados",
+    "Unidades"
+   ],
+   [
+    1000381,
+    "Domicílios particulares permanentes ocupados - percentual do total geral",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    1821,
+    "Existência de ligação à rede geral de distribuição de água e principal forma de abastecimento de água",
+    18
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "6892": {
+  "id": "6892",
+  "nome": "Domicílios particulares permanentes ocupados, por destino do lixo",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Características do domicílio",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    381,
+    "Domicílios particulares permanentes ocupados",
+    "Unidades"
+   ],
+   [
+    1000381,
+    "Domicílios particulares permanentes ocupados - percentual do total geral",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    67,
+    "Destino do lixo",
+    8
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ },
+ "9936": {
+  "id": "9936",
+  "nome": "Domicílios particulares permanentes ocupados, por existência de conexão domiciliar à Internet, condição de ocupação do domicílio e tipo do domicílio",
+  "pesquisa": "Censo Demográfico",
+  "assunto": "Características do domicílio",
+  "nivel": {
+   "Administrativo": [
+    "N1",
+    "N2",
+    "N6",
+    "N3"
+   ],
+   "Especial": [],
+   "IBGE": []
+  },
+  "variaveis": [
+   [
+    381,
+    "Domicílios particulares permanentes ocupados",
+    "Unidades"
+   ],
+   [
+    1000381,
+    "Domicílios particulares permanentes ocupados - percentual do total geral",
+    "%"
+   ]
+  ],
+  "classificacoes": [
+   [
+    2072,
+    "Existência de conexão domiciliar à Internet",
+    3
+   ],
+   [
+    63,
+    "Condição de ocupação do domicílio",
+    10
+   ],
+   [
+    125,
+    "Tipo de domicílio",
+    7
+   ]
+  ],
+  "periodos": [
+   "2022"
+  ]
+ }
+}

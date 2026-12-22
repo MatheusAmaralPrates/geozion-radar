@@ -1,0 +1,222 @@
+[
+ {
+  "id": 30277,
+  "posicao": "1",
+  "indicador": "Índice de Desenvolvimento da Educação Básica",
+  "classe": "T",
+  "children": [
+   {
+    "id": 78185,
+    "posicao": "1.1",
+    "indicador": "Ensino fundamental",
+    "classe": null,
+    "children": [
+     {
+      "id": 78183,
+      "posicao": "1.1.1",
+      "indicador": "Anos iniciais",
+      "classe": "I",
+      "children": [
+       {
+        "id": 78187,
+        "posicao": "1.1.1.1",
+        "indicador": "Pública",
+        "classe": "I",
+        "children": [
+         {
+          "id": 78188,
+          "posicao": "1.1.1.1.1",
+          "indicador": "Municipal",
+          "classe": "I",
+          "children": [],
+          "nota": []
+         },
+         {
+          "id": 78189,
+          "posicao": "1.1.1.1.2",
+          "indicador": "Estadual",
+          "classe": "I",
+          "children": [],
+          "nota": []
+         },
+         {
+          "id": 78190,
+          "posicao": "1.1.1.1.3",
+          "indicador": "Federal",
+          "classe": "I",
+          "children": [],
+          "nota": []
+         }
+        ],
+        "nota": [],
+        "fonte": [
+         {
+          "periodo": "2017",
+          "fontes": [
+           "Ministério da Educação, Instituto Nacional de Estudos e Pesquisas Educacionais - INEP - Censo Educacional 2017"
+          ]
+         },
+         {
+          "periodo": "2019",
+          "fontes": [
+           "Ministério da Educação, Instituto Nacional de Estudos e Pesquisas Educacionais - INEP - Censo Educacional 2019"
+          ]
+         },
+         {
+          "periodo": "2021",
+          "fontes": [
+           "Ministério da Educação, Instituto Nacional de Estudos e Pesquisas Educacionais - INEP - Censo Educacional 2021"
+          ]
+         },
+         {
+          "periodo": "2025",
+          "fontes": [
+           "Ministério da Educação, Instituto Nacional de Estudos e Pesquisas Educacionais - INEP - Censo Educacional 2025"
+          ]
+         }
+        ]
+       },
+       {
+        "id": 78191,
+        "posicao": "1.1.1.2",
+        "indicador": "Privada",
+        "classe": "I",
+        "children": [],
+        "nota": []
+       }
+      ],
+      "nota": []
+     },
+     {
+      "id": 78184,
+      "posicao": "1.1.2",
+      "indicador": "Anos finais",
+      "classe": "I",
+      "children": [
+       {
+        "id": 78192,
+        "posicao": "1.1.2.1",
+        "indicador": "Pública",
+        "classe": "I",
+        "children": [
+         {
+          "id": 78193,
+          "posicao": "1.1.2.1.1",
+          "indicador": "Municipal",
+          "classe": "I",
+          "children": [],
+          "nota": []
+         },
+         {
+          "id": 78194,
+          "posicao": "1.1.2.1.2",
+          "indicador": "Estadual",
+          "classe": "I",
+          "children": [],
+          "nota": []
+         },
+         {
+          "id": 78195,
+          "posicao": "1.1.2.1.3",
+          "indicador": "Federal",
+          "classe": "I",
+          "children": [],
+          "nota": []
+         }
+        ],
+        "nota": [],
+        "fonte": [
+         {
+          "periodo": "2017",
+          "fontes": [
+           "Ministério da Educação, Instituto Nacional de Estudos e Pesquisas Educacionais - INEP - Censo Educacional 2017"
+          ]
+         },
+         {
+          "periodo": "2019",
+          "fontes": [
+           "Ministério da Educação, Instituto Nacional de Estudos e Pesquisas Educacionais - INEP - Censo Educacional 2019"
+          ]
+         },
+         {
+          "periodo": "2021",
+          "fontes": [
+           "Ministério da Educação, Instituto Nacional de Estudos e Pesquisas Educacionais - INEP - Censo Educacional 2021"
+          ]
+         },
+         {
+          "periodo": "2025",
+          "fontes": [
+           "Ministério da Educação, Instituto Nacional de Estudos e Pesquisas Educacionais - INEP - Censo Educacional 2025"
+          ]
+         }
+        ]
+       },
+       {
+        "id": 78196,
+        "posicao": "1.1.2.2",
+        "indicador": "Privada",
+        "classe": "I",
+        "children": [],
+        "nota": []
+       }
+      ],
+      "nota": []
+     }
+    ],
+    "nota": []
+   },
+   {
+    "id": 78186,
+    "posicao": "1.2",
+    "indicador": "Ensino médio",
+    "classe": "I",
+    "children": [
+     {
+      "id": 78197,
+      "posicao": "1.2.1",
+      "indicador": "Pública",
+      "classe": "I",
+      "children": [
+       {
+        "id": 78198,
+        "posicao": "1.2.1.1",
+        "indicador": "Municipal",
+        "classe": "I",
+        "children": [],
+        "nota": []
+       },
+       {
+        "id": 78199,
+        "posicao": "1.2.1.2",
+        "indicador": "Estadual",
+        "classe": "I",
+        "children": [],
+        "nota": []
+       },
+       {
+        "id": 78200,
+        "posicao": "1.2.1.3",
+        "indicador": "Federal",
+        "classe": "I",
+        "children": [],
+        "nota": []
+       }
+      ],
+      "nota": []
+     },
+     {
+      "id": 78201,
+      "posicao": "1.2.2",
+      "indicador": "Privada",
+      "classe": "I",
+      "children": [],
+      "nota": []
+     }
+    ],
+    "nota": []
+   }
+  ],
+  "nota": []
+ }
+]
