@@ -1,0 +1,797 @@
+{
+ "9510": {
+  "12762": [
+   [
+    117897,
+    "Total",
+    0
+   ],
+   [
+    116830,
+    "A Agricultura, pecuária, produção florestal, pesca e aquicultura",
+    1
+   ],
+   [
+    116831,
+    "01 Agricultura, pecuária e serviços relacionados",
+    2
+   ],
+   [
+    116866,
+    "02 Produção florestal",
+    2
+   ],
+   [
+    116873,
+    "03 Pesca e aquicultura",
+    2
+   ],
+   [
+    116880,
+    "B Indústrias extrativas",
+    1
+   ],
+   [
+    116881,
+    "05 Extração de carvão mineral",
+    2
+   ],
+   [
+    116884,
+    "06 Extração de petróleo e gás natural",
+    2
+   ],
+   [
+    116887,
+    "07 Extração de minerais metálicos",
+    2
+   ],
+   [
+    116897,
+    "08 Extração de minerais não-metálicos",
+    2
+   ],
+   [
+    116905,
+    "09 Atividades de apoio à extração de minerais",
+    2
+   ],
+   [
+    116910,
+    "C Indústrias de transformação",
+    1
+   ],
+   [
+    116911,
+    "10 Fabricação de produtos alimentícios",
+    2
+   ],
+   [
+    116952,
+    "11 Fabricação de bebidas",
+    2
+   ],
+   [
+    116960,
+    "12 Fabricação de produtos do fumo",
+    2
+   ],
+   [
+    116965,
+    "13 Fabricação de produtos têxteis",
+    2
+   ],
+   [
+    116985,
+    "14 Confecção de artigos do vestuário e acessórios",
+    2
+   ],
+   [
+    116994,
+    "15 Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados",
+    2
+   ],
+   [
+    117007,
+    "16 Fabricação de produtos de madeira",
+    2
+   ],
+   [
+    117015,
+    "17 Fabricação de celulose, papel e produtos de papel",
+    2
+   ],
+   [
+    117029,
+    "18 Impressão e reprodução de gravações",
+    2
+   ],
+   [
+    117039,
+    "19 Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis",
+    2
+   ],
+   [
+    117048,
+    "20 Fabricação de produtos químicos",
+    2
+   ],
+   [
+    117082,
+    "21 Fabricação de produtos farmoquímicos e farmacêuticos",
+    2
+   ],
+   [
+    117089,
+    "22 Fabricação de produtos de borracha e de material plástico",
+    2
+   ],
+   [
+    117099,
+    "23 Fabricação de produtos de minerais não-metálicos",
+    2
+   ],
+   [
+    117116,
+    "24 Metalurgia",
+    2
+   ],
+   [
+    117136,
+    "25 Fabricação de produtos de metal, exceto máquinas e equipamentos",
+    2
+   ],
+   [
+    117159,
+    "26 Fabricação de equipamentos de informática, produtos eletrônicos e ópticos",
+    2
+   ],
+   [
+    117179,
+    "27 Fabricação de máquinas, aparelhos e materiais elétricos",
+    2
+   ],
+   [
+    117196,
+    "28 Fabricação de máquinas e equipamentos",
+    2
+   ],
+   [
+    117229,
+    "29 Fabricação de veículos automotores, reboques e carrocerias",
+    2
+   ],
+   [
+    117245,
+    "30 Fabricação de outros equipamentos de transporte, exceto veículos automotores",
+    2
+   ],
+   [
+    117261,
+    "31 Fabricação de móveis",
+    2
+   ],
+   [
+    117267,
+    "32 Fabricação de produtos diversos",
+    2
+   ],
+   [
+    117283,
+    "33 Manutenção, reparação e instalação de máquinas e equipamentos",
+    2
+   ],
+   [
+    117296,
+    "D Eletricidade e gás",
+    1
+   ],
+   [
+    117297,
+    "35 Eletricidade, gás e outras utilidades",
+    2
+   ],
+   [
+    117307,
+    "E Água, esgoto, atividades de gestão de resíduos e descontaminação",
+    1
+   ],
+   [
+    117308,
+    "36 Captação, tratamento e distribuição de água",
+    2
+   ],
+   [
+    117311,
+    "37 Esgoto e atividades relacionadas",
+    2
+   ],
+   [
+    117315,
+    "38 Coleta, tratamento e disposição de resíduos; recuperação de materiais",
+    2
+   ],
+   [
+    117326,
+    "39 Descontaminação e outros serviços de gestão de resíduos",
+    2
+   ],
+   [
+    117329,
+    "F Construção",
+    1
+   ],
+   [
+    117330,
+    "41 Construção de edifícios",
+    2
+   ],
+   [
+    117335,
+    "42 Obras de infraestrutura",
+    2
+   ],
+   [
+    117348,
+    "43 Serviços especializados para construção",
+    2
+   ],
+   [
+    117363,
+    "G Comércio; reparação de veículos automotores e motocicletas",
+    1
+   ],
+   [
+    117364,
+    "45 Comércio e reparação de veículos automotores e motocicletas",
+    2
+   ],
+   [
+    117376,
+    "46 Comércio por atacado, exceto veículos automotores e motocicletas",
+    2
+   ],
+   [
+    117438,
+    "47 Comércio varejista",
+    2
+   ],
+   [
+    117484,
+    "H Transporte, armazenagem e correio",
+    1
+   ],
+   [
+    117485,
+    "49 Transporte terrestre",
+    2
+   ],
+   [
+    117501,
+    "50 Transporte aquaviário",
+    2
+   ],
+   [
+    117513,
+    "51 Transporte aéreo",
+    2
+   ],
+   [
+    117521,
+    "52 Armazenamento e atividades auxiliares dos transportes",
+    2
+   ],
+   [
+    117538,
+    "53 Correio e outras atividades de entrega",
+    2
+   ],
+   [
+    117543,
+    "I Alojamento e alimentação",
+    1
+   ],
+   [
+    117544,
+    "55 Alojamento",
+    2
+   ],
+   [
+    117549,
+    "56 Alimentação",
+    2
+   ],
+   [
+    117555,
+    "J Informação e comunicação",
+    1
+   ],
+   [
+    117556,
+    "58 Edição e edição integrada à impressão",
+    2
+   ],
+   [
+    117567,
+    "59 Atividades cinematográficas, produção de vídeos e de programas de televisão; gravação de som e edição de música",
+    2
+   ],
+   [
+    117575,
+    "60 Atividades de rádio e de televisão",
+    2
+   ],
+   [
+    117581,
+    "61 Telecomunicações",
+    2
+   ],
+   [
+    117594,
+    "62 Atividades dos serviços de tecnologia da informação",
+    2
+   ],
+   [
+    117601,
+    "63 Atividades de prestação de serviços de informação",
+    2
+   ],
+   [
+    117608,
+    "K Atividades financeiras, de seguros e serviços relacionados",
+    1
+   ],
+   [
+    117609,
+    "64 Atividades de serviços financeiros",
+    2
+   ],
+   [
+    117641,
+    "65 Seguros, resseguros, previdência complementar e planos de saúde",
+    2
+   ],
+   [
+    117654,
+    "66 Atividades auxiliares dos serviços financeiros, seguros, previdência complementar e planos de saúde",
+    2
+   ],
+   [
+    117666,
+    "L Atividades imobiliárias",
+    1
+   ],
+   [
+    117667,
+    "68 Atividades imobiliárias",
+    2
+   ],
+   [
+    117673,
+    "M Atividades profissionais, científicas e técnicas",
+    1
+   ],
+   [
+    117674,
+    "69 Atividades jurídicas, de contabilidade e de auditoria",
+    2
+   ],
+   [
+    117680,
+    "70 Atividades de sedes de empresas e de consultoria em gestão empresarial",
+    2
+   ],
+   [
+    117685,
+    "71 Serviços de arquitetura e engenharia; testes e análises técnicas",
+    2
+   ],
+   [
+    117692,
+    "72 Pesquisa e desenvolvimento científico",
+    2
+   ],
+   [
+    117697,
+    "73 Publicidade e pesquisa de mercado",
+    2
+   ],
+   [
+    117704,
+    "74 Outras atividades profissionais, científicas e técnicas",
+    2
+   ],
+   [
+    117711,
+    "75 Atividades veterinárias",
+    2
+   ],
+   [
+    117714,
+    "N Atividades administrativas e serviços complementares",
+    1
+   ],
+   [
+    117715,
+    "77 Aluguéis não-imobiliários e gestão de ativos intangíveis não-financeiros",
+    2
+   ],
+   [
+    117731,
+    "78 Seleção, agenciamento e locação de mão-de-obra",
+    2
+   ],
+   [
+    117738,
+    "79 Agências de viagens, operadores turísticos e serviços de reservas",
+    2
+   ],
+   [
+    117744,
+    "80 Atividades de vigilância, segurança e investigação",
+    2
+   ],
+   [
+    117752,
+    "81 Serviços para edifícios e atividades paisagísticas",
+    2
+   ],
+   [
+    117762,
+    "82 Serviços de escritório, de apoio administrativo e outros serviços prestados às empresas",
+    2
+   ],
+   [
+    117774,
+    "O Administração pública, defesa e seguridade social",
+    1
+   ],
+   [
+    117775,
+    "84 Administração pública, defesa e seguridade social",
+    2
+   ],
+   [
+    117788,
+    "P Educação",
+    1
+   ],
+   [
+    117789,
+    "85 Educação",
+    2
+   ],
+   [
+    117810,
+    "Q Saúde humana e serviços sociais",
+    1
+   ],
+   [
+    117811,
+    "86 Atividades de atenção à saúde humana",
+    2
+   ],
+   [
+    117827,
+    "87 Atividades de atenção à saúde humana integradas com assistência social, prestadas em residências coletivas e particulares",
+    2
+   ],
+   [
+    117835,
+    "88 Serviços de assistência social sem alojamento",
+    2
+   ],
+   [
+    117838,
+    "R Artes, cultura, esporte e recreação",
+    1
+   ],
+   [
+    117839,
+    "90 Atividades artísticas, criativas e de espetáculos",
+    2
+   ],
+   [
+    117844,
+    "91 Atividades ligadas ao patrimônio cultural e ambiental",
+    2
+   ],
+   [
+    117849,
+    "92 Atividades de exploração de jogos de azar e apostas",
+    2
+   ],
+   [
+    117852,
+    "93 Atividades esportivas e de recreação e lazer",
+    2
+   ],
+   [
+    117861,
+    "S Outras atividades de serviços",
+    1
+   ],
+   [
+    117862,
+    "94 Atividades de organizações associativas",
+    2
+   ],
+   [
+    117875,
+    "95 Reparação e manutenção de equipamentos de informática e comunicação e de objetos pessoais e domésticos",
+    2
+   ],
+   [
+    117882,
+    "96 Outras atividades de serviços pessoais",
+    2
+   ],
+   [
+    117888,
+    "T Serviços domésticos",
+    1
+   ],
+   [
+    117889,
+    "97 Serviços domésticos",
+    2
+   ],
+   [
+    117892,
+    "U Organismos internacionais e outras instituições extraterritoriais",
+    1
+   ],
+   [
+    117893,
+    "99 Organismos internacionais e outras instituições extraterritoriais",
+    2
+   ]
+  ]
+ },
+ "6803": {
+  "1821": [
+   [
+    72129,
+    "Total",
+    0
+   ],
+   [
+    72144,
+    "Possui ligação à rede geral e a utiliza como forma principal",
+    1
+   ],
+   [
+    72145,
+    "Possui ligação à rede geral, mas utiliza principalmente outra forma",
+    1
+   ],
+   [
+    72146,
+    "Possui ligação à rede geral, mas utiliza principalmente outra forma - Poço profundo ou artesiano",
+    2
+   ],
+   [
+    72147,
+    "Possui ligação à rede geral, mas utiliza principalmente outra forma - Poço raso, freático ou cacimba",
+    2
+   ],
+   [
+    72148,
+    "Possui ligação à rede geral, mas utiliza principalmente outra forma - Fonte, nascente ou mina",
+    2
+   ],
+   [
+    72149,
+    "Possui ligação à rede geral, mas utiliza principalmente outra forma - Carro-pipa",
+    2
+   ],
+   [
+    72150,
+    "Possui ligação à rede geral, mas utiliza principalmente outra forma - Água da chuva armazenada",
+    2
+   ],
+   [
+    72151,
+    "Possui ligação à rede geral, mas utiliza principalmente outra forma - Rios, açudes, córregos, lagos e igarapés",
+    2
+   ],
+   [
+    72152,
+    "Possui ligação à rede geral, mas utiliza principalmente outra forma - Outra",
+    2
+   ],
+   [
+    72153,
+    "Não possui ligação com a rede geral",
+    1
+   ],
+   [
+    72154,
+    "Não possui ligação com a rede geral - Poço profundo ou artesiano",
+    2
+   ],
+   [
+    72155,
+    "Não possui ligação com a rede geral - Poço raso, freático ou cacimba",
+    2
+   ],
+   [
+    72156,
+    "Não possui ligação com a rede geral - Fonte, nascente ou mina",
+    2
+   ],
+   [
+    72157,
+    "Não possui ligação com a rede geral - Carro-pipa",
+    2
+   ],
+   [
+    72158,
+    "Não possui ligação com a rede geral - Água da chuva armazenada",
+    2
+   ],
+   [
+    72159,
+    "Não possui ligação com a rede geral - Rios, açudes, córregos, lagos e igarapés",
+    2
+   ],
+   [
+    72160,
+    "Não possui ligação com a rede geral - Outra",
+    2
+   ]
+  ]
+ },
+ "6892": {
+  "67": [
+   [
+    10972,
+    "Total",
+    0
+   ],
+   [
+    2520,
+    "Coletado",
+    1
+   ],
+   [
+    72120,
+    "Coletado no domicílio por serviço de limpeza",
+    2
+   ],
+   [
+    72121,
+    "Depositado em caçamba de serviço de limpeza",
+    2
+   ],
+   [
+    72122,
+    "Queimado na propriedade",
+    1
+   ],
+   [
+    72123,
+    "Enterrado na propriedade",
+    1
+   ],
+   [
+    72124,
+    "Jogado em terreno baldio, encosta ou área pública",
+    1
+   ],
+   [
+    1091,
+    "Outro destino",
+    1
+   ]
+  ]
+ },
+ "9936": {
+  "2072": [
+   [
+    77584,
+    "Total",
+    0
+   ],
+   [
+    77585,
+    "Sim",
+    1
+   ],
+   [
+    77586,
+    "Não",
+    1
+   ]
+  ],
+  "63": [
+   [
+    95826,
+    "Total",
+    0
+   ],
+   [
+    73554,
+    "Próprio de algum morador",
+    1
+   ],
+   [
+    73126,
+    "Próprio de algum morador - já pago, herdado ou ganho",
+    2
+   ],
+   [
+    4343,
+    "Próprio de algum morador - ainda pagando",
+    2
+   ],
+   [
+    1055,
+    "Alugado",
+    1
+   ],
+   [
+    73553,
+    "Cedido ou emprestado",
+    1
+   ],
+   [
+    73127,
+    "Cedido ou emprestado - por empregador",
+    2
+   ],
+   [
+    73128,
+    "Cedido ou emprestado - por familiar",
+    2
+   ],
+   [
+    73129,
+    "Cedido ou emprestado - outra forma",
+    2
+   ],
+   [
+    1058,
+    "Outra condição",
+    1
+   ]
+  ],
+  "125": [
+   [
+    2932,
+    "Total",
+    0
+   ],
+   [
+    6815,
+    "Casa",
+    1
+   ],
+   [
+    121264,
+    "Casa de vila ou em condomínio",
+    1
+   ],
+   [
+    3247,
+    "Apartamento",
+    1
+   ],
+   [
+    71975,
+    "Habitação em casa de cômodos ou cortiço",
+    1
+   ],
+   [
+    71976,
+    "Habitação indígena sem paredes ou maloca",
+    1
+   ],
+   [
+    71977,
+    "Estrutura residencial permanente degradada ou inacabada",
+    1
+   ]
+  ]
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "cid_cempre_9509_2022": "3 variáveis, períodos ['2022'], 5570 municípios",
+ "cid_cempre_9509_2023": "3 variáveis, períodos ['2023'], 5570 municípios",
+ "cid_cempre_9509_2024": "3 variáveis, períodos ['2024'], 5570 municípios",
+ "cid_cats_6803": [
+  [
+   72129,
+   "Total"
+  ],
+  [
+   72144,
+   "Possui ligação à rede geral e a utiliza como forma principal"
+  ],
+  [
+   72145,
+   "Possui ligação à rede geral, mas utiliza principalmente outra forma"
+  ],
+  [
+   72146,
+   "Possui ligação à rede geral, mas utiliza principalmente outra forma - Poço profundo ou artesiano"
+  ],
+  [
+   72147,
+   "Possui ligação à rede geral, mas utiliza principalmente outra forma - Poço raso, freático ou cacimba"
+  ],
+  [
+   72148,
+   "Possui ligação à rede geral, mas utiliza principalmente outra forma - Fonte, nascente ou mina"
+  ],
+  [
+   72149,
+   "Possui ligação à rede geral, mas utiliza principalmente outra forma - Carro-pipa"
+  ],
+  [
+   72150,
+   "Possui ligação à rede geral, mas utiliza principalmente outra forma - Água da chuva armazenada"
+  ],
+  [
+   72151,
+   "Possui ligação à rede geral, mas utiliza principalmente outra forma - Rios, açudes, córregos, lagos e igarapés"
+  ],
+  [
+   72152,
+   "Possui ligação à rede geral, mas utiliza principalmente outra forma - Outra"
+  ],
+  [
+   72153,
+   "Não possui ligação com a rede geral"
+  ],
+  [
+   72154,
+   "Não possui ligação com a rede geral - Poço profundo ou artesiano"
+  ],
+  [
+   72155,
+   "Não possui ligação com a rede geral - Poço raso, freático ou cacimba"
+  ],
+  [
+   72156,
+   "Não possui ligação com a rede geral - Fonte, nascente ou mina"
+  ],
+  [
+   72157,
+   "Não possui ligação com a rede geral - Carro-pipa"
+  ],
+  [
+   72158,
+   "Não possui ligação com a rede geral - Água da chuva armazenada"
+  ],
+  [
+   72159,
+   "Não possui ligação com a rede geral - Rios, açudes, córregos, lagos e igarapés"
+  ],
+  [
+   72160,
+   "Não possui ligação com a rede geral - Outra"
+  ]
+ ],
+ "cid_censo22_6803": "4 variáveis, períodos ['2022'], 5570 municípios",
+ "cid_cats_6892": [
+  [
+   10972,
+   "Total"
+  ],
+  [
+   2520,
+   "Coletado"
+  ],
+  [
+   72120,
+   "Coletado no domicílio por serviço de limpeza"
+  ],
+  [
+   72121,
+   "Depositado em caçamba de serviço de limpeza"
+  ],
+  [
+   72122,
+   "Queimado na propriedade"
+  ],
+  [
+   72123,
+   "Enterrado na propriedade"
+  ],
+  [
+   72124,
+   "Jogado em terreno baldio, encosta ou área pública"
+  ],
+  [
+   1091,
+   "Outro destino"
+  ]
+ ],
+ "cid_censo22_6892": "6 variáveis, períodos ['2022'], 5570 municípios",
+ "cid_cats_9936": [
+  [
+   77584,
+   "Total"
+  ],
+  [
+   77585,
+   "Sim"
+  ],
+  [
+   77586,
+   "Não"
+  ]
+ ],
+ "cid_censo22_9936": "3 variáveis, períodos ['2022'], 5570 municípios",
+ "cid_cnae_9510": "alvo ['117555', '117673'], total 117897",
+ "cid_cempre_secoes9510_2022": "3 variáveis, períodos ['2022'], 680 municípios",
+ "cid_cempre_secoes9510_2024": "3 variáveis, períodos ['2024'], 682 municípios",
+ "cid_ideb_rk_br": "323493 bytes · b'[{\"indicador\":\"78187\",\"periodo\":\"2023\",\"contexto\":\"BR\",\"unidade\":null,\"res\":[{\"#\":1,\"ranking\":1,\"localidade\":\"231095\",\"res\":\"10.0\"},{\"#\":2,\"ranking\":2,\"localidade\":\"270810\",\"res\":\"9.8\"},{\"#\":3,\"ranking\":3,\"localidade\":\"230725\",\"res\":\"9.7\"},{\"#\":4,\"ranking\":3,\"'",
+ "cid_ideb_rk": "323493 bytes · b'[{\"indicador\":\"78187\",\"periodo\":\"2023\",\"contexto\":\"BR\",\"unidade\":null,\"res\":[{\"#\":1,\"ranking\":1,\"localidade\":\"231095\",\"res\":\"10.0\"},{\"#\":2,\"ranking\":2,\"localidade\":\"270810\",\"res\":\"9.8\"},{\"#\":3,\"ranking\":3,\"localidade\":\"230725\",\"res\":\"9.7\"},{\"#\":4,\"ranking\":3,\"'",
+ "cid_ideb_res7": "156 bytes · b'[{\"id\":78187,\"res\":[{\"localidade\":\"330455\",\"res\":{\"2023\":\"6.0\"},\"notas\":{\"2023\":null}},{\"localidade\":\"355030\",\"res\":{\"2023\":\"5.9\"},\"notas\":{\"2023\":null}}]}]'",
+ "cid_ideb_res6": "156 bytes · b'[{\"id\":78187,\"res\":[{\"localidade\":\"330455\",\"res\":{\"2023\":\"6.0\"},\"notas\":{\"2023\":null}},{\"localidade\":\"355030\",\"res\":{\"2023\":\"5.9\"},\"notas\":{\"2023\":null}}]}]'",
+ "cid_ideb": "5430 municípios com IDEB 2023 (anos iniciais, rede pública), códigos de 7 dígitos"
+}
