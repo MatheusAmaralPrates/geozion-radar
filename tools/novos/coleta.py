@@ -9,10 +9,11 @@ Partes (tools/novos/partes.txt):
   cidades indicadores municipais abertos para o ranking de municípios (IBGE: estimativas, Censo, PIB, CEMPRE; INEP: IDEB; MTE: Novo CAGED; IPEA: Atlas da Violência)
   fao9    maiores produtores mundiais (FAOSTAT, produção das lavouras) de alho, amendoim, batata-doce, fumo, mamão, manga e tangerina
   pab     pato, avestruz e baunilha: Censo Agropecuário 2017 por UF e município (IBGE), FAOSTAT e Comex Stat
+  armaz   armazenagem: Pesquisa de Estoques do IBGE (capacidade por tipo, UF e município) e somas por UF do cadastro da Conab
 
 Grava tudo em novos/ (a workflow leva para a branch dados-brutos). O repositório é público:
 nada de dado pessoal; o log mostra só contagens, nomes de arquivo e erros.
-Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades|cidades2|cidades3|fao9|pab
+Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades|cidades2|cidades3|fao9|pab|armaz
 """
 import datetime as dt, html as H, io, json, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
 
@@ -1052,9 +1053,118 @@ def pab_comex():
     grava('pab_comex.json', out)
 
 
+def armaz():
+    # Armazenagem: Pesquisa de Estoques do IBGE (capacidade útil por tipo de armazém, UF e, se houver, município, semestral)
+    # e o tipo de armazenador no cadastro da Conab (só somas por UF, calculadas no próprio servidor: nada de nomes, CPF ou CNPJ).
+    tenta('armaz_ibge', armaz_ibge)
+    tenta('armaz_conab', armaz_conab)
+
+
+def compacta(d, out):
+    """resposta da API de agregados -> linhas [localidade, variável, categorias, período, valor] (sem '-' e '...')"""
+    for v in d:
+        for r_ in v.get('resultados', []):
+            cats = '|'.join(f"{c['id']}:{next(iter(c.get('categoria') or {'': ''}))}" for c in r_.get('classificacoes', []))
+            for s_ in r_.get('series', []):
+                loc = s_['localidade']['id']
+                for p_, x in (s_.get('serie') or {}).items():
+                    if x not in (None, '', '-', '...'):
+                        out.append([loc, str(v['id']), cats, p_, x])
+
+
+def armaz_ibge():
+    import unicodedata
+    low = lambda s_: unicodedata.normalize('NFKD', s_ or '').encode('ascii', 'ignore').decode().lower()
+    cat = json.loads(baixa(AGR, 180))
+    tabs = []
+    for p_ in cat:
+        if re.search(r'estoques|armazen', low(p_.get('nome'))):
+            log(f"armaz_pesquisa_{p_.get('id')}", f"{p_.get('nome')} | {len(p_.get('agregados', []))} tabelas")
+            tabs += [(int(a['id']), a['nome']) for a in p_.get('agregados', [])]
+    log('armaz_tabelas', [[t, n[:120]] for t, n in tabs])
+    out = {'gerado': dt.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ'), 'tabelas': {}}
+    for t, n in tabs:
+        try:
+            m = json.loads(baixa(f'{AGR}/{t}/metadados', 90, tentativas=2))
+            per = [x['id'] for x in json.loads(baixa(f'{AGR}/{t}/periodos', 90, tentativas=2))]
+        except Exception as e:
+            log(f'armaz_meta_{t}', f'ERRO {type(e).__name__}: {str(e)[:120]}')
+            continue
+        nv = (m.get('nivelTerritorial') or {}).get('Administrativo') or []
+        vs = [[v['id'], v['nome'], v.get('unidade')] for v in m.get('variaveis', [])]
+        cl = [{'id': c['id'], 'nome': c['nome'], 'cats': [[x['id'], x['nome']] for x in c.get('categorias', [])]} for c in m.get('classificacoes', [])]
+        T = {'nome': m.get('nome'), 'niveis': nv, 'variaveis': vs, 'classificacoes': cl, 'periodos': per, 'linhas': {}}
+        log(f'armaz_meta_{t}', f"{T['nome'][:110]} | vars {[(a, b[:50], u) for a, b, u in vs][:8]} | classif {[(c['id'], c['nome'][:40], len(c['cats'])) for c in cl]} | níveis {nv} | per {per[:1]}…{per[-2:]} ({len(per)})")
+        for c in cl:
+            log(f"armaz_cats_{t}_{c['id']}", [x[1][:60] for x in c['cats']][:40])
+        cls = '|'.join(f"{c['id']}[all]" for c in cl)
+        vv = '|'.join(str(v[0]) for v in vs)
+        for nivel in ('N1', 'N3', 'N6'):
+            if nivel not in nv:
+                continue
+            pp = per if nivel != 'N6' else per[-2:]          # município: só os dois últimos semestres
+            passo = 8 if nivel != 'N6' else 1
+            L = []
+            for i in range(0, len(pp), passo):
+                url = f"{AGR}/{t}/periodos/{'|'.join(pp[i:i + passo])}/variaveis/{vv}?localidades={nivel}[all]" + (f'&classificacao={cls}' if cls else '')
+                try:
+                    compacta(json.loads(baixa(url, 400, tentativas=3)), L)
+                except Exception as e:
+                    log(f'armaz_erro_{t}_{nivel}_{i}', f'{type(e).__name__}: {str(e)[:150]}')
+                time.sleep(1)
+            T['linhas'][nivel] = L
+            log(f'armaz_val_{t}_{nivel}', f"{len(L)} valores" + (f" | últimos N1: {[x for x in L if x[3] == per[-1]][:6]}" if nivel == 'N1' else ''))
+        out['tabelas'][str(t)] = T
+    grava('armaz_ibge.json', out)
+
+
+def armaz_conab():
+    # Cadastro da Conab publicado pela Infra S.A.: lista os campos e, para os categóricos sem dado pessoal, soma a capacidade por UF no servidor.
+    L = 'https://geo.infrasa.gov.br/server/rest/services/Hosted/Armazens_CONAB/FeatureServer/0'
+    m = json.loads(baixa(L + '?f=json', 120))
+    campos = [(f['name'], f.get('alias'), f.get('type')) for f in m.get('fields', [])]
+    log('armaz_conab_campos', campos)
+    PESSOAL = re.compile(r'nome|razao|raz_|cpf|cnpj|propriet|deposit|endere|email|e_mail|telefone|fone|contato|respons|socio|bairro|cep|logradouro|complemento|^numero|inscri|cda|^id|objectid|globalid|lat|lon|coord', re.I)
+    ok = lambda n, a: not PESSOAL.search(n) and not PESSOAL.search(a or '') and ('armazenador' not in (n + (a or '')).lower() or 'tipo' in (n + (a or '')).lower())
+    cand = [n for n, a, ty in campos if ty == 'esriFieldTypeString' and ok(n, a) and n.lower() not in ('uf', 'municipio', 'cod_ibge')]
+    out = {'camada': L, 'campos': campos, 'por_uf': {}}
+    for c in cand:
+        try:   # primeiro só a contagem de valores distintos (no servidor); campo com muitos valores nem é baixado
+            q = urllib.parse.urlencode({'where': '1=1', 'outFields': c, 'returnDistinctValues': 'true', 'returnCountOnly': 'true', 'returnGeometry': 'false', 'f': 'json'})
+            nd = json.loads(baixa(f'{L}/query?{q}', 120)).get('count')
+        except Exception as e:
+            nd = None
+        if nd is None or nd > 40:
+            log(f'armaz_conab_distintos_{c}', f'{nd} valores distintos (fica de fora)')
+            continue
+        q = urllib.parse.urlencode({'where': '1=1', 'outFields': c, 'returnDistinctValues': 'true', 'returnGeometry': 'false', 'f': 'json'})
+        try:
+            vals = [f['attributes'][c] for f in json.loads(baixa(f'{L}/query?{q}', 120)).get('features', [])]
+        except Exception as e:
+            log(f'armaz_conab_distintos_{c}', f'ERRO {type(e).__name__}: {str(e)[:100]}')
+            continue
+        if not vals or len(vals) > 40:
+            log(f'armaz_conab_distintos_{c}', f'{len(vals)} valores distintos (fica de fora)')
+            continue
+        log(f'armaz_conab_distintos_{c}', vals)
+        est = json.dumps([{'statisticType': 'sum', 'onStatisticField': 'cap_est', 'outStatisticFieldName': 'cap'},
+                          {'statisticType': 'count', 'onStatisticField': 'cap_est', 'outStatisticFieldName': 'n'}])
+        q = urllib.parse.urlencode({'where': '1=1', 'outStatistics': est, 'groupByFieldsForStatistics': f'uf,{c}', 'returnGeometry': 'false', 'f': 'json'})
+        try:
+            R = json.loads(baixa(f'{L}/query?{q}', 180)).get('features', [])
+            out['por_uf'][c] = [[r_['attributes'].get('uf'), r_['attributes'].get(c), r_['attributes'].get('cap'), r_['attributes'].get('n')] for r_ in R]
+            tot = {}
+            for _, k, cap, n in out['por_uf'][c]:
+                tot[k] = tot.get(k, 0) + (cap or 0)
+            log(f'armaz_conab_soma_{c}', {str(k): round(v / 1e6, 2) for k, v in sorted(tot.items(), key=lambda x: -x[1])})
+        except Exception as e:
+            log(f'armaz_conab_soma_{c}', f'ERRO {type(e).__name__}: {str(e)[:120]}')
+    grava('armaz_conab.json', out)
+
+
 if __name__ == '__main__':
     parte = sys.argv[sys.argv.index('--parte') + 1]
     try:
-        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades, 'cidades2': cidades2, 'cidades3': cidades3, 'fao9': fao9, 'pab': pab}[parte]()
+        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades, 'cidades2': cidades2, 'cidades3': cidades3, 'fao9': fao9, 'pab': pab, 'armaz': armaz}[parte]()
     finally:
         grava(f'log_{parte}.json', LOG)
