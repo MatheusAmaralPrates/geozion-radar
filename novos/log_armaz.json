@@ -1,0 +1,350 @@
+{
+ "armaz_pesquisa_ES": "Pesquisa de Estoques | 9 tabelas",
+ "armaz_tabelas": [
+  [
+   254,
+   "Número de informantes e Quantidade estocada no último dia do semestre, por produtos, tipo de propriedade da empresa e ti"
+  ],
+  [
+   255,
+   "Número de municípios, Número de informantes e Estoque declarado no último dia do semestre por produtos"
+  ],
+  [
+   259,
+   "Número de informantes e Capacidade útil dos armazéns e silos para produtos a granel"
+  ],
+  [
+   278,
+   "Número de estabelecimentos e Capacidade útil das unidades armazenadoras por tipo de unidade armazenadora, tipo de propri"
+  ],
+  [
+   279,
+   "Número e Capacidade útil dos estabelecimentos com armazéns convencionais, estruturais e infláveis, por grupos de capacid"
+  ],
+  [
+   5459,
+   "Número de estabelecimentos e Capacidade útil das unidades armazenadoras, por tipo de unidade armazenadora e grupos de ca"
+  ],
+  [
+   5470,
+   "Número e Capacidade útil dos estabelecimentos com armazéns convencionais, estruturais e infláveis por grupos de capacida"
+  ],
+  [
+   911,
+   "Capacidade útil dos estabelecimentos inativos por tipo de unidade armazenadora"
+  ],
+  [
+   912,
+   "Total de estabelecimentos inativos, Total de estabelecimentos inativos com informações de capacidade útil e Total de est"
+  ]
+ ],
+ "armaz_meta_254": "Número de informantes e Quantidade estocada no último dia do semestre, por produtos, tipo de propriedade da em | vars [(151, 'Número de informantes', 'Unidades'), (1000151, 'Número de informantes - percentual do total geral', '%'), (150, 'Quantidade estocada', 'Toneladas'), (1000150, 'Quantidade estocada - percentual do total geral', '%')] | classif [(162, 'Produtos', 21), (161, 'Tipo de propriedade da empresa', 5), (163, 'Tipo de atividade do estabelecimento', 6)] | níveis ['N1', 'N2', 'N8', 'N9', 'N6', 'N3'] | per ['200702']…['202502', '202601'] (38)",
+ "armaz_cats_254_162": [
+  "Total",
+  "Algodão (em pluma)",
+  "Algodão (em caroço)",
+  "Caroço de algodão",
+  "Semente de algodão",
+  "Arroz (em casca)",
+  "Arroz beneficiado",
+  "Semente de arroz",
+  "Café (em coco)",
+  "Café (em grão)",
+  "Café (em grão) - café arábica",
+  "Café (em grão) - café canephora",
+  "Feijão preto (em grão)",
+  "Feijão de cor (em grão)",
+  "Milho (em grão)",
+  "Semente de milho",
+  "Soja (em grão)",
+  "Semente de soja",
+  "Trigo (em grão)",
+  "Semente de trigo",
+  "Outros grãos e sementes"
+ ],
+ "armaz_cats_254_161": [
+  "Total",
+  "Governo",
+  "Iniciativa privada (exceto cooperativa)",
+  "Cooperativa",
+  "Economia mista"
+ ],
+ "armaz_cats_254_163": [
+  "Total",
+  "Comércio (exceto supermercado)",
+  "Supermercado",
+  "Indústria",
+  "Serviço de armazenagem",
+  "Produção agropecuária"
+ ],
+ "armaz_val_254_N1": "55432 valores | últimos N1: [['1', '151', '162:118423|161:0|163:0', '202601', '9761'], ['1', '151', '162:118423|161:0|163:3050', '202601', '2124'], ['1', '151', '162:118423|161:0|163:3052', '202601', '1221'], ['1', '151', '162:118423|161:0|163:114629', '202601', '2448'], ['1', '151', '162:118423|161:0|163:3054', '202601', '3968'], ['1', '151', '162:118423|161:3029|163:0', '202601', '138']]",
+ "armaz_erro_254_N3_0": "HTTPError: HTTP Error 500: Internal Server Error",
+ "armaz_erro_254_N3_8": "HTTPError: HTTP Error 500: Internal Server Error",
+ "armaz_erro_254_N3_16": "HTTPError: HTTP Error 500: Internal Server Error",
+ "armaz_erro_254_N3_24": "HTTPError: HTTP Error 500: Internal Server Error",
+ "armaz_erro_254_N3_32": "HTTPError: HTTP Error 500: Internal Server Error",
+ "armaz_val_254_N3": "0 valores",
+ "armaz_erro_254_N6_0": "HTTPError: HTTP Error 500: Internal Server Error",
+ "armaz_erro_254_N6_1": "HTTPError: HTTP Error 500: Internal Server Error",
+ "armaz_val_254_N6": "0 valores",
+ "armaz_meta_255": "Número de municípios, Número de informantes e Estoque declarado no último dia do semestre por produtos | vars [(603, 'Número de municípios', 'Unidades'), (151, 'Número de informantes', 'Unidades'), (2173, 'Estoque no último dia do semestre', 'Toneladas')] | classif [(162, 'Produtos', 21)] | níveis ['N1', 'N2', 'N8', 'N9', 'N6', 'N3'] | per ['200702']…['202502', '202601'] (38)",
+ "armaz_cats_255_162": [
+  "Total",
+  "Algodão (em pluma)",
+  "Algodão (em caroço)",
+  "Caroço de algodão",
+  "Semente de algodão",
+  "Arroz (em casca)",
+  "Arroz beneficiado",
+  "Semente de arroz",
+  "Café (em coco)",
+  "Café (em grão)",
+  "Café (em grão) - café arábica",
+  "Café (em grão) - café canephora",
+  "Feijão preto (em grão)",
+  "Feijão de cor (em grão)",
+  "Milho (em grão)",
+  "Semente de milho",
+  "Soja (em grão)",
+  "Semente de soja",
+  "Trigo (em grão)",
+  "Semente de trigo",
+  "Outros grãos e sementes"
+ ],
+ "armaz_val_255_N1": "2196 valores | últimos N1: [['1', '603', '162:118423', '202601', '1842'], ['1', '603', '162:3034', '202601', '64'], ['1', '603', '162:3035', '202601', '31'], ['1', '603', '162:3036', '202601', '58'], ['1', '603', '162:3037', '202601', '13'], ['1', '603', '162:3038', '202601', '208']]",
+ "armaz_val_255_N3": "36309 valores",
+ "armaz_erro_255_N6_0": "HTTPError: HTTP Error 500: Internal Server Error",
+ "armaz_erro_255_N6_1": "HTTPError: HTTP Error 500: Internal Server Error",
+ "armaz_val_255_N6": "0 valores",
+ "armaz_meta_259": "Número de informantes e Capacidade útil dos armazéns e silos para produtos a granel | vars [(151, 'Número de informantes', 'Unidades'), (1000151, 'Número de informantes - percentual do total geral', '%'), (153, 'Capacidade útil', 'Toneladas'), (1000153, 'Capacidade útil - percentual do total geral', '%')] | classif [(12687, 'Armazéns e silos para produtos a granel', 3)] | níveis ['N1', 'N2', 'N8', 'N9', 'N6', 'N3'] | per ['200702']…['202502', '202601'] (38)",
+ "armaz_cats_259_12687": [
+  "Total",
+  "Armazéns graneleiros e granelizados",
+  "Silos"
+ ],
+ "armaz_val_259_N1": "456 valores | últimos N1: [['1', '151', '12687:114626', '202601', '8728'], ['1', '151', '12687:114627', '202601', '2726'], ['1', '151', '12687:114628', '202601', '7859'], ['1', '1000151', '12687:114626', '202601', '100.00'], ['1', '1000151', '12687:114627', '202601', '31.23'], ['1', '1000151', '12687:114628', '202601', '90.04']]",
+ "armaz_val_259_N3": "11160 valores",
+ "armaz_val_259_N6": "32460 valores",
+ "armaz_meta_278": "Número de estabelecimentos e Capacidade útil das unidades armazenadoras por tipo de unidade armazenadora, tipo | vars [(152, 'Número de estabelecimentos', 'Unidades'), (153, 'Capacidade útil', \"Vide categorias da classificação 'Tipo de unidade armazenadora'\")] | classif [(166, 'Tipo de unidade armazenadora', 3), (161, 'Tipo de propriedade da empresa', 5), (163, 'Tipo de atividade do estabelecimento', 6)] | níveis ['N1', 'N2', 'N8', 'N9', 'N6', 'N3'] | per ['200702']…['202502', '202601'] (38)",
+ "armaz_cats_278_166": [
+  "Armazéns convencionais, estruturais e infláveis",
+  "Armazéns graneleiros e granelizados",
+  "Silos"
+ ],
+ "armaz_cats_278_161": [
+  "Total",
+  "Governo",
+  "Iniciativa privada (exceto cooperativa)",
+  "Cooperativa",
+  "Economia mista"
+ ],
+ "armaz_cats_278_163": [
+  "Total",
+  "Comércio (exceto supermercado)",
+  "Supermercado",
+  "Indústria",
+  "Serviço de armazenagem",
+  "Produção agropecuária"
+ ],
+ "armaz_val_278_N1": "5440 valores | últimos N1: [['1', '152', '166:3066|161:0|163:0', '202601', '2862'], ['1', '152', '166:3066|161:0|163:3050', '202601', '815'], ['1', '152', '166:3066|161:0|163:3052', '202601', '518'], ['1', '152', '166:3066|161:0|163:114629', '202601', '709'], ['1', '152', '166:3066|161:0|163:3054', '202601', '820'], ['1', '152', '166:3066|161:3029|163:0', '202601', '84']]",
+ "armaz_val_278_N3": "73804 valores",
+ "armaz_erro_278_N6_0": "HTTPError: HTTP Error 500: Internal Server Error",
+ "armaz_erro_278_N6_1": "HTTPError: HTTP Error 500: Internal Server Error",
+ "armaz_val_278_N6": "0 valores",
+ "armaz_meta_279": "Número e Capacidade útil dos estabelecimentos com armazéns convencionais, estruturais e infláveis, por grupos  | vars [(2171, 'Número de estabelecimentos com armazéns convencion', 'Unidades'), (1002171, 'Número de estabelecimentos com armazéns convencion', '%'), (2172, 'Capacidade útil dos armazéns convencionais, estrut', 'Metros cúbicos'), (1002172, 'Capacidade útil dos armazéns convencionais, estrut', '%')] | classif [(11278, 'Grupos de capacidade útil', 8)] | níveis ['N1', 'N2', 'N8', 'N9', 'N6', 'N3'] | per ['200702']…['201302', '201401'] (14)",
+ "armaz_cats_279_11278": [
+  "Total",
+  "menos de 1.000 m³",
+  "de 1.000 a menos de 5.000 m³",
+  "de 5.000 a menso de 10.000 m³",
+  "de 10.000 a menos de 50.000 m³",
+  "de 50.000 a menos de 100.000 m³",
+  "de 100.000 a menos de 200.000 m³",
+  "200.000 m³ ou mais"
+ ],
+ "armaz_val_279_N1": "448 valores | últimos N1: [['1', '2171', '11278:0', '201401', '5423'], ['1', '2171', '11278:90908', '201401', '570'], ['1', '2171', '11278:90909', '201401', '2234'], ['1', '2171', '11278:90910', '201401', '1041'], ['1', '2171', '11278:90911', '201401', '1309'], ['1', '2171', '11278:90912', '201401', '188']]",
+ "armaz_val_279_N3": "9576 valores",
+ "armaz_val_279_N6": "36660 valores",
+ "armaz_meta_5459": "Número de estabelecimentos e Capacidade útil das unidades armazenadoras, por tipo de unidade armazenadora e gr | vars [(152, 'Número de estabelecimentos', 'Unidades'), (153, 'Capacidade útil', 'Toneladas')] | classif [(166, 'Tipo de unidade armazenadora', 3), (11278, 'Grupos de capacidade útil', 8)] | níveis ['N1', 'N2', 'N8', 'N9', 'N6', 'N3'] | per ['200702']…['202502', '202601'] (38)",
+ "armaz_cats_5459_166": [
+  "Total",
+  "Armazéns graneleiros e granelizados",
+  "Silos"
+ ],
+ "armaz_cats_5459_11278": [
+  "Total",
+  "menos de 1.200 toneladas",
+  "de 1.200 a menos de 5.000 toneladas",
+  "de 5.000 a menos de 10.000 toneladas",
+  "de 10.000 a menos de 50.000 toneladas",
+  "de 50.000 a menos de 100.000 toneladas",
+  "de 100.000 a menos de 200.000 toneladas",
+  "200.000 toneladas ou mais"
+ ],
+ "armaz_val_5459_N1": "1824 valores | últimos N1: [['1', '152', '166:114630|11278:39324', '202601', '8728'], ['1', '152', '166:114630|11278:33460', '202601', '413'], ['1', '152', '166:114630|11278:33461', '202601', '2718'], ['1', '152', '166:114630|11278:33462', '202601', '2055'], ['1', '152', '166:114630|11278:33463', '202601', '3828'], ['1', '152', '166:114630|11278:33464', '202601', '721']]",
+ "armaz_val_5459_N3": "32028 valores",
+ "armaz_val_5459_N6": "50560 valores",
+ "armaz_meta_5470": "Número e Capacidade útil dos estabelecimentos com armazéns convencionais, estruturais e infláveis por grupos d | vars [(2171, 'Número de estabelecimentos com armazéns convencion', 'Unidades'), (1002171, 'Número de estabelecimentos com armazéns convencion', '%'), (2172, 'Capacidade útil dos armazéns convencionais, estrut', 'Metros cúbicos'), (1002172, 'Capacidade útil dos armazéns convencionais, estrut', '%')] | classif [(11278, 'Grupos de capacidade útil', 8)] | níveis ['N1', 'N2', 'N8', 'N9', 'N6', 'N3'] | per ['200702']…['202502', '202601'] (38)",
+ "armaz_cats_5470_11278": [
+  "Total",
+  "menos de 2.000 m³",
+  "de 2.000 a menos de 5.000 m³",
+  "de 5.000 a menso de 10.000 m³",
+  "de 10.000 a menos de 50.000 m³",
+  "de 50.000 a menos de 100.000 m³",
+  "de 100.000 a menos de 200.000 m³",
+  "200.000 m³ ou mais"
+ ],
+ "armaz_val_5470_N1": "1216 valores | últimos N1: [['1', '2171', '11278:0', '202601', '2862'], ['1', '2171', '11278:33458', '202601', '375'], ['1', '2171', '11278:33459', '202601', '916'], ['1', '2171', '11278:90910', '202601', '650'], ['1', '2171', '11278:90911', '202601', '789'], ['1', '2171', '11278:90912', '202601', '94']]",
+ "armaz_val_5470_N3": "24024 valores",
+ "armaz_val_5470_N6": "24024 valores",
+ "armaz_meta_911": "Capacidade útil dos estabelecimentos inativos por tipo de unidade armazenadora | vars [(153, 'Capacidade útil', \"Vide categorias da classificação 'Tipo de unidade armazenadora'\")] | classif [(166, 'Tipo de unidade armazenadora', 3)] | níveis ['N1', 'N2', 'N8', 'N9', 'N6', 'N3'] | per ['200702']…['202502', '202601'] (38)",
+ "armaz_cats_911_166": [
+  "Armazéns convencionais, estruturais e infláveis",
+  "Armazéns graneleiros e granelizados",
+  "Silos"
+ ],
+ "armaz_val_911_N1": "114 valores | últimos N1: [['1', '153', '166:3066', '202601', '12622809'], ['1', '153', '166:3067', '202601', '6645786'], ['1', '153', '166:3327', '202601', '7714064']]",
+ "armaz_val_911_N3": "2889 valores",
+ "armaz_val_911_N6": "4715 valores",
+ "armaz_meta_912": "Total de estabelecimentos inativos, Total de estabelecimentos inativos com informações de capacidade útil e To | vars [(2174, 'Total de estabelecimentos inativos', 'Unidades'), (2175, 'Total de estabelecimentos inativos com informações', 'Unidades'), (2176, 'Total de estabelecimentos inativos sem informações', 'Unidades')] | classif [] | níveis ['N1', 'N2', 'N8', 'N9', 'N6', 'N3'] | per ['200702']…['202502', '202601'] (38)",
+ "armaz_val_912_N1": "98 valores | últimos N1: [['1', '2174', '', '202601', '1712'], ['1', '2175', '', '202601', '1712']]",
+ "armaz_val_912_N3": "1994 valores",
+ "armaz_val_912_N6": "3228 valores",
+ "armaz_conab_campos": [
+  [
+   "fid",
+   "fid",
+   "esriFieldTypeOID"
+  ],
+  [
+   "id_arm",
+   "id_arm",
+   "esriFieldTypeString"
+  ],
+  [
+   "esp_arm",
+   "esp_arm",
+   "esriFieldTypeString"
+  ],
+  [
+   "tipo_arm",
+   "tipo_arm",
+   "esriFieldTypeString"
+  ],
+  [
+   "tp_entid",
+   "tp_entid",
+   "esriFieldTypeString"
+  ],
+  [
+   "tp_pess",
+   "tp_pess",
+   "esriFieldTypeString"
+  ],
+  [
+   "municipio",
+   "municipio",
+   "esriFieldTypeString"
+  ],
+  [
+   "cod_ibge",
+   "cod_ibge",
+   "esriFieldTypeDouble"
+  ],
+  [
+   "uf",
+   "uf",
+   "esriFieldTypeString"
+  ],
+  [
+   "cap_est",
+   "cap_est",
+   "esriFieldTypeDouble"
+  ],
+  [
+   "cap_exp",
+   "cap_exp",
+   "esriFieldTypeDouble"
+  ],
+  [
+   "cap_rec",
+   "cap_rec",
+   "esriFieldTypeDouble"
+  ],
+  [
+   "nom_arm",
+   "nom_arm",
+   "esriFieldTypeString"
+  ],
+  [
+   "endereco",
+   "endereco",
+   "esriFieldTypeString"
+  ],
+  [
+   "email",
+   "email",
+   "esriFieldTypeString"
+  ],
+  [
+   "lat",
+   "lat",
+   "esriFieldTypeDouble"
+  ],
+  [
+   "lon",
+   "lon",
+   "esriFieldTypeDouble"
+  ]
+ ],
+ "armaz_conab_distintos_esp_arm": [
+  "CONVENCIONAL",
+  "GRANEL SÓLIDO"
+ ],
+ "armaz_conab_soma_esp_arm": {
+  "GRANEL SÓLIDO": 203.01,
+  "CONVENCIONAL": 22.8
+ },
+ "armaz_conab_distintos_tipo_arm": [
+  "BATERIA DE SILOS",
+  "CHAPÉU CHINES",
+  "CONVENCIONAL",
+  "DEPÓSITO",
+  "ESTRUTURAL",
+  "GRANELEIRO",
+  "NÃO INFORMADO",
+  "SILO"
+ ],
+ "armaz_conab_soma_tipo_arm": {
+  "GRANELEIRO": 99.35,
+  "BATERIA DE SILOS": 92.82,
+  "CONVENCIONAL": 20.97,
+  "SILO": 6.23,
+  "CHAPÉU CHINES": 4.61,
+  "ESTRUTURAL": 0.99,
+  "DEPÓSITO": 0.84,
+  "NÃO INFORMADO": 0.01
+ },
+ "armaz_conab_distintos_tp_entid": [
+  "COOPERATIVA",
+  "NÃO INFORMADO",
+  "OFICIAL",
+  "PRIVADA"
+ ],
+ "armaz_conab_soma_tp_entid": {
+  "PRIVADA": 174.23,
+  "COOPERATIVA": 46.55,
+  "OFICIAL": 5.0,
+  "NÃO INFORMADO": 0.04
+ },
+ "armaz_conab_distintos_tp_pess": [
+  "PESSOA FÍSICA",
+  "PESSOA JURÍDICA"
+ ],
+ "armaz_conab_soma_tp_pess": {
+  "PESSOA JURÍDICA": 193.53,
+  "PESSOA FÍSICA": 32.28
+ },
+ "armaz_conab_distintos_nom_arm": "9140 valores distintos (fica de fora)"
+}
