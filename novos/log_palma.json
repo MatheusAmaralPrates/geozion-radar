@@ -1,0 +1,68 @@
+{
+ "palma_itens": [
+  [
+   "ca22b7af8c694d94b970026347a62bbe",
+   "Document Link",
+   "Universal Mill List",
+   "https://data-api.globalforestwatch.org/dataset/gfw_universal_mill_list/latest/download/shp",
+   "2022-01-25"
+  ],
+  [
+   "6f61822e711e46b792758f6ef9ffa58e",
+   "Feature Service",
+   "Universal Mill List (feature layer)",
+   "https://services2.arcgis.com/g8WusZB13b9OegfU/arcgis/rest/services/Universal_Mill_List_(feature_layer)/FeatureServer",
+   "2022-02-16"
+  ]
+ ],
+ "palma_camadas": [
+  [
+   2032,
+   "https://services2.arcgis.com/g8WusZB13b9OegfU/arcgis/rest/services/Universal_Mill_List_(feature_layer)/FeatureServer/0"
+  ]
+ ],
+ "palma_total": {
+  "camada": "https://services2.arcgis.com/g8WusZB13b9OegfU/arcgis/rest/services/Universal_Mill_List_(feature_layer)/FeatureServer/0",
+  "baixados": 2032,
+  "contagem": 2032,
+  "brasil": 15
+ },
+ "palma_por_pais": {
+  "Indonesia": 1183,
+  "Malaysia": 500,
+  "Colombia": 72,
+  "Thailand": 60,
+  "Ecuador": 40,
+  "Guatemala": 19,
+  "Côte d'Ivoire": 18,
+  "Papua New Guinea": 18,
+  "Mexico": 16,
+  "Honduras": 15,
+  "Brazil": 15,
+  "Ghana": 11,
+  "India": 10,
+  "Peru": 9,
+  "Costa Rica": 7
+ },
+ "palma_campos": [
+  "FID",
+  "UML_ID",
+  "Group_Name",
+  "Parent_Com",
+  "Mill_Name",
+  "RSPO_Statu",
+  "RSPO_Type",
+  "Date",
+  "Latitude",
+  "Longitude",
+  "GPS_coordi",
+  "GPS_coor_1",
+  "GPS_coor_2",
+  "ISO",
+  "Country",
+  "Province",
+  "District",
+  "Confidence",
+  "Alternativ"
+ ]
+}
