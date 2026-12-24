@@ -10,10 +10,11 @@ Partes (tools/novos/partes.txt):
   fao9    maiores produtores mundiais (FAOSTAT, produção das lavouras) de alho, amendoim, batata-doce, fumo, mamão, manga e tangerina
   pab     pato, avestruz e baunilha: Censo Agropecuário 2017 por UF e município (IBGE), FAOSTAT e Comex Stat
   armaz   armazenagem: Pesquisa de Estoques do IBGE (capacidade por tipo, UF e município) e somas por UF do cadastro da Conab
+  palma   extratoras de óleo de palma: Universal Mill List (WRI/GFW, CC BY 4.0), as do Brasil e a contagem por país
 
 Grava tudo em novos/ (a workflow leva para a branch dados-brutos). O repositório é público:
 nada de dado pessoal; o log mostra só contagens, nomes de arquivo e erros.
-Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades|cidades2|cidades3|fao9|pab|armaz
+Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades|cidades2|cidades3|fao9|pab|armaz|palma
 """
 import datetime as dt, html as H, io, json, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
 
@@ -1162,9 +1163,69 @@ def armaz_conab():
     grava('armaz_conab.json', out)
 
 
+def palma():
+    # Extratoras de óleo de palma: Universal Mill List (WRI, Rainforest Alliance e parceiros; CC BY 4.0), pela camada
+    # pública do portal de dados do Global Forest Watch no ArcGIS Online. Guarda as extratoras do Brasil (nome, empresa,
+    # grupo, certificação, coordenadas: tudo de empresas, nada de pessoas) e a contagem por país.
+    out = {'fonte': 'Universal Mill List (WRI, Rainforest Alliance e parceiros), via Global Forest Watch', 'licenca': 'CC BY 4.0',
+           'baixado': dt.date.today().isoformat()}
+    q = urllib.parse.urlencode({'q': 'title:"Universal Mill List" AND owner:GlobalForestWatch', 'f': 'json', 'num': 50})
+    itens = json.loads(baixa(f'https://www.arcgis.com/sharing/rest/search?{q}', 90)).get('results', [])
+    dia = lambda ms: dt.datetime.fromtimestamp((ms or 0) / 1000, dt.timezone.utc).date().isoformat()
+    log('palma_itens', [[i.get('id'), i.get('type'), i.get('title'), re.sub(r'\?.*', '', i.get('url') or '')[:120], dia(i.get('modified'))] for i in itens])  # sem query string: nada de chave no log
+    camadas = []
+    for i in itens:
+        u = (i.get('url') or '').rstrip('/')
+        if i.get('type') != 'Feature Service' or not u:
+            continue
+        try:
+            sv = json.loads(baixa(f'{u}?f=json', 60))
+            for ly in sv.get('layers', []) or [{'id': 0}]:
+                L = f"{u}/{ly['id']}"
+                try:
+                    n = json.loads(baixa(f"{L}/query?where=1%3D1&returnCountOnly=true&f=json", 60)).get('count')
+                    camadas.append((n or 0, L, i))
+                except Exception as e:
+                    log(f'palma_conta_{i.get("id")}_{ly["id"]}', f'ERRO {type(e).__name__}: {str(e)[:100]}')
+        except Exception as e:
+            log(f'palma_servico_{i.get("id")}', f'ERRO {type(e).__name__}: {str(e)[:100]}')
+    log('palma_camadas', [[n, L] for n, L, _ in camadas])
+    if not camadas:
+        raise RuntimeError('nenhuma camada pública do UML encontrada')
+    n, L, it = max(camadas, key=lambda x: x[0])
+    meta = json.loads(baixa(f'{L}?f=json', 60))
+    out.update({'item': {'id': it.get('id'), 'title': it.get('title'), 'modified': dia(it.get('modified'))},
+                'camada': L, 'campos': [f['name'] for f in meta.get('fields', [])], 'total': n, 'por_pais': {}, 'brasil': []})
+    passo = min(int(meta.get('maxRecordCount') or 1000), 2000)
+    feats = []
+    for off in range(0, n + passo, passo):
+        qq = urllib.parse.urlencode({'where': '1=1', 'outFields': '*', 'outSR': 4326, 'returnGeometry': 'true', 'resultOffset': off,
+                                     'resultRecordCount': passo, 'orderByFields': meta.get('objectIdField') or 'OBJECTID', 'f': 'json'})
+        lote = json.loads(baixa(f'{L}/query?{qq}', 180)).get('features', [])
+        feats += lote
+        if len(lote) < passo:
+            break
+    pais = next((c for c in out['campos'] if c.lower() in ('country', 'pais', 'país')), None)
+    iso = next((c for c in out['campos'] if c.lower() in ('iso', 'iso3', 'country_iso', 'iso_code')), None)
+    for f in feats:
+        a, g = f.get('attributes', {}), f.get('geometry') or {}
+        nome_pais = str(a.get(pais) or a.get(iso) or '?')
+        out['por_pais'][nome_pais] = out['por_pais'].get(nome_pais, 0) + 1
+        x, y = g.get('x'), g.get('y')
+        no_br = (a.get(iso) == 'BRA') or (str(a.get(pais) or '').lower() in ('brazil', 'brasil')) or \
+                (a.get(pais) is None and a.get(iso) is None and x is not None and -74 < x < -34 and -34 < y < 5.5)
+        if no_br:
+            out['brasil'].append({**{k: (v if not isinstance(v, float) else round(v, 6)) for k, v in a.items()}, 'lon': x, 'lat': y})
+    out['por_pais'] = dict(sorted(out['por_pais'].items(), key=lambda kv: -kv[1]))
+    log('palma_total', {'camada': L, 'baixados': len(feats), 'contagem': n, 'brasil': len(out['brasil'])})
+    log('palma_por_pais', dict(list(out['por_pais'].items())[:15]))
+    log('palma_campos', out['campos'])
+    grava('palma_uml.json', out)
+
+
 if __name__ == '__main__':
     parte = sys.argv[sys.argv.index('--parte') + 1]
     try:
-        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades, 'cidades2': cidades2, 'cidades3': cidades3, 'fao9': fao9, 'pab': pab, 'armaz': armaz}[parte]()
+        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades, 'cidades2': cidades2, 'cidades3': cidades3, 'fao9': fao9, 'pab': pab, 'armaz': armaz, 'palma': palma}[parte]()
     finally:
         grava(f'log_{parte}.json', LOG)
