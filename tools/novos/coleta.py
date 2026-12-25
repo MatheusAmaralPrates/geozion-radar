@@ -11,10 +11,11 @@ Partes (tools/novos/partes.txt):
   pab     pato, avestruz e baunilha: Censo Agropecuário 2017 por UF e município (IBGE), FAOSTAT e Comex Stat
   armaz   armazenagem: Pesquisa de Estoques do IBGE (capacidade por tipo, UF e município) e somas por UF do cadastro da Conab
   palma   extratoras de óleo de palma: Universal Mill List (WRI/GFW, CC BY 4.0), as do Brasil e a contagem por país
+  criticos minerais críticos: processos ativos do SIGMINE (ANM) somados por município, polígonos da Brazilian Rare Earths e infraestrutura do sul da Bahia (EPE, Infra S.A.)
 
 Grava tudo em novos/ (a workflow leva para a branch dados-brutos). O repositório é público:
 nada de dado pessoal; o log mostra só contagens, nomes de arquivo e erros.
-Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades|cidades2|cidades3|fao9|pab|armaz|palma
+Uso: python tools/novos/coleta.py --parte defeso|etanol|feijao|trigo|pessego|precos|anp|cidades|cidades2|cidades3|fao9|pab|armaz|palma|criticos
 """
 import datetime as dt, html as H, io, json, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
 
@@ -1223,9 +1224,246 @@ def palma():
     grava('palma_uml.json', out)
 
 
+def criticos():
+    # Minerais críticos (terras raras, nióbio, tântalo, escândio e urânio) para a página nova do Energia no Monitor.
+    # 1) SIGMINE (ANM, dados abertos): processos minerários ativos dessas substâncias, SOMADOS por município, UF, fase e ano.
+    #    Nome, CPF e CNPJ de titular não são gravados nem aparecem no log. A única exceção são os polígonos da Brazilian Rare
+    #    Earths, empresa listada na bolsa australiana que publica os próprios mapas: entram com o rótulo da empresa e mais nada.
+    # 2) Infraestrutura da região de Monte Alto (sul da Bahia): linhas de transmissão, subestações, gasodutos e terminais
+    #    (Webmap da EPE) e ferrovias, rodovias, portos e aeroportos (Infra S.A.). Tudo dado público de infraestrutura.
+    import shutil, unicodedata, zipfile
+    subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'pyshp'], check=False)
+    import shapefile
+    ascii_ = lambda t: unicodedata.normalize('NFKD', str(t or '')).encode('ascii', 'ignore').decode().upper().strip()
+    agora = dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    GR = {'tr': r'TERRAS? RARAS?|MONAZIT|XENOTIM|BASTN|\bITRIO\b|LANTAN|\bCERIO\b|NEODIM|PRASEOD|DISPROS|\bTERBIO\b|GADOLIN|SAMARIO|EUROPIO',
+          'nb': r'NIOBIO|COLUMBIT|PIROCLOR', 'ta': r'TANTAL|COLUMBIT', 'sc': r'ESCANDIO', 'u': r'URANI'}
+    GRX = {g: re.compile(x) for g, x in GR.items()}
+    FASES = [('REQUERIMENTO DE PESQUISA', 'rp'), ('AUTORIZACAO DE PESQUISA', 'ap'), ('REQUERIMENTO DE LAVRA GARIMPEIRA', 'lg'), ('LAVRA GARIMPEIRA', 'lg'),
+             ('REQUERIMENTO DE LAVRA', 'rl'), ('CONCESSAO DE LAVRA', 'cl'), ('DIREITO DE REQUERER A LAVRA', 'dr'), ('DISPONIBILIDADE', 'di'), ('APTO PARA DISPONIBILIDADE', 'di'),
+             ('REQUERIMENTO DE LICENCIAMENTO', 'li'), ('LICENCIAMENTO', 'li'), ('REQUERIMENTO DE REGISTRO DE EXTRACAO', 're'), ('REGISTRO DE EXTRACAO', 're')]
+    fase_cod = lambda f: next((c for n, c in FASES if ascii_(f).startswith(n)), 'ou')
+    EMPRESA = re.compile(r'\b(LTDA|S\.?A\.?|S/A|MINERA\w*|EIRELI|LIMITED|LTD|INC|CORP\w*|COMPANHIA|EMPRESA)\b')
+
+    def stream(url, destino, timeout=1800):
+        for k in range(3):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r, open(destino, 'wb') as f:
+                    shutil.copyfileobj(r, f, 1 << 20)
+                return True
+            except Exception as e:
+                print(f'   download {k + 1} falhou ({type(e).__name__}: {str(e)[:80]}): {url}', flush=True); time.sleep(15 * (k + 1))
+        return False
+
+    def links(url):
+        try:
+            h = baixa(url, 120).decode('utf-8', 'ignore')
+        except Exception as e:
+            log(f'lista_erro_{url[-40:]}', f'{type(e).__name__}: {str(e)[:100]}'); return []
+        return sorted(set(urllib.parse.urljoin(url, x) for x in re.findall(r'href="([^"?#]+)"', h) if not x.startswith('..') and x not in ('/', './')))
+
+    # ---------- municípios do IBGE (para somar os processos pelo centro do polígono)
+    malha = json.loads(baixa('https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?formato=application/vnd.geo%2Bjson&qualidade=intermediaria&intrarregiao=municipio', 600))
+    MUN, GRADE = [], {}
+    for f in malha.get('features', []):
+        g = f.get('geometry') or {}; cod = str((f.get('properties') or {}).get('codarea') or '')
+        polys = g.get('coordinates', []) if g.get('type') == 'MultiPolygon' else [g.get('coordinates', [])]
+        aneis = [a for pol in polys for a in pol if a]
+        if not cod or not aneis:
+            continue
+        xs = [c[0] for a in aneis for c in a]; ys = [c[1] for a in aneis for c in a]
+        i = len(MUN); MUN.append((cod, aneis, (min(xs), min(ys), max(xs), max(ys))))
+        for gx in range(int((min(xs) + 180) // 0.5), int((max(xs) + 180) // 0.5) + 1):
+            for gy in range(int((min(ys) + 90) // 0.5), int((max(ys) + 90) // 0.5) + 1):
+                GRADE.setdefault((gx, gy), []).append(i)
+    log('ibge_municipios', len(MUN))
+
+    def dentro(x, y, anel):
+        c = False; n = len(anel); j = n - 1
+        for i in range(n):
+            xi, yi = anel[i][0], anel[i][1]; xj, yj = anel[j][0], anel[j][1]
+            if (yi > y) != (yj > y) and x < (xj - xi) * (y - yi) / ((yj - yi) or 1e-12) + xi:
+                c = not c
+            j = i
+        return c
+
+    def municipio(x, y):
+        for i in GRADE.get((int((x + 180) // 0.5), int((y + 90) // 0.5)), []):
+            cod, aneis, b = MUN[i]
+            if b[0] <= x <= b[2] and b[1] <= y <= b[3] and sum(dentro(x, y, a) for a in aneis) % 2 == 1:
+                return cod
+        return None
+
+    def centro(pts):
+        a = cx = cy = 0.0
+        for i in range(len(pts) - 1):
+            x0, y0 = pts[i][0], pts[i][1]; x1, y1 = pts[i + 1][0], pts[i + 1][1]; k = x0 * y1 - x1 * y0
+            a += k; cx += (x0 + x1) * k; cy += (y0 + y1) * k
+        if abs(a) < 1e-14:
+            return sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts)
+        return cx / (3 * a), cy / (3 * a)
+
+    # ---------- SIGMINE: acha o arquivo de processos ativos no portal de dados abertos da ANM
+    ANM = 'https://dadosabertos.anm.gov.br'
+    raiz = links(f'{ANM}/SIGMINE/')
+    log('sigmine_raiz', [u.replace(ANM, '') for u in raiz][:40])
+    pastas = [u for u in raiz if u.endswith('/')]
+    cand = [u for u in raiz if u.lower().endswith('.zip')]
+    for pz in pastas:
+        if re.search(r'PROCESS|ATIV', pz, re.I) and not re.search(r'INATIV', pz, re.I):
+            sub = links(pz); log(f'sigmine_pasta_{pz.rstrip("/").split("/")[-1]}', [u.split('/')[-1] for u in sub][:60]); cand += [u for u in sub if u.lower().endswith('.zip')]
+    br = [u for u in cand if re.search(r'BRASIL', u.split('/')[-1], re.I) and not re.search(r'INATIV', u, re.I)]
+    ufs = [u for u in cand if re.fullmatch(r'[A-Z]{2}\.zip', u.split('/')[-1], re.I)]
+    arquivos = br[:1] or ufs
+    log('sigmine_arquivos', [u.replace(ANM, '') for u in arquivos])
+    if not arquivos:
+        raise RuntimeError('SIGMINE: nenhum arquivo de processos ativos encontrado')
+
+    por_mun, por_uf, por_ano, fases_g, subs_n, bre_nomes = {}, {}, {}, {}, {}, {}
+    bre, total_ativos, casados, sem_mun, campos_vistos = [], 0, 0, 0, None
+    for url in arquivos:
+        z = f'/tmp/sig_{url.split("/")[-1]}'
+        if not stream(url, z):
+            log(f'sigmine_falhou_{url.split("/")[-1]}', 'download'); continue
+        d = z + '_x'; shutil.rmtree(d, ignore_errors=True); zipfile.ZipFile(z).extractall(d)
+        shps = [os.path.join(r_, f) for r_, _, fs in os.walk(d) for f in fs if f.lower().endswith('.shp')]
+        log(f'sigmine_zip_{url.split("/")[-1]}', {'mb': os.path.getsize(z) // 1_000_000, 'shp': [os.path.basename(x) for x in shps]})
+        for shp in shps:
+            base = shp[:-4]; cpg = next((base + e for e in ('.cpg', '.CPG') if os.path.exists(base + e)), None)
+            enc = (open(cpg).read().strip() or 'latin-1') if cpg else 'latin-1'
+            r = shapefile.Reader(shp, encoding=enc, encodingErrors='replace')
+            nomes = [f[0] for f in r.fields[1:]]; up = {n.upper(): n for n in nomes}; campos_vistos = nomes
+            def c(*ks):
+                for k in ks:
+                    if k in up: return nomes.index(up[k])
+                return None
+            iS, iF, iA, iY, iU, iN = c('SUBS', 'SUBSTANCIA'), c('FASE'), c('AREA_HA', 'AREA'), c('ANO'), c('UF'), c('NOME', 'TITULAR')
+            for i, rec in enumerate(r.iterRecords()):
+                total_ativos += 1
+                sub = ascii_(rec[iS]) if iS is not None else ''
+                gs = [g for g, rx in GRX.items() if rx.search(sub)]
+                if not gs:
+                    continue
+                casados += 1; subs_n[sub] = subs_n.get(sub, 0) + 1
+                fz = fase_cod(rec[iF] if iF is not None else ''); ha = float(rec[iA] or 0) if iA is not None else 0.0
+                ano = str(rec[iY] or '')[:4] if iY is not None else ''; uf = ascii_(rec[iU])[:2] if iU is not None else ''
+                sh = r.shape(i); pts = sh.points; partes = list(sh.parts) + [len(pts)]
+                anel = pts[partes[0]:partes[1]] if pts else []
+                x, y = centro(anel) if len(anel) > 2 else ((pts[0][0], pts[0][1]) if pts else (None, None))
+                cod = municipio(x, y) if x is not None else None
+                if not cod:
+                    sem_mun += 1
+                for g in gs:
+                    fases_g.setdefault(g, {}); fases_g[g][fz] = fases_g[g].get(fz, 0) + 1
+                    por_ano.setdefault(g, {}); por_ano[g][ano] = por_ano[g].get(ano, 0) + 1
+                    eu = por_uf.setdefault(uf, {}).setdefault(g, [0, 0.0]); eu[0] += 1; eu[1] += ha
+                    if cod:
+                        em = por_mun.setdefault(cod, {}).setdefault(g, [0, 0.0, {}]); em[0] += 1; em[1] += ha; em[2][fz] = em[2].get(fz, 0) + 1
+                nome = ascii_(rec[iN]) if iN is not None else ''
+                if re.search(r'BRAZILIAN RARE|RARE EARTH|TERRAS RARAS|CRITICAL MINERAL|MINERAIS CRITICOS', nome) and EMPRESA.search(nome):
+                    bre_nomes[nome] = bre_nomes.get(nome, 0) + 1
+                    if 'BRAZILIAN RARE' in nome:
+                        aneis = [[[round(p[0], 5), round(p[1], 5)] for p in pts[partes[k]:partes[k + 1]]] for k in range(len(partes) - 1)]
+                        bre.append({'fase': fz, 'subs': sub[:60], 'ha': round(ha, 1), 'ano': ano, 'mun': cod, 'aneis': aneis})
+        shutil.rmtree(d, ignore_errors=True); os.remove(z)
+    for m in por_mun.values():
+        for v in m.values():
+            v[1] = round(v[1], 1)
+    for m in por_uf.values():
+        for v in m.values():
+            v[1] = round(v[1], 1)
+    tot = {g: sum(v[g][0] for v in por_uf.values() if g in v) for g in GR}
+    log('sigmine_campos', campos_vistos)
+    log('sigmine_totais', {'ativos': total_ativos, 'casados': casados, 'sem_municipio': sem_mun, 'por_grupo': tot, 'municipios': len(por_mun)})
+    log('sigmine_substancias', dict(sorted(subs_n.items(), key=lambda kv: -kv[1])[:40]))
+    log('sigmine_fases', fases_g)
+    log('sigmine_uf_tr', dict(sorted(((u, v['tr'][0]) for u, v in por_uf.items() if 'tr' in v), key=lambda kv: -kv[1])))
+    log('sigmine_ano_tr', dict(sorted(por_ano.get('tr', {}).items())))
+    log('empresas_rare_earth', bre_nomes)   # só nomes de empresa (filtrados por LTDA, S.A., MINERAÇÃO...)
+    log('bre_poligonos', {'n': len(bre), 'ha': round(sum(b['ha'] for b in bre), 1), 'municipios': sorted({b['mun'] for b in bre if b['mun']}),
+                          'fases': {f: sum(1 for b in bre if b['fase'] == f) for f in {b['fase'] for b in bre}}})
+    grava('criticos.json', {'gerado': agora, 'fonte': 'ANM, SIGMINE (processos minerários ativos), dados abertos', 'arquivos': [u.replace(ANM, '') for u in arquivos],
+                            'grupos': GR, 'total_ativos': total_ativos, 'totais': tot, 'sem_municipio': sem_mun, 'fases': fases_g,
+                            'por_ano': por_ano, 'por_uf': por_uf, 'por_mun': por_mun, 'bre': bre, 'substancias': subs_n})
+
+    # ---------- infraestrutura da região de Monte Alto (recorte do sul e recôncavo da Bahia)
+    BB = (-42.6, -16.6, -37.3, -10.8)
+    def arcgis(url, chave, mao=None, lote=100):
+        try:
+            meta = json.loads(baixa(f'{url}?f=json', 90))
+            env = {'geometry': f'{BB[0]},{BB[1]},{BB[2]},{BB[3]}', 'geometryType': 'esriGeometryEnvelope', 'inSR': 4326, 'spatialRel': 'esriSpatialRelIntersects'}
+            ids = json.loads(baixa(f'{url}/query?' + urllib.parse.urlencode({'where': '1=1', 'returnIdsOnly': 'true', 'f': 'json', **env}), 180)).get('objectIds') or []
+            campos = [f['name'] for f in meta.get('fields') or [] if not re.match(r'(?i)^(shape|objectid|fid|globalid|created|last_edit|st_)', f['name'])]
+            fs = []
+            for k in range(0, len(ids), lote):
+                q = {'objectIds': ','.join(map(str, sorted(ids)[k:k + lote])), 'outFields': ','.join(campos[:20]) or '*', 'outSR': 4326, 'returnGeometry': 'true'}
+                if mao: q['maxAllowableOffset'] = mao
+                try:
+                    d = json.loads(baixa(f'{url}/query?' + urllib.parse.urlencode({**q, 'f': 'geojson'}), 300))
+                    if d.get('type') != 'FeatureCollection':
+                        raise ValueError('sem geojson')
+                    fs += d.get('features') or []
+                except Exception:   # servidor sem f=geojson: Esri JSON convertido
+                    d = json.loads(baixa(f'{url}/query?' + urllib.parse.urlencode({**q, 'f': 'json'}), 300))
+                    for ft in d.get('features') or []:
+                        g = ft.get('geometry') or {}
+                        geo = ({'type': 'Point', 'coordinates': [g['x'], g['y']]} if 'x' in g else {'type': 'MultiLineString', 'coordinates': g['paths']} if 'paths' in g
+                               else {'type': 'Polygon', 'coordinates': g['rings']} if 'rings' in g else None)
+                        fs.append({'type': 'Feature', 'properties': ft.get('attributes') or {}, 'geometry': geo})
+            for f in fs:
+                g = f.get('geometry') or {}
+                if g.get('coordinates') is not None:
+                    def r5(c):
+                        return [round(c[0], 5), round(c[1], 5)] if c and isinstance(c[0], (int, float)) else [r5(x) for x in c]
+                    g['coordinates'] = r5(g['coordinates'])
+            print(f"{chave}: {meta.get('name')} · {meta.get('geometryType')} · {len(fs)} feições · campos {campos[:20]}", flush=True)
+            return {'url': url, 'nome': meta.get('name'), 'campos': campos[:20], 'type': 'FeatureCollection', 'features': fs}
+        except Exception as e:
+            log(f'infra_erro_{chave}', f'{type(e).__name__}: {str(e)[:120]}'); return None
+    EPE = 'https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer'
+    infra = {'gerado': agora, 'bbox': BB, 'camadas': {}}
+    for lid, ch, mao, lote in ((23, 'lt_operacao', 0.002, 25), (10, 'lt_planejada', 0.002, 25), (22, 'subestacoes', None, 200), (55, 'gasodutos_transporte', 0.002, 25),
+                               (54, 'gasodutos_escoamento', 0.002, 25), (50, 'terminais_gnl', None, 100), (51, 'upgn', None, 100), (34, 'terminais_combustivel', None, 100),
+                               (33, 'refino', None, 100), (21, 'nuclear', None, 50)):
+        L = arcgis(f'{EPE}/{lid}', ch, mao, lote)
+        if L: infra['camadas'][ch] = L
+    lt = (infra['camadas'].get('lt_operacao') or {}).get('features') or []
+    if lt:
+        kv = {}
+        for f in lt:
+            for k_, v in (f.get('properties') or {}).items():
+                if re.search(r'(?i)tens|kv|volt', k_): kv[str(v)] = kv.get(str(v), 0) + 1
+        log('lt_tensoes', kv)
+    INFRA = 'https://geo.infrasa.gov.br/server/rest/services'
+    q_ = urllib.parse.quote
+    for nome, ch, mao in (('Ferrovias_Concedidas_em_operação', 'ferrovias', 0.002), ('Terminais_Portuárias', 'portos', None), ('Aeroportos', 'aeroportos', None)):
+        L = arcgis(f'{INFRA}/{q_(nome)}/FeatureServer/0', ch, mao)
+        if L: infra['camadas'][ch] = L
+    try:   # rodovias: procura o serviço na Infra S.A. pelo nome
+        cat = json.loads(baixa(f'{INFRA}?f=json', 90)); svs = list(cat.get('services') or [])
+        for pz in cat.get('folders') or []:
+            try: svs += json.loads(baixa(f'{INFRA}/{q_(pz)}?f=json', 60)).get('services') or []
+            except Exception: pass
+        rod = [s_ for s_ in svs if re.search(r'(?i)rodov|snv', s_.get('name', '')) and s_.get('type') in ('FeatureServer', 'MapServer')]
+        log('infra_rodovias_servicos', [f"{s_['name']} ({s_['type']})" for s_ in rod][:20])
+        for s_ in rod[:6]:
+            u = f"{INFRA}/{q_(s_['name'])}/{s_['type']}"; ls = json.loads(baixa(f'{u}?f=json', 60)).get('layers') or []
+            lin = [l for l in ls if 'olyline' in str(l.get('geometryType'))] or ls
+            log(f"infra_rodovias_camadas_{s_['name'][:30]}", [f"{l['id']}:{l.get('name')}:{l.get('geometryType')}" for l in ls][:15])
+            if lin:
+                L = arcgis(f"{u}/{lin[0]['id']}", 'rodovias', 0.003, 50)
+                if L and L['features']:
+                    infra['camadas']['rodovias'] = L; break
+    except Exception as e:
+        log('infra_rodovias_erro', f'{type(e).__name__}: {str(e)[:120]}')
+    log('infra_camadas', {k: len(v['features']) for k, v in infra['camadas'].items()})
+    with open(os.path.join(OUT, 'criticos_infra_ba.json'), 'w', encoding='utf-8') as f:
+        json.dump(infra, f, ensure_ascii=False, separators=(',', ':'))
+
+
 if __name__ == '__main__':
     parte = sys.argv[sys.argv.index('--parte') + 1]
     try:
-        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades, 'cidades2': cidades2, 'cidades3': cidades3, 'fao9': fao9, 'pab': pab, 'armaz': armaz, 'palma': palma}[parte]()
+        {'defeso': defeso, 'etanol': etanol, 'feijao': feijao, 'trigo': trigo, 'pessego': pessego, 'precos': precos, 'anp': anp, 'cidades': cidades, 'cidades2': cidades2, 'cidades3': cidades3, 'fao9': fao9, 'pab': pab, 'armaz': armaz, 'palma': palma, 'criticos': criticos}[parte]()
     finally:
         grava(f'log_{parte}.json', LOG)
