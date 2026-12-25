@@ -1371,7 +1371,9 @@ def criticos():
                 gs = [g for g, rx in GRX.items() if rx.search(sub)]
                 nome = ascii_(rec[iN]) if iN is not None else ''
                 # Brazilian Rare Earths age no Brasil pela subsidiária integral Borborema Mineração Ltda (relatório anual da BRE)
-                if 'BORBOREMA MINERA' in nome and (ascii_(rec[iU])[:2] if iU is not None else '') == 'BA':
+                if 'BORBOREMA' in nome and EMPRESA.search(nome):
+                    chave_b = f"{nome} | {(ascii_(rec[iU])[:2] if iU is not None else '')}"; bre_nomes[chave_b] = bre_nomes.get(chave_b, 0) + 1
+                if 'BORBOREMA' in nome and EMPRESA.search(nome) and (ascii_(rec[iU])[:2] if iU is not None else '') == 'BA':
                     sh = r.shape(i); pts = sh.points; partes = list(sh.parts) + [len(pts)]
                     anel = pts[partes[0]:partes[1]] if pts else []
                     cx, cy = centro(anel) if len(anel) > 2 else (None, None)
@@ -1395,7 +1397,7 @@ def criticos():
                     eu = por_uf.setdefault(uf, {}).setdefault(g, [0, 0.0]); eu[0] += 1; eu[1] += ha
                     if cod:
                         em = por_mun.setdefault(cod, {}).setdefault(g, [0, 0.0, {}]); em[0] += 1; em[1] += ha; em[2][fz] = em[2].get(fz, 0) + 1
-                if re.search(r'BRAZILIAN RARE|RARE EARTH|TERRAS RARAS|CRITICAL MINERAL|MINERAIS CRITICOS|BORBOREMA MINERA', nome) and EMPRESA.search(nome):
+                if re.search(r'BRAZILIAN RARE|RARE EARTH|TERRAS RARAS|CRITICAL MINERAL|MINERAIS CRITICOS', nome) and EMPRESA.search(nome):
                     bre_nomes[nome] = bre_nomes.get(nome, 0) + 1
         shutil.rmtree(d, ignore_errors=True); os.remove(z)
     for m in por_mun.values():
@@ -1473,31 +1475,36 @@ def criticos():
                                (33, 'refino', None, 100), (21, 'nuclear', None, 50))):
         L = arcgis(f'{EPE}/{lid}', ch, mao, lote)
         if L: infra['camadas'][ch] = L
-    if not infra['camadas'].get('lt_operacao'):   # reserva: SIGEL da ANEEL
-        SIG = 'https://sigel.aneel.gov.br/arcgis/rest/services'
-        try:
-            cat = json.loads(baixa(f'{SIG}?f=json', 90)); svs = [(None, s_) for s_ in cat.get('services') or []]
-            for pz in cat.get('folders') or []:
-                try: svs += [(pz, s_) for s_ in json.loads(baixa(f'{SIG}/{urllib.parse.quote(pz)}?f=json', 60)).get('services') or []]
-                except Exception: pass
-            achou = []
-            for pz, s_ in svs:
-                if s_.get('type') != 'MapServer': continue
-                u = f"{SIG}/{urllib.parse.quote(s_['name'])}/MapServer"
-                try: ls = json.loads(baixa(f'{u}?f=json', 60)).get('layers') or []
-                except Exception: continue
-                for l in ls:
-                    nm = ascii_(l.get('name'))
-                    if re.search(r'LINHAS? DE TRANSMISS', nm) and not re.search(r'PLANEJ|FUTUR|PREVIST|PROJET', nm): achou.append(('lt_operacao', f"{u}/{l['id']}", nm))
-                    elif re.search(r'SUBESTA', nm) and not re.search(r'PLANEJ|FUTUR|PREVIST|PROJET', nm): achou.append(('subestacoes', f"{u}/{l['id']}", nm))
-            log('sigel_camadas', [f'{a[0]}: {a[2]}' for a in achou][:20])
-            for ch in ('lt_operacao', 'subestacoes'):
-                for a in [a for a in achou if a[0] == ch][:3]:
-                    L = arcgis(a[1], ch, 0.002 if ch == 'lt_operacao' else None, 25 if ch == 'lt_operacao' else 200)
-                    if L and L['features']:
-                        L['fonte'] = 'ANEEL, SIGEL'; infra['camadas'][ch] = L; break
-        except Exception as e:
-            log('sigel_erro', f'{type(e).__name__}: {str(e)[:120]}')
+    if not infra['camadas'].get('lt_operacao') or not infra['camadas'].get('gasodutos_transporte'):
+        # reserva: OpenStreetMap (ODbL) pela API Overpass, quando o Webmap da EPE está fora do ar
+        def overpass(q, chave, filtro, props):
+            for k_ in range(3):
+                try:
+                    d = json.loads(baixa('https://overpass-api.de/api/interpreter', 300, dados=urllib.parse.urlencode({'data': q}).encode(), tentativas=1))
+                    fs = []
+                    for el in d.get('elements', []):
+                        t = el.get('tags') or {}
+                        if el.get('type') != 'way' or not el.get('geometry') or not filtro(t):
+                            continue
+                        fs.append({'type': 'Feature', 'properties': props(t), 'geometry': {'type': 'LineString', 'coordinates': [[round(g['lon'], 5), round(g['lat'], 5)] for g in el['geometry']]}})
+                    print(f'{chave}: OpenStreetMap · {len(fs)} vias', flush=True)
+                    return {'url': 'https://www.openstreetmap.org', 'fonte': 'OpenStreetMap (ODbL)', 'nome': chave, 'campos': [], 'type': 'FeatureCollection', 'features': fs}
+                except Exception as e:
+                    print(f'   Overpass ({chave}): {type(e).__name__} {str(e)[:60]}; nova tentativa em 60 s', flush=True); time.sleep(60)
+            return None
+        bb_o = f'{BB[1]},{BB[0]},{BB[3]},{BB[2]}'
+        def kv_osm(t):
+            try: return max(int(x) for x in re.findall(r'\d+', t.get('voltage', '')) if int(x) >= 1000) // 1000
+            except ValueError: return 0
+        if not infra['camadas'].get('lt_operacao'):
+            L = overpass(f'[out:json][timeout:240];way["power"="line"]["voltage"]({bb_o});out tags geom;', 'lt_operacao',
+                         lambda t: kv_osm(t) >= 230, lambda t: {'tensao': kv_osm(t), 'nome': t.get('name') or t.get('ref') or '', 'operador': t.get('operator') or ''})
+            if L and L['features']: infra['camadas']['lt_operacao'] = L
+        if not infra['camadas'].get('gasodutos_transporte'):
+            L = overpass(f'[out:json][timeout:240];way["man_made"="pipeline"]({bb_o});out tags geom;', 'gasodutos_transporte',
+                         lambda t: re.search(r'gas', (t.get('substance', '') + ' ' + t.get('type', '') + ' ' + t.get('name', '')).lower()) is not None,
+                         lambda t: {'nome': t.get('name') or '', 'operador': t.get('operator') or '', 'substancia': t.get('substance') or ''})
+            if L and L['features']: infra['camadas']['gasodutos_transporte'] = L
     lt = (infra['camadas'].get('lt_operacao') or {}).get('features') or []
     if lt:
         kv = {}
