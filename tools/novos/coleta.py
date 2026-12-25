@@ -1343,6 +1343,15 @@ def criticos():
                 total_ativos += 1
                 sub = ascii_(rec[iS]) if iS is not None else ''
                 gs = [g for g, rx in GRX.items() if rx.search(sub)]
+                nome = ascii_(rec[iN]) if iN is not None else ''
+                # Brazilian Rare Earths age no Brasil pela subsidiária integral Borborema Mineração Ltda (relatório anual da BRE)
+                if 'BORBOREMA MINERA' in nome and (ascii_(rec[iU])[:2] if iU is not None else '') == 'BA':
+                    sh = r.shape(i); pts = sh.points; partes = list(sh.parts) + [len(pts)]
+                    anel = pts[partes[0]:partes[1]] if pts else []
+                    cx, cy = centro(anel) if len(anel) > 2 else (None, None)
+                    aneis = [[[round(p_[0], 5), round(p_[1], 5)] for p_ in pts[partes[k]:partes[k + 1]]] for k in range(len(partes) - 1)]
+                    bre.append({'fase': fase_cod(rec[iF] if iF is not None else ''), 'subs': sub[:60], 'g': gs, 'ha': round(float(rec[iA] or 0) if iA is not None else 0.0, 1),
+                                'ano': str(rec[iY] or '')[:4] if iY is not None else '', 'mun': municipio(cx, cy) if cx is not None else None, 'aneis': aneis})
                 if not gs:
                     continue
                 casados += 1; subs_n[sub] = subs_n.get(sub, 0) + 1
@@ -1360,12 +1369,8 @@ def criticos():
                     eu = por_uf.setdefault(uf, {}).setdefault(g, [0, 0.0]); eu[0] += 1; eu[1] += ha
                     if cod:
                         em = por_mun.setdefault(cod, {}).setdefault(g, [0, 0.0, {}]); em[0] += 1; em[1] += ha; em[2][fz] = em[2].get(fz, 0) + 1
-                nome = ascii_(rec[iN]) if iN is not None else ''
-                if re.search(r'BRAZILIAN RARE|RARE EARTH|TERRAS RARAS|CRITICAL MINERAL|MINERAIS CRITICOS', nome) and EMPRESA.search(nome):
+                if re.search(r'BRAZILIAN RARE|RARE EARTH|TERRAS RARAS|CRITICAL MINERAL|MINERAIS CRITICOS|BORBOREMA MINERA', nome) and EMPRESA.search(nome):
                     bre_nomes[nome] = bre_nomes.get(nome, 0) + 1
-                    if 'BRAZILIAN RARE' in nome:
-                        aneis = [[[round(p[0], 5), round(p[1], 5)] for p in pts[partes[k]:partes[k + 1]]] for k in range(len(partes) - 1)]
-                        bre.append({'fase': fz, 'subs': sub[:60], 'ha': round(ha, 1), 'ano': ano, 'mun': cod, 'aneis': aneis})
         shutil.rmtree(d, ignore_errors=True); os.remove(z)
     for m in por_mun.values():
         for v in m.values():
@@ -1382,7 +1387,8 @@ def criticos():
     log('sigmine_ano_tr', dict(sorted(por_ano.get('tr', {}).items())))
     log('empresas_rare_earth', bre_nomes)   # só nomes de empresa (filtrados por LTDA, S.A., MINERAÇÃO...)
     log('bre_poligonos', {'n': len(bre), 'ha': round(sum(b['ha'] for b in bre), 1), 'municipios': sorted({b['mun'] for b in bre if b['mun']}),
-                          'fases': {f: sum(1 for b in bre if b['fase'] == f) for f in {b['fase'] for b in bre}}})
+                          'fases': {f: sum(1 for b in bre if b['fase'] == f) for f in {b['fase'] for b in bre}},
+                          'substancias': {x: sum(1 for b in bre if b['subs'] == x) for x in {b['subs'] for b in bre}}})
     grava('criticos.json', {'gerado': agora, 'fonte': 'ANM, SIGMINE (processos minerários ativos), dados abertos', 'arquivos': [u.replace(ANM, '') for u in arquivos],
                             'grupos': GR, 'total_ativos': total_ativos, 'totais': tot, 'sem_municipio': sem_mun, 'fases': fases_g,
                             'por_ano': por_ano, 'por_uf': por_uf, 'por_mun': por_mun, 'bre': bre, 'substancias': subs_n})
@@ -1391,7 +1397,13 @@ def criticos():
     BB = (-42.6, -16.6, -37.3, -10.8)
     def arcgis(url, chave, mao=None, lote=100):
         try:
-            meta = json.loads(baixa(f'{url}?f=json', 90))
+            meta = None
+            for k_ in range(4):   # o Webmap da EPE às vezes responde 503 por alguns minutos
+                try:
+                    meta = json.loads(baixa(f'{url}?f=json', 90)); break
+                except Exception as e_:
+                    if k_ == 3: raise
+                    print(f'   {chave}: {type(e_).__name__} {str(e_)[:60]}; nova tentativa em {40 * (k_ + 1)} s', flush=True); time.sleep(40 * (k_ + 1))
             env = {'geometry': f'{BB[0]},{BB[1]},{BB[2]},{BB[3]}', 'geometryType': 'esriGeometryEnvelope', 'inSR': 4326, 'spatialRel': 'esriSpatialRelIntersects'}
             ids = json.loads(baixa(f'{url}/query?' + urllib.parse.urlencode({'where': '1=1', 'returnIdsOnly': 'true', 'f': 'json', **env}), 180)).get('objectIds') or []
             campos = [f['name'] for f in meta.get('fields') or [] if not re.match(r'(?i)^(shape|objectid|fid|globalid|created|last_edit|st_)', f['name'])]
@@ -1428,6 +1440,31 @@ def criticos():
                                (33, 'refino', None, 100), (21, 'nuclear', None, 50)):
         L = arcgis(f'{EPE}/{lid}', ch, mao, lote)
         if L: infra['camadas'][ch] = L
+    if not infra['camadas'].get('lt_operacao'):   # reserva: SIGEL da ANEEL
+        SIG = 'https://sigel.aneel.gov.br/arcgis/rest/services'
+        try:
+            cat = json.loads(baixa(f'{SIG}?f=json', 90)); svs = [(None, s_) for s_ in cat.get('services') or []]
+            for pz in cat.get('folders') or []:
+                try: svs += [(pz, s_) for s_ in json.loads(baixa(f'{SIG}/{urllib.parse.quote(pz)}?f=json', 60)).get('services') or []]
+                except Exception: pass
+            achou = []
+            for pz, s_ in svs:
+                if s_.get('type') != 'MapServer': continue
+                u = f"{SIG}/{urllib.parse.quote(s_['name'])}/MapServer"
+                try: ls = json.loads(baixa(f'{u}?f=json', 60)).get('layers') or []
+                except Exception: continue
+                for l in ls:
+                    nm = ascii_(l.get('name'))
+                    if re.search(r'LINHAS? DE TRANSMISS', nm) and not re.search(r'PLANEJ|FUTUR|PREVIST|PROJET', nm): achou.append(('lt_operacao', f"{u}/{l['id']}", nm))
+                    elif re.search(r'SUBESTA', nm) and not re.search(r'PLANEJ|FUTUR|PREVIST|PROJET', nm): achou.append(('subestacoes', f"{u}/{l['id']}", nm))
+            log('sigel_camadas', [f'{a[0]}: {a[2]}' for a in achou][:20])
+            for ch in ('lt_operacao', 'subestacoes'):
+                for a in [a for a in achou if a[0] == ch][:3]:
+                    L = arcgis(a[1], ch, 0.002 if ch == 'lt_operacao' else None, 25 if ch == 'lt_operacao' else 200)
+                    if L and L['features']:
+                        L['fonte'] = 'ANEEL, SIGEL'; infra['camadas'][ch] = L; break
+        except Exception as e:
+            log('sigel_erro', f'{type(e).__name__}: {str(e)[:120]}')
     lt = (infra['camadas'].get('lt_operacao') or {}).get('features') or []
     if lt:
         kv = {}
@@ -1446,15 +1483,19 @@ def criticos():
             try: svs += json.loads(baixa(f'{INFRA}/{q_(pz)}?f=json', 60)).get('services') or []
             except Exception: pass
         rod = [s_ for s_ in svs if re.search(r'(?i)rodov|snv', s_.get('name', '')) and s_.get('type') in ('FeatureServer', 'MapServer')]
+        rod.sort(key=lambda s_: (0 if re.search(r'(?i)federa', s_['name']) else 1 if re.search(r'(?i)estadua', s_['name']) else 2, s_['type'] != 'FeatureServer'))
         log('infra_rodovias_servicos', [f"{s_['name']} ({s_['type']})" for s_ in rod][:20])
         for s_ in rod[:6]:
             u = f"{INFRA}/{q_(s_['name'])}/{s_['type']}"; ls = json.loads(baixa(f'{u}?f=json', 60)).get('layers') or []
             lin = [l for l in ls if 'olyline' in str(l.get('geometryType'))] or ls
             log(f"infra_rodovias_camadas_{s_['name'][:30]}", [f"{l['id']}:{l.get('name')}:{l.get('geometryType')}" for l in ls][:15])
             if lin:
-                L = arcgis(f"{u}/{lin[0]['id']}", 'rodovias', 0.003, 50)
+                ch = 'rodovias' if re.search(r'(?i)federa', s_['name']) else 'rodovias_estaduais' if re.search(r'(?i)estadua', s_['name']) else None
+                if not ch or ch in infra['camadas']: continue
+                L = arcgis(f"{u}/{lin[0]['id']}", ch, 0.003, 50)
                 if L and L['features']:
-                    infra['camadas']['rodovias'] = L; break
+                    infra['camadas'][ch] = L
+                if 'rodovias' in infra['camadas'] and 'rodovias_estaduais' in infra['camadas']: break
     except Exception as e:
         log('infra_rodovias_erro', f'{type(e).__name__}: {str(e)[:120]}')
     log('infra_camadas', {k: len(v['features']) for k, v in infra['camadas'].items()})
