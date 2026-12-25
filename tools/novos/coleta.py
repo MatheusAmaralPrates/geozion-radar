@@ -1260,7 +1260,7 @@ def criticos():
             h = baixa(url, 120).decode('utf-8', 'ignore')
         except Exception as e:
             log(f'lista_erro_{url[-40:]}', f'{type(e).__name__}: {str(e)[:100]}'); return []
-        return sorted(set(urllib.parse.urljoin(url, x) for x in re.findall(r'href="([^"?#]+)"', h) if not x.startswith('..') and x not in ('/', './')))
+        return sorted(set(urllib.parse.urljoin(url, x) for x in re.findall(r'href="([^"?#]+)"', h, re.I) if not x.startswith('..') and x not in ('/', './')))   # listagem do IIS usa HREF maiúsculo
 
     # ---------- municípios do IBGE (para somar os processos pelo centro do polígono)
     malha = json.loads(baixa('https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?formato=application/vnd.geo%2Bjson&qualidade=intermediaria&intrarregiao=municipio', 600))
@@ -1314,7 +1314,8 @@ def criticos():
             sub = links(pz); log(f'sigmine_pasta_{pz.rstrip("/").split("/")[-1]}', [u.split('/')[-1] for u in sub][:60]); cand += [u for u in sub if u.lower().endswith('.zip')]
     br = [u for u in cand if re.search(r'BRASIL', u.split('/')[-1], re.I) and not re.search(r'INATIV', u, re.I)]
     ufs = [u for u in cand if re.fullmatch(r'[A-Z]{2}\.zip', u.split('/')[-1], re.I)]
-    arquivos = br[:1] or ufs
+    arquivos = br[:1] or ufs or [f'{ANM}/SIGMINE/PROCESSOS_MINERARIOS/BRASIL.zip', 'https://app.anm.gov.br/dadosabertos/SIGMINE/PROCESSOS_MINERARIOS/BRASIL.zip'][:1]
+    reserva = 'https://app.anm.gov.br/dadosabertos/SIGMINE/PROCESSOS_MINERARIOS/BRASIL.zip'   # endereço antigo, se o novo falhar
     log('sigmine_arquivos', [u.replace(ANM, '') for u in arquivos])
     if not arquivos:
         raise RuntimeError('SIGMINE: nenhum arquivo de processos ativos encontrado')
@@ -1323,7 +1324,7 @@ def criticos():
     bre, total_ativos, casados, sem_mun, campos_vistos = [], 0, 0, 0, None
     for url in arquivos:
         z = f'/tmp/sig_{url.split("/")[-1]}'
-        if not stream(url, z):
+        if not stream(url, z) and not (url.endswith('BRASIL.zip') and stream(reserva, z)):
             log(f'sigmine_falhou_{url.split("/")[-1]}', 'download'); continue
         d = z + '_x'; shutil.rmtree(d, ignore_errors=True); zipfile.ZipFile(z).extractall(d)
         shps = [os.path.join(r_, f) for r_, _, fs in os.walk(d) for f in fs if f.lower().endswith('.shp')]
