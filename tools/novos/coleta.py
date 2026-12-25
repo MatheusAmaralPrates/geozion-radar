@@ -1263,10 +1263,36 @@ def criticos():
         return sorted(set(urllib.parse.urljoin(url, x) for x in re.findall(r'href="([^"?#]+)"', h, re.I) if not x.startswith('..') and x not in ('/', './')))   # listagem do IIS usa HREF maiúsculo
 
     # ---------- municípios do IBGE (para somar os processos pelo centro do polígono)
-    malha = json.loads(baixa('https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?formato=application/vnd.geo%2Bjson&qualidade=intermediaria&intrarregiao=municipio', 600))
+    def malha_ibge():
+        # a API de malhas do IBGE às vezes responde 403 ao runner: espera e tenta de novo, depois a qualidade mínima,
+        # e por fim o shapefile de municípios do geoftp do IBGE
+        for q in ('intermediaria', 'intermediaria', 'minima'):
+            try:
+                m = json.loads(baixa(f'https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?formato=application/vnd.geo%2Bjson&qualidade={q}&intrarregiao=municipio', 600))
+                log('ibge_malha', f'API v3, qualidade {q}')
+                return [(str((f.get('properties') or {}).get('codarea') or ''), f.get('geometry') or {}) for f in m.get('features', [])]
+            except Exception as e:
+                print(f'   malha do IBGE ({q}): {type(e).__name__} {str(e)[:60]}; nova tentativa em 60 s', flush=True); time.sleep(60)
+        for ano in (2024, 2023, 2022):
+            u = f'https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_{ano}/Brasil/BR_Municipios_{ano}.zip'
+            z = f'/tmp/mun_{ano}.zip'
+            if not stream(u, z):
+                continue
+            d_ = f'/tmp/mun_{ano}'; shutil.rmtree(d_, ignore_errors=True); zipfile.ZipFile(z).extractall(d_)
+            shp = next((os.path.join(r_, f) for r_, _, fs in os.walk(d_) for f in fs if f.lower().endswith('.shp')), None)
+            if not shp:
+                continue
+            rd = shapefile.Reader(shp, encoding='utf-8', encodingErrors='replace'); nm = [f[0].upper() for f in rd.fields[1:]]
+            ic = next((i for i, n in enumerate(nm) if n.startswith('CD_MUN') or n == 'CD_GEOCMU'), 0)
+            out = []
+            for sr in rd.iterShapeRecords():
+                pts = sr.shape.points; partes = list(sr.shape.parts) + [len(pts)]
+                out.append((str(sr.record[ic]), {'type': 'Polygon', 'coordinates': [[list(c) for c in pts[partes[k]:partes[k + 1]]] for k in range(len(partes) - 1)]}))
+            log('ibge_malha', f'geoftp, municípios {ano}')
+            return out
+        raise RuntimeError('malha municipal do IBGE indisponível')
     MUN, GRADE = [], {}
-    for f in malha.get('features', []):
-        g = f.get('geometry') or {}; cod = str((f.get('properties') or {}).get('codarea') or '')
+    for cod, g in malha_ibge():
         polys = g.get('coordinates', []) if g.get('type') == 'MultiPolygon' else [g.get('coordinates', [])]
         aneis = [a for pol in polys for a in pol if a]
         if not cod or not aneis:
@@ -1435,9 +1461,16 @@ def criticos():
             log(f'infra_erro_{chave}', f'{type(e).__name__}: {str(e)[:120]}'); return None
     EPE = 'https://gisepeprd2.epe.gov.br/arcgis/rest/services/WMS_Webmap_EPE_Data/MapServer'
     infra = {'gerado': agora, 'bbox': BB, 'camadas': {}}
-    for lid, ch, mao, lote in ((23, 'lt_operacao', 0.002, 25), (10, 'lt_planejada', 0.002, 25), (22, 'subestacoes', None, 200), (55, 'gasodutos_transporte', 0.002, 25),
+    epe_ok = False
+    for k_ in range(3):   # se o Webmap da EPE estiver fora do ar, não gasta tempo camada por camada
+        try:
+            epe_ok = bool(json.loads(baixa(f'{EPE}?f=json', 60, tentativas=1)).get('layers')); break
+        except Exception as e:
+            print(f'   EPE: {type(e).__name__} {str(e)[:60]}; nova tentativa em {45 * (k_ + 1)} s', flush=True); time.sleep(45 * (k_ + 1))
+    log('epe_no_ar', epe_ok)
+    for lid, ch, mao, lote in (() if not epe_ok else ((23, 'lt_operacao', 0.002, 25), (10, 'lt_planejada', 0.002, 25), (22, 'subestacoes', None, 200), (55, 'gasodutos_transporte', 0.002, 25),
                                (54, 'gasodutos_escoamento', 0.002, 25), (50, 'terminais_gnl', None, 100), (51, 'upgn', None, 100), (34, 'terminais_combustivel', None, 100),
-                               (33, 'refino', None, 100), (21, 'nuclear', None, 50)):
+                               (33, 'refino', None, 100), (21, 'nuclear', None, 50))):
         L = arcgis(f'{EPE}/{lid}', ch, mao, lote)
         if L: infra['camadas'][ch] = L
     if not infra['camadas'].get('lt_operacao'):   # reserva: SIGEL da ANEEL
