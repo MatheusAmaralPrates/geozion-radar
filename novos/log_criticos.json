@@ -262,24 +262,28 @@
    "2933505"
   ],
   "fases": {
-   "rp": 10,
    "dr": 22,
-   "ap": 208,
    "di": 15,
+   "ap": 208,
+   "rp": 10,
    "rl": 3
   },
   "substancias": {
-   "MONAZITA": 1,
    "MINERIO DE FERRO": 10,
    "TERRAS RARAS": 223,
-   "BAUXITA": 1,
-   "GRANITO": 3,
-   "MINERIO DE TITANIO": 1,
+   "MINERIO DE ALUMINIO": 6,
    "MINERIO DE NIQUEL": 13,
-   "MINERIO DE ALUMINIO": 6
+   "GRANITO": 3,
+   "MONAZITA": 1,
+   "BAUXITA": 1,
+   "MINERIO DE TITANIO": 1
   }
  },
  "epe_no_ar": false,
+ "lt_tensoes": {
+  "500": 43,
+  "230": 141
+ },
  "infra_rodovias_servicos": [
   "Rodovias_Federais (FeatureServer)",
   "Hosted/Rodovias_Federais_SNV (FeatureServer)",
@@ -316,6 +320,8 @@
   "0:Rodovias Estaduais:esriGeometryPolyline"
  ],
  "infra_camadas": {
+  "lt_operacao": 184,
+  "gasodutos_transporte": 92,
   "ferrovias": 82,
   "portos": 19,
   "aeroportos": 25,
