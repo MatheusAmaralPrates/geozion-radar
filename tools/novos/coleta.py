@@ -1478,9 +1478,14 @@ def criticos():
     if not infra['camadas'].get('lt_operacao') or not infra['camadas'].get('gasodutos_transporte'):
         # reserva: OpenStreetMap (ODbL) pela API Overpass, quando o Webmap da EPE está fora do ar
         def overpass(q, chave, filtro, props):
-            for k_ in range(3):
+            # a API recusa (406) o cabeçalho de navegador do coletor: vai com identificação própria e Accept explícito; tenta outros espelhos
+            for k_, base in enumerate(('https://overpass-api.de/api/interpreter', 'https://lz4.overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter')):
                 try:
-                    d = json.loads(baixa('https://overpass-api.de/api/interpreter', 300, dados=urllib.parse.urlencode({'data': q}).encode(), tentativas=1))
+                    req = urllib.request.Request(base, data=urllib.parse.urlencode({'data': q}).encode(),
+                                                 headers={'User-Agent': 'GeoZion-radar/1.0 (+https://geozion.com.br; dados abertos)', 'Accept': 'application/json,*/*;q=0.8',
+                                                          'Content-Type': 'application/x-www-form-urlencoded'})
+                    with urllib.request.urlopen(req, timeout=300) as r_:
+                        d = json.loads(r_.read())
                     fs = []
                     for el in d.get('elements', []):
                         t = el.get('tags') or {}
@@ -1490,7 +1495,7 @@ def criticos():
                     print(f'{chave}: OpenStreetMap · {len(fs)} vias', flush=True)
                     return {'url': 'https://www.openstreetmap.org', 'fonte': 'OpenStreetMap (ODbL)', 'nome': chave, 'campos': [], 'type': 'FeatureCollection', 'features': fs}
                 except Exception as e:
-                    print(f'   Overpass ({chave}): {type(e).__name__} {str(e)[:60]}; nova tentativa em 60 s', flush=True); time.sleep(60)
+                    print(f'   Overpass ({chave}, {base.split("/")[2]}): {type(e).__name__} {str(e)[:60]}; tentando outro espelho em 20 s', flush=True); time.sleep(20)
             return None
         bb_o = f'{BB[1]},{BB[0]},{BB[3]},{BB[2]}'
         def kv_osm(t):
